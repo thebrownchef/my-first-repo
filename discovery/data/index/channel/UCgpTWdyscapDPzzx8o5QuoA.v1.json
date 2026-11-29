@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCgpTWdyscapDPzzx8o5QuoA",
   "title": "Ballins Dampfer Welt",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_ksQLmEjXBQJBNalQxKyPS8l29Xe2y0Ql3-GBJ0pcQ5gUI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "SS Espagne (Provence, 1909)",
       "url": "https://en.wikipedia.org/wiki/SS_Espagne_(Provence%2C_1909)",
       "firstSeenAt": "2026-11-27T16:35:50.156Z"
+    },
+    {
+      "id": "wiki:USS President Lincoln",
+      "type": "wikipedia",
+      "label": "USS President Lincoln",
+      "url": "https://en.wikipedia.org/wiki/USS_President_Lincoln",
+      "firstSeenAt": "2026-11-29T15:29:27.374Z"
     }
   ],
   "recentItems": []

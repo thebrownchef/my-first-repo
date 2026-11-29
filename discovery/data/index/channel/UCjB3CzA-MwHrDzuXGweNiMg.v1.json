@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCjB3CzA-MwHrDzuXGweNiMg",
   "title": "TheKillersVEVO",
   "thumb": "https://yt3.ggpht.com/rNQz_e_0TaX5nIR2815xJVxiPTD-LHS3horyD2q2B6-WNMpXCLYrd6dQIAdiunLOoi9SFuWTtZE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 2,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "The Killers",
       "url": "https://en.wikipedia.org/wiki/The_Killers",
       "firstSeenAt": "2026-11-20T15:23:41.389Z"
+    },
+    {
+      "id": "wiki:Somebody Told Me",
+      "type": "wikipedia",
+      "label": "Somebody Told Me",
+      "url": "https://en.wikipedia.org/wiki/Somebody_Told_Me",
+      "firstSeenAt": "2026-11-29T15:29:30.117Z"
     }
   ],
   "recentItems": []

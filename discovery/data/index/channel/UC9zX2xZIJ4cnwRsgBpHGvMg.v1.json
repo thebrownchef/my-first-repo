@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UC9zX2xZIJ4cnwRsgBpHGvMg",
   "title": "BeyoncéVEVO",
   "thumb": "https://yt3.ggpht.com/4UxYRy4fJ0Fo54TRPkw19_W6uCCnzTBSkzm75vGIiEObg4IgY5Ie1BIsNcflFNqofAjxEpTRcQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 38,
-  "distinctSourceCount": 38,
+  "score": 39,
+  "distinctSourceCount": 39,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -274,6 +274,13 @@
       "label": "Mine (Beyoncé song)",
       "url": "https://en.wikipedia.org/wiki/Mine_(Beyonc%C3%A9_song)",
       "firstSeenAt": "2026-11-24T17:38:35.591Z"
+    },
+    {
+      "id": "wiki:Superpower (song)",
+      "type": "wikipedia",
+      "label": "Superpower (song)",
+      "url": "https://en.wikipedia.org/wiki/Superpower_(song)",
+      "firstSeenAt": "2026-11-29T15:29:24.630Z"
     }
   ],
   "recentItems": [

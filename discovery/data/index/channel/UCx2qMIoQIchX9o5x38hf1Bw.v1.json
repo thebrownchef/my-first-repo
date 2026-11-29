@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCx2qMIoQIchX9o5x38hf1Bw",
   "title": "NdaniTV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mHrdCFHSbjH1FS5ZJA8VIBcrZQbU6VZCfL6A25aeBB1EQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.35,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "List of Gidi Up episodes",
       "url": "https://en.wikipedia.org/wiki/List_of_Gidi_Up_episodes",
       "firstSeenAt": "2026-11-19T15:41:29.093Z"
+    },
+    {
+      "id": "wiki:Iyanya",
+      "type": "wikipedia",
+      "label": "Iyanya",
+      "url": "https://en.wikipedia.org/wiki/Iyanya",
+      "firstSeenAt": "2026-11-29T15:29:30.117Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCCXCw4PeDbuezlKDTJ5hWAg",
   "title": "Salt + Light Media",
   "thumb": "https://yt3.ggpht.com/uvJ10ZQAuYNReNpw-iXjt1u-88k0aC1KG08vitPtjz787a5N3oLstlUnMK5jv2V3DTgvFYnf=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.54,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Timothy Dolan",
       "url": "https://en.wikipedia.org/wiki/Timothy_Dolan",
       "firstSeenAt": "2026-11-25T17:09:41.470Z"
+    },
+    {
+      "id": "wiki:Luis Antonio Tagle",
+      "type": "wikipedia",
+      "label": "Luis Antonio Tagle",
+      "url": "https://en.wikipedia.org/wiki/Luis_Antonio_Tagle",
+      "firstSeenAt": "2026-11-29T15:29:30.117Z"
     }
   ],
   "recentItems": []

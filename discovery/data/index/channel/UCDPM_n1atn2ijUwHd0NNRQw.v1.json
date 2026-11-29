@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCDPM_n1atn2ijUwHd0NNRQw",
   "title": "Coldplay",
   "thumb": "https://yt3.ggpht.com/vWWn3HO1emNl2iGb08UuY4q_OtqXwUUWJMjMDr6bBPpuCBoWg-dE_Gu-yoMQNrBqb2gMzA3wLQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 16,
-  "distinctSourceCount": 16,
+  "score": 17,
+  "distinctSourceCount": 17,
   "hop": 2,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -120,6 +120,13 @@
       "label": "King Street, Newtown, Sydney",
       "url": "https://en.wikipedia.org/wiki/King_Street%2C_Newtown%2C_Sydney",
       "firstSeenAt": "2026-11-27T16:35:52.950Z"
+    },
+    {
+      "id": "wiki:A Sky Full of Stars",
+      "type": "wikipedia",
+      "label": "A Sky Full of Stars",
+      "url": "https://en.wikipedia.org/wiki/A_Sky_Full_of_Stars",
+      "firstSeenAt": "2026-11-29T15:29:24.629Z"
     }
   ],
   "recentItems": []

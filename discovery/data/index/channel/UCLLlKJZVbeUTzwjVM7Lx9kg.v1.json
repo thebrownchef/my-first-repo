@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCLLlKJZVbeUTzwjVM7Lx9kg",
   "title": "TSENT2008",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_m33TCrQNxYHMPcDuNv9l8OS5OT5oXnmi_dOJOU73KCPkQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Stop It (single album)",
       "url": "https://en.wikipedia.org/wiki/Stop_It_(single_album)",
       "firstSeenAt": "2026-10-20T11:32:04.543Z"
+    },
+    {
+      "id": "wiki:Letter from Secret",
+      "type": "wikipedia",
+      "label": "Letter from Secret",
+      "url": "https://en.wikipedia.org/wiki/Letter_from_Secret",
+      "firstSeenAt": "2026-11-29T15:29:30.117Z"
     }
   ],
   "recentItems": []

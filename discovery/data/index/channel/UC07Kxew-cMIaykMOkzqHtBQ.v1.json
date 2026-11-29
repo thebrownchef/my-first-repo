@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UC07Kxew-cMIaykMOkzqHtBQ",
   "title": "LadyGagaVEVO",
   "thumb": "https://yt3.ggpht.com/lM8HHBd5BZtP_-Dh1i3n1Z4teVW8v2KTG-hsS83yXUiK0K6krkk1XNEFbho3uwH-CS-FQpnlHw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -57,6 +57,27 @@
       "label": "Eh, Eh (Nothing Else I Can Say)",
       "url": "https://en.wikipedia.org/wiki/Eh%2C_Eh_(Nothing_Else_I_Can_Say)",
       "firstSeenAt": "2026-11-24T17:38:35.591Z"
+    },
+    {
+      "id": "wiki:Venus (Lady Gaga song)",
+      "type": "wikipedia",
+      "label": "Venus (Lady Gaga song)",
+      "url": "https://en.wikipedia.org/wiki/Venus_(Lady_Gaga_song)",
+      "firstSeenAt": "2026-11-29T15:29:27.374Z"
+    },
+    {
+      "id": "wiki:Artpop (song)",
+      "type": "wikipedia",
+      "label": "Artpop (song)",
+      "url": "https://en.wikipedia.org/wiki/Artpop_(song)",
+      "firstSeenAt": "2026-11-29T15:29:27.374Z"
+    },
+    {
+      "id": "wiki:Aura (Lady Gaga song)",
+      "type": "wikipedia",
+      "label": "Aura (Lady Gaga song)",
+      "url": "https://en.wikipedia.org/wiki/Aura_(Lady_Gaga_song)",
+      "firstSeenAt": "2026-11-29T15:29:27.374Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCFQ8htus3Hknvf2ByP_pQrA",
   "title": "Studio Killers",
   "thumb": "https://yt3.ggpht.com/DmXJ74pR9oerRlg_jxmTdXnW6uuaAtxCkSUwJ-Ygb_p6r2YwNv6MFrKCWFOgNOhpuM3VsepwPxc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Studio Killers (album)",
       "url": "https://en.wikipedia.org/wiki/Studio_Killers_(album)",
       "firstSeenAt": "2026-11-13T14:31:10.978Z"
+    },
+    {
+      "id": "wiki:Studio Killers",
+      "type": "wikipedia",
+      "label": "Studio Killers",
+      "url": "https://en.wikipedia.org/wiki/Studio_Killers",
+      "firstSeenAt": "2026-11-29T15:29:30.117Z"
     }
   ],
   "recentItems": []

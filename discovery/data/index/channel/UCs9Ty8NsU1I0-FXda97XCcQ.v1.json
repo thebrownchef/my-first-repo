@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCs9Ty8NsU1I0-FXda97XCcQ",
   "title": "Vendhar TV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lPh70PaMU3n6PAoq7lkR6isvi3A09TQHGtPUjv8dMTNe4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 10.9,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Mudivalla Arambam (TV series)",
       "url": "https://en.wikipedia.org/wiki/Mudivalla_Arambam_(TV_series)",
       "firstSeenAt": "2026-11-25T17:09:39.421Z"
+    },
+    {
+      "id": "wiki:Ninaithale Inikkum (talk show)",
+      "type": "wikipedia",
+      "label": "Ninaithale Inikkum (talk show)",
+      "url": "https://en.wikipedia.org/wiki/Ninaithale_Inikkum_(talk_show)",
+      "firstSeenAt": "2026-11-29T15:29:22.381Z"
     }
   ],
   "recentItems": []

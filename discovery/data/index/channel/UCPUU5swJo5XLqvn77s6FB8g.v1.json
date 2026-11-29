@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCPUU5swJo5XLqvn77s6FB8g",
   "title": "Western Mania",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k2eLTlbZUqRFlPIHOkMWw65fSY1K_mZjlSEfEdpDnVzw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "The Capture (film)",
       "url": "https://en.wikipedia.org/wiki/The_Capture_(film)",
       "firstSeenAt": "2026-11-06T14:13:12.148Z"
+    },
+    {
+      "id": "wiki:Wagon Wheels (song)",
+      "type": "wikipedia",
+      "label": "Wagon Wheels (song)",
+      "url": "https://en.wikipedia.org/wiki/Wagon_Wheels_(song)",
+      "firstSeenAt": "2026-11-29T15:29:24.629Z"
     }
   ],
   "recentItems": []

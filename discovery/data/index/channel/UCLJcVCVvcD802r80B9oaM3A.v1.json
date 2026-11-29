@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCLJcVCVvcD802r80B9oaM3A",
   "title": "GEORGE WATSKY!",
   "thumb": "https://yt3.ggpht.com/_-2DX6qF0NGzc1qJHCsQAIq3aXMcJz0BFD3GQjW3kCvbAYGJkG34d1EFh0GCpnmZ24BA8AuBHg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
-  "hop": 1,
+  "score": 3,
+  "distinctSourceCount": 3,
+  "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
     {
@@ -22,6 +22,13 @@
       "label": "George Watsky",
       "url": "https://www.youtube.com/channel/UC6Xh2EF05aC7q6ixzF7wUsQ",
       "firstSeenAt": "2026-11-25T17:10:04.475Z"
+    },
+    {
+      "id": "wiki:George Watsky",
+      "type": "wikipedia",
+      "label": "George Watsky",
+      "url": "https://en.wikipedia.org/wiki/George_Watsky",
+      "firstSeenAt": "2026-11-29T15:29:28.032Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCdIhn-CHdSKAd7bFZ3UgE6Q",
   "title": "jtunecamp",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mW5g6qDuoutZgtIG3aUNbGycVSJ6jpck-aQA-YUVa2JA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Broken (MBLAQ EP)",
       "url": "https://en.wikipedia.org/wiki/Broken_(MBLAQ_EP)",
       "firstSeenAt": "2026-11-13T14:31:13.886Z"
+    },
+    {
+      "id": "wiki:Mad Town (EP)",
+      "type": "wikipedia",
+      "label": "Mad Town (EP)",
+      "url": "https://en.wikipedia.org/wiki/Mad_Town_(EP)",
+      "firstSeenAt": "2026-11-29T15:29:27.373Z"
     }
   ],
   "recentItems": []

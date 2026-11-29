@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCx3PiIfsGF0Px-vY5OciMDg",
   "title": "photofinishrecords",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_noWl5hBiPhNL9iZuHDFh3VPAmOyrzG2xU6QHeq_yweQA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "My First Kiss",
       "url": "https://en.wikipedia.org/wiki/My_First_Kiss",
       "firstSeenAt": "2026-11-04T14:28:09.026Z"
+    },
+    {
+      "id": "wiki:3OH!3 discography",
+      "type": "wikipedia",
+      "label": "3OH!3 discography",
+      "url": "https://en.wikipedia.org/wiki/3OH!3_discography",
+      "firstSeenAt": "2026-11-29T15:29:30.116Z"
     }
   ],
   "recentItems": []

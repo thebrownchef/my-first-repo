@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UC0VOyT2OCBKdQhF3BAbZ-1g",
   "title": "ArianaGrandeVevo",
   "thumb": "https://yt3.ggpht.com/hK5f1t-mCu2WrNg3WPSrS5rySMl-wT0z3wNZuIWvC3gPtM4glWNszP0LthUxBcZVxgWVs6rq=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -29,6 +29,20 @@
       "label": "Break Free (song)",
       "url": "https://en.wikipedia.org/wiki/Break_Free_(song)",
       "firstSeenAt": "2026-11-17T15:56:43.258Z"
+    },
+    {
+      "id": "wiki:One Last Time (Ariana Grande song)",
+      "type": "wikipedia",
+      "label": "One Last Time (Ariana Grande song)",
+      "url": "https://en.wikipedia.org/wiki/One_Last_Time_(Ariana_Grande_song)",
+      "firstSeenAt": "2026-11-29T15:29:24.629Z"
+    },
+    {
+      "id": "wiki:Santa Tell Me",
+      "type": "wikipedia",
+      "label": "Santa Tell Me",
+      "url": "https://en.wikipedia.org/wiki/Santa_Tell_Me",
+      "firstSeenAt": "2026-11-29T15:29:30.117Z"
     }
   ],
   "recentItems": []

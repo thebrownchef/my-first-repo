@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCcBOcpZ4SuSXSzX5TmqTbng",
   "title": "labelmade",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_krlvvym7_qGMgXrxlKKDsfjnFYEQSo7Axx80vMZcWeRA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Jalousi",
       "url": "https://en.wikipedia.org/wiki/Jalousi",
       "firstSeenAt": "2026-11-06T14:13:06.884Z"
+    },
+    {
+      "id": "wiki:Giv Slip",
+      "type": "wikipedia",
+      "label": "Giv Slip",
+      "url": "https://en.wikipedia.org/wiki/Giv_Slip",
+      "firstSeenAt": "2026-11-29T15:29:24.629Z"
     }
   ],
   "recentItems": []

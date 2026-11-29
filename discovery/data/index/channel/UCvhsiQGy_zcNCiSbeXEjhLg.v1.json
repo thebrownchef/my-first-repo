@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCvhsiQGy_zcNCiSbeXEjhLg",
   "title": "Royal Society of Arts",
   "thumb": "https://yt3.ggpht.com/M2O6ojPSdenYK77xx8YfcfGmdb75_7_lmqwd2E-3eO7NGZxp96dD7RRPnNU-EfdzVVX0GQrQEA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.29,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "David Attenborough",
       "url": "https://en.wikipedia.org/wiki/David_Attenborough",
       "firstSeenAt": "2026-11-14T13:27:58.303Z"
+    },
+    {
+      "id": "wiki:Lee Smolin",
+      "type": "wikipedia",
+      "label": "Lee Smolin",
+      "url": "https://en.wikipedia.org/wiki/Lee_Smolin",
+      "firstSeenAt": "2026-11-29T15:29:30.117Z"
     }
   ],
   "recentItems": []

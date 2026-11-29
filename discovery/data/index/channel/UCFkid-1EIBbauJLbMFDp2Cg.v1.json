@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCFkid-1EIBbauJLbMFDp2Cg",
   "title": "UC Berkeley Events",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kqdEXLIOn-E2yWhK76rH8hQu5p_6S4gvQSddvsXWzLmw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 0,
   "uploadsPerDay": 0.5,
   "sources": [
@@ -99,6 +99,20 @@
       "label": "Stephen Holmes (political scientist)",
       "url": "https://en.wikipedia.org/wiki/Stephen_Holmes_(political_scientist)",
       "firstSeenAt": "2026-11-21T14:36:39.225Z"
+    },
+    {
+      "id": "wiki:The Museum of Innocence",
+      "type": "wikipedia",
+      "label": "The Museum of Innocence",
+      "url": "https://en.wikipedia.org/wiki/The_Museum_of_Innocence",
+      "firstSeenAt": "2026-11-29T15:29:24.630Z"
+    },
+    {
+      "id": "wiki:Louise Richardson",
+      "type": "wikipedia",
+      "label": "Louise Richardson",
+      "url": "https://en.wikipedia.org/wiki/Louise_Richardson",
+      "firstSeenAt": "2026-11-29T15:29:30.117Z"
     }
   ],
   "recentItems": []

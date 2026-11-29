@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCba2ts-4Sikp-65nK6qPhiA",
   "title": "Reach Records",
   "thumb": "https://yt3.ggpht.com/RyUW1KdIuZCBSRtusLJZGV77wZMihL-aTWWGY4Cx522KRY_QIDvTm2cczZievgfokod3d6op=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.23,
   "sources": [
@@ -36,6 +36,34 @@
       "label": "Anomaly (Lecrae album)",
       "url": "https://en.wikipedia.org/wiki/Anomaly_(Lecrae_album)",
       "firstSeenAt": "2026-11-16T15:40:08.293Z"
+    },
+    {
+      "id": "wiki:The Good Life (Trip Lee album)",
+      "type": "wikipedia",
+      "label": "The Good Life (Trip Lee album)",
+      "url": "https://en.wikipedia.org/wiki/The_Good_Life_(Trip_Lee_album)",
+      "firstSeenAt": "2026-11-29T15:29:27.374Z"
+    },
+    {
+      "id": "wiki:Andy Mineo discography",
+      "type": "wikipedia",
+      "label": "Andy Mineo discography",
+      "url": "https://en.wikipedia.org/wiki/Andy_Mineo_discography",
+      "firstSeenAt": "2026-11-29T15:29:27.374Z"
+    },
+    {
+      "id": "wiki:Lecrae discography",
+      "type": "wikipedia",
+      "label": "Lecrae discography",
+      "url": "https://en.wikipedia.org/wiki/Lecrae_discography",
+      "firstSeenAt": "2026-11-29T15:29:27.374Z"
+    },
+    {
+      "id": "wiki:Trip Lee discography",
+      "type": "wikipedia",
+      "label": "Trip Lee discography",
+      "url": "https://en.wikipedia.org/wiki/Trip_Lee_discography",
+      "firstSeenAt": "2026-11-29T15:29:27.374Z"
     }
   ],
   "recentItems": []

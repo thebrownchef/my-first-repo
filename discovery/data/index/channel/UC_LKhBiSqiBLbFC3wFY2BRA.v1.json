@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-29T15:30:47.718Z",
+  "id": "UC_LKhBiSqiBLbFC3wFY2BRA",
+  "title": "vipmagazin Kino",
+  "thumb": "https://yt3.ggpht.com/dvjGbAj1jmM5a1OQAfi-0eJZ0PoMAKr706Lyn1FtN3yvoShfUF53yr3KltN0oHXZ2TzhB8Pp=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 0,
+  "uploadsPerDay": 1.45,
+  "sources": [
+    {
+      "id": "wiki:Otto Modersohn",
+      "type": "wikipedia",
+      "label": "Otto Modersohn",
+      "url": "https://en.wikipedia.org/wiki/Otto_Modersohn",
+      "firstSeenAt": "2026-11-08T13:19:06.561Z"
+    },
+    {
+      "id": "channel:UCSd9WlAE8mHR412WNVw160Q",
+      "type": "channel",
+      "label": "vipPresse",
+      "url": "https://www.youtube.com/channel/UCSd9WlAE8mHR412WNVw160Q",
+      "firstSeenAt": "2026-11-29T15:29:49.530Z"
+    }
+  ],
+  "recentItems": []
+}

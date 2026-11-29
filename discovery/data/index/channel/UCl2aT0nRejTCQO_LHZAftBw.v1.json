@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCl2aT0nRejTCQO_LHZAftBw",
   "title": "UNIVERSAL MUSIC JAPAN",
   "thumb": "https://yt3.ggpht.com/yH850lOJjx0xRC7r69WxylQITd9m2RKE11ihqbToi19NTacCjlJKkKUyv2jl27o7tEZ-RtHxFQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 22,
-  "distinctSourceCount": 22,
+  "score": 23,
+  "distinctSourceCount": 23,
   "hop": 0,
   "uploadsPerDay": 1.17,
   "sources": [
@@ -162,6 +162,13 @@
       "label": "Mr. Taxi",
       "url": "https://en.wikipedia.org/wiki/Mr._Taxi",
       "firstSeenAt": "2026-11-26T16:50:44.832Z"
+    },
+    {
+      "id": "wiki:Co Gal",
+      "type": "wikipedia",
+      "label": "Co Gal",
+      "url": "https://en.wikipedia.org/wiki/Co_Gal",
+      "firstSeenAt": "2026-11-29T15:29:30.117Z"
     }
   ],
   "recentItems": [

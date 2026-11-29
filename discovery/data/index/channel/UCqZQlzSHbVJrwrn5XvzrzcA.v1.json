@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCqZQlzSHbVJrwrn5XvzrzcA",
   "title": "NBC Sports",
   "thumb": "https://yt3.ggpht.com/Z_wBcWjck8UJHrqKU0H-18snyhs6cdjAIlhFA5KHBW4ffRUuQLV332f6kVPECLLzM-rp4hfSKYs=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 9.49,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "WBIR Channel 10",
       "url": "https://www.youtube.com/channel/UCsefBCbI7P5Xr-edSOpbF4A",
       "firstSeenAt": "2026-10-17T10:40:22.388Z"
+    },
+    {
+      "id": "wiki:Tai Felton",
+      "type": "wikipedia",
+      "label": "Tai Felton",
+      "url": "https://en.wikipedia.org/wiki/Tai_Felton",
+      "firstSeenAt": "2026-11-29T15:29:37.518Z"
     }
   ],
   "recentItems": []

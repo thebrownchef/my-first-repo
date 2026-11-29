@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCc5dpUKLcZQQaDxMB_nYi5g",
   "title": "Broadwaycom",
   "thumb": "https://yt3.ggpht.com/qUVtmbuuEM5EIJy0pno3IsiKfk5N184fPs-vd75aBGUFH0A-wG2XLZ1SVToLTRvf-3C6Tu_LO9s=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 1.59,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Lilla Crawford",
       "url": "https://en.wikipedia.org/wiki/Lilla_Crawford",
       "firstSeenAt": "2026-11-15T13:53:33.394Z"
+    },
+    {
+      "id": "wiki:Krysta Rodriguez",
+      "type": "wikipedia",
+      "label": "Krysta Rodriguez",
+      "url": "https://en.wikipedia.org/wiki/Krysta_Rodriguez",
+      "firstSeenAt": "2026-11-29T15:29:30.117Z"
     }
   ],
   "recentItems": []

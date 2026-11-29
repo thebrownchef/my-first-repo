@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCgPClNr5VSYC3syrDUIlzLw",
   "title": "Adult Swim",
   "thumb": "https://yt3.ggpht.com/oGhBcOj4r0zwibT0YBO70um0bKh5g-DW7cuamIha3zmdJ7wxcinJUMybzVwhXCn6PXnFf8zP=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 1.19,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "The Best Show with Tom Scharpling",
       "url": "https://en.wikipedia.org/wiki/The_Best_Show_with_Tom_Scharpling",
       "firstSeenAt": "2026-11-24T17:38:35.591Z"
+    },
+    {
+      "id": "wiki:The Chopstars",
+      "type": "wikipedia",
+      "label": "The Chopstars",
+      "url": "https://en.wikipedia.org/wiki/The_Chopstars",
+      "firstSeenAt": "2026-11-29T15:29:24.630Z"
     }
   ],
   "recentItems": []

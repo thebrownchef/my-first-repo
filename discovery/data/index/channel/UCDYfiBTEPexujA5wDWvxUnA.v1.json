@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCDYfiBTEPexujA5wDWvxUnA",
   "title": "FlorenceMachineVEVO",
   "thumb": "https://yt3.ggpht.com/IK7aKr50CXeYuOKhdi_HgOWkiJ-Jv6m9hE9fM_9hblQ6HOrEq7OjXEoTtGhaVkO0XYYe8uLw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Spectrum (Say My Name)",
       "url": "https://en.wikipedia.org/wiki/Spectrum_(Say_My_Name)",
       "firstSeenAt": "2026-10-31T12:22:02.269Z"
+    },
+    {
+      "id": "wiki:Florence and the Machine",
+      "type": "wikipedia",
+      "label": "Florence and the Machine",
+      "url": "https://en.wikipedia.org/wiki/Florence_and_the_Machine",
+      "firstSeenAt": "2026-11-29T15:29:27.374Z"
     }
   ],
   "recentItems": []

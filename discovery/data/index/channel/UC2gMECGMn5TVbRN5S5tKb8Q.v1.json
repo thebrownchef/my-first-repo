@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UC2gMECGMn5TVbRN5S5tKb8Q",
   "title": "Christina Perri",
   "thumb": "https://yt3.ggpht.com/S_Psf4fVxUTgGPgH6NAvJOSmw74bYEt_sZ-gMLWGx9wrw6jsDfNlgQZ0qS-m_Q9V7XKlgFxqQA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "A Thousand Years",
       "url": "https://en.wikipedia.org/wiki/A_Thousand_Years",
       "firstSeenAt": "2026-11-04T14:28:09.025Z"
+    },
+    {
+      "id": "wiki:Colin O'Donoghue",
+      "type": "wikipedia",
+      "label": "Colin O'Donoghue",
+      "url": "https://en.wikipedia.org/wiki/Colin_O'Donoghue",
+      "firstSeenAt": "2026-11-29T15:29:27.373Z"
     }
   ],
   "recentItems": []

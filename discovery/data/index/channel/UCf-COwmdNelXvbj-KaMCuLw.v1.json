@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCf-COwmdNelXvbj-KaMCuLw",
   "title": "Carnegie Mellon University",
   "thumb": "https://yt3.ggpht.com/iBHEIzsxt-5sdlxIzTeMdV8VCe2TNpgLGi79h5yHrpoizbl7YcxbB54uMsoN7KEVKTDQPpRecMM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Jared Cohon",
       "url": "https://en.wikipedia.org/wiki/Jared_Cohon",
       "firstSeenAt": "2026-11-20T15:23:41.390Z"
+    },
+    {
+      "id": "channel:UCaXWh2HArZ8FiaIrcW7sVYw",
+      "type": "channel",
+      "label": "INI CMU",
+      "url": "https://www.youtube.com/channel/UCaXWh2HArZ8FiaIrcW7sVYw",
+      "firstSeenAt": "2026-11-29T15:29:44.522Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UC8-Th83bH_thdKZDJCrn88g",
   "title": "The Tonight Show Starring Jimmy Fallon",
   "thumb": "https://yt3.ggpht.com/dMLBgfSb5pbD24Euw893rUr6aB8fZQWFUBrMUNTwuc-JDGY43yh-whGj0r-Um0UcBo_e8LPAUg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 1.96,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Omni processor",
       "url": "https://en.wikipedia.org/wiki/Omni_processor",
       "firstSeenAt": "2026-11-28T15:27:50.315Z"
+    },
+    {
+      "id": "wiki:Sports Illustrated Swimsuit Issue",
+      "type": "wikipedia",
+      "label": "Sports Illustrated Swimsuit Issue",
+      "url": "https://en.wikipedia.org/wiki/Sports_Illustrated_Swimsuit_Issue",
+      "firstSeenAt": "2026-11-29T15:29:24.629Z"
     }
   ],
   "recentItems": []

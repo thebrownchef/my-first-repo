@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCwmZiChSryoWQCZMIQezgTg",
   "title": "BBC Earth",
   "thumb": "https://yt3.ggpht.com/4aOOdq9yagLxasYPhdG7qQEVP-nrcmqoFD74N-dxw9ctOxXZtuSTTZKGzNsx-Nn0OqzVGnPZUA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 1,
   "uploadsPerDay": 0.53,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "BBC Northern Ireland",
       "url": "https://www.youtube.com/channel/UCAwTHwWoyi_2jgB_lQjyIyg",
       "firstSeenAt": "2026-11-28T15:28:08.470Z"
+    },
+    {
+      "id": "channel:UC2ccm1GajfSujz7T18d7cKA",
+      "type": "channel",
+      "label": "BBC Studios",
+      "url": "https://www.youtube.com/channel/UC2ccm1GajfSujz7T18d7cKA",
+      "firstSeenAt": "2026-11-29T15:29:37.786Z"
     }
   ],
   "recentItems": []

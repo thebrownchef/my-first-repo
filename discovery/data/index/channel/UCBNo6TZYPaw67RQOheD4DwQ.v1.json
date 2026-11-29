@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCBNo6TZYPaw67RQOheD4DwQ",
   "title": "Pittsburgh Riverhounds SC",
   "thumb": "https://yt3.ggpht.com/thvNIc_rjZbaYwulEYseYwjM04h7GxziO3SJ5PbNghF42Ws2v8pd6l5gBzN2YOad7J3EFVmVZw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.23,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "2014 Orlando City SC season",
       "url": "https://en.wikipedia.org/wiki/2014_Orlando_City_SC_season",
       "firstSeenAt": "2026-11-10T14:49:42.357Z"
+    },
+    {
+      "id": "wiki:José Angulo",
+      "type": "wikipedia",
+      "label": "José Angulo",
+      "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Angulo",
+      "firstSeenAt": "2026-11-29T15:29:27.373Z"
     }
   ],
   "recentItems": []

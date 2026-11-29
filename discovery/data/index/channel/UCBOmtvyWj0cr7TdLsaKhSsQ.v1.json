@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCBOmtvyWj0cr7TdLsaKhSsQ",
   "title": "KillingJokeVEVO",
   "thumb": "https://yt3.ggpht.com/lTe73Y-Nm9ngxgJx1ieVyU1n0s7QlCVKse2eXnpvDhhFYKnkIxiD_xAhY1yB5v9OINevegwVEWE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Let's All Go (to the Fire Dances)",
       "url": "https://en.wikipedia.org/wiki/Let's_All_Go_(to_the_Fire_Dances)",
       "firstSeenAt": "2026-11-05T14:35:31.778Z"
+    },
+    {
+      "id": "wiki:Eighties (song)",
+      "type": "wikipedia",
+      "label": "Eighties (song)",
+      "url": "https://en.wikipedia.org/wiki/Eighties_(song)",
+      "firstSeenAt": "2026-11-29T15:29:27.374Z"
     }
   ],
   "recentItems": []

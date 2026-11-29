@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCZaT_X_mc0BI-djXOlfhqWQ",
   "title": "VICE News",
   "thumb": "https://yt3.ggpht.com/5-T_4OQwbVFrezPHUc3VP3wCyqo8nZ-VMOpJA_nppoxnZ6IhSVx1PrJPgfFkxD4Z8c5eDuQ9XQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 20,
-  "distinctSourceCount": 20,
+  "score": 22,
+  "distinctSourceCount": 22,
   "hop": 0,
   "uploadsPerDay": 1.48,
   "sources": [
@@ -148,6 +148,20 @@
       "label": "Luz (cartoonist)",
       "url": "https://en.wikipedia.org/wiki/Luz_(cartoonist)",
       "firstSeenAt": "2026-11-28T15:27:55.508Z"
+    },
+    {
+      "id": "wiki:Daulatdia",
+      "type": "wikipedia",
+      "label": "Daulatdia",
+      "url": "https://en.wikipedia.org/wiki/Daulatdia",
+      "firstSeenAt": "2026-11-29T15:29:24.629Z"
+    },
+    {
+      "id": "wiki:Prostitution in Bangladesh",
+      "type": "wikipedia",
+      "label": "Prostitution in Bangladesh",
+      "url": "https://en.wikipedia.org/wiki/Prostitution_in_Bangladesh",
+      "firstSeenAt": "2026-11-29T15:29:24.629Z"
     }
   ],
   "recentItems": [

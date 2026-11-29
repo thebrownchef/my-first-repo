@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UC1-szPBG7Oh4icM1FcQakQg",
   "title": "Fleur DeForce",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_ntI8kYrv022nSaRLE7fpIiY56vHyIQyKYhEcedk_aMY0E=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.22,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Sainsbury's Food",
       "url": "https://www.youtube.com/channel/UCOYTXGVqi_SKtbO6X6-baJQ",
       "firstSeenAt": "2026-10-13T14:08:17.636Z"
+    },
+    {
+      "id": "channel:UCqc8xpoHydyhtzctMGO1bDw",
+      "type": "channel",
+      "label": "demonswilldrown",
+      "url": "https://www.youtube.com/channel/UCqc8xpoHydyhtzctMGO1bDw",
+      "firstSeenAt": "2026-11-29T15:29:47.346Z"
     }
   ],
   "recentItems": []

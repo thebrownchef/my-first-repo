@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCngEuLm1Ue3i3dsOsHS55aw",
   "title": "VideosTimes2",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k2zYybIFCqCChU4ErV_T0eg8xg-FDz5Mb_5pFTVfU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Bonnie Lou",
       "url": "https://en.wikipedia.org/wiki/Bonnie_Lou",
       "firstSeenAt": "2026-11-23T18:00:33.859Z"
+    },
+    {
+      "id": "channel:UCjyhi3QWZF_gwfLPtdjZzwg",
+      "type": "channel",
+      "label": "Kovacs Corner",
+      "url": "https://www.youtube.com/channel/UCjyhi3QWZF_gwfLPtdjZzwg",
+      "firstSeenAt": "2026-11-29T15:29:47.702Z"
     }
   ],
   "recentItems": []

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UC2ccm1GajfSujz7T18d7cKA",
   "title": "BBC Studios",
   "thumb": "https://yt3.ggpht.com/eJvbR6DJpYIzNu5K9NXr3JHc_c0-8ds7W9CnZ0xywzZQfOTKC9GoMFfEeFMNXKAp9LL9DeaiwOM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
-  "hop": 2,
+  "score": 9,
+  "distinctSourceCount": 9,
+  "hop": 0,
   "uploadsPerDay": 0.76,
   "sources": [
     {
@@ -64,6 +64,13 @@
       "label": "Michael Howard",
       "url": "https://en.wikipedia.org/wiki/Michael_Howard",
       "firstSeenAt": "2026-11-18T15:35:42.168Z"
+    },
+    {
+      "id": "wiki:BBC Worldwide",
+      "type": "wikipedia",
+      "label": "BBC Worldwide",
+      "url": "https://en.wikipedia.org/wiki/BBC_Worldwide",
+      "firstSeenAt": "2026-11-29T15:29:23.082Z"
     }
   ],
   "recentItems": []

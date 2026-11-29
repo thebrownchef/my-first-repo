@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCAxgvVWyrh2HvKlZNnhTFdA",
   "title": "lights",
   "thumb": "https://yt3.ggpht.com/gHmvZkACovI3QkzZ1TRc4gxyvbxCvEpUPR4hDzcEq1tB9Bx-lO4S_-1K98Ya78CUk22-54H7RVg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Toes (Lights song)",
       "url": "https://en.wikipedia.org/wiki/Toes_(Lights_song)",
       "firstSeenAt": "2026-11-21T14:36:45.629Z"
+    },
+    {
+      "id": "wiki:Running with the Boys",
+      "type": "wikipedia",
+      "label": "Running with the Boys",
+      "url": "https://en.wikipedia.org/wiki/Running_with_the_Boys",
+      "firstSeenAt": "2026-11-29T15:29:30.117Z"
     }
   ],
   "recentItems": []

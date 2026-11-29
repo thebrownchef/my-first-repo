@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UC_yXEx3-Gk5drg9qhPzSQSg",
   "title": "Al Jazeera Balkans",
   "thumb": "https://yt3.ggpht.com/DqGlSE2MY1mqDaQvGL591bKA4N25pBEJHqEYGqU4a0Cx4bhwM6JB38-dWSrlG387q-CHKqvYCQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 17.55,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Sead Hajrović",
       "url": "https://en.wikipedia.org/wiki/Sead_Hajrovi%C4%87",
       "firstSeenAt": "2026-10-29T12:56:13.782Z"
+    },
+    {
+      "id": "wiki:Greek Volunteer Guard",
+      "type": "wikipedia",
+      "label": "Greek Volunteer Guard",
+      "url": "https://en.wikipedia.org/wiki/Greek_Volunteer_Guard",
+      "firstSeenAt": "2026-11-29T15:29:24.629Z"
     }
   ],
   "recentItems": []

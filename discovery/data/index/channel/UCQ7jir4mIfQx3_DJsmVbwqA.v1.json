@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCQ7jir4mIfQx3_DJsmVbwqA",
   "title": "Case Western Reserve University",
   "thumb": "https://yt3.ggpht.com/Zdr0Q2NAwLmIOY05GviJdjoWn35vmtNn1Flqn1Rb7XI111tkCSqIzxCQeDbSrs9UeKmgod-GPrg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 1,
   "uploadsPerDay": 0.54,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Mark Turner (cognitive scientist)",
       "url": "https://en.wikipedia.org/wiki/Mark_Turner_(cognitive_scientist)",
       "firstSeenAt": "2026-11-22T14:30:52.629Z"
+    },
+    {
+      "id": "wiki:John E. Jones III",
+      "type": "wikipedia",
+      "label": "John E. Jones III",
+      "url": "https://en.wikipedia.org/wiki/John_E._Jones_III",
+      "firstSeenAt": "2026-11-29T15:29:24.629Z"
     }
   ],
   "recentItems": []

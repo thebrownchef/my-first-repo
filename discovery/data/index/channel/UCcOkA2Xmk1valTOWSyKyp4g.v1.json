@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCcOkA2Xmk1valTOWSyKyp4g",
   "title": "Doctor Who",
   "thumb": "https://yt3.ggpht.com/17C8l_fuqNVbFNQ7ruaDZy9PSGSZnVOkN2nLsBGLGa6O3LFHlRC8uh3LgNYKBdH_ZcILtDigrw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.47,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Last Christmas (Doctor Who)",
       "url": "https://en.wikipedia.org/wiki/Last_Christmas_(Doctor_Who)",
       "firstSeenAt": "2026-11-26T16:50:49.970Z"
+    },
+    {
+      "id": "channel:UC2ccm1GajfSujz7T18d7cKA",
+      "type": "channel",
+      "label": "BBC Studios",
+      "url": "https://www.youtube.com/channel/UC2ccm1GajfSujz7T18d7cKA",
+      "firstSeenAt": "2026-11-29T15:29:37.787Z"
     }
   ],
   "recentItems": []

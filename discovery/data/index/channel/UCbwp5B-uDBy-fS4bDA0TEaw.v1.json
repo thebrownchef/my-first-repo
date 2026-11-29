@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCbwp5B-uDBy-fS4bDA0TEaw",
   "title": "The Travel Edit",
   "thumb": "https://yt3.ggpht.com/lAKwHkevujbpw2A5XfoqshPr9cTIEuGdhiUXQhGT5RNCySRgK7Xq9yZpr1VBadDsypxGPCITSA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.2,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "EastEnders",
       "url": "https://www.youtube.com/channel/UCSNvArbpIG1Kp6EGpx-QeZg",
       "firstSeenAt": "2026-10-04T12:18:49.225Z"
+    },
+    {
+      "id": "channel:UC2ccm1GajfSujz7T18d7cKA",
+      "type": "channel",
+      "label": "BBC Studios",
+      "url": "https://www.youtube.com/channel/UC2ccm1GajfSujz7T18d7cKA",
+      "firstSeenAt": "2026-11-29T15:29:37.790Z"
     }
   ],
   "recentItems": []

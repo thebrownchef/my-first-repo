@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UC09d82usokACH1z5YeKnfiA",
   "title": "FifthHarmonyVEVO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k_LKoEzn6lvqR2CMnJ6xIFtxoirvlq4SeOcR6FDI0vPes=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Down (Fifth Harmony song)",
       "url": "https://en.wikipedia.org/wiki/Down_(Fifth_Harmony_song)",
       "firstSeenAt": "2026-08-27T07:14:07.210Z"
+    },
+    {
+      "id": "wiki:Boss (Fifth Harmony song)",
+      "type": "wikipedia",
+      "label": "Boss (Fifth Harmony song)",
+      "url": "https://en.wikipedia.org/wiki/Boss_(Fifth_Harmony_song)",
+      "firstSeenAt": "2026-11-29T15:29:24.629Z"
     }
   ],
   "recentItems": []

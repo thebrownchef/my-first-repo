@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCUVuVMz9wAOf2RmkYOp18YQ",
   "title": "Top Billing ",
   "thumb": "https://yt3.ggpht.com/4xwSfhIPa4lZ3-i7e2Y6fe6SRwXz6zfRyhCNl8otfmomNu0K9S5NYdW3BE2t1JuOzOj6ocoA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.89,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Dali Tambo",
       "url": "https://en.wikipedia.org/wiki/Dali_Tambo",
       "firstSeenAt": "2026-11-24T17:38:37.541Z"
+    },
+    {
+      "id": "wiki:Lesley Rochat",
+      "type": "wikipedia",
+      "label": "Lesley Rochat",
+      "url": "https://en.wikipedia.org/wiki/Lesley_Rochat",
+      "firstSeenAt": "2026-11-29T15:29:27.374Z"
     }
   ],
   "recentItems": []

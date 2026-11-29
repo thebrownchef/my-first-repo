@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCEY1ejsweY4DgMwOVJeEaBA",
   "title": "The X Factor UK",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lT-h0rLAAQsDx5PLwhd98_v69lvoZ_FZT7DasSxATTvv4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 0.83,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Aiden Grimshaw",
       "url": "https://en.wikipedia.org/wiki/Aiden_Grimshaw",
       "firstSeenAt": "2026-11-11T14:16:20.748Z"
+    },
+    {
+      "id": "wiki:TeenStar",
+      "type": "wikipedia",
+      "label": "TeenStar",
+      "url": "https://en.wikipedia.org/wiki/TeenStar",
+      "firstSeenAt": "2026-11-29T15:29:24.630Z"
     }
   ],
   "recentItems": []

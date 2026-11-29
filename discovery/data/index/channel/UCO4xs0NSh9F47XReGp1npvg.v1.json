@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCO4xs0NSh9F47XReGp1npvg",
   "title": "Thames News",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nBy6CcN69Iys7swYy0nmxQsHmxGLTfRGcS-dyHcjJIPA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 6.11,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "ThamesTv",
       "url": "https://www.youtube.com/channel/UChXQL4MqC4ihSVg3SFiszDg",
       "firstSeenAt": "2026-08-30T11:52:46.554Z"
+    },
+    {
+      "id": "wiki:Rate-capping rebellion",
+      "type": "wikipedia",
+      "label": "Rate-capping rebellion",
+      "url": "https://en.wikipedia.org/wiki/Rate-capping_rebellion",
+      "firstSeenAt": "2026-11-29T15:29:27.374Z"
     }
   ],
   "recentItems": []

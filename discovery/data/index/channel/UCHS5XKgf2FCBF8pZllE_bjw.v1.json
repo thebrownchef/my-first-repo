@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCHS5XKgf2FCBF8pZllE_bjw",
   "title": "Royal Ballet and Opera",
   "thumb": "https://yt3.ggpht.com/zRmC8qRMzimy6KQUWyTdxbFUsMhacSJo8GRYFtJLkHO7rq3PvCKwBtQ2wThHuwlljB_FLKo-Fx0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.41,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Written on Skin",
       "url": "https://en.wikipedia.org/wiki/Written_on_Skin",
       "firstSeenAt": "2026-10-21T11:44:40.897Z"
+    },
+    {
+      "id": "wiki:Wozzeck",
+      "type": "wikipedia",
+      "label": "Wozzeck",
+      "url": "https://en.wikipedia.org/wiki/Wozzeck",
+      "firstSeenAt": "2026-11-29T15:29:27.374Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UCiTFwf4VFGMyfg3cQlXP9JQ",
   "title": "NME",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kxTw8oq-ZV536CcRVzApEaEkW70s8wmQsv11KyrBXKpgc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 1,
   "uploadsPerDay": 1.1,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Trini Lopez",
       "url": "https://en.wikipedia.org/wiki/Trini_Lopez",
       "firstSeenAt": "2026-11-24T17:38:37.540Z"
+    },
+    {
+      "id": "wiki:The Boy with the Arab Strap",
+      "type": "wikipedia",
+      "label": "The Boy with the Arab Strap",
+      "url": "https://en.wikipedia.org/wiki/The_Boy_with_the_Arab_Strap",
+      "firstSeenAt": "2026-11-29T15:29:30.117Z"
     }
   ],
   "recentItems": []

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:29:02.209Z",
+  "generatedAt": "2026-11-29T15:30:47.718Z",
   "id": "UC_eQTR18f-kcgVj-S03RZhw",
   "title": "Kitaro",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l6Ft6aHf2KnoEdk6F4-06okzlUXNLpsqfrOQO55gVYC74=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
-  "hop": 1,
+  "score": 3,
+  "distinctSourceCount": 3,
+  "hop": 0,
   "uploadsPerDay": 0.24,
   "sources": [
     {
@@ -22,6 +22,13 @@
       "label": "Symphony Live in Istanbul",
       "url": "https://en.wikipedia.org/wiki/Symphony_Live_in_Istanbul",
       "firstSeenAt": "2026-11-28T15:27:55.508Z"
+    },
+    {
+      "id": "wiki:Kitarō",
+      "type": "wikipedia",
+      "label": "Kitarō",
+      "url": "https://en.wikipedia.org/wiki/Kitar%C5%8D",
+      "firstSeenAt": "2026-11-29T15:29:21.941Z"
     }
   ],
   "recentItems": []
