@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:30:47.718Z",
+  "generatedAt": "2026-11-30T19:06:46.563Z",
   "id": "UCOWF2oK605qOVfkCy3we32g",
   "title": "BFBS Forces News",
   "thumb": "https://yt3.ggpht.com/qPT5NmFTJUjj_t-VNzMrj8_OsUfL6znzCUwhqUwwPnsEGf_nLt0Ycy9en5mgJNtdLCqmhOc2LA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 1.46,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "David Hart Dyke",
       "url": "https://en.wikipedia.org/wiki/David_Hart_Dyke",
       "firstSeenAt": "2026-11-22T14:30:52.630Z"
+    },
+    {
+      "id": "wiki:Battle of the Tennis Court",
+      "type": "wikipedia",
+      "label": "Battle of the Tennis Court",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Tennis_Court",
+      "firstSeenAt": "2026-11-30T19:05:20.233Z"
     }
   ],
   "recentItems": []

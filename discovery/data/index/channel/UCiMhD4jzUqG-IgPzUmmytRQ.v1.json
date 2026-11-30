@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:30:47.718Z",
+  "generatedAt": "2026-11-30T19:06:46.563Z",
   "id": "UCiMhD4jzUqG-IgPzUmmytRQ",
   "title": "Queen Official",
   "thumb": "https://yt3.ggpht.com/MiFTTCMl22bQ46F91rXFVhZ7PnBfLujsRWNxMik7NKVRDRBc-uBE7fba_3r9vTN39JvfRmh8nVU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 44,
-  "distinctSourceCount": 44,
+  "score": 45,
+  "distinctSourceCount": 45,
   "hop": 0,
   "uploadsPerDay": 0.25,
   "sources": [
@@ -316,6 +316,13 @@
       "label": "Flash Gordon (soundtrack)",
       "url": "https://en.wikipedia.org/wiki/Flash_Gordon_(soundtrack)",
       "firstSeenAt": "2026-11-14T13:27:58.304Z"
+    },
+    {
+      "id": "wiki:Mother Love (song)",
+      "type": "wikipedia",
+      "label": "Mother Love (song)",
+      "url": "https://en.wikipedia.org/wiki/Mother_Love_(song)",
+      "firstSeenAt": "2026-11-30T19:05:22.814Z"
     }
   ],
   "recentItems": []

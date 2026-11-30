@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:30:47.718Z",
+  "generatedAt": "2026-11-30T19:06:46.563Z",
   "id": "UCUj8lkSnX-BnTXBYj8kwvsQ",
   "title": "Old TV Time",
   "thumb": "https://yt3.ggpht.com/-XupoLfTqbHX0NO83M--SHdRDGPygiClL_2NE_YniQ3iUdnx5ud3jRGmW8lKpCASbnMlzb7F=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "rawtsunami",
       "url": "https://www.youtube.com/channel/UCid-Zy9WqiuNBn4WUHz-I4g",
       "firstSeenAt": "2026-09-23T11:32:30.033Z"
+    },
+    {
+      "id": "wiki:George Putnam (newsman)",
+      "type": "wikipedia",
+      "label": "George Putnam (newsman)",
+      "url": "https://en.wikipedia.org/wiki/George_Putnam_(newsman)",
+      "firstSeenAt": "2026-11-30T19:05:22.813Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:30:47.718Z",
+  "generatedAt": "2026-11-30T19:06:46.563Z",
   "id": "UCbObxjfi3W9YKnDS0PgadNA",
   "title": "Library of Congress",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kOJbHFN3q1yVKn2jGy5hM_Dj4jkq1BibwRl9reUyyDZo4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 1.08,
   "sources": [
@@ -71,6 +71,27 @@
       "label": "Rosemary Wells",
       "url": "https://en.wikipedia.org/wiki/Rosemary_Wells",
       "firstSeenAt": "2026-11-19T15:41:25.823Z"
+    },
+    {
+      "id": "wiki:Spanish cruiser Vizcaya",
+      "type": "wikipedia",
+      "label": "Spanish cruiser Vizcaya",
+      "url": "https://en.wikipedia.org/wiki/Spanish_cruiser_Vizcaya",
+      "firstSeenAt": "2026-11-30T19:05:25.290Z"
+    },
+    {
+      "id": "wiki:USS Raleigh (C-8)",
+      "type": "wikipedia",
+      "label": "USS Raleigh (C-8)",
+      "url": "https://en.wikipedia.org/wiki/USS_Raleigh_(C-8)",
+      "firstSeenAt": "2026-11-30T19:05:25.290Z"
+    },
+    {
+      "id": "wiki:USS Indiana (BB-1)",
+      "type": "wikipedia",
+      "label": "USS Indiana (BB-1)",
+      "url": "https://en.wikipedia.org/wiki/USS_Indiana_(BB-1)",
+      "firstSeenAt": "2026-11-30T19:05:25.290Z"
     }
   ],
   "recentItems": []

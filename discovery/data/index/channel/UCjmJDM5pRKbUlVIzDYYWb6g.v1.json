@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:30:47.718Z",
+  "generatedAt": "2026-11-30T19:06:46.563Z",
   "id": "UCjmJDM5pRKbUlVIzDYYWb6g",
   "title": "Warner Bros.",
   "thumb": "https://yt3.ggpht.com/yVXKYrUI8hckCQdyUuOWf5ZJk2keT8WO3TV2b8RYk3RKgjz5Rh8v1UsH7Yz2j_hbDQRk32rZ_rM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 1,
   "uploadsPerDay": 0.53,
   "sources": [
@@ -99,6 +99,13 @@
       "label": "Warner On Demand",
       "url": "https://www.youtube.com/channel/UCSydRCmlHx6na0zWscgAk9w",
       "firstSeenAt": "2026-11-15T13:53:53.323Z"
+    },
+    {
+      "id": "wiki:I See Fire",
+      "type": "wikipedia",
+      "label": "I See Fire",
+      "url": "https://en.wikipedia.org/wiki/I_See_Fire",
+      "firstSeenAt": "2026-11-30T19:05:20.233Z"
     }
   ],
   "recentItems": []

@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-30T19:06:46.563Z",
+  "id": "UC_GWbwWksHZCQozTKjGtm6g",
+  "title": "The Mars Society",
+  "thumb": "https://yt3.ggpht.com/ytc/AIdro_lAnP10omJ-qqLs-mxHvS-rJa0phXBswHRV8Lfxxb5ffQ=s88-c-k-c0x00ffffff-no-rj",
+  "score": 19,
+  "distinctSourceCount": 19,
+  "hop": 0,
+  "uploadsPerDay": 0.24,
+  "sources": [
+    {
+      "id": "wiki:Mario Livio",
+      "type": "wikipedia",
+      "label": "Mario Livio",
+      "url": "https://en.wikipedia.org/wiki/Mario_Livio",
+      "firstSeenAt": "2026-11-20T15:23:46.018Z"
+    },
+    {
+      "id": "wiki:Tempe Terra",
+      "type": "wikipedia",
+      "label": "Tempe Terra",
+      "url": "https://en.wikipedia.org/wiki/Tempe_Terra",
+      "firstSeenAt": "2026-11-30T19:05:20.233Z"
+    },
+    {
+      "id": "wiki:Vastitas Borealis",
+      "type": "wikipedia",
+      "label": "Vastitas Borealis",
+      "url": "https://en.wikipedia.org/wiki/Vastitas_Borealis",
+      "firstSeenAt": "2026-11-30T19:05:20.233Z"
+    },
+    {
+      "id": "wiki:Terra Sabaea",
+      "type": "wikipedia",
+      "label": "Terra Sabaea",
+      "url": "https://en.wikipedia.org/wiki/Terra_Sabaea",
+      "firstSeenAt": "2026-11-30T19:05:20.233Z"
+    },
+    {
+      "id": "wiki:Glaciers on Mars",
+      "type": "wikipedia",
+      "label": "Glaciers on Mars",
+      "url": "https://en.wikipedia.org/wiki/Glaciers_on_Mars",
+      "firstSeenAt": "2026-11-30T19:05:20.233Z"
+    },
+    {
+      "id": "wiki:Ismenius Lacus quadrangle",
+      "type": "wikipedia",
+      "label": "Ismenius Lacus quadrangle",
+      "url": "https://en.wikipedia.org/wiki/Ismenius_Lacus_quadrangle",
+      "firstSeenAt": "2026-11-30T19:05:20.233Z"
+    },
+    {
+      "id": "wiki:Lobate debris apron",
+      "type": "wikipedia",
+      "label": "Lobate debris apron",
+      "url": "https://en.wikipedia.org/wiki/Lobate_debris_apron",
+      "firstSeenAt": "2026-11-30T19:05:20.233Z"
+    },
+    {
+      "id": "wiki:Lineated valley fill",
+      "type": "wikipedia",
+      "label": "Lineated valley fill",
+      "url": "https://en.wikipedia.org/wiki/Lineated_valley_fill",
+      "firstSeenAt": "2026-11-30T19:05:20.233Z"
+    },
+    {
+      "id": "wiki:Promethei Terra",
+      "type": "wikipedia",
+      "label": "Promethei Terra",
+      "url": "https://en.wikipedia.org/wiki/Promethei_Terra",
+      "firstSeenAt": "2026-11-30T19:05:20.233Z"
+    },
+    {
+      "id": "wiki:Terra Cimmeria",
+      "type": "wikipedia",
+      "label": "Terra Cimmeria",
+      "url": "https://en.wikipedia.org/wiki/Terra_Cimmeria",
+      "firstSeenAt": "2026-11-30T19:05:20.234Z"
+    },
+    {
+      "id": "wiki:Terra Sirenum",
+      "type": "wikipedia",
+      "label": "Terra Sirenum",
+      "url": "https://en.wikipedia.org/wiki/Terra_Sirenum",
+      "firstSeenAt": "2026-11-30T19:05:20.234Z"
+    },
+    {
+      "id": "wiki:Phaethontis quadrangle",
+      "type": "wikipedia",
+      "label": "Phaethontis quadrangle",
+      "url": "https://en.wikipedia.org/wiki/Phaethontis_quadrangle",
+      "firstSeenAt": "2026-11-30T19:05:20.234Z"
+    },
+    {
+      "id": "wiki:Hellas Planitia",
+      "type": "wikipedia",
+      "label": "Hellas Planitia",
+      "url": "https://en.wikipedia.org/wiki/Hellas_Planitia",
+      "firstSeenAt": "2026-11-30T19:05:20.234Z"
+    },
+    {
+      "id": "wiki:Eridania quadrangle",
+      "type": "wikipedia",
+      "label": "Eridania quadrangle",
+      "url": "https://en.wikipedia.org/wiki/Eridania_quadrangle",
+      "firstSeenAt": "2026-11-30T19:05:20.234Z"
+    },
+    {
+      "id": "wiki:Casius quadrangle",
+      "type": "wikipedia",
+      "label": "Casius quadrangle",
+      "url": "https://en.wikipedia.org/wiki/Casius_quadrangle",
+      "firstSeenAt": "2026-11-30T19:05:22.813Z"
+    },
+    {
+      "id": "wiki:Common surface features of Mars",
+      "type": "wikipedia",
+      "label": "Common surface features of Mars",
+      "url": "https://en.wikipedia.org/wiki/Common_surface_features_of_Mars",
+      "firstSeenAt": "2026-11-30T19:05:22.814Z"
+    },
+    {
+      "id": "wiki:Ring mold crater",
+      "type": "wikipedia",
+      "label": "Ring mold crater",
+      "url": "https://en.wikipedia.org/wiki/Ring_mold_crater",
+      "firstSeenAt": "2026-11-30T19:05:25.290Z"
+    },
+    {
+      "id": "wiki:HiWish program",
+      "type": "wikipedia",
+      "label": "HiWish program",
+      "url": "https://en.wikipedia.org/wiki/HiWish_program",
+      "firstSeenAt": "2026-11-30T19:05:25.290Z"
+    },
+    {
+      "id": "wiki:Evidence of water on Mars found by Mars Reconnaissance Orbiter",
+      "type": "wikipedia",
+      "label": "Evidence of water on Mars found by Mars Reconnaissance Orbiter",
+      "url": "https://en.wikipedia.org/wiki/Evidence_of_water_on_Mars_found_by_Mars_Reconnaissance_Orbiter",
+      "firstSeenAt": "2026-11-30T19:05:25.290Z"
+    }
+  ],
+  "recentItems": [
+    {
+      "id": "czzJz0wveRY",
+      "title": "Dr. Wilson Hago - 2026 Mars Society Conference, Day Two",
+      "publishedAt": "2026-11-26T20:45:21Z",
+      "durationSec": 1962,
+      "thumb": "https://i.ytimg.com/vi/czzJz0wveRY/mqdefault.jpg",
+      "description": "Dr. Wilson Hago, presents \"Considerations of Building a Dyson Sphere for Our Solar System\".  \n\nHago Energetics\n\n🔴 ABOUT THE 2026 INTERNATIONAL MARS SOCIETY CONVENTION\n\nThe 29th Annual International Mars Society Convention took place October 22–24, 2026, at the University of Southern California in Los Angeles. Presented by The Mars Society, the three-day event brought together scientists, engineers, researchers, entrepreneurs, students, and space advocates for talks and panels on Mars science, exploration, and the challenges of establishing a permanent human presence on the Red Planet.\n\nThe Mars Society is a membership-driven nonprofit dedicated to advancing the human and robotic exploration of Mars and its eventual human settlement through advocacy, education, public outreach, and Mars analog research.\n\n🌐 Official convention website\nhttps://convention.marssociety.org/\n\n📘 2026 Program Guide & Talk Abstracts (PDF)\nhttps://convention.marssociety.org/MSC-2026-Program-Guide.pdf\n\n📅 Full convention schedule\nhttps://convention.marssociety.org/schedule\n\n▶️ More talks and panels from The Mars Society\nhttps://www.youtube.com/@TheMarsSociety\n\n🚀 Join The Mars Society\nhttps://www.marssociety.org/join/\n\n🎬 Edited by Leah Malmos\n\n#MarsSociety #MarsSocietyConvention #MarsExploration #Mars #HumansToMars #MarsSettlement #DysonSphere",
+      "chapters": []
+    },
+    {
+      "id": "xsdN96u7IqU",
+      "title": "Michael Rudolph - 2026 Mars Society Conference, Day Two",
+      "publishedAt": "2026-11-26T13:00:19Z",
+      "durationSec": 1335,
+      "thumb": "https://i.ytimg.com/vi/xsdN96u7IqU/mqdefault.jpg",
+      "description": "Michael Rudolph, Founder & CEO of Velar Scientific presents \"Materials by Prediction: Why Mars Can't Afford Trial and Error\".  \n\n\nhttp://www.VelarScientific.com\n\n🔴 ABOUT THE 2026 INTERNATIONAL MARS SOCIETY CONVENTION\n\nThe 29th Annual International Mars Society Convention took place October 22–24, 2026, at the University of Southern California in Los Angeles. Presented by The Mars Society, the three-day event brought together scientists, engineers, researchers, entrepreneurs, students, and space advocates for talks and panels on Mars science, exploration, and the challenges of establishing a permanent human presence on the Red Planet.\n\nThe Mars Society is a membership-driven nonprofit dedicated to advancing the human and robotic exploration of Mars and its eventual human settlement through advocacy, education, public outreach, and Mars analog research.\n\n🌐 Official convention website\nhttps://convention.marssociety.org/\n\n📘 2026 Program Guide & Talk Abstracts (PDF)\nhttps://convention.marssociety.org/MSC-2026-Program-Guide.pdf\n\n📅 Full convention schedule\nhttps://convention.marssociety.org/schedule\n\n▶️ More talks and panels from The Mars Society\nhttps://www.youtube.com/@TheMarsSociety\n\n🚀 Join The Mars Society\nhttps://www.marssociety.org/join/\n\n🎬 Edited by Leah Malmos\n\n#MarsSociety #MarsSocietyConvention #MarsExploration #Mars #HumansToMars #MarsSettlement #AI",
+      "chapters": []
+    },
+    {
+      "id": "-8t9gR9x7U4",
+      "title": "Bob Mills - 2026 Mars Society Conference, Day Two",
+      "publishedAt": "2026-11-26T08:00:21Z",
+      "durationSec": 1651,
+      "thumb": "https://i.ytimg.com/vi/-8t9gR9x7U4/mqdefault.jpg",
+      "description": "Bob Mills, President & CEO of MIFECO presents \"Using Harnessed AI to Accelerate Scientific Discovery, Engineering and Space Operations\".  \n\n\nhttp://www.mifeco.com\n\n🔴 ABOUT THE 2026 INTERNATIONAL MARS SOCIETY CONVENTION\n\nThe 29th Annual International Mars Society Convention took place October 22–24, 2026, at the University of Southern California in Los Angeles. Presented by The Mars Society, the three-day event brought together scientists, engineers, researchers, entrepreneurs, students, and space advocates for talks and panels on Mars science, exploration, and the challenges of establishing a permanent human presence on the Red Planet.\n\nThe Mars Society is a membership-driven nonprofit dedicated to advancing the human and robotic exploration of Mars and its eventual human settlement through advocacy, education, public outreach, and Mars analog research.\n\n🌐 Official convention website\nhttps://convention.marssociety.org/\n\n📘 2026 Program Guide & Talk Abstracts (PDF)\nhttps://convention.marssociety.org/MSC-2026-Program-Guide.pdf\n\n📅 Full convention schedule\nhttps://convention.marssociety.org/schedule\n\n▶️ More talks and panels from The Mars Society\nhttps://www.youtube.com/@TheMarsSociety\n\n🚀 Join The Mars Society\nhttps://www.marssociety.org/join/\n\n🎬 Edited by Leah Malmos\n\n#MarsSociety #MarsSocietyConvention #MarsExploration #Mars #HumansToMars #MarsSettlement #MTI #AI",
+      "chapters": []
+    },
+    {
+      "id": "MpdLL46BLr4",
+      "title": "Jonathan Huffman - 2026 Mars Society Conference, Day Two",
+      "publishedAt": "2026-11-25T15:30:36Z",
+      "durationSec": 1932,
+      "thumb": "https://i.ytimg.com/vi/MpdLL46BLr4/mqdefault.jpg",
+      "description": "Mars Technology Institute Company Talk: Orbital Arc\nPresented by Jonathan Huffman | CEO & Founder of Orbital Arc | 2026 International Mars Society Convention\n\nAs deep-space missions scale down in size and up in ambition, how do we give small spacecraft efficient, reliable maneuvering capabilities without bulky chemical tanks or complex plumbing?\nIn this Mars Technology Institute (MTI) company talk, Jonathan Huffman introduces Orbital Arc, a space propulsion company pioneering solid-state, naphthalene-based propulsion-on-a-chip systems designed for CubeSats, interplanetary smallsats, and next-generation Mars exploration.\n\n📌 Speaker & Affiliation:\nJonathan Huffman\nCEO & Founder, Orbital Arc\nPresented as part of the Mars Technology Institute (MTI) track\n\n🔗 Learn More:\n• Orbital Arc: https://www.orbitalarc.com/orbital/\n\n\n🔴 ABOUT THE 2026 INTERNATIONAL MARS SOCIETY CONVENTION\n\nThe 29th Annual International Mars Society Convention took place October 22–24, 2026, at the University of Southern California in Los Angeles. Presented by The Mars Society, the three-day event brought together scientists, engineers, researchers, entrepreneurs, students, and space advocates for talks and panels on Mars science, exploration, and the challenges of establishing a permanent human presence on the Red Planet.\n\nThe Mars Society is a membership-driven nonprofit dedicated to advancing the human and robotic exploration of Mars and its eventual human settlement through advocacy, education, public outreach, and Mars analog research.\n\n🌐 Official convention website\nhttps://convention.marssociety.org/\n\n📘 2026 Program Guide & Talk Abstracts (PDF)\nhttps://convention.marssociety.org/MSC-2026-Program-Guide.pdf\n\n📅 Full convention schedule\nhttps://convention.marssociety.org/schedule\n\n▶️ More talks and panels from The Mars Society\nhttps://www.youtube.com/@TheMarsSociety\n\n🚀 Join The Mars Society\nhttps://www.marssociety.org/join/\n\n🎬 Edited by Leah Malmos\n\n#MarsSociety #MarsSocietyConvention #MarsExploration #Mars #HumansToMars #MarsSettlement #MTI #OrbitalArc #deeptech",
+      "chapters": []
+    },
+    {
+      "id": "Bg72ELxHgi4",
+      "title": "Pete Freeland - 2026 Mars Society Conference, Day Two",
+      "publishedAt": "2026-11-25T14:30:01Z",
+      "durationSec": 1134,
+      "thumb": "https://i.ytimg.com/vi/Bg72ELxHgi4/mqdefault.jpg",
+      "description": "Mars Technology Institute Company Talk: SingularOrbit\nPresented by Pete Freeland | President of Integrated Mission Operations, SingularOrbit | 2026 International Mars Society Convention\n\nAs Earth's orbit grows more crowded and deep-space missions scale up, how do we capture, recover, and reuse high-value spacecraft instead of letting them become orbital debris?\nIn this Mars Technology Institute (MTI) company talk, aerospace veteran Pete Freeland introduces SingularOrbit, a space logistics and orbital recovery company pioneering active satellite capture, servicing, and safe Earth return systems with a focus on water in the solar system. \n\n🛰️ About SingularOrbit & Key Technologies:\n• SatRAS™ Active Capture: Advancing satellite retrieval and orbital recovery across Low, Medium, and Geostationary Earth Orbits (LEO, MEO, and GEO) to sustain the growing orbital economy.\n• Orbital Capture Vehicle (OCV) Fleet: Developing specialized recovery spacecraft—including OCV 1 Retriever, OCV 2 Helicon, and OCV 3 Vulcaneer—designed to capture and return satellites ranging from CubeSats to heavy payloads.\n• Precision Entry & Protection: Engineering hypervelocity impact shielding (BAEMIS) and guided parafoil aerodynamics software (SPASE) to ensure safe atmospheric reentry and recovery.\nBy solving critical on-orbit logistics and spacecraft recovery challenges near Earth, SingularOrbit is building the foundational infrastructure needed for sustainable operations across cislunar space and future Mars missions.\n\n📌 Speaker & Affiliation:\nPete Freeland\nPresident of Integrated Mission Operations, SingularOrbit\nPresented as part of the Mars Technology Institute (MTI) track\n\n🔗 Learn More:\n• SingularOrbit: https://www.singularorbit.space\n\n\n🔴 ABOUT THE 2026 INTERNATIONAL MARS SOCIETY CONVENTION\n\nThe 29th Annual International Mars Society Convention took place October 22–24, 2026, at the University of Southern California in Los Angeles. Presented by The Mars Society, the three-day event brought together scientists, engineers, researchers, entrepreneurs, students, and space advocates for talks and panels on Mars science, exploration, and the challenges of establishing a permanent human presence on the Red Planet.\n\nThe Mars Society is a membership-driven nonprofit dedicated to advancing the human and robotic exploration of Mars and its eventual human settlement through advocacy, education, public outreach, and Mars analog research.\n\n🌐 Official convention website\nhttps://convention.marssociety.org/\n\n📘 2026 Program Guide & Talk Abstracts (PDF)\nhttps://convention.marssociety.org/MSC-2026-Program-Guide.pdf\n\n📅 Full convention schedule\nhttps://convention.marssociety.org/schedule\n\n▶️ More talks and panels from The Mars Society\nhttps://www.youtube.com/@TheMarsSociety\n\n🚀 Join The Mars Society\nhttps://www.marssociety.org/join/\n\n🎬 Edited by Leah Malmos\n\n#MarsSociety #MarsSocietyConvention #MarsExploration #Mars #HumansToMars #MarsSettlement #MTI #SingularOrbit",
+      "chapters": []
+    },
+    {
+      "id": "tqkOiroSwaY",
+      "title": "BioPills - 2026 Mars Society Conference, Day Two",
+      "publishedAt": "2026-11-25T08:29:18Z",
+      "durationSec": 1972,
+      "thumb": "https://i.ytimg.com/vi/tqkOiroSwaY/mqdefault.jpg",
+      "description": "BioPills: Engineering a Portable Microbiome for In-Situ Soil Regeneration, from Earth to Mars\n\nPresented by Melissa Esquivel Solano & Daniel Umana Ramirez | Mars Society Chapter of Costa Rica | 2026 International Mars Society Convention\n\nHow do we grow sustainable crops in sterile Martian regolith—or restore severely degraded soil right here on Earth?\nIn this presentation, industrial engineering student and space enthusiast Melissa Esquivel Solano introduces BioPills (developed under the BioFix project), a biodegradable biotechnology prototype designed to tackle soil degradation, nutrient scarcity, and water loss in extreme environments.\n\n🔴 ABOUT THE 2026 INTERNATIONAL MARS SOCIETY CONVENTION\n\nThe 29th Annual International Mars Society Convention took place October 22–24, 2026, at the University of Southern California in Los Angeles. Presented by The Mars Society, the three-day event brought together scientists, engineers, researchers, entrepreneurs, students, and space advocates for talks and panels on Mars science, exploration, and the challenges of establishing a permanent human presence on the Red Planet.\n\nThe Mars Society is a membership-driven nonprofit dedicated to advancing the human and robotic exploration of Mars and its eventual human settlement through advocacy, education, public outreach, and Mars analog research.\n\n🌐 Official convention website\nhttps://convention.marssociety.org/\n\n📘 2026 Program Guide & Talk Abstracts (PDF)\nhttps://convention.marssociety.org/MSC-2026-Program-Guide.pdf\n\n📅 Full convention schedule\nhttps://convention.marssociety.org/schedule\n\n▶️ More talks and panels from The Mars Society\nhttps://www.youtube.com/@TheMarsSociety\n\n🚀 Join The Mars Society\nhttps://www.marssociety.org/join/\n\n🎬 Edited by Leah Malmos\n\n#MarsSociety #MarsSocietyConvention #MarsExploration #Mars #HumansToMars #MarsSettlement",
+      "chapters": []
+    },
+    {
+      "id": "cerRLz8AxG0",
+      "title": "Quinn Morley - 2026 Mars Society Conference, Day Two",
+      "publishedAt": "2026-11-25T08:26:19Z",
+      "durationSec": 1788,
+      "thumb": "https://i.ytimg.com/vi/cerRLz8AxG0/mqdefault.jpg",
+      "description": "Quinn Morley, CEO & Co-founder of Unleashed Robotics presents their drilling system to be used off-planet for prospecting.  Recently, they have been awarded a NASA SBIR Phase I for their Iris Core Cutter technology. \n\nHow do we access critical subsurface resources like water ice and vital minerals on Mars—and make terrestrial mining cleaner and more efficient right here on Earth?\nIn this Mars Technology Institute (MTI) company talk, 2x NASA NIAC Fellow and aerospace engineer Quinn Morley introduces Unleashed Robotics, a deep-tech startup developing next-generation autonomous drilling and subsurface exploration systems designed for both terrestrial industry and off-world settlement.\n\n🤖 About Unleashed Robotics & Key Technologies:\n• Autonomous Tetherless Borebots: Self-propelled, tetherless drilling robots engineered to navigate deep beneath the surface without bulky umbilical cables.\n• FractalMining Swarms: Coordinated robotic swarms built for scalable mineral prospecting and deep ice drilling.\n• Dual-Use Innovation: Developing hardware that solves immediate resource-extraction challenges on Earth while establishing foundational infrastructure for future Martian habitats.\n\nFrom prospecting critical minerals here at home to unlocking subsurface water reserves on the Red Planet, Unleashed Robotics is rethinking how we explore beneath the surface.\n\nhttps://www.unleashedrobotics.com\n\n🔴 ABOUT THE 2026 INTERNATIONAL MARS SOCIETY CONVENTION\n\nThe 29th Annual International Mars Society Convention took place October 22–24, 2026, at the University of Southern California in Los Angeles. Presented by The Mars Society, the three-day event brought together scientists, engineers, researchers, entrepreneurs, students, and space advocates for talks and panels on Mars science, exploration, and the challenges of establishing a permanent human presence on the Red Planet.\n\nThe Mars Society is a membership-driven nonprofit dedicated to advancing the human and robotic exploration of Mars and its eventual human settlement through advocacy, education, public outreach, and Mars analog research.\n\n🌐 Official convention website\nhttps://convention.marssociety.org/\n\n📘 2026 Program Guide & Talk Abstracts (PDF)\nhttps://convention.marssociety.org/MSC-2026-Program-Guide.pdf\n\n📅 Full convention schedule\nhttps://convention.marssociety.org/schedule\n\n▶️ More talks and panels from The Mars Society\nhttps://www.youtube.com/@TheMarsSociety\n\n🚀 Join The Mars Society\nhttps://www.marssociety.org/join/\n\n🎬 Edited by Leah Malmos\n\n#MarsSociety #MarsSocietyConvention #MarsExploration #Mars #HumansToMars #MarsSettlement #MTI #DrillingonMars",
+      "chapters": []
+    },
+    {
+      "id": "meCROaAAAM0",
+      "title": "Flashline Crew 19 Panel - 2026 Mars Society Conference,  Day Two",
+      "publishedAt": "2026-11-25T08:13:27Z",
+      "durationSec": 1546,
+      "thumb": "https://i.ytimg.com/vi/meCROaAAAM0/mqdefault.jpg",
+      "description": "Flashline Crew 19 Mission Panel, hosted by Ashton Zeth. Anderson Wilder, Dr. Lisa Rand, Dr. Laura Thomas, and Trevor Zahn talk about their summer mission at the Arctic Station at Devon Island. \n\nhttps://fmars.marssociety.org\n\n\n\n🔴 ABOUT THE 2026 INTERNATIONAL MARS SOCIETY CONVENTION\n\nThe 29th Annual International Mars Society Convention took place October 22–24, 2026, at the University of Southern California in Los Angeles. Presented by The Mars Society, the three-day event brought together scientists, engineers, researchers, entrepreneurs, students, and space advocates for talks and panels on Mars science, exploration, and the challenges of establishing a permanent human presence on the Red Planet.\n\nThe Mars Society is a membership-driven nonprofit dedicated to advancing the human and robotic exploration of Mars and its eventual human settlement through advocacy, education, public outreach, and Mars analog research.\n\n🌐 Official convention website\nhttps://convention.marssociety.org/\n\n📘 2026 Program Guide & Talk Abstracts (PDF)\nhttps://convention.marssociety.org/MSC-2026-Program-Guide.pdf\n\n📅 Full convention schedule\nhttps://convention.marssociety.org/schedule\n\n▶️ More talks and panels from The Mars Society\nhttps://www.youtube.com/@TheMarsSociety\n\n🚀 Join The Mars Society\nhttps://www.marssociety.org/join/\n\n🎬 Edited by Leah Malmos\n\n#MarsSociety #MarsSocietyConvention #MarsExploration #Mars #HumansToMars #MarsSettlement #AnalogAstronaut #FMars #Flashline",
+      "chapters": []
+    },
+    {
+      "id": "hJChk4Xs6uk",
+      "title": "Tim Ellis of Relativity Space - 2026 Mars Society Conference, Evening Day Two",
+      "publishedAt": "2026-11-25T08:13:24Z",
+      "durationSec": 2999,
+      "thumb": "https://i.ytimg.com/vi/hJChk4Xs6uk/mqdefault.jpg",
+      "description": "Tim Ellis of Relativity Space sits down with Dr. Robert Zubrin for a fireside chat for updates on TerranR, exciting future missions for Relativity, including the Mars orbiter.  \n\n\n🔴 ABOUT THE 2026 INTERNATIONAL MARS SOCIETY CONVENTION\n\nThe 29th Annual International Mars Society Convention took place October 22–24, 2026, at the University of Southern California in Los Angeles. Presented by The Mars Society, the three-day event brought together scientists, engineers, researchers, entrepreneurs, students, and space advocates for talks and panels on Mars science, exploration, and the challenges of establishing a permanent human presence on the Red Planet.\n\nThe Mars Society is a membership-driven nonprofit dedicated to advancing the human and robotic exploration of Mars and its eventual human settlement through advocacy, education, public outreach, and Mars analog research.\n\n🌐 Official convention website\nhttps://convention.marssociety.org/\n\n📘 2026 Program Guide & Talk Abstracts (PDF)\nhttps://convention.marssociety.org/MSC-2026-Program-Guide.pdf\n\n📅 Full convention schedule\nhttps://convention.marssociety.org/schedule\n\n▶️ More talks and panels from The Mars Society\nhttps://www.youtube.com/@TheMarsSociety\n\n🚀 Join The Mars Society\nhttps://www.marssociety.org/join/\n\n🎬 Edited by Leah Malmos\n\n#MarsSociety #MarsSocietyConvention #MarsExploration #Mars #HumansToMars #MarsSettlement #curiosityrover  #marscuriosityrover",
+      "chapters": []
+    },
+    {
+      "id": "RnXNw0PEL_I",
+      "title": "Dr. Ashwin Vasavada - 2026 Mars Society Conference,  Day Two",
+      "publishedAt": "2026-11-25T07:40:08Z",
+      "durationSec": 2106,
+      "thumb": "https://i.ytimg.com/vi/RnXNw0PEL_I/mqdefault.jpg",
+      "description": "Dr. Ashwin Vasavada, the lead project scientist of the Mars Curiosity project gives an update on all the exciting updates over the 14 years of the project. He has sample drill pics, wave patterns found on the surface of Mars and many other discoveries from the lifetime of the project. \n\n\n🔴 ABOUT THE 2026 INTERNATIONAL MARS SOCIETY CONVENTION\n\nThe 29th Annual International Mars Society Convention took place October 22–24, 2026, at the University of Southern California in Los Angeles. Presented by The Mars Society, the three-day event brought together scientists, engineers, researchers, entrepreneurs, students, and space advocates for talks and panels on Mars science, exploration, and the challenges of establishing a permanent human presence on the Red Planet.\n\nThe Mars Society is a membership-driven nonprofit dedicated to advancing the human and robotic exploration of Mars and its eventual human settlement through advocacy, education, public outreach, and Mars analog research.\n\n🌐 Official convention website\nhttps://convention.marssociety.org/\n\n📘 2026 Program Guide & Talk Abstracts (PDF)\nhttps://convention.marssociety.org/MSC-2026-Program-Guide.pdf\n\n📅 Full convention schedule\nhttps://convention.marssociety.org/schedule\n\n▶️ More talks and panels from The Mars Society\nhttps://www.youtube.com/@TheMarsSociety\n\n🚀 Join The Mars Society\nhttps://www.marssociety.org/join/\n\n🎬 Edited by Leah Malmos\n\n#MarsSociety #MarsSocietyConvention #MarsExploration #Mars #HumansToMars #MarsSettlement #curiosityrover  #marscuriosityrover",
+      "chapters": []
+    },
+    {
+      "id": "t-d8dOxuAYs",
+      "title": "Garrett Reisman - 2026 Mars Society Conference, Evening Day Two",
+      "publishedAt": "2026-11-25T06:29:32Z",
+      "durationSec": 2549,
+      "thumb": "https://i.ytimg.com/vi/t-d8dOxuAYs/mqdefault.jpg",
+      "description": "Garrett Reisman gives a retrospective on his NASA career, including training and becoming an astronaut, including spacewalks!  He also discusses his transition to SpaceX under the human spaceflight program that helped Dragon come to life. An inspirational presentation about dedication and perseverance!\n\n\n🔴 ABOUT THE 2026 INTERNATIONAL MARS SOCIETY CONVENTION\n\nThe 29th Annual International Mars Society Convention took place October 22–24, 2026, at the University of Southern California in Los Angeles. Presented by The Mars Society, the three-day event brought together scientists, engineers, researchers, entrepreneurs, students, and space advocates for talks and panels on Mars science, exploration, and the challenges of establishing a permanent human presence on the Red Planet.\n\nThe Mars Society is a membership-driven nonprofit dedicated to advancing the human and robotic exploration of Mars and its eventual human settlement through advocacy, education, public outreach, and Mars analog research.\n\n🌐 Official convention website\nhttps://convention.marssociety.org/\n\n📘 2026 Program Guide & Talk Abstracts (PDF)\nhttps://convention.marssociety.org/MSC-2026-Program-Guide.pdf\n\n📅 Full convention schedule\nhttps://convention.marssociety.org/schedule\n\n▶️ More talks and panels from The Mars Society\nhttps://www.youtube.com/@TheMarsSociety\n\n🚀 Join The Mars Society\nhttps://www.marssociety.org/join/\n\n🎬 Edited by Leah Malmos\n\n#MarsSociety #MarsSocietyConvention #MarsExploration #Mars #HumansToMars #MarsSettlement #Astronaut #NASAAstronaut #ISS",
+      "chapters": []
+    },
+    {
+      "id": "0dpp5_j_YlA",
+      "title": "Elmer Collins,  Day 3 of the 2026 Mars Society Conference",
+      "publishedAt": "2026-11-25T06:10:27Z",
+      "durationSec": 1477,
+      "thumb": "https://i.ytimg.com/vi/0dpp5_j_YlA/mqdefault.jpg",
+      "description": "Elmer Collins presents \"The Case for Design for Reliability for Growing and Living Spaces on Mars\" on Day 3 of the 2026 Mars Society Conference.\n\n🔴 ABOUT THE 2026 INTERNATIONAL MARS SOCIETY CONVENTION\n\nThe 29th Annual International Mars Society Convention took place October 22–24, 2026, at the University of Southern California in Los Angeles. Presented by The Mars Society, the three-day event brought together scientists, engineers, researchers, entrepreneurs, students, and space advocates for talks and panels on Mars science, exploration, and the challenges of establishing a permanent human presence on the Red Planet.\n\nThe Mars Society is a membership-driven nonprofit dedicated to advancing the human and robotic exploration of Mars and its eventual human settlement through advocacy, education, public outreach, and Mars analog research.\n\n🌐 Official convention website\nhttps://convention.marssociety.org/\n\n📘 2026 Program Guide & Talk Abstracts (PDF)\nhttps://convention.marssociety.org/MSC-2026-Program-Guide.pdf\n\n📅 Full convention schedule\nhttps://convention.marssociety.org/schedule\n\n▶️ More talks and panels from The Mars Society\nhttps://www.youtube.com/@TheMarsSociety\n\n🚀 Join The Mars Society\nhttps://www.marssociety.org/join/\n\n🎬 Edited by Leah Malmos\n\n#MarsSociety #MarsSocietyConvention #MarsExploration #Mars #HumansToMars #MarsSettlement",
+      "chapters": []
+    }
+  ]
+}

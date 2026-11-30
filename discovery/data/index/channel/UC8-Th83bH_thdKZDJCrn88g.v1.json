@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:30:47.718Z",
+  "generatedAt": "2026-11-30T19:06:46.563Z",
   "id": "UC8-Th83bH_thdKZDJCrn88g",
   "title": "The Tonight Show Starring Jimmy Fallon",
   "thumb": "https://yt3.ggpht.com/dMLBgfSb5pbD24Euw893rUr6aB8fZQWFUBrMUNTwuc-JDGY43yh-whGj0r-Um0UcBo_e8LPAUg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 1.96,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "Sports Illustrated Swimsuit Issue",
       "url": "https://en.wikipedia.org/wiki/Sports_Illustrated_Swimsuit_Issue",
       "firstSeenAt": "2026-11-29T15:29:24.629Z"
+    },
+    {
+      "id": "wiki:Dane Cook",
+      "type": "wikipedia",
+      "label": "Dane Cook",
+      "url": "https://en.wikipedia.org/wiki/Dane_Cook",
+      "firstSeenAt": "2026-11-30T19:05:22.813Z"
     }
   ],
   "recentItems": []

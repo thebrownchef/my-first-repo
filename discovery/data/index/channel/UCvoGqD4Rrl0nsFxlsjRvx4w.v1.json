@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:30:47.718Z",
+  "generatedAt": "2026-11-30T19:06:46.563Z",
   "id": "UCvoGqD4Rrl0nsFxlsjRvx4w",
   "title": "Ministry of Information & Broadcasting",
   "thumb": "https://yt3.ggpht.com/zuOyUDzZvpmGyl6XJQ88ovDMVDmutj-ubGJR9Kq4vkfMcx_8AAeLWx8U_MLTTVsK9RqmynRl=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 4.86,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "List of poets from Pratapgarh",
       "url": "https://en.wikipedia.org/wiki/List_of_poets_from_Pratapgarh",
       "firstSeenAt": "2026-11-16T15:40:09.991Z"
+    },
+    {
+      "id": "wiki:Bipin Chandra Pal",
+      "type": "wikipedia",
+      "label": "Bipin Chandra Pal",
+      "url": "https://en.wikipedia.org/wiki/Bipin_Chandra_Pal",
+      "firstSeenAt": "2026-11-30T19:05:20.232Z"
     }
   ],
   "recentItems": []

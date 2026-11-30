@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:30:47.718Z",
+  "generatedAt": "2026-11-30T19:06:46.563Z",
   "id": "UC2lkUzsiOARl3nwZDeZus3g",
   "title": "SeetherVEVO",
   "thumb": "https://yt3.ggpht.com/H5PPmw84FemM2lZulGqkvPs6qiXj5L6T4SO_fjGxQew39YfEfQOvcH8MzeulMKpf5xL54s6AMg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Broken (Seether song)",
       "url": "https://en.wikipedia.org/wiki/Broken_(Seether_song)",
       "firstSeenAt": "2026-11-14T13:28:02.868Z"
+    },
+    {
+      "id": "channel:UCaq8VdD-YCXzTIrznMgwK6A",
+      "type": "channel",
+      "label": "PrettyRecklessVEVO",
+      "url": "https://www.youtube.com/channel/UCaq8VdD-YCXzTIrznMgwK6A",
+      "firstSeenAt": "2026-11-30T19:05:49.361Z"
     }
   ],
   "recentItems": []

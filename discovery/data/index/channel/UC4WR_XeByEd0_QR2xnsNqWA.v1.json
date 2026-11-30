@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:30:47.718Z",
+  "generatedAt": "2026-11-30T19:06:46.563Z",
   "id": "UC4WR_XeByEd0_QR2xnsNqWA",
   "title": "collectionCB5",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_m6B7cFl598f_nmV0Uf3L8mK-stH_lvzCD9OT1XpPf8Sg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.12,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "collectionCB3",
       "url": "https://www.youtube.com/channel/UCQzJWmOB0CnaTI4C966Ym3Q",
       "firstSeenAt": "2026-11-24T17:39:00.808Z"
+    },
+    {
+      "id": "channel:UCwZjXirl7InmOHw8yMoLy1w",
+      "type": "channel",
+      "label": "collectionCB",
+      "url": "https://www.youtube.com/channel/UCwZjXirl7InmOHw8yMoLy1w",
+      "firstSeenAt": "2026-11-30T19:05:46.379Z"
     }
   ],
   "recentItems": []

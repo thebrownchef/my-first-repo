@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:30:47.718Z",
+  "generatedAt": "2026-11-30T19:06:46.563Z",
   "id": "UCMO4tHTk9txbO7GvMmCp3Bg",
   "title": "CreativeStuffVideo",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k1Mvy3VXjofx2QyHu51pmBfM3S1ixjnpv2Vci38Nemtg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "David Kerley",
       "url": "https://en.wikipedia.org/wiki/David_Kerley",
       "firstSeenAt": "2026-11-27T16:35:55.282Z"
+    },
+    {
+      "id": "wiki:Travis Hannah",
+      "type": "wikipedia",
+      "label": "Travis Hannah",
+      "url": "https://en.wikipedia.org/wiki/Travis_Hannah",
+      "firstSeenAt": "2026-11-30T19:05:20.233Z"
     }
   ],
   "recentItems": []

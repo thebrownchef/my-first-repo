@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:30:47.718Z",
+  "generatedAt": "2026-11-30T19:06:46.563Z",
   "id": "UC-EnprmCZ3OXyAoG7vjVNCA",
   "title": "Stanford",
   "thumb": "https://yt3.ggpht.com/F8EWZI1AxI_zj8iEg8TKl70L8WBD8yhFYSKI0OY2YNJxXKaPYH2cmpDyUUCr6cAq7KwAtlvlrA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 17,
-  "distinctSourceCount": 17,
+  "score": 18,
+  "distinctSourceCount": 18,
   "hop": 0,
   "uploadsPerDay": 0.58,
   "sources": [
@@ -127,6 +127,13 @@
       "label": "Bonnie E. John",
       "url": "https://en.wikipedia.org/wiki/Bonnie_E._John",
       "firstSeenAt": "2026-11-26T16:50:49.969Z"
+    },
+    {
+      "id": "wiki:Lynn J. Rothschild",
+      "type": "wikipedia",
+      "label": "Lynn J. Rothschild",
+      "url": "https://en.wikipedia.org/wiki/Lynn_J._Rothschild",
+      "firstSeenAt": "2026-11-30T19:05:20.233Z"
     }
   ],
   "recentItems": []

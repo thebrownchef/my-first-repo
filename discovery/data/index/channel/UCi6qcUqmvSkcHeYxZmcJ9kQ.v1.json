@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:30:47.718Z",
+  "generatedAt": "2026-11-30T19:06:46.563Z",
   "id": "UCi6qcUqmvSkcHeYxZmcJ9kQ",
   "title": "Xtra Magazine",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mGbwk5I5QL88XAUUg0HaNEVoBnUIIDxeJ7VvXZJDlFZrY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.26,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "If I Loved You: Gentlemen Prefer Broadway",
       "url": "https://en.wikipedia.org/wiki/If_I_Loved_You%3A_Gentlemen_Prefer_Broadway",
       "firstSeenAt": "2026-11-08T13:19:06.562Z"
+    },
+    {
+      "id": "wiki:Kim Katrin Milan",
+      "type": "wikipedia",
+      "label": "Kim Katrin Milan",
+      "url": "https://en.wikipedia.org/wiki/Kim_Katrin_Milan",
+      "firstSeenAt": "2026-11-30T19:05:22.814Z"
     }
   ],
   "recentItems": []

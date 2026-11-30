@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:30:47.718Z",
+  "generatedAt": "2026-11-30T19:06:46.563Z",
   "id": "UCFZSV_So_OaXgXVzgu58tJQ",
   "title": "cpac",
   "thumb": "https://yt3.ggpht.com/lF-cV1GJYOIFcllUhz2CAm2f9bbFoceu6V7Ollab2rtGNyPq-xJ0Ems0lW6BalGlbHjZMNZuKg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 3.54,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "John Turner",
       "url": "https://en.wikipedia.org/wiki/John_Turner",
       "firstSeenAt": "2026-11-16T15:40:08.292Z"
+    },
+    {
+      "id": "wiki:Rideau Hall",
+      "type": "wikipedia",
+      "label": "Rideau Hall",
+      "url": "https://en.wikipedia.org/wiki/Rideau_Hall",
+      "firstSeenAt": "2026-11-30T19:05:22.813Z"
     }
   ],
   "recentItems": []

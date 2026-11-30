@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:30:47.718Z",
+  "generatedAt": "2026-11-30T19:06:46.563Z",
   "id": "UCrvJwuMaOeKg1Rb062glUJQ",
   "title": "Franz Ferdinand",
   "thumb": "https://yt3.ggpht.com/eWOpbIGXw9x4ugj1qmF9_Qq2_ADBNAKnsaAhqsTUs-nsdwyvCCdX7lbRYt-w7wB-nQld-wAG-Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Franz Ferdinand discography",
       "url": "https://en.wikipedia.org/wiki/Franz_Ferdinand_discography",
       "firstSeenAt": "2026-11-05T14:35:31.778Z"
+    },
+    {
+      "id": "wiki:Right Thoughts, Right Words, Right Action",
+      "type": "wikipedia",
+      "label": "Right Thoughts, Right Words, Right Action",
+      "url": "https://en.wikipedia.org/wiki/Right_Thoughts%2C_Right_Words%2C_Right_Action",
+      "firstSeenAt": "2026-11-30T19:05:25.290Z"
     }
   ],
   "recentItems": []

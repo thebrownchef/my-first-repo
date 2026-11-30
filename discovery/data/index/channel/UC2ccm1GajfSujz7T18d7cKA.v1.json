@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:30:47.718Z",
+  "generatedAt": "2026-11-30T19:06:46.563Z",
   "id": "UC2ccm1GajfSujz7T18d7cKA",
   "title": "BBC Studios",
   "thumb": "https://yt3.ggpht.com/eJvbR6DJpYIzNu5K9NXr3JHc_c0-8ds7W9CnZ0xywzZQfOTKC9GoMFfEeFMNXKAp9LL9DeaiwOM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 0.76,
   "sources": [
@@ -71,6 +71,20 @@
       "label": "BBC Worldwide",
       "url": "https://en.wikipedia.org/wiki/BBC_Worldwide",
       "firstSeenAt": "2026-11-29T15:29:23.082Z"
+    },
+    {
+      "id": "wiki:Carlos Moncayo",
+      "type": "wikipedia",
+      "label": "Carlos Moncayo",
+      "url": "https://en.wikipedia.org/wiki/Carlos_Moncayo",
+      "firstSeenAt": "2026-11-30T19:05:20.233Z"
+    },
+    {
+      "id": "wiki:Chlorocebus",
+      "type": "wikipedia",
+      "label": "Chlorocebus",
+      "url": "https://en.wikipedia.org/wiki/Chlorocebus",
+      "firstSeenAt": "2026-11-30T19:05:22.814Z"
     }
   ],
   "recentItems": []

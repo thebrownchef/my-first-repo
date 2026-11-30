@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:30:47.718Z",
+  "generatedAt": "2026-11-30T19:06:46.563Z",
   "id": "UCQOt5-Mc5m03JCO_W9SWySA",
   "title": "National Basketball League",
   "thumb": "https://yt3.ggpht.com/BN-HjVjNT0UygQd30v9HUoWAp9ZAQHQC4RdO7AO0NTvdiGVVL-CWESq8sNVybpsZTjaZ9kdwIQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 1.68,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "National Basketball League",
       "url": "https://www.youtube.com/channel/UCQOt5-Mc5m03JCO_W9SWySA",
       "firstSeenAt": "2026-09-15T11:41:54.809Z"
+    },
+    {
+      "id": "wiki:Ben Purser",
+      "type": "wikipedia",
+      "label": "Ben Purser",
+      "url": "https://en.wikipedia.org/wiki/Ben_Purser",
+      "firstSeenAt": "2026-11-30T19:05:22.814Z"
     }
   ],
   "recentItems": []

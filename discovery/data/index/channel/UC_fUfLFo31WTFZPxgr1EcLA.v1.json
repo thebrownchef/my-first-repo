@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:30:47.718Z",
+  "generatedAt": "2026-11-30T19:06:46.563Z",
   "id": "UC_fUfLFo31WTFZPxgr1EcLA",
   "title": "כאן חינוכית",
   "thumb": "https://yt3.ggpht.com/2ar8IuWjF20rEq8qEGf96FXLeDgRp4hrYT1BC6MS77f4aeehTO60Ec3im9_8E5v7yy9J8tRHH9c=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 3.13,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Et moi, et moi, et moi",
       "url": "https://en.wikipedia.org/wiki/Et_moi%2C_et_moi%2C_et_moi",
       "firstSeenAt": "2026-11-20T15:23:46.018Z"
+    },
+    {
+      "id": "wiki:Zaguri Imperia",
+      "type": "wikipedia",
+      "label": "Zaguri Imperia",
+      "url": "https://en.wikipedia.org/wiki/Zaguri_Imperia",
+      "firstSeenAt": "2026-11-30T19:05:22.813Z"
     }
   ],
   "recentItems": []

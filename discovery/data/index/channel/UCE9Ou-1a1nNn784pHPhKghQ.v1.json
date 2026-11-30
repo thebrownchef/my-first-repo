@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:30:47.718Z",
+  "generatedAt": "2026-11-30T19:06:46.563Z",
   "id": "UCE9Ou-1a1nNn784pHPhKghQ",
   "title": "NITV",
   "thumb": "https://yt3.ggpht.com/s4_MLyFNyYqPgC_53UJDohGC7S0s2aFWyk7TZkoZAGtjYvz85K-ME_FgsBqySXhvAxCDaazsEVE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.86,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "SBS News",
       "url": "https://www.youtube.com/channel/UCuuTCooIMbBFHNbPcSS70uw",
       "firstSeenAt": "2026-09-21T12:44:45.319Z"
+    },
+    {
+      "id": "wiki:National Indigenous Times",
+      "type": "wikipedia",
+      "label": "National Indigenous Times",
+      "url": "https://en.wikipedia.org/wiki/National_Indigenous_Times",
+      "firstSeenAt": "2026-11-30T19:05:20.234Z"
     }
   ],
   "recentItems": []

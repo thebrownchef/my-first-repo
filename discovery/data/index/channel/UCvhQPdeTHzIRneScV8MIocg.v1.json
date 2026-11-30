@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:30:47.718Z",
+  "generatedAt": "2026-11-30T19:06:46.563Z",
   "id": "UCvhQPdeTHzIRneScV8MIocg",
   "title": "Clean Bandit",
   "thumb": "https://yt3.ggpht.com/CPLJLU22u4dpRo7RWbKvC9YSOhXuyXsd9qxZk4NupBmRcRwZrBmrAwFP0cyuw2Q-A-AYj5W36A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "New Eyes",
       "url": "https://en.wikipedia.org/wiki/New_Eyes",
       "firstSeenAt": "2026-11-20T15:23:43.535Z"
+    },
+    {
+      "id": "wiki:Real Love (Clean Bandit and Jess Glynne song)",
+      "type": "wikipedia",
+      "label": "Real Love (Clean Bandit and Jess Glynne song)",
+      "url": "https://en.wikipedia.org/wiki/Real_Love_(Clean_Bandit_and_Jess_Glynne_song)",
+      "firstSeenAt": "2026-11-30T19:05:20.233Z"
     }
   ],
   "recentItems": []

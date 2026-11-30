@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:30:47.718Z",
+  "generatedAt": "2026-11-30T19:06:46.563Z",
   "id": "UCftwRNsjfRo08xYE31tkiyw",
   "title": "WIRED",
   "thumb": "https://yt3.ggpht.com/3xLaRljIs8OZjbxyGnMlpHXtzrxY-keMiy9foklNwa9G5wzB2stC4ND56rZfZAuyLKmRLMm2cik=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.55,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Mr. Know-It-All (web series)",
       "url": "https://en.wikipedia.org/wiki/Mr._Know-It-All_(web_series)",
       "firstSeenAt": "2026-11-04T14:28:05.800Z"
+    },
+    {
+      "id": "wiki:Tesla Fremont Factory",
+      "type": "wikipedia",
+      "label": "Tesla Fremont Factory",
+      "url": "https://en.wikipedia.org/wiki/Tesla_Fremont_Factory",
+      "firstSeenAt": "2026-11-30T19:05:25.290Z"
     }
   ],
   "recentItems": []

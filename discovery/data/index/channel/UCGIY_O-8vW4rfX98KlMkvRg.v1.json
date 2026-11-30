@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:30:47.718Z",
+  "generatedAt": "2026-11-30T19:06:46.563Z",
   "id": "UCGIY_O-8vW4rfX98KlMkvRg",
   "title": "Nintendo of America",
   "thumb": "https://yt3.ggpht.com/HNg_MA3lYwk6JCHxftRxRUAcMFK0334jI3-G-ERWMnTe5vIT1fORQ2er531XI_eCnMl4v_Wtk38=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 1.01,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Fossil Fighters (video game)",
       "url": "https://en.wikipedia.org/wiki/Fossil_Fighters_(video_game)",
       "firstSeenAt": "2026-11-12T15:08:37.043Z"
+    },
+    {
+      "id": "wiki:Don't Starve",
+      "type": "wikipedia",
+      "label": "Don't Starve",
+      "url": "https://en.wikipedia.org/wiki/Don't_Starve",
+      "firstSeenAt": "2026-11-30T19:05:25.290Z"
     }
   ],
   "recentItems": []
