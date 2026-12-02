@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T19:06:46.563Z",
+  "generatedAt": "2026-12-02T02:18:23.518Z",
   "id": "UC_6zPf4uuteHFFctnQtEaXQ",
   "title": "ARIRANG K-POP",
   "thumb": "https://yt3.ggpht.com/GHTwk2AOz-tafgMs3PVgblajlpuJNtOqq_d_hHN5zo5jUAwalLK272uQxZx6YG-0lH706I4PtQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 6.14,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Home (Roy Kim album)",
       "url": "https://en.wikipedia.org/wiki/Home_(Roy_Kim_album)",
       "firstSeenAt": "2026-11-22T14:30:47.694Z"
+    },
+    {
+      "id": "wiki:Thanks To",
+      "type": "wikipedia",
+      "label": "Thanks To",
+      "url": "https://en.wikipedia.org/wiki/Thanks_To",
+      "firstSeenAt": "2026-12-02T02:16:56.643Z"
     }
   ],
   "recentItems": []

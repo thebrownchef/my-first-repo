@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T19:06:46.563Z",
+  "generatedAt": "2026-12-02T02:18:23.518Z",
   "id": "UCF_UHrPuMFeILrEzBfXSyHA",
   "title": "Manafest",
   "thumb": "https://yt3.ggpht.com/0Ewa6vxC-9jblztXWSkEIPp3yO06eea17o_WpIk2gFPoGmtLIS8iX1m_rNtzHH8I9ID9XVbhYQY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.27,
   "sources": [
@@ -36,6 +36,34 @@
       "label": "Epiphany (Manafest album)",
       "url": "https://en.wikipedia.org/wiki/Epiphany_(Manafest_album)",
       "firstSeenAt": "2026-11-30T19:05:25.290Z"
+    },
+    {
+      "id": "wiki:Live in Concert (Manafest album)",
+      "type": "wikipedia",
+      "label": "Live in Concert (Manafest album)",
+      "url": "https://en.wikipedia.org/wiki/Live_in_Concert_(Manafest_album)",
+      "firstSeenAt": "2026-12-02T02:16:51.344Z"
+    },
+    {
+      "id": "wiki:Stories Since Seventy Nine",
+      "type": "wikipedia",
+      "label": "Stories Since Seventy Nine",
+      "url": "https://en.wikipedia.org/wiki/Stories_Since_Seventy_Nine",
+      "firstSeenAt": "2026-12-02T02:16:54.872Z"
+    },
+    {
+      "id": "wiki:Manafest",
+      "type": "wikipedia",
+      "label": "Manafest",
+      "url": "https://en.wikipedia.org/wiki/Manafest",
+      "firstSeenAt": "2026-12-02T02:16:54.872Z"
+    },
+    {
+      "id": "wiki:My Own Thing",
+      "type": "wikipedia",
+      "label": "My Own Thing",
+      "url": "https://en.wikipedia.org/wiki/My_Own_Thing",
+      "firstSeenAt": "2026-12-02T02:16:56.642Z"
     }
   ],
   "recentItems": []

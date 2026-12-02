@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T19:06:46.563Z",
+  "generatedAt": "2026-12-02T02:18:23.518Z",
   "id": "UCybF_bgvjVTAPIm8HT-TNdQ",
   "title": "MaximoTV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lVW9WWGOhSb4wYZIa2Tx-4bgjX8vkoLiNFz2LH4tAlP8c=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 5.87,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Romeo Miller",
       "url": "https://en.wikipedia.org/wiki/Romeo_Miller",
       "firstSeenAt": "2026-11-16T15:40:09.991Z"
+    },
+    {
+      "id": "wiki:Emily Osment videography",
+      "type": "wikipedia",
+      "label": "Emily Osment videography",
+      "url": "https://en.wikipedia.org/wiki/Emily_Osment_videography",
+      "firstSeenAt": "2026-12-02T02:16:52.966Z"
     }
   ],
   "recentItems": []

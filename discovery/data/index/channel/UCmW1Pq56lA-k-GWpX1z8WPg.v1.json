@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T19:06:46.563Z",
+  "generatedAt": "2026-12-02T02:18:23.518Z",
   "id": "UCmW1Pq56lA-k-GWpX1z8WPg",
   "title": "Apink (에이핑크)",
   "thumb": "https://yt3.ggpht.com/8ZbMdj8hdNuw4gSvg2un_moKbNfQIU2klWphIdyRC-T2AJpngCBZa3p3NwLpMAqhfdxI_Z1gCA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.22,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "No No No (Apink song)",
       "url": "https://en.wikipedia.org/wiki/No_No_No_(Apink_song)",
       "firstSeenAt": "2026-11-30T19:05:25.289Z"
+    },
+    {
+      "id": "wiki:Mr. Chu",
+      "type": "wikipedia",
+      "label": "Mr. Chu",
+      "url": "https://en.wikipedia.org/wiki/Mr._Chu",
+      "firstSeenAt": "2026-12-02T02:16:52.966Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T19:06:46.563Z",
+  "generatedAt": "2026-12-02T02:18:23.518Z",
   "id": "UCGovoKh9Btk1zDL5l8BeBDQ",
   "title": "HowcastArtsRec",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l4-eFuFm5RsiQQB1FkLQSiEWRVpTWtnELk6lVOI-4oMA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.13,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "2-step (breakdance move)",
       "url": "https://en.wikipedia.org/wiki/2-step_(breakdance_move)",
       "firstSeenAt": "2026-10-21T11:44:44.335Z"
+    },
+    {
+      "id": "wiki:Bourrée",
+      "type": "wikipedia",
+      "label": "Bourrée",
+      "url": "https://en.wikipedia.org/wiki/Bourr%C3%A9e",
+      "firstSeenAt": "2026-12-02T02:16:56.643Z"
     }
   ],
   "recentItems": []

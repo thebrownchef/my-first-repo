@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T19:06:46.563Z",
+  "generatedAt": "2026-12-02T02:18:23.518Z",
   "id": "UC5maSolHQX9er0BOxrzjMwA",
   "title": "FOX 7 Austin",
   "thumb": "https://yt3.ggpht.com/mtpz0eaRkpReklRxcScR6NZTaiGiQumDNtJBE30l-l93H_aEOOrHFlHnXX9qqDYuTGRY6lFHQg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 2.83,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "FOX 35 Orlando",
       "url": "https://www.youtube.com/channel/UCuXT13wiqK56NR7QSfDWpvg",
       "firstSeenAt": "2026-10-17T10:40:16.979Z"
+    },
+    {
+      "id": "wiki:Love & Mercy (film)",
+      "type": "wikipedia",
+      "label": "Love & Mercy (film)",
+      "url": "https://en.wikipedia.org/wiki/Love_%26_Mercy_(film)",
+      "firstSeenAt": "2026-12-02T02:16:54.872Z"
     }
   ],
   "recentItems": []

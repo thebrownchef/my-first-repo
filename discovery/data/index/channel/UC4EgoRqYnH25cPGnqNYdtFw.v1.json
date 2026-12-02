@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T19:06:46.563Z",
+  "generatedAt": "2026-12-02T02:18:23.518Z",
   "id": "UC4EgoRqYnH25cPGnqNYdtFw",
   "title": "Auckland Art Gallery Toi o Tāmaki",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k8kPjop5fMFakQi6WOjPjs6dXcz9FrtwnRlyeU10VoaUA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Fiona Connor",
       "url": "https://en.wikipedia.org/wiki/Fiona_Connor",
       "firstSeenAt": "2026-08-31T13:44:50.068Z"
+    },
+    {
+      "id": "wiki:Emily Karaka",
+      "type": "wikipedia",
+      "label": "Emily Karaka",
+      "url": "https://en.wikipedia.org/wiki/Emily_Karaka",
+      "firstSeenAt": "2026-12-02T02:16:54.871Z"
     }
   ],
   "recentItems": []

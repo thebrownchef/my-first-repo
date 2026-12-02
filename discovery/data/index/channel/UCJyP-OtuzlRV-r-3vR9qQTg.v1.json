@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T19:06:46.563Z",
+  "generatedAt": "2026-12-02T02:18:23.518Z",
   "id": "UCJyP-OtuzlRV-r-3vR9qQTg",
   "title": "Indian Diplomacy",
   "thumb": "https://yt3.ggpht.com/o2Y5--o3PSkBTcqoXtUUEw6dWI-gMk3yzsQRQtpDCF5e36-IXTGnNwKOk8eISpsK-ykWfeD3=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.4,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Saifee Villa",
       "url": "https://en.wikipedia.org/wiki/Saifee_Villa",
       "firstSeenAt": "2026-11-30T19:05:20.234Z"
+    },
+    {
+      "id": "wiki:Kaliyugaya (film)",
+      "type": "wikipedia",
+      "label": "Kaliyugaya (film)",
+      "url": "https://en.wikipedia.org/wiki/Kaliyugaya_(film)",
+      "firstSeenAt": "2026-12-02T02:16:52.966Z"
     }
   ],
   "recentItems": []

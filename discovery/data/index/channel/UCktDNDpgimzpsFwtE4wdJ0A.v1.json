@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "id": "UCktDNDpgimzpsFwtE4wdJ0A",
+  "title": "Penguin Books USA",
+  "thumb": "https://yt3.ggpht.com/ytc/AIdro_mh5fW-rJ7Q4-fZsJDYZi6lWXoZtsjGlU-UtLaplKjS7f8=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 2,
+  "uploadsPerDay": 0.03,
+  "sources": [
+    {
+      "id": "channel:UC4OnzY1OgwUE0XPAHpqlcvQ",
+      "type": "channel",
+      "label": "Penguin Random House",
+      "url": "https://www.youtube.com/channel/UC4OnzY1OgwUE0XPAHpqlcvQ",
+      "firstSeenAt": "2026-10-15T11:25:23.455Z"
+    },
+    {
+      "id": "wiki:Silvis, Illinois",
+      "type": "wikipedia",
+      "label": "Silvis, Illinois",
+      "url": "https://en.wikipedia.org/wiki/Silvis%2C_Illinois",
+      "firstSeenAt": "2026-12-02T02:16:54.872Z"
+    }
+  ],
+  "recentItems": []
+}

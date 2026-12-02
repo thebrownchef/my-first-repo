@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T19:06:46.563Z",
+  "generatedAt": "2026-12-02T02:18:23.518Z",
   "id": "UCHS5XKgf2FCBF8pZllE_bjw",
   "title": "Royal Ballet and Opera",
   "thumb": "https://yt3.ggpht.com/zRmC8qRMzimy6KQUWyTdxbFUsMhacSJo8GRYFtJLkHO7rq3PvCKwBtQ2wThHuwlljB_FLKo-Fx0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 2,
   "uploadsPerDay": 0.41,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Wozzeck",
       "url": "https://en.wikipedia.org/wiki/Wozzeck",
       "firstSeenAt": "2026-11-29T15:29:27.374Z"
+    },
+    {
+      "id": "wiki:Bourrée",
+      "type": "wikipedia",
+      "label": "Bourrée",
+      "url": "https://en.wikipedia.org/wiki/Bourr%C3%A9e",
+      "firstSeenAt": "2026-12-02T02:16:56.643Z"
     }
   ],
   "recentItems": []

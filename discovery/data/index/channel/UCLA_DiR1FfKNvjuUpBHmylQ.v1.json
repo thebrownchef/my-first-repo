@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T19:06:46.563Z",
+  "generatedAt": "2026-12-02T02:18:23.518Z",
   "id": "UCLA_DiR1FfKNvjuUpBHmylQ",
   "title": "NASA",
   "thumb": "https://yt3.ggpht.com/eIf5fNPcIcj9ig-wZBeq4stFy1lgjWTW1nLT5dYlFkHZprZ03QBiMcbpwNMB6XSBjrSFGtAGQg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 15,
-  "distinctSourceCount": 15,
+  "score": 16,
+  "distinctSourceCount": 16,
   "hop": 0,
   "uploadsPerDay": 0.92,
   "sources": [
@@ -113,6 +113,13 @@
       "label": "NASA Social",
       "url": "https://en.wikipedia.org/wiki/NASA_Social",
       "firstSeenAt": "2026-11-23T18:00:33.858Z"
+    },
+    {
+      "id": "wiki:Exploration of Mars",
+      "type": "wikipedia",
+      "label": "Exploration of Mars",
+      "url": "https://en.wikipedia.org/wiki/Exploration_of_Mars",
+      "firstSeenAt": "2026-12-02T02:16:52.967Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T19:06:46.563Z",
+  "generatedAt": "2026-12-02T02:18:23.518Z",
   "id": "UC_MsAEyTYUBfxp9j1XwMhMw",
   "title": "Blanco y Negro Music",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l44hqbBrSDo4-l0AoewDyppIy4wcO-RWh3ZEKMN2OEZ7Y=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.85,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Saifam Music",
       "url": "https://www.youtube.com/channel/UC7e3sjAWgZhPf2LWb387Veg",
       "firstSeenAt": "2026-10-25T11:22:26.992Z"
+    },
+    {
+      "id": "wiki:Lanfranchi & Farina",
+      "type": "wikipedia",
+      "label": "Lanfranchi & Farina",
+      "url": "https://en.wikipedia.org/wiki/Lanfranchi_%26_Farina",
+      "firstSeenAt": "2026-12-02T02:16:52.967Z"
     }
   ],
   "recentItems": []

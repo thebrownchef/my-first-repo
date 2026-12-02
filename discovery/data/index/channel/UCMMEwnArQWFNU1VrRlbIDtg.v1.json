@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T19:06:46.563Z",
+  "generatedAt": "2026-12-02T02:18:23.518Z",
   "id": "UCMMEwnArQWFNU1VrRlbIDtg",
   "title": "Kyary Pamyu Pamyu ( きゃりーぱみゅぱみゅ )",
   "thumb": "https://yt3.ggpht.com/iBw5BY4poLU4SNceqF6R83g7_oUZjDhb8lbXZYBYALt3Mlw_YFdqM20xpmQtRNWEmokg7nQupA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Family Party (song)",
       "url": "https://en.wikipedia.org/wiki/Family_Party_(song)",
       "firstSeenAt": "2026-11-08T13:19:06.562Z"
+    },
+    {
+      "id": "wiki:Mondai Girl",
+      "type": "wikipedia",
+      "label": "Mondai Girl",
+      "url": "https://en.wikipedia.org/wiki/Mondai_Girl",
+      "firstSeenAt": "2026-12-02T02:16:56.642Z"
     }
   ],
   "recentItems": []
