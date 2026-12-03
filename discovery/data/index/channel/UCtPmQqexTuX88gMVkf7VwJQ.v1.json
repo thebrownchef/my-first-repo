@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCtPmQqexTuX88gMVkf7VwJQ",
   "title": "Rijnmond",
   "thumb": "https://yt3.ggpht.com/R7Bg-6Irm_iQpFLcO5VLs_tC2zHNAQ83De-wFW8LpvbLqLQ_vUJPXSug5cL97n22YqjFmZMXXIE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 7.38,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Koningslied",
       "url": "https://en.wikipedia.org/wiki/Koningslied",
       "firstSeenAt": "2026-11-04T14:28:05.801Z"
+    },
+    {
+      "id": "wiki:IJzerkoekje",
+      "type": "wikipedia",
+      "label": "IJzerkoekje",
+      "url": "https://en.wikipedia.org/wiki/IJzerkoekje",
+      "firstSeenAt": "2026-12-03T07:09:09.866Z"
     }
   ],
   "recentItems": []

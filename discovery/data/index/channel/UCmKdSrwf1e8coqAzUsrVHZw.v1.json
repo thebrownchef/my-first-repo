@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCmKdSrwf1e8coqAzUsrVHZw",
   "title": "SiaVEVO",
   "thumb": "https://yt3.ggpht.com/AI1Y-Z_HVxIvVOhxhON46eKWUcKjRrhrK7OVrnfPM-5uq3lihpxtf6CvuJr_lklsIuER65jMAQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Soon We'll Be Found",
       "url": "https://en.wikipedia.org/wiki/Soon_We'll_Be_Found",
       "firstSeenAt": "2026-11-28T15:27:50.316Z"
+    },
+    {
+      "id": "wiki:Big Girls Cry",
+      "type": "wikipedia",
+      "label": "Big Girls Cry",
+      "url": "https://en.wikipedia.org/wiki/Big_Girls_Cry",
+      "firstSeenAt": "2026-12-03T07:09:09.866Z"
     }
   ],
   "recentItems": []

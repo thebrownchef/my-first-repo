@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCM1JJ7I5ldT7OV-oSTE0UVQ",
   "title": "ZenosWarbirds",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kfaPyVN7noQyi43Y2j353sgpOYA9oZxYZdRweaa_rfTQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -22,6 +22,27 @@
       "label": "Boeing B-47 Stratojet",
       "url": "https://en.wikipedia.org/wiki/Boeing_B-47_Stratojet",
       "firstSeenAt": "2026-11-27T16:35:55.283Z"
+    },
+    {
+      "id": "wiki:Vought F4U Corsair",
+      "type": "wikipedia",
+      "label": "Vought F4U Corsair",
+      "url": "https://en.wikipedia.org/wiki/Vought_F4U_Corsair",
+      "firstSeenAt": "2026-12-03T07:09:07.966Z"
+    },
+    {
+      "id": "wiki:Thompson submachine gun",
+      "type": "wikipedia",
+      "label": "Thompson submachine gun",
+      "url": "https://en.wikipedia.org/wiki/Thompson_submachine_gun",
+      "firstSeenAt": "2026-12-03T07:09:09.866Z"
+    },
+    {
+      "id": "wiki:Dive bomber",
+      "type": "wikipedia",
+      "label": "Dive bomber",
+      "url": "https://en.wikipedia.org/wiki/Dive_bomber",
+      "firstSeenAt": "2026-12-03T07:09:09.866Z"
     }
   ],
   "recentItems": []

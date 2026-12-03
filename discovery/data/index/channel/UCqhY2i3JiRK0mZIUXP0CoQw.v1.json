@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCqhY2i3JiRK0mZIUXP0CoQw",
   "title": "TOLO TV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kpXRFHlLhSAS6h-iowtPC8X2A14nFewBLVEXg0DPf7osc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 2.49,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Amrullah Saleh",
       "url": "https://en.wikipedia.org/wiki/Amrullah_Saleh",
       "firstSeenAt": "2026-11-07T12:56:36.816Z"
+    },
+    {
+      "id": "wiki:Eagle Four",
+      "type": "wikipedia",
+      "label": "Eagle Four",
+      "url": "https://en.wikipedia.org/wiki/Eagle_Four",
+      "firstSeenAt": "2026-12-03T07:09:12.757Z"
     }
   ],
   "recentItems": []

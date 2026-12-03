@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UC-SJ6nODDmufqBzPBwCvYvQ",
   "title": "CBS Mornings",
   "thumb": "https://yt3.ggpht.com/BOo7m5snf6odQJgTCXT4D1C4bbzkWkkR6Qcbo2MM2A6iNMz3_KHIrUtlwXns1ZDSEuKnlQM5ug=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 10.75,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "David Brenner",
       "url": "https://en.wikipedia.org/wiki/David_Brenner",
       "firstSeenAt": "2026-11-14T13:28:00.334Z"
+    },
+    {
+      "id": "wiki:Marc Leepson",
+      "type": "wikipedia",
+      "label": "Marc Leepson",
+      "url": "https://en.wikipedia.org/wiki/Marc_Leepson",
+      "firstSeenAt": "2026-12-03T07:09:12.756Z"
     }
   ],
   "recentItems": []

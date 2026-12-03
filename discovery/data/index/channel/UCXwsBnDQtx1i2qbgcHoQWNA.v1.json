@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCXwsBnDQtx1i2qbgcHoQWNA",
   "title": "FKA twigs",
   "thumb": "https://yt3.ggpht.com/gkb7eg78oTMRHgPFofL-n4OWyisaSNiTm1mrVtiwnYo5AXn_PUPlTBkktMbJ9PqslGcyrSpw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -22,6 +22,20 @@
       "label": "EP1 (FKA Twigs EP)",
       "url": "https://en.wikipedia.org/wiki/EP1_(FKA_Twigs_EP)",
       "firstSeenAt": "2026-11-23T18:00:27.572Z"
+    },
+    {
+      "id": "wiki:Tamsier Joof Aviance",
+      "type": "wikipedia",
+      "label": "Tamsier Joof Aviance",
+      "url": "https://en.wikipedia.org/wiki/Tamsier_Joof_Aviance",
+      "firstSeenAt": "2026-12-03T07:09:09.866Z"
+    },
+    {
+      "id": "wiki:Javier Ninja",
+      "type": "wikipedia",
+      "label": "Javier Ninja",
+      "url": "https://en.wikipedia.org/wiki/Javier_Ninja",
+      "firstSeenAt": "2026-12-03T07:09:12.756Z"
     }
   ],
   "recentItems": []

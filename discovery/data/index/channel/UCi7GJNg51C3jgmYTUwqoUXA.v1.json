@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCi7GJNg51C3jgmYTUwqoUXA",
   "title": "Team Coco",
   "thumb": "https://yt3.ggpht.com/B3EaVhMFIewHYNbLd6NCkunUfxEYIvlbz6MUjQkFacFzpFevaRTB8cAGCFooCuBv4oyCE3ur=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 1.85,
   "sources": [
@@ -50,6 +50,20 @@
       "label": "Mindy Kaling",
       "url": "https://en.wikipedia.org/wiki/Mindy_Kaling",
       "firstSeenAt": "2026-11-28T15:27:53.073Z"
+    },
+    {
+      "id": "wiki:Ellis Rabb",
+      "type": "wikipedia",
+      "label": "Ellis Rabb",
+      "url": "https://en.wikipedia.org/wiki/Ellis_Rabb",
+      "firstSeenAt": "2026-12-03T07:09:09.866Z"
+    },
+    {
+      "id": "wiki:John C. Reilly",
+      "type": "wikipedia",
+      "label": "John C. Reilly",
+      "url": "https://en.wikipedia.org/wiki/John_C._Reilly",
+      "firstSeenAt": "2026-12-03T07:09:12.757Z"
     }
   ],
   "recentItems": []

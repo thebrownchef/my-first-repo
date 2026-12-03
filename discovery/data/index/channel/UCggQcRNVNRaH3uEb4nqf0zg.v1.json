@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCggQcRNVNRaH3uEb4nqf0zg",
   "title": "NASA's Ames Research Center",
   "thumb": "https://yt3.ggpht.com/j43B8zq9YX1SvYMcvDD7z3kmL7w_3NeqqC0RRvD-KI5Ec0nS5pHJHcEHBHrHVRcK20uDAck4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 2,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "NASA Science",
       "url": "https://www.youtube.com/channel/UCKt6dYzHqHfpcp1lgj4bl1A",
       "firstSeenAt": "2026-11-03T14:08:34.410Z"
+    },
+    {
+      "id": "wiki:Lanteris Space Systems",
+      "type": "wikipedia",
+      "label": "Lanteris Space Systems",
+      "url": "https://en.wikipedia.org/wiki/Lanteris_Space_Systems",
+      "firstSeenAt": "2026-12-03T07:09:09.866Z"
     }
   ],
   "recentItems": []

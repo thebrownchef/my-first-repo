@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCE9Ou-1a1nNn784pHPhKghQ",
   "title": "NITV",
   "thumb": "https://yt3.ggpht.com/s4_MLyFNyYqPgC_53UJDohGC7S0s2aFWyk7TZkoZAGtjYvz85K-ME_FgsBqySXhvAxCDaazsEVE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 1,
   "uploadsPerDay": 0.86,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "National Indigenous Times",
       "url": "https://en.wikipedia.org/wiki/National_Indigenous_Times",
       "firstSeenAt": "2026-11-30T19:05:20.234Z"
+    },
+    {
+      "id": "wiki:Gerry Georgatos",
+      "type": "wikipedia",
+      "label": "Gerry Georgatos",
+      "url": "https://en.wikipedia.org/wiki/Gerry_Georgatos",
+      "firstSeenAt": "2026-12-03T07:09:09.866Z"
     }
   ],
   "recentItems": []

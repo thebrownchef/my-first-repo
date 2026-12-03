@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCQplaZZ2mv8fo8Zd-1hQPzg",
   "title": "Nightwish",
   "thumb": "https://yt3.ggpht.com/31gsBpVUjPMGayB7H3sJXRilKYlHyuUpCbQXQh9AqrWJhn91bQHpoSgxlqMgy9HKkmcutmUr_w=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -29,6 +29,20 @@
       "label": "Élan (song)",
       "url": "https://en.wikipedia.org/wiki/%C3%89lan_(song)",
       "firstSeenAt": "2026-11-29T15:29:30.117Z"
+    },
+    {
+      "id": "wiki:While Your Lips Are Still Red",
+      "type": "wikipedia",
+      "label": "While Your Lips Are Still Red",
+      "url": "https://en.wikipedia.org/wiki/While_Your_Lips_Are_Still_Red",
+      "firstSeenAt": "2026-12-03T07:09:07.966Z"
+    },
+    {
+      "id": "wiki:The Carpenter (Nightwish song)",
+      "type": "wikipedia",
+      "label": "The Carpenter (Nightwish song)",
+      "url": "https://en.wikipedia.org/wiki/The_Carpenter_(Nightwish_song)",
+      "firstSeenAt": "2026-12-03T07:09:07.966Z"
     }
   ],
   "recentItems": []

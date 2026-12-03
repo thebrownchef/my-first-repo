@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCt-N6BZ25OHGoWHzfvlPhOg",
   "title": "GoogleTalksArchive",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lNY-d8EjVkeCcYpt7B7dykT9vgwL8a6La3x94lxRE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 1,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "Concept (generic programming)",
       "url": "https://en.wikipedia.org/wiki/Concept_(generic_programming)",
       "firstSeenAt": "2026-11-29T15:29:27.374Z"
+    },
+    {
+      "id": "wiki:Bryan Cantrill",
+      "type": "wikipedia",
+      "label": "Bryan Cantrill",
+      "url": "https://en.wikipedia.org/wiki/Bryan_Cantrill",
+      "firstSeenAt": "2026-12-03T07:09:12.756Z"
     }
   ],
   "recentItems": []

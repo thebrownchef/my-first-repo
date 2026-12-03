@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCutXfzLC5wrV3SInT_tdY0w",
   "title": "Wong Fu Productions",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kDbMPZs7xV-u_hvC_0G7GSm06x17ehm3V8KtfnIWDktA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.11,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Kina Grannis",
       "url": "https://en.wikipedia.org/wiki/Kina_Grannis",
       "firstSeenAt": "2026-10-30T12:50:14.637Z"
+    },
+    {
+      "id": "channel:UCc7oSl-thJlN9St3R74u78A",
+      "type": "channel",
+      "label": "funemployed",
+      "url": "https://www.youtube.com/channel/UCc7oSl-thJlN9St3R74u78A",
+      "firstSeenAt": "2026-12-03T07:09:25.388Z"
     }
   ],
   "recentItems": []

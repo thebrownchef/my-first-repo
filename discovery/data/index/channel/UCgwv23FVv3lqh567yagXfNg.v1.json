@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCgwv23FVv3lqh567yagXfNg",
   "title": "DisneyMusicVEVO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lvNHhhb5UzdKLCer4xytxAB8bki4wJ5Kxr7oRanaGZsbU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 0.57,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "Dconstructed",
       "url": "https://en.wikipedia.org/wiki/Dconstructed",
       "firstSeenAt": "2026-11-19T15:41:25.824Z"
+    },
+    {
+      "id": "wiki:Making Today a Perfect Day",
+      "type": "wikipedia",
+      "label": "Making Today a Perfect Day",
+      "url": "https://en.wikipedia.org/wiki/Making_Today_a_Perfect_Day",
+      "firstSeenAt": "2026-12-03T07:09:07.966Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCEC1WX1I030Ss6oNk7ynsBA",
   "title": "Janes",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kTMnJwWBxDBb0nr70rElv4FOmPsyjLaoy78TVRHH400OY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.25,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "RMMV Survivor R",
       "url": "https://en.wikipedia.org/wiki/RMMV_Survivor_R",
       "firstSeenAt": "2026-12-02T02:16:52.967Z"
+    },
+    {
+      "id": "wiki:Oshkosh M-ATV",
+      "type": "wikipedia",
+      "label": "Oshkosh M-ATV",
+      "url": "https://en.wikipedia.org/wiki/Oshkosh_M-ATV",
+      "firstSeenAt": "2026-12-03T07:09:12.757Z"
     }
   ],
   "recentItems": []

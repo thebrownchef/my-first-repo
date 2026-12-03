@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCa6vGFO9ty8v5KZJXQxdhaw",
   "title": "Jimmy Kimmel Live",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lhbMFP_RRAtTgX-58mKKhuVG_P-qESOBnMDiPE0vhJgEMm=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 1.11,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "Joel the Lump of Coal",
       "url": "https://en.wikipedia.org/wiki/Joel_the_Lump_of_Coal",
       "firstSeenAt": "2026-11-24T17:38:37.541Z"
+    },
+    {
+      "id": "wiki:Jimmy Kimmel Live!",
+      "type": "wikipedia",
+      "label": "Jimmy Kimmel Live!",
+      "url": "https://en.wikipedia.org/wiki/Jimmy_Kimmel_Live!",
+      "firstSeenAt": "2026-12-03T07:09:12.757Z"
     }
   ],
   "recentItems": []

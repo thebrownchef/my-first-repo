@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UC4-zxoMNCCjwV7HnmuaTieA",
   "title": "lcfgroup",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lkPrOfZ8hQSVlcCPN-UcIPLpLyGy-kPwxQOHKhxvNObw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Federico Faggin",
       "url": "https://en.wikipedia.org/wiki/Federico_Faggin",
       "firstSeenAt": "2026-11-18T15:35:37.007Z"
+    },
+    {
+      "id": "wiki:Osborne 1",
+      "type": "wikipedia",
+      "label": "Osborne 1",
+      "url": "https://en.wikipedia.org/wiki/Osborne_1",
+      "firstSeenAt": "2026-12-03T07:09:12.757Z"
     }
   ],
   "recentItems": []

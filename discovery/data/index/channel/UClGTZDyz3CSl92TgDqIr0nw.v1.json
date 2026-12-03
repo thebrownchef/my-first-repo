@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UClGTZDyz3CSl92TgDqIr0nw",
   "title": "caltech",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nrc78JSxQwK6kpYzDdmqtFf4OJR-n-9PISGopDSTlH-ME=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.27,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Caltech Neuroscience",
       "url": "https://www.youtube.com/channel/UCeCHMMrQVIqgssGn81NI4aw",
       "firstSeenAt": "2026-10-01T13:11:05.627Z"
+    },
+    {
+      "id": "wiki:Nanophotonic coherent imager",
+      "type": "wikipedia",
+      "label": "Nanophotonic coherent imager",
+      "url": "https://en.wikipedia.org/wiki/Nanophotonic_coherent_imager",
+      "firstSeenAt": "2026-12-03T07:09:12.756Z"
     }
   ],
   "recentItems": []

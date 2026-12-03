@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCxzvNYT-17mjYJMuDzGx7AA",
   "title": "ANU TV",
   "thumb": "https://yt3.ggpht.com/xlCje_8QGT0eSDIbQnAxfEUFqmd12x2LyOrpygMJVFuZScNWPPnRZbs9YNRAfyWzQ_bPWHnt9Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.38,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "The Skywalk Is Gone",
       "url": "https://en.wikipedia.org/wiki/The_Skywalk_Is_Gone",
       "firstSeenAt": "2026-11-29T15:29:27.374Z"
+    },
+    {
+      "id": "wiki:Geremie Barmé",
+      "type": "wikipedia",
+      "label": "Geremie Barmé",
+      "url": "https://en.wikipedia.org/wiki/Geremie_Barm%C3%A9",
+      "firstSeenAt": "2026-12-03T07:09:12.757Z"
     }
   ],
   "recentItems": []

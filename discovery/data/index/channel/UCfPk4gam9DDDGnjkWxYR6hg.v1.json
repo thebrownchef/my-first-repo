@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCfPk4gam9DDDGnjkWxYR6hg",
   "title": "hirudov",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_n2LvQonXavjmKFxD30eG2wSLfZpmpsQUh_NQCnhxTHuYA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 6.57,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "BMW R75",
       "url": "https://en.wikipedia.org/wiki/BMW_R75",
       "firstSeenAt": "2026-11-20T15:23:41.388Z"
+    },
+    {
+      "id": "wiki:Manufacturing Commercial Vehicles",
+      "type": "wikipedia",
+      "label": "Manufacturing Commercial Vehicles",
+      "url": "https://en.wikipedia.org/wiki/Manufacturing_Commercial_Vehicles",
+      "firstSeenAt": "2026-12-03T07:09:12.756Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UC194cPvPaGJjhJBEGwG6vxg",
   "title": "OK Go",
   "thumb": "https://yt3.ggpht.com/e9anBZ_7WkCj1F2KDGiqN3pwWIt5VCgR58knJmrgtd0XojiV2hgkzvqQ1M3sSwj5JQXOOymM_g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "I Won't Let You Down (OK Go song)",
       "url": "https://en.wikipedia.org/wiki/I_Won't_Let_You_Down_(OK_Go_song)",
       "firstSeenAt": "2026-11-23T18:00:27.573Z"
+    },
+    {
+      "id": "wiki:Hungry Ghosts (album)",
+      "type": "wikipedia",
+      "label": "Hungry Ghosts (album)",
+      "url": "https://en.wikipedia.org/wiki/Hungry_Ghosts_(album)",
+      "firstSeenAt": "2026-12-03T07:09:12.756Z"
     }
   ],
   "recentItems": []

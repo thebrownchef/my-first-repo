@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCxPJyX0oQWmqZ5akbuN5DTg",
   "title": "CIVILNET",
   "thumb": "https://yt3.ggpht.com/4WgoKmSnYb5aBLE9F1rE6DyFTGiY_BF2vcoDibv4hSSn5KJq6xHrhseTK28iwKr-WuHahE2kLu8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 5.98,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Amberin Zaman",
       "url": "https://en.wikipedia.org/wiki/Amberin_Zaman",
       "firstSeenAt": "2026-11-28T15:27:53.073Z"
+    },
+    {
+      "id": "wiki:Berge Setrakian",
+      "type": "wikipedia",
+      "label": "Berge Setrakian",
+      "url": "https://en.wikipedia.org/wiki/Berge_Setrakian",
+      "firstSeenAt": "2026-12-03T07:09:09.866Z"
     }
   ],
   "recentItems": []

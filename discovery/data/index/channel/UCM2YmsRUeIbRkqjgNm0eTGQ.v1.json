@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCM2YmsRUeIbRkqjgNm0eTGQ",
   "title": "Journeyman Pictures",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mywoXREECIyOkmTR2Oo7AfMZexcr2NEDXPizBtf5gSfwk=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 1.29,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "Bor massacre",
       "url": "https://en.wikipedia.org/wiki/Bor_massacre",
       "firstSeenAt": "2026-12-02T02:16:54.872Z"
+    },
+    {
+      "id": "wiki:Noah Musingku",
+      "type": "wikipedia",
+      "label": "Noah Musingku",
+      "url": "https://en.wikipedia.org/wiki/Noah_Musingku",
+      "firstSeenAt": "2026-12-03T07:09:09.866Z"
     }
   ],
   "recentItems": []

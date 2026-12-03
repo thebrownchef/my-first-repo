@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCVgO39Bk5sMo66-6o6Spn6Q",
   "title": "ABC News (Australia)",
   "thumb": "https://yt3.ggpht.com/sc9xa2bYk6pIuKX3qgMHSrxEkuPmg57JMl_lRaJqCZxuSIeQt1B6BV23c-16Q3b7Aep0on1b=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 0,
   "uploadsPerDay": 17.23,
   "sources": [
@@ -99,6 +99,13 @@
       "label": "Julia Gillard's misogyny speech",
       "url": "https://en.wikipedia.org/wiki/Julia_Gillard's_misogyny_speech",
       "firstSeenAt": "2026-11-26T16:50:49.969Z"
+    },
+    {
+      "id": "wiki:Gerry Georgatos",
+      "type": "wikipedia",
+      "label": "Gerry Georgatos",
+      "url": "https://en.wikipedia.org/wiki/Gerry_Georgatos",
+      "firstSeenAt": "2026-12-03T07:09:09.866Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCmlCCzzJ-ut-GX4yeOPzz2w",
   "title": "Sporting History",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l1ZxN3Mj1BLEc-Afpi8FwpPLf10xcbCAzLYqgxWEQq=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 1,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "John Cobb (racing driver)",
       "url": "https://en.wikipedia.org/wiki/John_Cobb_(racing_driver)",
       "firstSeenAt": "2026-11-29T15:29:30.116Z"
+    },
+    {
+      "id": "wiki:Devon Loch",
+      "type": "wikipedia",
+      "label": "Devon Loch",
+      "url": "https://en.wikipedia.org/wiki/Devon_Loch",
+      "firstSeenAt": "2026-12-03T07:09:12.756Z"
     }
   ],
   "recentItems": []

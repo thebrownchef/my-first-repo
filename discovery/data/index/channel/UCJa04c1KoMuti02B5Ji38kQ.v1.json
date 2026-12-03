@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCJa04c1KoMuti02B5Ji38kQ",
   "title": "DP/30: The Oral History Of Hollywood",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_ldSTuXPcenq6riKcXQjOImiaynqdQ2KIT8bBGYJZ8CWA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.32,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Ain't Them Bodies Saints",
       "url": "https://en.wikipedia.org/wiki/Ain't_Them_Bodies_Saints",
       "firstSeenAt": "2026-11-26T16:50:44.831Z"
+    },
+    {
+      "id": "wiki:James Toback",
+      "type": "wikipedia",
+      "label": "James Toback",
+      "url": "https://en.wikipedia.org/wiki/James_Toback",
+      "firstSeenAt": "2026-12-03T07:09:09.866Z"
     }
   ],
   "recentItems": []

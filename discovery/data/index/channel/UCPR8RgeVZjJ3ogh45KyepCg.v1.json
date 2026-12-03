@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCPR8RgeVZjJ3ogh45KyepCg",
   "title": "AzealiaBanksVEVO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nakgB1di1wLlxh_jJkl4MQ9MxQu18gaCdWlN3zZsOFXQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Liquorice (song)",
       "url": "https://en.wikipedia.org/wiki/Liquorice_(song)",
       "firstSeenAt": "2026-11-28T15:27:55.508Z"
+    },
+    {
+      "id": "wiki:Ice Princess (song)",
+      "type": "wikipedia",
+      "label": "Ice Princess (song)",
+      "url": "https://en.wikipedia.org/wiki/Ice_Princess_(song)",
+      "firstSeenAt": "2026-12-03T07:09:09.866Z"
     }
   ],
   "recentItems": []

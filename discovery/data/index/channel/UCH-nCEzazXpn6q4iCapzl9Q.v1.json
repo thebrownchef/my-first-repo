@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCH-nCEzazXpn6q4iCapzl9Q",
   "title": "Getty Museum",
   "thumb": "https://yt3.ggpht.com/pT_6aqOZN_IN0MoiRgcdF1CrDxdLuh1YkktPezXzQgzue4ZHqWWrUyYai-7rQAhSWe2Zdu1OaSg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 2,
   "uploadsPerDay": 0.16,
   "sources": [
@@ -29,6 +29,20 @@
       "label": "Walker Evans",
       "url": "https://en.wikipedia.org/wiki/Walker_Evans",
       "firstSeenAt": "2026-11-28T15:27:50.316Z"
+    },
+    {
+      "id": "wiki:Kim Abeles",
+      "type": "wikipedia",
+      "label": "Kim Abeles",
+      "url": "https://en.wikipedia.org/wiki/Kim_Abeles",
+      "firstSeenAt": "2026-12-03T07:09:07.967Z"
+    },
+    {
+      "id": "wiki:Head of Christ (Correggio)",
+      "type": "wikipedia",
+      "label": "Head of Christ (Correggio)",
+      "url": "https://en.wikipedia.org/wiki/Head_of_Christ_(Correggio)",
+      "firstSeenAt": "2026-12-03T07:09:12.757Z"
     }
   ],
   "recentItems": []

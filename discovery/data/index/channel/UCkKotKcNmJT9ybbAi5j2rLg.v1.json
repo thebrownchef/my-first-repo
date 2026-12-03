@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCkKotKcNmJT9ybbAi5j2rLg",
   "title": "Gemma Hayes",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kl9TBgPGcFXuVrt-Vhdlb8O0WbNlAb3A8bDkXjhfkdeKk=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Palomino (song)",
       "url": "https://en.wikipedia.org/wiki/Palomino_(song)",
       "firstSeenAt": "2026-12-02T02:16:56.642Z"
+    },
+    {
+      "id": "wiki:Bones + Longing",
+      "type": "wikipedia",
+      "label": "Bones + Longing",
+      "url": "https://en.wikipedia.org/wiki/Bones_%2B_Longing",
+      "firstSeenAt": "2026-12-03T07:09:07.966Z"
     }
   ],
   "recentItems": []

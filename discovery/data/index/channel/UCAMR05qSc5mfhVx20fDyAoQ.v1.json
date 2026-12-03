@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCAMR05qSc5mfhVx20fDyAoQ",
   "title": "Notre Dame Fighting Irish",
   "thumb": "https://yt3.ggpht.com/oTuMC2Td1oBFsLI0e36B8Famd2WSEejLil4b6z8BcmRx2vcX1BJRwVxR7cLDyfPmdljAmbLZWw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 2.31,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Anthony Fasano",
       "url": "https://en.wikipedia.org/wiki/Anthony_Fasano",
       "firstSeenAt": "2026-11-17T15:56:45.708Z"
+    },
+    {
+      "id": "wiki:Zach Auguste",
+      "type": "wikipedia",
+      "label": "Zach Auguste",
+      "url": "https://en.wikipedia.org/wiki/Zach_Auguste",
+      "firstSeenAt": "2026-12-03T07:09:09.866Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCSjzzQM_Cwc2QWbwvx3KDsw",
   "title": "Fever Ray",
   "thumb": "https://yt3.ggpht.com/AvXBXNP5WPMJp07YBe4xZtyr1YTPTPkUMQMkURsvVq4GzJHXGxWao0xES6O2A2lYZDBfYBEm=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "If I Had a Heart",
       "url": "https://en.wikipedia.org/wiki/If_I_Had_a_Heart",
       "firstSeenAt": "2026-10-05T14:32:46.432Z"
+    },
+    {
+      "id": "wiki:Karin Dreijer",
+      "type": "wikipedia",
+      "label": "Karin Dreijer",
+      "url": "https://en.wikipedia.org/wiki/Karin_Dreijer",
+      "firstSeenAt": "2026-12-03T07:09:12.756Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UChPE75Fvvl1HmdAsO7Nzb8w",
   "title": "What's My Line?",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k74HINakk7qcURdIhAkKEvzEV9wqTWEfZpPJTNZPMnCA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 21,
-  "distinctSourceCount": 21,
+  "score": 22,
+  "distinctSourceCount": 22,
   "hop": 0,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -155,6 +155,13 @@
       "label": "Ethel Barrymore",
       "url": "https://en.wikipedia.org/wiki/Ethel_Barrymore",
       "firstSeenAt": "2026-11-29T15:29:24.629Z"
+    },
+    {
+      "id": "wiki:Jules Montenier",
+      "type": "wikipedia",
+      "label": "Jules Montenier",
+      "url": "https://en.wikipedia.org/wiki/Jules_Montenier",
+      "firstSeenAt": "2026-12-03T07:09:07.967Z"
     }
   ],
   "recentItems": [

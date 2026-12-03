@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCDGknzyQfNiThyt4vg4MlTQ",
   "title": "The Obama White House",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lDMNIxOLy185JOInu9TeQ5NilS0XBYrL8dIsnc_GYOZ57d=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 1.98,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "Arctic National Wildlife Refuge",
       "url": "https://en.wikipedia.org/wiki/Arctic_National_Wildlife_Refuge",
       "firstSeenAt": "2026-11-28T15:27:53.073Z"
+    },
+    {
+      "id": "wiki:David Simon",
+      "type": "wikipedia",
+      "label": "David Simon",
+      "url": "https://en.wikipedia.org/wiki/David_Simon",
+      "firstSeenAt": "2026-12-03T07:09:07.967Z"
     }
   ],
   "recentItems": []

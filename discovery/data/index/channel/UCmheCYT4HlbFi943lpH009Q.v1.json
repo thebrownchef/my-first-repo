@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCmheCYT4HlbFi943lpH009Q",
   "title": "NASA Johnson",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mZm4AjJJK7KaImYoO0j_J5i39p8UarnoItT8KQ5dzSJlc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 2,
   "uploadsPerDay": 0.57,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "International Docking Adapter",
       "url": "https://en.wikipedia.org/wiki/International_Docking_Adapter",
       "firstSeenAt": "2026-11-30T19:05:22.813Z"
+    },
+    {
+      "id": "wiki:ISS year-long mission",
+      "type": "wikipedia",
+      "label": "ISS year-long mission",
+      "url": "https://en.wikipedia.org/wiki/ISS_year-long_mission",
+      "firstSeenAt": "2026-12-03T07:09:07.967Z"
     }
   ],
   "recentItems": []

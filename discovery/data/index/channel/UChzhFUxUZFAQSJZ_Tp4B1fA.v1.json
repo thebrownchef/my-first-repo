@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UChzhFUxUZFAQSJZ_Tp4B1fA",
   "title": "Columbia University",
   "thumb": "https://yt3.ggpht.com/to8tByS15csbrwexKCWIVzgYi1C3RLKO-CaKA-JmEoPoHoO4K-T5fc2MLKb0rfMaSBPDYynPeQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.28,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "John Prendergast (activist)",
       "url": "https://en.wikipedia.org/wiki/John_Prendergast_(activist)",
       "firstSeenAt": "2026-11-09T16:12:22.803Z"
+    },
+    {
+      "id": "channel:UCktn7c1bHVm5qLF90FmBkzw",
+      "type": "channel",
+      "label": "SocioPhilosophy",
+      "url": "https://www.youtube.com/channel/UCktn7c1bHVm5qLF90FmBkzw",
+      "firstSeenAt": "2026-12-03T07:09:35.731Z"
     }
   ],
   "recentItems": []

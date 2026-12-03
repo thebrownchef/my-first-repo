@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UC6P24bhhCmMPOcujA9PKPTA",
   "title": "Film Riot",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mwAIMGYd9vsUks8frfxyDRpO6vYNcEQ-PTv6QFRtI7NK4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.17,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "io9futureshow",
       "url": "https://www.youtube.com/channel/UCrJXBnf8cE-lY3ifN7hdJCQ",
       "firstSeenAt": "2026-11-27T16:36:09.527Z"
+    },
+    {
+      "id": "wiki:Dead Rising: Watchtower",
+      "type": "wikipedia",
+      "label": "Dead Rising: Watchtower",
+      "url": "https://en.wikipedia.org/wiki/Dead_Rising%3A_Watchtower",
+      "firstSeenAt": "2026-12-03T07:09:12.756Z"
     }
   ],
   "recentItems": []

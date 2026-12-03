@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UC4EY_qnSeAP1xGsh61eOoJA",
   "title": "YaleCourses",
   "thumb": "https://yt3.ggpht.com/2gJaF02ULU8brqUFCUijpQ_k7rlTsh9-tkEChejiglngunEexgEcMjhOcgH8lach4APCzGOG=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 2,
   "uploadsPerDay": 0.37,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Second Epistle of Peter",
       "url": "https://en.wikipedia.org/wiki/Second_Epistle_of_Peter",
       "firstSeenAt": "2026-11-28T15:27:50.316Z"
+    },
+    {
+      "id": "channel:UCktn7c1bHVm5qLF90FmBkzw",
+      "type": "channel",
+      "label": "SocioPhilosophy",
+      "url": "https://www.youtube.com/channel/UCktn7c1bHVm5qLF90FmBkzw",
+      "firstSeenAt": "2026-12-03T07:09:35.727Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCIA9jUDnKVMYc4SmqTxcwqg",
   "title": "Cartoon Hangover",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mF7S3kldEh9WI1f3dDTl9SUZhWR_3aScFGVOMFZxe6RXI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 0,
   "uploadsPerDay": 0.15,
   "sources": [
@@ -106,6 +106,13 @@
       "label": "Patrick McHale (artist)",
       "url": "https://en.wikipedia.org/wiki/Patrick_McHale_(artist)",
       "firstSeenAt": "2026-11-22T14:30:47.694Z"
+    },
+    {
+      "id": "wiki:Ian Jones-Quartey",
+      "type": "wikipedia",
+      "label": "Ian Jones-Quartey",
+      "url": "https://en.wikipedia.org/wiki/Ian_Jones-Quartey",
+      "firstSeenAt": "2026-12-03T07:09:12.756Z"
     }
   ],
   "recentItems": []

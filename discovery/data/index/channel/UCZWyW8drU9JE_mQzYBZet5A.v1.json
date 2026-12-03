@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCZWyW8drU9JE_mQzYBZet5A",
   "title": "2ndviolinist",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kTlPl3u1ZS6-Nhxkp9iPGu-_JtAI8R-11wlmeE-QPTT_w=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 2,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Manuel Quiroga (violinist)",
       "url": "https://en.wikipedia.org/wiki/Manuel_Quiroga_(violinist)",
       "firstSeenAt": "2026-11-11T14:16:18.276Z"
+    },
+    {
+      "id": "wiki:Sam Swaap",
+      "type": "wikipedia",
+      "label": "Sam Swaap",
+      "url": "https://en.wikipedia.org/wiki/Sam_Swaap",
+      "firstSeenAt": "2026-12-03T07:09:09.866Z"
     }
   ],
   "recentItems": []

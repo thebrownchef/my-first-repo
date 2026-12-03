@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UC-EnprmCZ3OXyAoG7vjVNCA",
   "title": "Stanford",
   "thumb": "https://yt3.ggpht.com/F8EWZI1AxI_zj8iEg8TKl70L8WBD8yhFYSKI0OY2YNJxXKaPYH2cmpDyUUCr6cAq7KwAtlvlrA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 18,
-  "distinctSourceCount": 18,
+  "score": 19,
+  "distinctSourceCount": 19,
   "hop": 0,
   "uploadsPerDay": 0.58,
   "sources": [
@@ -134,7 +134,96 @@
       "label": "Lynn J. Rothschild",
       "url": "https://en.wikipedia.org/wiki/Lynn_J._Rothschild",
       "firstSeenAt": "2026-11-30T19:05:20.233Z"
+    },
+    {
+      "id": "channel:UCktn7c1bHVm5qLF90FmBkzw",
+      "type": "channel",
+      "label": "SocioPhilosophy",
+      "url": "https://www.youtube.com/channel/UCktn7c1bHVm5qLF90FmBkzw",
+      "firstSeenAt": "2026-12-03T07:09:35.732Z"
     }
   ],
-  "recentItems": []
+  "recentItems": [
+    {
+      "id": "wU9e9Mq9JIs",
+      "title": "Lifelong Learning at Stanford",
+      "publishedAt": "2026-11-23T19:07:18Z",
+      "durationSec": 138,
+      "thumb": "https://i.ytimg.com/vi/wU9e9Mq9JIs/mqdefault.jpg",
+      "description": "Education at Stanford extends far beyond traditional degree programs. Whether you’re 5 or 95, there are pathways to learn and grow on the Farm.\n\nFor information, visit: https://stanford.io/lifelong-learning\n\nMB01V5QBBS6L0OC",
+      "chapters": []
+    },
+    {
+      "id": "nNTmSqnGaAI",
+      "title": "Fall harvesting at Stanford's educational farm",
+      "publishedAt": "2026-11-18T18:28:47Z",
+      "durationSec": 85,
+      "thumb": "https://i.ytimg.com/vi/nNTmSqnGaAI/mqdefault.jpg",
+      "description": "Volunteers from the local community get their hands dirty helping with the fall harvest at the O’Donohue Family Stanford Educational Farm.\n\n\nMB01N8EB5HJJRJA",
+      "chapters": []
+    },
+    {
+      "id": "BnpF5RRyh-E",
+      "title": "Scenes from Democracy Day",
+      "publishedAt": "2026-11-04T05:24:38Z",
+      "durationSec": 71,
+      "thumb": "https://i.ytimg.com/vi/BnpF5RRyh-E/mqdefault.jpg",
+      "description": "On Stanford’s sixth annual Democracy Day, classes paused and students came together as a community to vote and to reflect on how to make civic engagement part of their everyday lives.\n\nMB01OIXRWFVMCM7",
+      "chapters": []
+    },
+    {
+      "id": "XBEDxbEj6aQ",
+      "title": "Building predictive models of the human brain",
+      "publishedAt": "2026-11-02T23:32:30Z",
+      "durationSec": 228,
+      "thumb": "https://i.ytimg.com/vi/XBEDxbEj6aQ/mqdefault.jpg",
+      "description": "The Stanford Digital Brain Project is building a uniquely rich portrait of the human brain in action – at an unprecedented scale. This data will form the backbone for the world’s most detailed digital model of the human brain, which researchers hope will deepen our understanding of the biology behind our minds and guide personalized interventions for brain disorders.\n\n\nMB017ITC2DKMGVN",
+      "chapters": []
+    },
+    {
+      "id": "uAV03FqSKKA",
+      "title": "‘We live in a chemical world’",
+      "publishedAt": "2026-10-16T21:58:10Z",
+      "durationSec": 109,
+      "thumb": "https://i.ytimg.com/vi/uAV03FqSKKA/mqdefault.jpg",
+      "description": "Nina Zhao is working to map the drugs, pesticides, and pollutants we encounter in daily life – often unknowingly – and to understand how they shape human and ecosystem health.\n\nMB01QUZFYDOIMT0",
+      "chapters": []
+    },
+    {
+      "id": "LiiKmHpoQjE",
+      "title": "Karl Deisseroth on winning the 2026 Nobel Prize in physiology or medicine",
+      "publishedAt": "2026-10-06T03:19:42Z",
+      "durationSec": 185,
+      "thumb": "https://i.ytimg.com/vi/LiiKmHpoQjE/mqdefault.jpg",
+      "description": "The Stanford professor of bioengineering and of psychiatry and behavioral sciences shares the prize with two other researchers for their work in optogenetics, which makes it possible to switch on, or off, the activity of individual nerve cells in a living brain.\n\n“In many ways, we’re just getting going,” he says.\n\nMB012IL9T48TSZM",
+      "chapters": []
+    },
+    {
+      "id": "EiRskjLl_lY",
+      "title": "2026 Stanford Nobel Prize Press Conference: Karl Deisseroth",
+      "publishedAt": "2026-10-05T20:19:41Z",
+      "durationSec": 1802,
+      "thumb": "https://i.ytimg.com/vi/EiRskjLl_lY/mqdefault.jpg",
+      "description": "",
+      "chapters": []
+    },
+    {
+      "id": "cM2zQlXRepM",
+      "title": "President Levin in conversation with Jared Hammerstrom, ’27, and Celeste Vargas, ’27",
+      "publishedAt": "2026-09-23T22:58:53Z",
+      "durationSec": 496,
+      "thumb": "https://i.ytimg.com/vi/cM2zQlXRepM/mqdefault.jpg",
+      "description": "ASSU president Jared Hammerstrom, ’27 and ASSU vice-president Celeste Vargas, ’27 sit down with President Jonathan Levin for a look at what’s ahead  this coming year, as well as his advice for how students can make the most of their time at Stanford.\n\nMB01LEQ3YQ9XRG3",
+      "chapters": []
+    },
+    {
+      "id": "2HEnBMsp_sY",
+      "title": "President Levin’s remarks at Opening Convocation",
+      "publishedAt": "2026-09-16T23:16:46Z",
+      "durationSec": 806,
+      "thumb": "https://i.ytimg.com/vi/2HEnBMsp_sY/mqdefault.jpg",
+      "description": "President Jonathan Levin celebrated Stanford’s culture of exploration and optimism as he welcomed the Class of 2030 to campus for the 2026-27 academic year.",
+      "chapters": []
+    }
+  ]
 }

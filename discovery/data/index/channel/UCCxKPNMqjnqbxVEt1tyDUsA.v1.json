@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:18:23.518Z",
+  "generatedAt": "2026-12-03T07:10:45.061Z",
   "id": "UCCxKPNMqjnqbxVEt1tyDUsA",
   "title": "kermodeandmayo",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_ks6dEmEkAImF_CZKA2ou92K3XWGrURDSlU25bAH3QGsg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 0.63,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "The Twilight Saga: New Moon",
       "url": "https://en.wikipedia.org/wiki/The_Twilight_Saga%3A_New_Moon",
       "firstSeenAt": "2026-11-24T17:38:37.540Z"
+    },
+    {
+      "id": "wiki:The Internship",
+      "type": "wikipedia",
+      "label": "The Internship",
+      "url": "https://en.wikipedia.org/wiki/The_Internship",
+      "firstSeenAt": "2026-12-03T07:09:09.866Z"
     }
   ],
   "recentItems": []
