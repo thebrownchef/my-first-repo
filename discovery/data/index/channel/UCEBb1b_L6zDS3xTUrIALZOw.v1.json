@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCEBb1b_L6zDS3xTUrIALZOw",
   "title": "MIT OpenCourseWare",
   "thumb": "https://yt3.ggpht.com/swNtJDBP8xHP_zwrbL4tCUQt02B-7Mr8XggFMBjANHn_Q5aUtPmxPs8f8Ag3wO2O-rJpsQQGpA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 1.06,
   "sources": [
@@ -22,6 +22,20 @@
       "label": "SocioPhilosophy",
       "url": "https://www.youtube.com/channel/UCktn7c1bHVm5qLF90FmBkzw",
       "firstSeenAt": "2026-12-03T07:09:35.732Z"
+    },
+    {
+      "id": "wiki:Single-mode optical fiber",
+      "type": "wikipedia",
+      "label": "Single-mode optical fiber",
+      "url": "https://en.wikipedia.org/wiki/Single-mode_optical_fiber",
+      "firstSeenAt": "2026-12-04T14:46:30.975Z"
+    },
+    {
+      "id": "wiki:Multi-mode optical fiber",
+      "type": "wikipedia",
+      "label": "Multi-mode optical fiber",
+      "url": "https://en.wikipedia.org/wiki/Multi-mode_optical_fiber",
+      "firstSeenAt": "2026-12-04T14:46:30.975Z"
     }
   ],
   "recentItems": []

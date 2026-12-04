@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UC_yz3YQa8yWBYquU6JrIyZg",
   "title": "JessieWareVEVO",
   "thumb": "https://yt3.ggpht.com/DCBegL_6Z9p_fW1PwNVdVH6MZ3W_VzfJKxrrNn9etDnFVmTANUqXkrmrd6AoEn2KgYl5AjwLzw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Tough Love (Jessie Ware song)",
       "url": "https://en.wikipedia.org/wiki/Tough_Love_(Jessie_Ware_song)",
       "firstSeenAt": "2026-11-21T14:36:39.224Z"
+    },
+    {
+      "id": "wiki:Tough Love (Jessie Ware album)",
+      "type": "wikipedia",
+      "label": "Tough Love (Jessie Ware album)",
+      "url": "https://en.wikipedia.org/wiki/Tough_Love_(Jessie_Ware_album)",
+      "firstSeenAt": "2026-12-04T14:46:35.562Z"
     }
   ],
   "recentItems": []

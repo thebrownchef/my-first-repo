@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCi-5OZ2tYuwMLIcEyOsbdRA",
   "title": "Annoying Orange",
   "thumb": "https://yt3.ggpht.com/c4whm_W9iw16OX2UjEsWnAt5k3fhlaZ4LJvUmhYwi7gZNC2ksm3vMr_QFhoWZMExRigm7nDQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.41,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Fairy2211",
       "url": "https://www.youtube.com/channel/UC7bh7H1a95yypjXUtKRWhaA",
       "firstSeenAt": "2026-11-20T15:24:14.432Z"
+    },
+    {
+      "id": "wiki:Parodies of Harry Potter",
+      "type": "wikipedia",
+      "label": "Parodies of Harry Potter",
+      "url": "https://en.wikipedia.org/wiki/Parodies_of_Harry_Potter",
+      "firstSeenAt": "2026-12-04T14:46:33.611Z"
     }
   ],
   "recentItems": []

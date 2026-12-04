@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCUtZaxDF3hD5VK4xRYFBePQ",
   "title": "Britain's Got Talent",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lJHdeMJonsE_8LnfKtXGvhrwo2bmcbrjnuwdy_pI0bXyo=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 0.89,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "ITV",
       "url": "https://www.youtube.com/channel/UCoEqHpK5VNVEBRvwL0EW8Gw",
       "firstSeenAt": "2026-09-25T11:48:11.318Z"
+    },
+    {
+      "id": "wiki:Ruby Red Performers",
+      "type": "wikipedia",
+      "label": "Ruby Red Performers",
+      "url": "https://en.wikipedia.org/wiki/Ruby_Red_Performers",
+      "firstSeenAt": "2026-12-04T14:46:30.975Z"
     }
   ],
   "recentItems": []

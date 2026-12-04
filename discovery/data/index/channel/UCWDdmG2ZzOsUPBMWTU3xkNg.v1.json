@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCWDdmG2ZzOsUPBMWTU3xkNg",
   "title": "CommonVEVO",
   "thumb": "https://yt3.ggpht.com/RZ-_6goiGCJYEaOxXyvYLq0UCYwlGnGr7zkd_qJihfF1FD67IXzr24fSqxDYCxH9-C-tlTilcQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Glory (Common and John Legend song)",
       "url": "https://en.wikipedia.org/wiki/Glory_(Common_and_John_Legend_song)",
       "firstSeenAt": "2026-11-28T15:27:55.508Z"
+    },
+    {
+      "id": "wiki:Taraji P. Henson",
+      "type": "wikipedia",
+      "label": "Taraji P. Henson",
+      "url": "https://en.wikipedia.org/wiki/Taraji_P._Henson",
+      "firstSeenAt": "2026-12-04T14:46:30.976Z"
     }
   ],
   "recentItems": []

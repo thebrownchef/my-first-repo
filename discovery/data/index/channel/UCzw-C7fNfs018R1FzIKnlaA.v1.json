@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCzw-C7fNfs018R1FzIKnlaA",
   "title": "BIGBANG",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_n0J82ENLVh_wfaD7eOSjwfqloqGswqBxH4H-gg8PscRKw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "D'scover",
       "url": "https://en.wikipedia.org/wiki/D'scover",
       "firstSeenAt": "2026-10-30T12:50:10.991Z"
+    },
+    {
+      "id": "wiki:List of songs written by G-Dragon",
+      "type": "wikipedia",
+      "label": "List of songs written by G-Dragon",
+      "url": "https://en.wikipedia.org/wiki/List_of_songs_written_by_G-Dragon",
+      "firstSeenAt": "2026-12-04T14:46:33.610Z"
     }
   ],
   "recentItems": []

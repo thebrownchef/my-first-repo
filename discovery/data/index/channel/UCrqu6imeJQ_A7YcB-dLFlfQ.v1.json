@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCrqu6imeJQ_A7YcB-dLFlfQ",
   "title": "Highretrogamelord",
   "thumb": "https://yt3.ggpht.com/HuBlF-lm0Au1qNkdvU6YjCKK4il2BnEGFUR0wtJBJb6q9ouKRWSAAlN-9eajGQwIU4oImvvjUw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 1.81,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Bernie De Koven",
       "url": "https://en.wikipedia.org/wiki/Bernie_De_Koven",
       "firstSeenAt": "2026-11-18T15:35:37.007Z"
+    },
+    {
+      "id": "wiki:Rainbow Walker",
+      "type": "wikipedia",
+      "label": "Rainbow Walker",
+      "url": "https://en.wikipedia.org/wiki/Rainbow_Walker",
+      "firstSeenAt": "2026-12-04T14:46:35.562Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCQ8jTcfNOaBUwRSTQUybEug",
   "title": "Song des Tages",
   "thumb": "https://yt3.ggpht.com/XK-hBKhtGZBGcQR31fWbhz_YLHeV0MlWLogavocmlvshLB7ZtIuIbLabfTuP7SmT5kNu9oCLnw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.38,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "The Kraftwerk Database",
       "url": "https://www.youtube.com/channel/UCLwRCsbspUZv_7vp_ZdINBA",
       "firstSeenAt": "2026-11-24T17:38:58.296Z"
+    },
+    {
+      "id": "wiki:Don't Worry (Madcon song)",
+      "type": "wikipedia",
+      "label": "Don't Worry (Madcon song)",
+      "url": "https://en.wikipedia.org/wiki/Don't_Worry_(Madcon_song)",
+      "firstSeenAt": "2026-12-04T14:46:35.562Z"
     }
   ],
   "recentItems": []

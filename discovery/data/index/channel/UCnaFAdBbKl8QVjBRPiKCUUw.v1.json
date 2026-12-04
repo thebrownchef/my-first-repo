@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCnaFAdBbKl8QVjBRPiKCUUw",
   "title": "AVweb",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lj4xztKv81x9ZbBUPLBufq46Bz6HCQS5mI-BC763QwDQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.22,
   "sources": [
@@ -22,6 +22,20 @@
       "label": "AutoGyro Calidus",
       "url": "https://en.wikipedia.org/wiki/AutoGyro_Calidus",
       "firstSeenAt": "2026-12-03T07:09:12.756Z"
+    },
+    {
+      "id": "wiki:Pipistrel Alpha Trainer",
+      "type": "wikipedia",
+      "label": "Pipistrel Alpha Trainer",
+      "url": "https://en.wikipedia.org/wiki/Pipistrel_Alpha_Trainer",
+      "firstSeenAt": "2026-12-04T14:46:33.611Z"
+    },
+    {
+      "id": "wiki:Pipistrel WATTsUP",
+      "type": "wikipedia",
+      "label": "Pipistrel WATTsUP",
+      "url": "https://en.wikipedia.org/wiki/Pipistrel_WATTsUP",
+      "firstSeenAt": "2026-12-04T14:46:33.611Z"
     }
   ],
   "recentItems": []

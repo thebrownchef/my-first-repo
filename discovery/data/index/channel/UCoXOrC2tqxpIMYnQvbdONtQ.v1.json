@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCoXOrC2tqxpIMYnQvbdONtQ",
   "title": "BushVEVO",
   "thumb": "https://yt3.ggpht.com/QkJNl7mMfUfMh8XKxlCm3ev8S27eDo8nEXIcXffPXimn6GJ89N_lfR0GC5G8WKgi4DyIqg3LB8o=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "LiveVEVO",
       "url": "https://www.youtube.com/channel/UCxzGNqpo8_FFKZ_bOaQnYpw",
       "firstSeenAt": "2026-10-04T12:18:57.027Z"
+    },
+    {
+      "id": "wiki:Machinehead (song)",
+      "type": "wikipedia",
+      "label": "Machinehead (song)",
+      "url": "https://en.wikipedia.org/wiki/Machinehead_(song)",
+      "firstSeenAt": "2026-12-04T14:46:35.562Z"
     }
   ],
   "recentItems": []

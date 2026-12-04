@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UC-nFnXfFtnNVna150WrJGPg",
   "title": "BrandonFlowersVEVO",
   "thumb": "https://yt3.ggpht.com/4q9UvFBU4nCqlRTlQw1zR0qePy_fmILMY8RMxUwfVHkrVqO5PRAXaBAw-Ww4QL15VZDpAVA7=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0,
   "sources": [
@@ -22,6 +22,27 @@
       "label": "Can't Deny My Love",
       "url": "https://en.wikipedia.org/wiki/Can't_Deny_My_Love",
       "firstSeenAt": "2026-12-03T07:09:09.866Z"
+    },
+    {
+      "id": "wiki:Still Want You",
+      "type": "wikipedia",
+      "label": "Still Want You",
+      "url": "https://en.wikipedia.org/wiki/Still_Want_You",
+      "firstSeenAt": "2026-12-04T14:46:30.976Z"
+    },
+    {
+      "id": "wiki:Only the Young (Brandon Flowers song)",
+      "type": "wikipedia",
+      "label": "Only the Young (Brandon Flowers song)",
+      "url": "https://en.wikipedia.org/wiki/Only_the_Young_(Brandon_Flowers_song)",
+      "firstSeenAt": "2026-12-04T14:46:33.610Z"
+    },
+    {
+      "id": "wiki:Crossfire (Brandon Flowers song)",
+      "type": "wikipedia",
+      "label": "Crossfire (Brandon Flowers song)",
+      "url": "https://en.wikipedia.org/wiki/Crossfire_(Brandon_Flowers_song)",
+      "firstSeenAt": "2026-12-04T14:46:33.610Z"
     }
   ],
   "recentItems": []

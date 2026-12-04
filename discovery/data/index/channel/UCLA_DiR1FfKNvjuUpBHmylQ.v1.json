@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCLA_DiR1FfKNvjuUpBHmylQ",
   "title": "NASA",
   "thumb": "https://yt3.ggpht.com/eIf5fNPcIcj9ig-wZBeq4stFy1lgjWTW1nLT5dYlFkHZprZ03QBiMcbpwNMB6XSBjrSFGtAGQg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 16,
-  "distinctSourceCount": 16,
+  "score": 17,
+  "distinctSourceCount": 17,
   "hop": 0,
   "uploadsPerDay": 0.92,
   "sources": [
@@ -120,6 +120,13 @@
       "label": "Exploration of Mars",
       "url": "https://en.wikipedia.org/wiki/Exploration_of_Mars",
       "firstSeenAt": "2026-12-02T02:16:52.967Z"
+    },
+    {
+      "id": "wiki:Danielle George",
+      "type": "wikipedia",
+      "label": "Danielle George",
+      "url": "https://en.wikipedia.org/wiki/Danielle_George",
+      "firstSeenAt": "2026-12-04T14:46:33.611Z"
     }
   ],
   "recentItems": []

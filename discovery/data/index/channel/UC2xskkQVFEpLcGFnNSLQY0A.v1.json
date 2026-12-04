@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UC2xskkQVFEpLcGFnNSLQY0A",
   "title": "RihannaVEVO",
   "thumb": "https://yt3.ggpht.com/qMCGjRaKKRar82KzcIWdUoLbJ03aW2K2sEf-m4GaB7JwLshoHOZHvkxLRXsZVgpKvqCXVhKCWg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 23,
-  "distinctSourceCount": 23,
+  "score": 24,
+  "distinctSourceCount": 24,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -169,6 +169,13 @@
       "label": "FourFiveSeconds",
       "url": "https://en.wikipedia.org/wiki/FourFiveSeconds",
       "firstSeenAt": "2026-11-28T15:27:55.508Z"
+    },
+    {
+      "id": "wiki:American Oxygen",
+      "type": "wikipedia",
+      "label": "American Oxygen",
+      "url": "https://en.wikipedia.org/wiki/American_Oxygen",
+      "firstSeenAt": "2026-12-04T14:46:30.977Z"
     }
   ],
   "recentItems": [

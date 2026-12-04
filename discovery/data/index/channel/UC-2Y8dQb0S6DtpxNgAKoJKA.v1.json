@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
   "title": "PlayStation",
   "thumb": "https://yt3.ggpht.com/uiQh9JC7wAmCl63jhNilJvAcqNbwnMmUf5FUCQBecipe6yGmUWpPvAMVixALEt6xpPOVbsouzw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 1,
   "uploadsPerDay": 3.72,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "gmw3",
       "url": "https://www.youtube.com/channel/UC5lBL9piLzESlzzShLlFVnA",
       "firstSeenAt": "2026-12-03T07:09:41.011Z"
+    },
+    {
+      "id": "wiki:The Last of Us: Left Behind",
+      "type": "wikipedia",
+      "label": "The Last of Us: Left Behind",
+      "url": "https://en.wikipedia.org/wiki/The_Last_of_Us%3A_Left_Behind",
+      "firstSeenAt": "2026-12-04T14:46:33.610Z"
     }
   ],
   "recentItems": []

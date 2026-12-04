@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCxOjoraUPd0Dq9PAyIhC6tQ",
   "title": "Perfume",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nORiN9cWGy9-DgCc3L_CPSlUBHYtPRaUY80hS26Sg1Nw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -71,6 +71,20 @@
       "label": "Love the World",
       "url": "https://en.wikipedia.org/wiki/Love_the_World",
       "firstSeenAt": "2026-11-16T15:40:09.991Z"
+    },
+    {
+      "id": "wiki:Mirai no Museum",
+      "type": "wikipedia",
+      "label": "Mirai no Museum",
+      "url": "https://en.wikipedia.org/wiki/Mirai_no_Museum",
+      "firstSeenAt": "2026-12-04T14:46:33.610Z"
+    },
+    {
+      "id": "wiki:Level3 (Perfume album)",
+      "type": "wikipedia",
+      "label": "Level3 (Perfume album)",
+      "url": "https://en.wikipedia.org/wiki/Level3_(Perfume_album)",
+      "firstSeenAt": "2026-12-04T14:46:33.611Z"
     }
   ],
   "recentItems": []

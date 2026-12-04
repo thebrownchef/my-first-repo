@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCL7CNO0U9SjWFbu7veoLRBw",
   "title": "SnoopDoggVEVO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k6PWW7EXW2PdUnGdVoo1KeHwMtJO6b7bAU5AAKUz-RJ_c=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 1,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Peaches N Cream (Snoop Dogg song)",
       "url": "https://en.wikipedia.org/wiki/Peaches_N_Cream_(Snoop_Dogg_song)",
       "firstSeenAt": "2026-12-02T02:16:56.643Z"
+    },
+    {
+      "id": "wiki:Neva Have 2 Worry",
+      "type": "wikipedia",
+      "label": "Neva Have 2 Worry",
+      "url": "https://en.wikipedia.org/wiki/Neva_Have_2_Worry",
+      "firstSeenAt": "2026-12-04T14:46:33.611Z"
     }
   ],
   "recentItems": []

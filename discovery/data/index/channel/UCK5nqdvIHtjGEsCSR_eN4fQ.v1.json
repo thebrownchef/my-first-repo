@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCK5nqdvIHtjGEsCSR_eN4fQ",
   "title": "Archivio Luce Cinecittà",
   "thumb": "https://yt3.ggpht.com/OnnYF0SP6u6wwJT_Puvyi612hli9TxhJc7s5XjIUURWMZ_KBIZRQ_QlRlC6GQYAGiF6YwVqr-g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 5.36,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Nestore Leoni",
       "url": "https://en.wikipedia.org/wiki/Nestore_Leoni",
       "firstSeenAt": "2026-11-08T13:19:09.248Z"
+    },
+    {
+      "id": "wiki:Forte Sangallo",
+      "type": "wikipedia",
+      "label": "Forte Sangallo",
+      "url": "https://en.wikipedia.org/wiki/Forte_Sangallo",
+      "firstSeenAt": "2026-12-04T14:46:33.611Z"
     }
   ],
   "recentItems": []

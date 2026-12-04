@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCqYw-CTd1dU2yGI71sEyqNw",
   "title": "GMA News",
   "thumb": "https://yt3.ggpht.com/Gwe8ZHt5B2ZxijlgvtnALf1BPpzJQg8bK-IyB1iwe_OZEHy8Hwh0Q-FrRM5G46S132a451g3Cw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 68.62,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Edwin Cordevilla",
       "url": "https://en.wikipedia.org/wiki/Edwin_Cordevilla",
       "firstSeenAt": "2026-11-08T13:19:06.563Z"
+    },
+    {
+      "id": "wiki:Good Friday processions in Baliwag",
+      "type": "wikipedia",
+      "label": "Good Friday processions in Baliwag",
+      "url": "https://en.wikipedia.org/wiki/Good_Friday_processions_in_Baliwag",
+      "firstSeenAt": "2026-12-04T14:46:33.611Z"
     }
   ],
   "recentItems": []

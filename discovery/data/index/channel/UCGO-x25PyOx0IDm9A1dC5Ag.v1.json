@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "id": "UCGO-x25PyOx0IDm9A1dC5Ag",
+  "title": "Toronto Transit Commission",
+  "thumb": "https://yt3.ggpht.com/ytc/AIdro_nmPKqdvon9vW0aWNkGI2rhkV3cDDNhlHdIkp62lhXMG_o=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 0,
+  "uploadsPerDay": 0.06,
+  "sources": [
+    {
+      "id": "wiki:St. George station",
+      "type": "wikipedia",
+      "label": "St. George station",
+      "url": "https://en.wikipedia.org/wiki/St._George_station",
+      "firstSeenAt": "2026-11-06T14:13:09.926Z"
+    },
+    {
+      "id": "channel:UCzPCwLs0ICsxoVX4nTvMaaQ",
+      "type": "channel",
+      "label": "T2P Films",
+      "url": "https://www.youtube.com/channel/UCzPCwLs0ICsxoVX4nTvMaaQ",
+      "firstSeenAt": "2026-12-04T14:46:57.646Z"
+    }
+  ],
+  "recentItems": []
+}

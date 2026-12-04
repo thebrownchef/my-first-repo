@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCuq9-C3ibwwWx-ieivxRVJA",
   "title": "Rick Allen",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lbUhu6VY7yug62sx4S81G3Us9R31wmdX6VNsxpIeEtUiM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -29,6 +29,27 @@
       "label": "SS Commodore",
       "url": "https://en.wikipedia.org/wiki/SS_Commodore",
       "firstSeenAt": "2026-12-03T07:09:12.757Z"
+    },
+    {
+      "id": "wiki:Torpedo Alley",
+      "type": "wikipedia",
+      "label": "Torpedo Alley",
+      "url": "https://en.wikipedia.org/wiki/Torpedo_Alley",
+      "firstSeenAt": "2026-12-04T14:46:30.976Z"
+    },
+    {
+      "id": "wiki:Graveyard of the Atlantic",
+      "type": "wikipedia",
+      "label": "Graveyard of the Atlantic",
+      "url": "https://en.wikipedia.org/wiki/Graveyard_of_the_Atlantic",
+      "firstSeenAt": "2026-12-04T14:46:30.976Z"
+    },
+    {
+      "id": "wiki:Stephen Crane",
+      "type": "wikipedia",
+      "label": "Stephen Crane",
+      "url": "https://en.wikipedia.org/wiki/Stephen_Crane",
+      "firstSeenAt": "2026-12-04T14:46:30.976Z"
     }
   ],
   "recentItems": []

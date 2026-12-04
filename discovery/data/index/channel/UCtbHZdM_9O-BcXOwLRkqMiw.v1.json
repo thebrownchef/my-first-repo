@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCtbHZdM_9O-BcXOwLRkqMiw",
   "title": "Super100MPH",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kaZxSe5g9gWqYWSgOfQfpEcQYnDTh9fHA1y9UEiYmwnEE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.11,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "1976 Australian Grand Prix",
       "url": "https://en.wikipedia.org/wiki/1976_Australian_Grand_Prix",
       "firstSeenAt": "2026-12-03T07:09:12.757Z"
+    },
+    {
+      "id": "wiki:1984 Australian Touring Car Championship",
+      "type": "wikipedia",
+      "label": "1984 Australian Touring Car Championship",
+      "url": "https://en.wikipedia.org/wiki/1984_Australian_Touring_Car_Championship",
+      "firstSeenAt": "2026-12-04T14:46:33.611Z"
     }
   ],
   "recentItems": []

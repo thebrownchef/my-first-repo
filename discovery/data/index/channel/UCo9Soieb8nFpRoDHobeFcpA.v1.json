@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCo9Soieb8nFpRoDHobeFcpA",
   "title": "armyreco",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k38g4Pfw-12jVPuyU2cxjP7KUZP5aOlRHhh4p2fr2HrQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Joint Light Tactical Vehicle",
       "url": "https://en.wikipedia.org/wiki/Joint_Light_Tactical_Vehicle",
       "firstSeenAt": "2026-11-28T15:27:50.316Z"
+    },
+    {
+      "id": "wiki:Oshkosh M-ATV",
+      "type": "wikipedia",
+      "label": "Oshkosh M-ATV",
+      "url": "https://en.wikipedia.org/wiki/Oshkosh_M-ATV",
+      "firstSeenAt": "2026-12-04T14:46:35.561Z"
     }
   ],
   "recentItems": []

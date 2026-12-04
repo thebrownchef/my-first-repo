@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCoxcjq-8xIDTYp3uz647V5A",
   "title": "Numberphile",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nmbQSAGKk1OZCBBf_sPJqLoFfYOVDWRDzALocBjGQtHeI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 20,
-  "distinctSourceCount": 20,
+  "score": 21,
+  "distinctSourceCount": 21,
   "hop": 0,
   "uploadsPerDay": 0.15,
   "sources": [
@@ -148,6 +148,13 @@
       "label": "Stern–Brocot tree",
       "url": "https://en.wikipedia.org/wiki/Stern%E2%80%93Brocot_tree",
       "firstSeenAt": "2026-12-03T07:09:09.866Z"
+    },
+    {
+      "id": "wiki:Gun (cellular automaton)",
+      "type": "wikipedia",
+      "label": "Gun (cellular automaton)",
+      "url": "https://en.wikipedia.org/wiki/Gun_(cellular_automaton)",
+      "firstSeenAt": "2026-12-04T14:46:30.977Z"
     }
   ],
   "recentItems": [

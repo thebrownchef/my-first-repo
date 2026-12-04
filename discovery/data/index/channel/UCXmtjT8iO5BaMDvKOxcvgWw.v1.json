@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCXmtjT8iO5BaMDvKOxcvgWw",
   "title": "USA Wrestling",
   "thumb": "https://yt3.ggpht.com/Exsb8yaXqShDFshseRLEWqa92FFDxva9babQZS72xH9zD_IrqzUWNdo3oXMzDNIApJr7-iZV9Xc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 65.27,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Ike Okoli",
       "url": "https://en.wikipedia.org/wiki/Ike_Okoli",
       "firstSeenAt": "2026-11-24T17:38:37.541Z"
+    },
+    {
+      "id": "wiki:Tina George",
+      "type": "wikipedia",
+      "label": "Tina George",
+      "url": "https://en.wikipedia.org/wiki/Tina_George",
+      "firstSeenAt": "2026-12-04T14:46:30.977Z"
     }
   ],
   "recentItems": []

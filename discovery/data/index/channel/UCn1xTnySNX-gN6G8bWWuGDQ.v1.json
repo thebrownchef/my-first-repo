@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCn1xTnySNX-gN6G8bWWuGDQ",
   "title": "Getty Research Institute",
   "thumb": "https://yt3.ggpht.com/P_zNP-fQSNvdSq0bYzVo4oCr2Y9ZE-ePPOzHdEaSMl5DgWm-vQPa6YegimFzAlqf2rKb2LRNTzs=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -29,6 +29,20 @@
       "label": "Harald Szeemann",
       "url": "https://en.wikipedia.org/wiki/Harald_Szeemann",
       "firstSeenAt": "2026-11-12T15:08:37.043Z"
+    },
+    {
+      "id": "wiki:Wolfgang Paalen",
+      "type": "wikipedia",
+      "label": "Wolfgang Paalen",
+      "url": "https://en.wikipedia.org/wiki/Wolfgang_Paalen",
+      "firstSeenAt": "2026-12-04T14:46:30.976Z"
+    },
+    {
+      "id": "wiki:Andreas Neufert",
+      "type": "wikipedia",
+      "label": "Andreas Neufert",
+      "url": "https://en.wikipedia.org/wiki/Andreas_Neufert",
+      "firstSeenAt": "2026-12-04T14:46:30.976Z"
     }
   ],
   "recentItems": []

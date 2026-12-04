@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UC8g5kYW2ZLJPta700XDCt-g",
   "title": "YelawolfVEVO",
   "thumb": "https://yt3.ggpht.com/ZU4YILNYMSZQOHO0yClqJeq0clMZvkWVbi1peq4-QLnTysgCf5qCE-llK7-wnKjidvsK1_-o=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "EminemMusic",
       "url": "https://www.youtube.com/channel/UCfM3zsQsOnfWNUppiycmBuw",
       "firstSeenAt": "2026-10-07T13:19:20.813Z"
+    },
+    {
+      "id": "wiki:Whiskey in a Bottle",
+      "type": "wikipedia",
+      "label": "Whiskey in a Bottle",
+      "url": "https://en.wikipedia.org/wiki/Whiskey_in_a_Bottle",
+      "firstSeenAt": "2026-12-04T14:46:35.562Z"
     }
   ],
   "recentItems": []

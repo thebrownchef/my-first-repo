@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCqFzWxSCi39LnW1JKFR3efg",
   "title": "Saturday Night Live",
   "thumb": "https://yt3.ggpht.com/0UstnnBY3C69WcOIv8W_8blHZKMpoxluehKazofyMTt93kO2wGbJ1-ZIiHaFSNYBVGAgu3AEUEo=s88-c-k-c0x00ffffff-no-rj",
-  "score": 17,
-  "distinctSourceCount": 17,
+  "score": 18,
+  "distinctSourceCount": 18,
   "hop": 0,
   "uploadsPerDay": 2.15,
   "sources": [
@@ -127,6 +127,13 @@
       "label": "1985 White House intrusion",
       "url": "https://en.wikipedia.org/wiki/1985_White_House_intrusion",
       "firstSeenAt": "2026-11-30T19:05:22.813Z"
+    },
+    {
+      "id": "wiki:The Love Guru",
+      "type": "wikipedia",
+      "label": "The Love Guru",
+      "url": "https://en.wikipedia.org/wiki/The_Love_Guru",
+      "firstSeenAt": "2026-12-04T14:46:35.562Z"
     }
   ],
   "recentItems": []

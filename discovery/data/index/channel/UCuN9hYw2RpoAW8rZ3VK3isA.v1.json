@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCuN9hYw2RpoAW8rZ3VK3isA",
   "title": "NASCAR",
   "thumb": "https://yt3.ggpht.com/Rt-1OC7HgPw4L6jcKdmo_zpu3vgjBPkD-t7JObwFV4EM1PIQigOIjuNEQ5agIb-WNxDFTNNs-qI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 4.34,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Felix Sabates",
       "url": "https://en.wikipedia.org/wiki/Felix_Sabates",
       "firstSeenAt": "2026-11-19T15:41:22.285Z"
+    },
+    {
+      "id": "wiki:Michael Annett",
+      "type": "wikipedia",
+      "label": "Michael Annett",
+      "url": "https://en.wikipedia.org/wiki/Michael_Annett",
+      "firstSeenAt": "2026-12-04T14:46:30.977Z"
     }
   ],
   "recentItems": []

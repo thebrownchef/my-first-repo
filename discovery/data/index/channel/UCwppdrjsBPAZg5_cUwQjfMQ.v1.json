@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCwppdrjsBPAZg5_cUwQjfMQ",
   "title": "Charlie Puth",
   "thumb": "https://yt3.ggpht.com/e2JmK7jFHAAm-11PF157N2nIy9pmnOiC0p14goxtAZiG7yHSENIcxvk54Oq2i1L-snCF_DhMlA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "WOW TV",
       "url": "https://www.youtube.com/channel/UCbOmdGuNF-dUQsIN_BO9JTw",
       "firstSeenAt": "2026-10-15T11:25:06.461Z"
+    },
+    {
+      "id": "wiki:Marvin Gaye (song)",
+      "type": "wikipedia",
+      "label": "Marvin Gaye (song)",
+      "url": "https://en.wikipedia.org/wiki/Marvin_Gaye_(song)",
+      "firstSeenAt": "2026-12-04T14:46:30.977Z"
     }
   ],
   "recentItems": []

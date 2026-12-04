@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UC-EnprmCZ3OXyAoG7vjVNCA",
   "title": "Stanford",
   "thumb": "https://yt3.ggpht.com/F8EWZI1AxI_zj8iEg8TKl70L8WBD8yhFYSKI0OY2YNJxXKaPYH2cmpDyUUCr6cAq7KwAtlvlrA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 19,
-  "distinctSourceCount": 19,
+  "score": 20,
+  "distinctSourceCount": 20,
   "hop": 0,
   "uploadsPerDay": 0.58,
   "sources": [
@@ -141,6 +141,13 @@
       "label": "SocioPhilosophy",
       "url": "https://www.youtube.com/channel/UCktn7c1bHVm5qLF90FmBkzw",
       "firstSeenAt": "2026-12-03T07:09:35.732Z"
+    },
+    {
+      "id": "wiki:Memristor",
+      "type": "wikipedia",
+      "label": "Memristor",
+      "url": "https://en.wikipedia.org/wiki/Memristor",
+      "firstSeenAt": "2026-12-04T14:46:35.561Z"
     }
   ],
   "recentItems": [

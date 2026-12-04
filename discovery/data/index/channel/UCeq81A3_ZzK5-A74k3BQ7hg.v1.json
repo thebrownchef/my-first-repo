@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCeq81A3_ZzK5-A74k3BQ7hg",
   "title": "noochinator2",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lh6VdqawNm5ieK7V0ANgIz-deVYyp-QkB0bmOj8oExmA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 15,
-  "distinctSourceCount": 15,
+  "score": 16,
+  "distinctSourceCount": 16,
   "hop": 0,
   "uploadsPerDay": 0.23,
   "sources": [
@@ -113,6 +113,13 @@
       "label": "David Dubal",
       "url": "https://en.wikipedia.org/wiki/David_Dubal",
       "firstSeenAt": "2026-12-03T07:09:07.967Z"
+    },
+    {
+      "id": "wiki:The Little Orchestra Society",
+      "type": "wikipedia",
+      "label": "The Little Orchestra Society",
+      "url": "https://en.wikipedia.org/wiki/The_Little_Orchestra_Society",
+      "firstSeenAt": "2026-12-04T14:46:35.562Z"
     }
   ],
   "recentItems": []

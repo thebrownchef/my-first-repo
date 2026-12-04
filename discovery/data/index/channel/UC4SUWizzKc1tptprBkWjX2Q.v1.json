@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UC4SUWizzKc1tptprBkWjX2Q",
   "title": "South China Morning Post",
   "thumb": "https://yt3.ggpht.com/4Q9yos_fKmzf0o36ETS4IZelXBRLwJ5_4pSGvWNbLLhhGNs4RqmAmsYKPkc-Dx_EgVTCxaBOmdU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 2.98,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Philip Dodd (broadcaster)",
       "url": "https://en.wikipedia.org/wiki/Philip_Dodd_(broadcaster)",
       "firstSeenAt": "2026-11-20T15:23:46.019Z"
+    },
+    {
+      "id": "wiki:Xiong Yan (dissident)",
+      "type": "wikipedia",
+      "label": "Xiong Yan (dissident)",
+      "url": "https://en.wikipedia.org/wiki/Xiong_Yan_(dissident)",
+      "firstSeenAt": "2026-12-04T14:46:33.610Z"
     }
   ],
   "recentItems": []

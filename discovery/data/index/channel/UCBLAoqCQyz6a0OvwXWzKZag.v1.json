@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCBLAoqCQyz6a0OvwXWzKZag",
   "title": "Frontiers Music srl",
   "thumb": "https://yt3.ggpht.com/xp2c0tq0ZK5hDZ4hstcllDGAUmBFDvm5Bp6LqPVdgAn_sDeQ4AkaI4dTAb7PWyajsKABSdqB=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.73,
   "sources": [
@@ -64,6 +64,20 @@
       "label": "Angelica Rylin",
       "url": "https://en.wikipedia.org/wiki/Angelica_Rylin",
       "firstSeenAt": "2026-11-29T15:29:27.374Z"
+    },
+    {
+      "id": "wiki:City of Heroes (album)",
+      "type": "wikipedia",
+      "label": "City of Heroes (album)",
+      "url": "https://en.wikipedia.org/wiki/City_of_Heroes_(album)",
+      "firstSeenAt": "2026-12-04T14:46:33.611Z"
+    },
+    {
+      "id": "wiki:Cain's Offering",
+      "type": "wikipedia",
+      "label": "Cain's Offering",
+      "url": "https://en.wikipedia.org/wiki/Cain's_Offering",
+      "firstSeenAt": "2026-12-04T14:46:35.562Z"
     }
   ],
   "recentItems": []

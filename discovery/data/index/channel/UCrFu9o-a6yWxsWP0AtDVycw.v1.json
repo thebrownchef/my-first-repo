@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCrFu9o-a6yWxsWP0AtDVycw",
   "title": "ハロプロ研修生",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nixXdLSt9ElKj0GXH7U-ZReg11Ub4VsrucnmrO9RhJCA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
-  "hop": 1,
+  "score": 3,
+  "distinctSourceCount": 3,
+  "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
     {
@@ -22,6 +22,13 @@
       "label": "youkikkawa",
       "url": "https://www.youtube.com/channel/UCfqZbR2ReqINXkx6aRkkSWg",
       "firstSeenAt": "2026-10-17T10:40:04.401Z"
+    },
+    {
+      "id": "wiki:Hello Pro Kenshusei",
+      "type": "wikipedia",
+      "label": "Hello Pro Kenshusei",
+      "url": "https://en.wikipedia.org/wiki/Hello_Pro_Kenshusei",
+      "firstSeenAt": "2026-12-04T14:46:31.535Z"
     }
   ],
   "recentItems": []

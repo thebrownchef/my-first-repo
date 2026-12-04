@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCcbE7twlpJfQVF2dO21fB1A",
   "title": "Behind the News",
   "thumb": "https://yt3.ggpht.com/_jSFuPoa4kmie2pTj7vB-h9o3AB1PogPzP3moK1juBhT9Gb9IXIqowOX0v3M9f9vM7uaWcV3STk=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 1.03,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "ABC Education",
       "url": "https://www.youtube.com/channel/UCq275NTZWksm70kbb-zcZUw",
       "firstSeenAt": "2026-10-13T14:08:27.226Z"
+    },
+    {
+      "id": "wiki:Behind the News",
+      "type": "wikipedia",
+      "label": "Behind the News",
+      "url": "https://en.wikipedia.org/wiki/Behind_the_News",
+      "firstSeenAt": "2026-12-04T14:46:33.610Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCsQG1uamy9ydZrF79v16IBg",
   "title": "NickJonasVEVO",
   "thumb": "https://yt3.ggpht.com/kN1pIvaIHMKbFNWz-r_yWqmCEBGbx_2lVPJfy2AF3ez8p228dkWugDViolWrRerP0RzbuFR-ww=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Teacher (Nick Jonas song)",
       "url": "https://en.wikipedia.org/wiki/Teacher_(Nick_Jonas_song)",
       "firstSeenAt": "2026-12-03T07:09:12.756Z"
+    },
+    {
+      "id": "wiki:Jealous (Nick Jonas song)",
+      "type": "wikipedia",
+      "label": "Jealous (Nick Jonas song)",
+      "url": "https://en.wikipedia.org/wiki/Jealous_(Nick_Jonas_song)",
+      "firstSeenAt": "2026-12-04T14:46:35.561Z"
     }
   ],
   "recentItems": []

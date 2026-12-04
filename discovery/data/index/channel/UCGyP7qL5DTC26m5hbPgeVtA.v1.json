@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCGyP7qL5DTC26m5hbPgeVtA",
   "title": "mediafunhouse",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_m8tEOfuhNLUN3rCNigIyKiZyszAWMoiu8Gtb-LogA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -29,6 +29,20 @@
       "label": "Her Harem",
       "url": "https://en.wikipedia.org/wiki/Her_Harem",
       "firstSeenAt": "2026-11-24T17:38:33.294Z"
+    },
+    {
+      "id": "wiki:Zoë Lund",
+      "type": "wikipedia",
+      "label": "Zoë Lund",
+      "url": "https://en.wikipedia.org/wiki/Zo%C3%AB_Lund",
+      "firstSeenAt": "2026-12-04T14:46:30.975Z"
+    },
+    {
+      "id": "wiki:Bad Lieutenant",
+      "type": "wikipedia",
+      "label": "Bad Lieutenant",
+      "url": "https://en.wikipedia.org/wiki/Bad_Lieutenant",
+      "firstSeenAt": "2026-12-04T14:46:33.610Z"
     }
   ],
   "recentItems": []

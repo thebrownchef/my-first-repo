@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCbD8EppRX3ZwJSou-TVo90A",
   "title": "Mnet K-POP",
   "thumb": "https://yt3.ggpht.com/xPBuFrafbL_6Opr8UVDVKinGSQRqv1432LMo-7tRojZpdOd7N3hLeCegoQPX45iKEvQnnIrx=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
-  "uploadsPerDay": 6.33,
+  "uploadsPerDay": 6.54,
   "sources": [
     {
       "id": "wiki:Nancy (singer)",
@@ -50,6 +50,13 @@
       "label": "Quiet Night (album)",
       "url": "https://en.wikipedia.org/wiki/Quiet_Night_(album)",
       "firstSeenAt": "2026-11-22T14:30:52.629Z"
+    },
+    {
+      "id": "wiki:The Voice of Korea",
+      "type": "wikipedia",
+      "label": "The Voice of Korea",
+      "url": "https://en.wikipedia.org/wiki/The_Voice_of_Korea",
+      "firstSeenAt": "2026-12-04T14:46:29.417Z"
     }
   ],
   "recentItems": []

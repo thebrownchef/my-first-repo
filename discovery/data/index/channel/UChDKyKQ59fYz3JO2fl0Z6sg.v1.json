@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UChDKyKQ59fYz3JO2fl0Z6sg",
   "title": "TODAY",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lnggXxbPuQ-eqqJIyjT2pM0DBvtlHV0iBxtW0MWNzaqVnZ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 11.61,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Dateline NBC",
       "url": "https://www.youtube.com/channel/UCu3sKtOW9TGaErPsAYVPplA",
       "firstSeenAt": "2026-09-16T11:29:08.884Z"
+    },
+    {
+      "id": "wiki:Arnis in popular culture",
+      "type": "wikipedia",
+      "label": "Arnis in popular culture",
+      "url": "https://en.wikipedia.org/wiki/Arnis_in_popular_culture",
+      "firstSeenAt": "2026-12-04T14:46:33.611Z"
     }
   ],
   "recentItems": []

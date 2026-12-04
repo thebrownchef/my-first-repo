@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCFmofUYwZd1Ibf_O3PF71jg",
   "title": "FOX 32 Chicago",
   "thumb": "https://yt3.ggpht.com/UqOZlBKAIxa8ATiVV_p_ojdDwVD7OI8DgD6J3qjfqCZL-25FttvVibbxergjdJQ8eLRbwy5G=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 1,
   "uploadsPerDay": 7.11,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "FOX 35 Orlando",
       "url": "https://www.youtube.com/channel/UCuXT13wiqK56NR7QSfDWpvg",
       "firstSeenAt": "2026-10-17T10:40:16.979Z"
+    },
+    {
+      "id": "wiki:Ashley Everett",
+      "type": "wikipedia",
+      "label": "Ashley Everett",
+      "url": "https://en.wikipedia.org/wiki/Ashley_Everett",
+      "firstSeenAt": "2026-12-04T14:46:33.610Z"
     }
   ],
   "recentItems": []

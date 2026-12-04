@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCmesps0eRY4HNA3rzMaYAgw",
   "title": "UCLA Chicano Studies Research Center",
   "thumb": "https://yt3.ggpht.com/x_YQtLHsjkCKH4VVVCpqgS5npaaCceqFS1pfZns_M8q9aIuvFVQxCpgseaamdQdIOcSaK79N7s4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.06,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "John Rechy",
       "url": "https://en.wikipedia.org/wiki/John_Rechy",
       "firstSeenAt": "2026-11-08T13:19:11.788Z"
+    },
+    {
+      "id": "wiki:Jose Luis Gonzalez (artist)",
+      "type": "wikipedia",
+      "label": "Jose Luis Gonzalez (artist)",
+      "url": "https://en.wikipedia.org/wiki/Jose_Luis_Gonzalez_(artist)",
+      "firstSeenAt": "2026-12-04T14:46:33.611Z"
     }
   ],
   "recentItems": []

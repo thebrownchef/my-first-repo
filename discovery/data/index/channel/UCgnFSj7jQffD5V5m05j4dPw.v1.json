@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCgnFSj7jQffD5V5m05j4dPw",
   "title": "Newsfirst Sri Lanka",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lVzNRH4X0kfjM5lSq5RcmvJUkATL6pwebr756xMmSP7jI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 59.59,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Clifford Cup",
       "url": "https://en.wikipedia.org/wiki/Clifford_Cup",
       "firstSeenAt": "2026-11-23T18:00:31.752Z"
+    },
+    {
+      "id": "wiki:Chevaan Daniel",
+      "type": "wikipedia",
+      "label": "Chevaan Daniel",
+      "url": "https://en.wikipedia.org/wiki/Chevaan_Daniel",
+      "firstSeenAt": "2026-12-04T14:46:35.561Z"
     }
   ],
   "recentItems": []

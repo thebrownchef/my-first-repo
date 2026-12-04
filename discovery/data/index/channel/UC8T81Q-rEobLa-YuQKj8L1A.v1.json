@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UC8T81Q-rEobLa-YuQKj8L1A",
   "title": "Ministry of Sound",
   "thumb": "https://yt3.ggpht.com/cskYl8jAZXw3UEGPIhLqHsboTPNZybVpvV4canNFCqs9vsaVSq3Xb7ueQV0fFYlZ0BEuZlfE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 2,
   "uploadsPerDay": 0.4,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "Promesses",
       "url": "https://en.wikipedia.org/wiki/Promesses",
       "firstSeenAt": "2026-11-27T16:35:55.282Z"
+    },
+    {
+      "id": "wiki:Mysterious Times",
+      "type": "wikipedia",
+      "label": "Mysterious Times",
+      "url": "https://en.wikipedia.org/wiki/Mysterious_Times",
+      "firstSeenAt": "2026-12-04T14:46:30.975Z"
     }
   ],
   "recentItems": []

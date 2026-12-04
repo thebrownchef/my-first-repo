@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCKRw8GAAtm27q4R3Q0kst_g",
   "title": "thejuicemedia",
   "thumb": "https://yt3.ggpht.com/R-P6DLkI6ROEZrBbTphfXHyzvv-5xeusxnFSt3cv2amYNp7wfMI-nlKTk4vDk-Dau31G7n1x=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "TheEthanwashere",
       "url": "https://www.youtube.com/channel/UCJrI0Obj4UDT5ukjXOyNz2Q",
       "firstSeenAt": "2026-11-19T15:41:46.887Z"
+    },
+    {
+      "id": "wiki:Austerity",
+      "type": "wikipedia",
+      "label": "Austerity",
+      "url": "https://en.wikipedia.org/wiki/Austerity",
+      "firstSeenAt": "2026-12-04T14:46:35.561Z"
     }
   ],
   "recentItems": []

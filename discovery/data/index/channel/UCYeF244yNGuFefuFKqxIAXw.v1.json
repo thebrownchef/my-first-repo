@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCYeF244yNGuFefuFKqxIAXw",
   "title": "The Royal Institution",
   "thumb": "https://yt3.ggpht.com/MLoJXco9yJtL6yyTzJND1kQzj1xQkIivfnGgmerfxFgxP-43uAgJbMLfgVFdrHkMRSISr7-E=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.31,
   "sources": [
@@ -29,6 +29,20 @@
       "label": "Mark Miodownik",
       "url": "https://en.wikipedia.org/wiki/Mark_Miodownik",
       "firstSeenAt": "2026-11-14T13:27:56.504Z"
+    },
+    {
+      "id": "wiki:Andrew Szydlo",
+      "type": "wikipedia",
+      "label": "Andrew Szydlo",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Szydlo",
+      "firstSeenAt": "2026-12-04T14:46:30.976Z"
+    },
+    {
+      "id": "wiki:Danielle George",
+      "type": "wikipedia",
+      "label": "Danielle George",
+      "url": "https://en.wikipedia.org/wiki/Danielle_George",
+      "firstSeenAt": "2026-12-04T14:46:33.611Z"
     }
   ],
   "recentItems": []

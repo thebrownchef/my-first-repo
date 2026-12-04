@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCjKUkdzUGagCzN2brEJ-moQ",
   "title": "UCLA Irv and Xiaoyan Drasnin Communication Archive",
   "thumb": "https://yt3.ggpht.com/clAfIwCayFlYZEDrSsnVXTIKtmaLVrSx4zK0dzmASqL6olLKpc0NEmIcA-x5vpzNNinGd4hzOA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.16,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Stockholm School (economics)",
       "url": "https://en.wikipedia.org/wiki/Stockholm_School_(economics)",
       "firstSeenAt": "2026-11-22T14:30:47.694Z"
+    },
+    {
+      "id": "wiki:Bernard Wolfe",
+      "type": "wikipedia",
+      "label": "Bernard Wolfe",
+      "url": "https://en.wikipedia.org/wiki/Bernard_Wolfe",
+      "firstSeenAt": "2026-12-04T14:46:23.712Z"
     }
   ],
   "recentItems": []

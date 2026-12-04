@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCjZ5JMrpU6fDnwuSpJRxXWA",
   "title": "Tamilnadu Now",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mES5QfPmm3D2RFpC1dRIh4zJFv_K8NzZWA8GMfV7g6cfU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 1.28,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Sivakasi (film)",
       "url": "https://en.wikipedia.org/wiki/Sivakasi_(film)",
       "firstSeenAt": "2026-09-02T11:15:15.307Z"
+    },
+    {
+      "id": "wiki:Kana Kaanum Kaalangal",
+      "type": "wikipedia",
+      "label": "Kana Kaanum Kaalangal",
+      "url": "https://en.wikipedia.org/wiki/Kana_Kaanum_Kaalangal",
+      "firstSeenAt": "2026-12-04T14:46:46.593Z"
     }
   ],
   "recentItems": []

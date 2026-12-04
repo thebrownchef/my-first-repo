@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UChTfZClM1osoBdrzOghD7kg",
   "title": "Brandon Flowers",
   "thumb": "https://yt3.ggpht.com/4q9UvFBU4nCqlRTlQw1zR0qePy_fmILMY8RMxUwfVHkrVqO5PRAXaBAw-Ww4QL15VZDpAVA7=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Can't Deny My Love",
       "url": "https://en.wikipedia.org/wiki/Can't_Deny_My_Love",
       "firstSeenAt": "2026-12-02T02:16:52.967Z"
+    },
+    {
+      "id": "wiki:Still Want You",
+      "type": "wikipedia",
+      "label": "Still Want You",
+      "url": "https://en.wikipedia.org/wiki/Still_Want_You",
+      "firstSeenAt": "2026-12-04T14:46:30.975Z"
     }
   ],
   "recentItems": []

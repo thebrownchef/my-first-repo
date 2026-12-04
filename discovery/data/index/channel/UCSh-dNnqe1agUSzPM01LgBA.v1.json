@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCSh-dNnqe1agUSzPM01LgBA",
   "title": "Yale University",
   "thumb": "https://yt3.ggpht.com/OWYFEMjf4rwyd5lGiuyA_cA6Mq-PlOCsGaIU4zMgVi7jdFLkT0DAVwZ9ICPktJ8ia9agURG5lg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.55,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Yale University Channels",
       "url": "https://www.youtube.com/channel/UCGF_z7NNup6feP3ry_mRxnA",
       "firstSeenAt": "2026-10-31T12:22:33.912Z"
+    },
+    {
+      "id": "wiki:Newberry Memorial Organ",
+      "type": "wikipedia",
+      "label": "Newberry Memorial Organ",
+      "url": "https://en.wikipedia.org/wiki/Newberry_Memorial_Organ",
+      "firstSeenAt": "2026-12-04T14:46:33.611Z"
     }
   ],
   "recentItems": []

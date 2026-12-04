@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCCLi-XimrMYqpf9nhgkhF4Q",
   "title": "SBSKPOPSTAR",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lh3-CvuBRKXuz_w8br0UVZv6x6j2Ch1JCE2SjThWRQmA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "K-pop Star season 1",
       "url": "https://en.wikipedia.org/wiki/K-pop_Star_season_1",
       "firstSeenAt": "2026-10-23T11:34:39.295Z"
+    },
+    {
+      "id": "wiki:Good Sunday",
+      "type": "wikipedia",
+      "label": "Good Sunday",
+      "url": "https://en.wikipedia.org/wiki/Good_Sunday",
+      "firstSeenAt": "2026-12-04T14:46:32.118Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCPIz94SG3T3Vypku0-ks-Cg",
   "title": "Maria Herskovic",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nOXEObAFMql6Qhco2myi7Pfio9ycLrgVNeJhmvi_56GpI3=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Joe Stefanelli (painter)",
       "url": "https://en.wikipedia.org/wiki/Joe_Stefanelli_(painter)",
       "firstSeenAt": "2026-11-15T13:53:32.349Z"
+    },
+    {
+      "id": "wiki:Abstract expressionism",
+      "type": "wikipedia",
+      "label": "Abstract expressionism",
+      "url": "https://en.wikipedia.org/wiki/Abstract_expressionism",
+      "firstSeenAt": "2026-12-04T14:46:33.611Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:10:45.061Z",
+  "generatedAt": "2026-12-04T14:47:44.235Z",
   "id": "UCLVVBWrp9jw4-SYUoU42hcg",
   "title": "Robin Schulz",
   "thumb": "https://yt3.ggpht.com/OjH7XVgSfRsPXJoZ4RIZmgzfxUo1_3I6tWV7j4D_0OYoB98LnpovoiG_psBvI5EfvjjcnQsJ1w=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.13,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Sun Goes Down (Robin Schulz song)",
       "url": "https://en.wikipedia.org/wiki/Sun_Goes_Down_(Robin_Schulz_song)",
       "firstSeenAt": "2026-11-25T17:09:41.470Z"
+    },
+    {
+      "id": "wiki:Headlights (Robin Schulz song)",
+      "type": "wikipedia",
+      "label": "Headlights (Robin Schulz song)",
+      "url": "https://en.wikipedia.org/wiki/Headlights_(Robin_Schulz_song)",
+      "firstSeenAt": "2026-12-04T14:46:33.610Z"
     }
   ],
   "recentItems": []
