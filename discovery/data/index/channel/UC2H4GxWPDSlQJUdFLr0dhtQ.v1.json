@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UC2H4GxWPDSlQJUdFLr0dhtQ",
   "title": "kyliemk",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_m0FcTp0Sv91KwZ0ZUpU6TQtgV5oc3rMAjeBbrzI4gA1g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Intimate and Live (tour)",
       "url": "https://en.wikipedia.org/wiki/Intimate_and_Live_(tour)",
       "firstSeenAt": "2026-12-04T14:46:35.562Z"
+    },
+    {
+      "id": "wiki:Some Kind of Bliss",
+      "type": "wikipedia",
+      "label": "Some Kind of Bliss",
+      "url": "https://en.wikipedia.org/wiki/Some_Kind_of_Bliss",
+      "firstSeenAt": "2026-12-05T15:33:24.055Z"
     }
   ],
   "recentItems": []

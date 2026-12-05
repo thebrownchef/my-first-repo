@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCZ5fcCDgq2xEo6niWSr3dVg",
   "title": "Barenaked Ladies (official)",
   "thumb": "https://yt3.ggpht.com/sFXw2ZzhytDaofINEpgC2ZJbHQwSqCdKkwu9QMQpxoS5dz68M6N9ndVi5Hf2AUej_cy97YSdNQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 17,
-  "distinctSourceCount": 17,
+  "score": 18,
+  "distinctSourceCount": 18,
   "hop": 0,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -127,7 +127,51 @@
       "label": "Gavin Free",
       "url": "https://en.wikipedia.org/wiki/Gavin_Free",
       "firstSeenAt": "2026-12-03T07:09:09.867Z"
+    },
+    {
+      "id": "wiki:Silverball (album)",
+      "type": "wikipedia",
+      "label": "Silverball (album)",
+      "url": "https://en.wikipedia.org/wiki/Silverball_(album)",
+      "firstSeenAt": "2026-12-05T15:33:22.552Z"
     }
   ],
-  "recentItems": []
+  "recentItems": [
+    {
+      "id": "F33LSsBx2gg",
+      "title": "BNL joined Chris Evans’ Show ahead of the Yuletide Ride UK tour starting Wednesday in Cambridge🎄",
+      "publishedAt": "2026-12-01T16:43:41Z",
+      "durationSec": 60,
+      "thumb": "https://i.ytimg.com/vi/F33LSsBx2gg/mqdefault.jpg",
+      "description": "",
+      "chapters": []
+    },
+    {
+      "id": "_uHfdMcHRXI",
+      "title": "One week till the Yuletide Ride begins...looking forward to catching up with friends in the UK 👀",
+      "publishedAt": "2026-11-25T16:58:44Z",
+      "durationSec": 61,
+      "thumb": "https://i.ytimg.com/vi/_uHfdMcHRXI/mqdefault.jpg",
+      "description": "",
+      "chapters": []
+    },
+    {
+      "id": "QIBNZJdCM0c",
+      "title": "Ty’s bacon + egg nog: the only drink that can bring the house down before the encore. 🥓",
+      "publishedAt": "2026-11-24T17:13:30Z",
+      "durationSec": 68,
+      "thumb": "https://i.ytimg.com/vi/QIBNZJdCM0c/mqdefault.jpg",
+      "description": "",
+      "chapters": []
+    },
+    {
+      "id": "YbFNbgpn74M",
+      "title": "30th anniversary vinyl of ‘Born on a Pirate Ship’ and ‘Rock Spectacle,’ out Black Friday November 27",
+      "publishedAt": "2026-11-23T21:58:12Z",
+      "durationSec": 66,
+      "thumb": "https://i.ytimg.com/vi/YbFNbgpn74M/mqdefault.jpg",
+      "description": "",
+      "chapters": []
+    }
+  ]
 }

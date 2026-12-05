@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UChwgB3XD2h__UI3bjOk_4Fg",
   "title": "Rap-Up",
   "thumb": "https://yt3.ggpht.com/iMtWOXtjIqXOxFPcw1v-5yF67Z1JJvMa2bF8Sj8MyiCOkiF6yZmd1TQCfgRI5NIW95GRLnWBSvY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.24,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Blackheart (album)",
       "url": "https://en.wikipedia.org/wiki/Blackheart_(album)",
       "firstSeenAt": "2026-11-27T16:35:55.282Z"
+    },
+    {
+      "id": "wiki:Dr. Dre",
+      "type": "wikipedia",
+      "label": "Dr. Dre",
+      "url": "https://en.wikipedia.org/wiki/Dr._Dre",
+      "firstSeenAt": "2026-12-05T15:33:20.360Z"
     }
   ],
   "recentItems": []

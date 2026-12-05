@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "id": "UCCv1Pd24oPErw5S7zJWltnQ",
+  "title": "Al Jazeera Mubasher قناة الجزيرة مباشر",
+  "thumb": "https://yt3.ggpht.com/h0_bBdVgCAXIPJFnQ4hZtE87cDY_qO7rkDAue8qXdmOFxZ5NaO3AFD1uCUcst-EsBcGJ8zl8EQ=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 1,
+  "uploadsPerDay": 21.56,
+  "sources": [
+    {
+      "id": "channel:UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "type": "channel",
+      "label": "Al Jazeera English",
+      "url": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "firstSeenAt": "2026-08-30T11:52:34.727Z"
+    },
+    {
+      "id": "wiki:Yemeni Air Force",
+      "type": "wikipedia",
+      "label": "Yemeni Air Force",
+      "url": "https://en.wikipedia.org/wiki/Yemeni_Air_Force",
+      "firstSeenAt": "2026-12-05T15:33:24.055Z"
+    }
+  ],
+  "recentItems": []
+}

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCEf_Bc-KVd7onSeifS3py9g",
   "title": "SMTOWN",
   "thumb": "https://yt3.ggpht.com/42gxi39XmaHVEYxeuzdXitmJ_ig7QGPHczWLt2oPLG0g7AzuIWnNhYzSBXxAaQmPiVSM7Fi6=s88-c-k-c0x00ffffff-no-rj",
-  "score": 58,
-  "distinctSourceCount": 58,
+  "score": 60,
+  "distinctSourceCount": 60,
   "hop": 0,
   "uploadsPerDay": 0.63,
   "sources": [
@@ -414,6 +414,20 @@
       "label": "Catch Me If You Can (song)",
       "url": "https://en.wikipedia.org/wiki/Catch_Me_If_You_Can_(song)",
       "firstSeenAt": "2026-12-04T14:46:30.975Z"
+    },
+    {
+      "id": "wiki:Genie (Girls' Generation song)",
+      "type": "wikipedia",
+      "label": "Genie (Girls' Generation song)",
+      "url": "https://en.wikipedia.org/wiki/Genie_(Girls'_Generation_song)",
+      "firstSeenAt": "2026-12-05T15:33:24.055Z"
+    },
+    {
+      "id": "wiki:Kiss My Lips",
+      "type": "wikipedia",
+      "label": "Kiss My Lips",
+      "url": "https://en.wikipedia.org/wiki/Kiss_My_Lips",
+      "firstSeenAt": "2026-12-05T15:33:24.055Z"
     }
   ],
   "recentItems": [

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCORIeT1hk6tYBuntEXsguLg",
   "title": "PostmodernJukebox",
   "thumb": "https://yt3.ggpht.com/ASvUusrr45REEEsJ3qUOHjmSv_wYlS5Res6jQsjte3-FttJZBYsWw2F4AipepoXSuF142NtFzg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Casey Abrams",
       "url": "https://en.wikipedia.org/wiki/Casey_Abrams",
       "firstSeenAt": "2026-12-03T07:09:09.866Z"
+    },
+    {
+      "id": "wiki:We Can't Stop",
+      "type": "wikipedia",
+      "label": "We Can't Stop",
+      "url": "https://en.wikipedia.org/wiki/We_Can't_Stop",
+      "firstSeenAt": "2026-12-05T15:33:22.552Z"
     }
   ],
   "recentItems": []

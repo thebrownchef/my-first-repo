@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCUsN5ZwHx2kILm84-jPDeXw",
   "title": "Comedy Central",
   "thumb": "https://yt3.ggpht.com/kENjxM3Q5B0rgBE2kTPlzRYpbT8xc7gMYuhQRz7NVz6B-O9pTndDZt8UhOneZAOBjFInk-XbAw4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 18,
-  "distinctSourceCount": 18,
+  "score": 19,
+  "distinctSourceCount": 19,
   "hop": 0,
   "uploadsPerDay": 0.9,
   "sources": [
@@ -134,7 +134,69 @@
       "label": "Barry Rothbart",
       "url": "https://en.wikipedia.org/wiki/Barry_Rothbart",
       "firstSeenAt": "2026-11-30T19:05:25.290Z"
+    },
+    {
+      "id": "wiki:Gavin Free",
+      "type": "wikipedia",
+      "label": "Gavin Free",
+      "url": "https://en.wikipedia.org/wiki/Gavin_Free",
+      "firstSeenAt": "2026-12-05T15:33:20.360Z"
     }
   ],
-  "recentItems": []
+  "recentItems": [
+    {
+      "id": "TwrlG5Ca04M",
+      "title": "Try our new flavor. #NathanForYou",
+      "publishedAt": "2026-12-04T20:58:10Z",
+      "durationSec": 104,
+      "thumb": "https://i.ytimg.com/vi/TwrlG5Ca04M/mqdefault.jpg",
+      "description": "",
+      "chapters": []
+    },
+    {
+      "id": "JvYM-WrStLw",
+      "title": "Throwback to when everyone was obsessed with Blu-ray. #Reno911",
+      "publishedAt": "2026-12-03T22:00:32Z",
+      "durationSec": 61,
+      "thumb": "https://i.ytimg.com/vi/JvYM-WrStLw/mqdefault.jpg",
+      "description": "",
+      "chapters": []
+    },
+    {
+      "id": "9TZY1C54OO0",
+      "title": "Asking the important questions in an emergency. #BeavisandButtHead",
+      "publishedAt": "2026-12-03T19:04:52Z",
+      "durationSec": 87,
+      "thumb": "https://i.ytimg.com/vi/9TZY1C54OO0/mqdefault.jpg",
+      "description": "Brand-new episodes come out Wednesdays at 10:30/9:30c.",
+      "chapters": []
+    },
+    {
+      "id": "hF62wepgeUE",
+      "title": "A storm’s a brewin’. A brand-new episode come out tonight at 10:30/9:30c. #BeavisandButtHead",
+      "publishedAt": "2026-12-02T20:19:04Z",
+      "durationSec": 83,
+      "thumb": "https://i.ytimg.com/vi/hF62wepgeUE/mqdefault.jpg",
+      "description": "Paramount+ is here! Stream all your favorite shows now on Paramount+. Try it FREE at https://bit.ly/3qyOeOf",
+      "chapters": []
+    },
+    {
+      "id": "3VfQ_0Yr004",
+      "title": "Answer the question before they ask it. #Detroiters",
+      "publishedAt": "2026-12-01T22:31:15Z",
+      "durationSec": 74,
+      "thumb": "https://i.ytimg.com/vi/3VfQ_0Yr004/mqdefault.jpg",
+      "description": "",
+      "chapters": []
+    },
+    {
+      "id": "3CiBUGNqgk4",
+      "title": "Watch the hose scene come to life. Brand-new episodes come out Wednesdays at 10:30/9:30c.",
+      "publishedAt": "2026-11-30T16:13:42Z",
+      "durationSec": 60,
+      "thumb": "https://i.ytimg.com/vi/3CiBUGNqgk4/mqdefault.jpg",
+      "description": "Paramount+ is here! Stream all your favorite shows now on Paramount+. Try it FREE at https://bit.ly/3qyOeOf",
+      "chapters": []
+    }
+  ]
 }

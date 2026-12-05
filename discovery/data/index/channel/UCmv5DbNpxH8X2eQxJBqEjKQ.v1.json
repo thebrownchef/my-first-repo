@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCmv5DbNpxH8X2eQxJBqEjKQ",
   "title": "CCTV Video News Agency",
   "thumb": "https://yt3.ggpht.com/VHjNqNMHnKBWYB6JO2oBuDXPnMekAq4ZykO5l4a5cimhm9t-vqwHArqFsKHZ30Y_OLcGsh6bIA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 10.58,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "REVOLUTIONARY FORCE",
       "url": "https://www.youtube.com/channel/UChOXlk2u1DNwVUnli9EnNrw",
       "firstSeenAt": "2026-09-01T11:37:23.121Z"
+    },
+    {
+      "id": "wiki:2015 Moscow Victory Day Parade",
+      "type": "wikipedia",
+      "label": "2015 Moscow Victory Day Parade",
+      "url": "https://en.wikipedia.org/wiki/2015_Moscow_Victory_Day_Parade",
+      "firstSeenAt": "2026-12-05T15:33:22.552Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCuN9hYw2RpoAW8rZ3VK3isA",
   "title": "NASCAR",
   "thumb": "https://yt3.ggpht.com/Rt-1OC7HgPw4L6jcKdmo_zpu3vgjBPkD-t7JObwFV4EM1PIQigOIjuNEQ5agIb-WNxDFTNNs-qI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 4.34,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Michael Annett",
       "url": "https://en.wikipedia.org/wiki/Michael_Annett",
       "firstSeenAt": "2026-12-04T14:46:30.977Z"
+    },
+    {
+      "id": "wiki:Victory lap",
+      "type": "wikipedia",
+      "label": "Victory lap",
+      "url": "https://en.wikipedia.org/wiki/Victory_lap",
+      "firstSeenAt": "2026-12-05T15:33:20.360Z"
     }
   ],
   "recentItems": []

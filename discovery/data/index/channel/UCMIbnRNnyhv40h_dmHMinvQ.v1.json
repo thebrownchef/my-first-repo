@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCMIbnRNnyhv40h_dmHMinvQ",
   "title": "FilmScoreRundowns",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nNSkaZzbcRR97FCpJ7m-JRb6xeHkjmgqGNH451dtn-fA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.57,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Little Girl Lost (The Twilight Zone)",
       "url": "https://en.wikipedia.org/wiki/Little_Girl_Lost_(The_Twilight_Zone)",
       "firstSeenAt": "2026-11-27T16:35:55.282Z"
+    },
+    {
+      "id": "wiki:Perry Mason (1957 TV series)",
+      "type": "wikipedia",
+      "label": "Perry Mason (1957 TV series)",
+      "url": "https://en.wikipedia.org/wiki/Perry_Mason_(1957_TV_series)",
+      "firstSeenAt": "2026-12-05T15:33:20.360Z"
     }
   ],
   "recentItems": []

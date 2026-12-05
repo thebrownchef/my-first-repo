@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCupvZG-5ko_eiXAupbDfxWw",
   "title": "CNN",
   "thumb": "https://yt3.ggpht.com/wSqAf5WdxsGsl7ZMtlyfz3qKULo_URoFjmKky0gLThm_Jtu2wsVHMu-XzGZPAb-z8zeMBYUUMYA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 0,
   "uploadsPerDay": 24.38,
   "sources": [
@@ -106,6 +106,13 @@
       "label": "Mitt Romney dog incident",
       "url": "https://en.wikipedia.org/wiki/Mitt_Romney_dog_incident",
       "firstSeenAt": "2026-12-04T14:46:35.561Z"
+    },
+    {
+      "id": "wiki:Nyatapola Temple",
+      "type": "wikipedia",
+      "label": "Nyatapola Temple",
+      "url": "https://en.wikipedia.org/wiki/Nyatapola_Temple",
+      "firstSeenAt": "2026-12-05T15:33:20.361Z"
     }
   ],
   "recentItems": []

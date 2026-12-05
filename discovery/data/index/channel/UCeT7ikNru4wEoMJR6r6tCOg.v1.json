@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCeT7ikNru4wEoMJR6r6tCOg",
   "title": "AVM Productions - Movies",
   "thumb": "https://yt3.ggpht.com/yK5fRR0f7ZWVQziMdGcq_CYAbiBk97e-q7RqUcIBDO__QIEvgIG6PwfDm1iYuiZq7JY9Pmn4Kjk=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.14,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Idhuvum Kadandhu Pogum",
       "url": "https://en.wikipedia.org/wiki/Idhuvum_Kadandhu_Pogum",
       "firstSeenAt": "2026-11-08T13:19:07.723Z"
+    },
+    {
+      "id": "wiki:Sivaji: The Boss",
+      "type": "wikipedia",
+      "label": "Sivaji: The Boss",
+      "url": "https://en.wikipedia.org/wiki/Sivaji%3A_The_Boss",
+      "firstSeenAt": "2026-12-05T15:33:22.552Z"
     }
   ],
   "recentItems": []

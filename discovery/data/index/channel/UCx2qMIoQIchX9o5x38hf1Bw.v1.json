@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCx2qMIoQIchX9o5x38hf1Bw",
   "title": "NdaniTV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mHrdCFHSbjH1FS5ZJA8VIBcrZQbU6VZCfL6A25aeBB1EQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.35,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Iyanya",
       "url": "https://en.wikipedia.org/wiki/Iyanya",
       "firstSeenAt": "2026-11-29T15:29:30.117Z"
+    },
+    {
+      "id": "wiki:Nse Ikpe-Etim",
+      "type": "wikipedia",
+      "label": "Nse Ikpe-Etim",
+      "url": "https://en.wikipedia.org/wiki/Nse_Ikpe-Etim",
+      "firstSeenAt": "2026-12-05T15:33:20.360Z"
     }
   ],
   "recentItems": []

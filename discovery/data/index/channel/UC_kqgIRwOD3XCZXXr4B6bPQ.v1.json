@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UC_kqgIRwOD3XCZXXr4B6bPQ",
   "title": "DW Classical Music",
   "thumb": "https://yt3.ggpht.com/44X3mAeQaaV8xZeFaIA2qJk2tVVQ8SYz1ntyxz9Pv8HRt_90vtmipkPQIeTNjgHW0Lp88q3j=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.3,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "DW Travel",
       "url": "https://www.youtube.com/channel/UCAjA4SbeRNqig8NdNszDBsA",
       "firstSeenAt": "2026-09-18T11:11:04.828Z"
+    },
+    {
+      "id": "channel:UCyU4fXRIFpa--RgfkSh2H-g",
+      "type": "channel",
+      "label": "Cecilia Pillado",
+      "url": "https://www.youtube.com/channel/UCyU4fXRIFpa--RgfkSh2H-g",
+      "firstSeenAt": "2026-12-05T15:33:48.283Z"
     }
   ],
   "recentItems": []

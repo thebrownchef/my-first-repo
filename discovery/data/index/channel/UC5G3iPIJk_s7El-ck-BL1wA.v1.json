@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UC5G3iPIJk_s7El-ck-BL1wA",
   "title": "University of Birmingham",
   "thumb": "https://yt3.ggpht.com/H0Z93JVA-i8py3TN_8WYfac6Qyty1nIIjOWk1tY4AXAvQmHhnzxzVEnFPnbK7tPdYDs_1mzjtZs=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.4,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Lisa Downing",
       "url": "https://en.wikipedia.org/wiki/Lisa_Downing",
       "firstSeenAt": "2026-11-29T15:29:24.629Z"
+    },
+    {
+      "id": "wiki:Pamela Kyle Crossley",
+      "type": "wikipedia",
+      "label": "Pamela Kyle Crossley",
+      "url": "https://en.wikipedia.org/wiki/Pamela_Kyle_Crossley",
+      "firstSeenAt": "2026-12-05T15:33:20.361Z"
     }
   ],
   "recentItems": []

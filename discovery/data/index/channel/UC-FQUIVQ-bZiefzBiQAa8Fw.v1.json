@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UC-FQUIVQ-bZiefzBiQAa8Fw",
   "title": "BBC Radio 1",
   "thumb": "https://yt3.ggpht.com/DCFe6o9pTYMisY4K9sCR5TP4QoOfBKC2bGURwUduYe2KyYp4rTOakvv2X9PKOg1LDQBBVOa2IQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 1,
   "uploadsPerDay": 0.66,
   "sources": [
@@ -99,6 +99,13 @@
       "label": "Greg James (radio show)",
       "url": "https://en.wikipedia.org/wiki/Greg_James_(radio_show)",
       "firstSeenAt": "2026-12-03T07:09:09.866Z"
+    },
+    {
+      "id": "wiki:Martin Doherty",
+      "type": "wikipedia",
+      "label": "Martin Doherty",
+      "url": "https://en.wikipedia.org/wiki/Martin_Doherty",
+      "firstSeenAt": "2026-12-05T15:33:22.552Z"
     }
   ],
   "recentItems": []

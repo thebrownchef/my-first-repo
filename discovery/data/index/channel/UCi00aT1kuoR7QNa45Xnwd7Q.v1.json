@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCi00aT1kuoR7QNa45Xnwd7Q",
   "title": "FTISLAND (FT아일랜드)",
   "thumb": "https://yt3.ggpht.com/ZpD4Z7oyC9rEfEXQqDgXMF4b4okuHF2Er1QBW2nCq0MRWTzjjiNXPC9dF19z1fdhRLooq0ho=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 1,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Memory in FTIsland",
       "url": "https://en.wikipedia.org/wiki/Memory_in_FTIsland",
       "firstSeenAt": "2026-11-09T16:12:20.261Z"
+    },
+    {
+      "id": "wiki:Cross & Change",
+      "type": "wikipedia",
+      "label": "Cross & Change",
+      "url": "https://en.wikipedia.org/wiki/Cross_%26_Change",
+      "firstSeenAt": "2026-12-05T15:33:22.553Z"
     }
   ],
   "recentItems": []

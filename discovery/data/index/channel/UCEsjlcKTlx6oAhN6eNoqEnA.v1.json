@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCEsjlcKTlx6oAhN6eNoqEnA",
   "title": "HKTVNetwork",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mK8re8JyjF4C8wqB0ScBVy4UnQs1Lm0JBFOYT2Elpylj4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.13,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Sexpedia",
       "url": "https://en.wikipedia.org/wiki/Sexpedia",
       "firstSeenAt": "2026-12-03T07:09:12.756Z"
+    },
+    {
+      "id": "wiki:Beyond the Rainbow (TV series)",
+      "type": "wikipedia",
+      "label": "Beyond the Rainbow (TV series)",
+      "url": "https://en.wikipedia.org/wiki/Beyond_the_Rainbow_(TV_series)",
+      "firstSeenAt": "2026-12-05T15:33:24.055Z"
     }
   ],
   "recentItems": []

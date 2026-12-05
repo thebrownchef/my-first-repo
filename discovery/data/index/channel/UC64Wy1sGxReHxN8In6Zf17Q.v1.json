@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UC64Wy1sGxReHxN8In6Zf17Q",
   "title": "princetonacademics",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mxUWZ0zex_4mxlYC5tbDUIiLWypf_Wa4A7OgZfYiAijQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "House Un-American Activities Committee",
       "url": "https://en.wikipedia.org/wiki/House_Un-American_Activities_Committee",
       "firstSeenAt": "2026-11-14T13:28:00.333Z"
+    },
+    {
+      "id": "channel:UCRipsLV_J_a4LLXHd8ZVsTw",
+      "type": "channel",
+      "label": "princetoncampuslife",
+      "url": "https://www.youtube.com/channel/UCRipsLV_J_a4LLXHd8ZVsTw",
+      "firstSeenAt": "2026-12-05T15:33:48.649Z"
     }
   ],
   "recentItems": []

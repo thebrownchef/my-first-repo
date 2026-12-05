@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCg_JwOXFtu3iEtbr4ttXm9g",
   "title": "PlayStation Europe",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k8IbowrU-zpk1MOdHegH5yHiBCeh_sifQufdqaJ56iU6I=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 2,
   "uploadsPerDay": 0.95,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Characters of The Last of Us (video game)",
       "url": "https://en.wikipedia.org/wiki/Characters_of_The_Last_of_Us_(video_game)",
       "firstSeenAt": "2026-11-29T15:29:27.374Z"
+    },
+    {
+      "id": "wiki:Neil Druckmann",
+      "type": "wikipedia",
+      "label": "Neil Druckmann",
+      "url": "https://en.wikipedia.org/wiki/Neil_Druckmann",
+      "firstSeenAt": "2026-12-05T15:33:24.056Z"
     }
   ],
   "recentItems": []

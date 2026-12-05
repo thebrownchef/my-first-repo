@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCy1UzIJf_Dog0vzLJUPLXHA",
   "title": "Brave New Films",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nPtOMsBtpQqj73nDNfilGjqgmMHTzFqRNwVCQ-lfzICLs=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.21,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Brave New Films",
       "url": "https://en.wikipedia.org/wiki/Brave_New_Films",
       "firstSeenAt": "2026-11-01T13:17:19.608Z"
+    },
+    {
+      "id": "channel:UCDGECor7yw2AkrgAcHkcJxQ",
+      "type": "channel",
+      "label": "The Nation",
+      "url": "https://www.youtube.com/channel/UCDGECor7yw2AkrgAcHkcJxQ",
+      "firstSeenAt": "2026-12-05T15:33:47.698Z"
     }
   ],
   "recentItems": []

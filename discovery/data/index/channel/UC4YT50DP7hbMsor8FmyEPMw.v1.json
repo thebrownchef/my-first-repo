@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UC4YT50DP7hbMsor8FmyEPMw",
   "title": "Victor Entertainment",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_m2PL5ucmZH8D9wYJuwQyoFNol_ezkx1P9f-NzPLhBA0m0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.77,
   "sources": [
@@ -50,6 +50,27 @@
       "label": "Me ga Aku Aiiro",
       "url": "https://en.wikipedia.org/wiki/Me_ga_Aku_Aiiro",
       "firstSeenAt": "2026-12-04T14:46:35.562Z"
+    },
+    {
+      "id": "wiki:Ultra Girl (band)",
+      "type": "wikipedia",
+      "label": "Ultra Girl (band)",
+      "url": "https://en.wikipedia.org/wiki/Ultra_Girl_(band)",
+      "firstSeenAt": "2026-12-05T15:33:20.360Z"
+    },
+    {
+      "id": "wiki:Kanon Tani",
+      "type": "wikipedia",
+      "label": "Kanon Tani",
+      "url": "https://en.wikipedia.org/wiki/Kanon_Tani",
+      "firstSeenAt": "2026-12-05T15:33:20.360Z"
+    },
+    {
+      "id": "wiki:Seiran Kobayashi",
+      "type": "wikipedia",
+      "label": "Seiran Kobayashi",
+      "url": "https://en.wikipedia.org/wiki/Seiran_Kobayashi",
+      "firstSeenAt": "2026-12-05T15:33:20.360Z"
     }
   ],
   "recentItems": []

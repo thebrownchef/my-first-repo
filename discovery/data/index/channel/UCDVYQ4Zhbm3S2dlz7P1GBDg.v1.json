@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
   "title": "NFL",
   "thumb": "https://yt3.ggpht.com/mTNz2WARw0gLIz_BM5cuB6oRAQCTapuIwiiAAHd-IeWMCfE_zNcRVOXt4N6c4YxJbQ_kibWOFg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 13.55,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "NFL Daily with Gregg Rosenthal",
       "url": "https://www.youtube.com/channel/UCdGdhYRjSX1TYLRvm87-jTA",
       "firstSeenAt": "2026-09-16T11:29:17.706Z"
+    },
+    {
+      "id": "wiki:Ickey Woods",
+      "type": "wikipedia",
+      "label": "Ickey Woods",
+      "url": "https://en.wikipedia.org/wiki/Ickey_Woods",
+      "firstSeenAt": "2026-12-05T15:33:22.552Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UC-nFnXfFtnNVna150WrJGPg",
   "title": "BrandonFlowersVEVO",
   "thumb": "https://yt3.ggpht.com/4q9UvFBU4nCqlRTlQw1zR0qePy_fmILMY8RMxUwfVHkrVqO5PRAXaBAw-Ww4QL15VZDpAVA7=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 1,
   "uploadsPerDay": 0,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Crossfire (Brandon Flowers song)",
       "url": "https://en.wikipedia.org/wiki/Crossfire_(Brandon_Flowers_song)",
       "firstSeenAt": "2026-12-04T14:46:33.610Z"
+    },
+    {
+      "id": "wiki:Lonely Town (Brandon Flowers song)",
+      "type": "wikipedia",
+      "label": "Lonely Town (Brandon Flowers song)",
+      "url": "https://en.wikipedia.org/wiki/Lonely_Town_(Brandon_Flowers_song)",
+      "firstSeenAt": "2026-12-05T15:33:20.360Z"
     }
   ],
   "recentItems": []

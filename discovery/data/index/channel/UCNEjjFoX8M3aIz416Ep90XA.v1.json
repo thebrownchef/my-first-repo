@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCNEjjFoX8M3aIz416Ep90XA",
   "title": "RealVIXX",
   "thumb": "https://yt3.ggpht.com/LFb9ASGazGZ8hIJE7r3GvFT_5EE2cD8N6tza3VNdPrbsxHEWMwhf50fCM1TQn9sP5EjYoC-Xjv8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 1,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -36,6 +36,34 @@
       "label": "Boys' Record",
       "url": "https://en.wikipedia.org/wiki/Boys'_Record",
       "firstSeenAt": "2026-12-04T14:46:30.975Z"
+    },
+    {
+      "id": "wiki:Eternity (VIXX song)",
+      "type": "wikipedia",
+      "label": "Eternity (VIXX song)",
+      "url": "https://en.wikipedia.org/wiki/Eternity_(VIXX_song)",
+      "firstSeenAt": "2026-12-05T15:33:22.552Z"
+    },
+    {
+      "id": "wiki:Hyde (EP)",
+      "type": "wikipedia",
+      "label": "Hyde (EP)",
+      "url": "https://en.wikipedia.org/wiki/Hyde_(EP)",
+      "firstSeenAt": "2026-12-05T15:33:24.056Z"
+    },
+    {
+      "id": "wiki:Voodoo (VIXX album)",
+      "type": "wikipedia",
+      "label": "Voodoo (VIXX album)",
+      "url": "https://en.wikipedia.org/wiki/Voodoo_(VIXX_album)",
+      "firstSeenAt": "2026-12-05T15:33:24.056Z"
+    },
+    {
+      "id": "wiki:Error (VIXX EP)",
+      "type": "wikipedia",
+      "label": "Error (VIXX EP)",
+      "url": "https://en.wikipedia.org/wiki/Error_(VIXX_EP)",
+      "firstSeenAt": "2026-12-05T15:33:24.056Z"
     }
   ],
   "recentItems": []

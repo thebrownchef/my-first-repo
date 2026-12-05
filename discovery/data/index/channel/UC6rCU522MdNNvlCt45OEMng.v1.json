@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UC6rCU522MdNNvlCt45OEMng",
   "title": "Digital Spy",
   "thumb": "https://yt3.ggpht.com/XKe9-NWAlSasBzCWyiMpStvbFqvqf6PRuubUFpcGpgHv8s4bCRBHrqU-Q9Mohim4KIDvYTJy=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.45,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Norman Stansfield",
       "url": "https://en.wikipedia.org/wiki/Norman_Stansfield",
       "firstSeenAt": "2026-11-29T15:29:27.374Z"
+    },
+    {
+      "id": "wiki:Production of Harry Potter and the Deathly Hallows",
+      "type": "wikipedia",
+      "label": "Production of Harry Potter and the Deathly Hallows",
+      "url": "https://en.wikipedia.org/wiki/Production_of_Harry_Potter_and_the_Deathly_Hallows",
+      "firstSeenAt": "2026-12-05T15:33:20.361Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCsoPu95aN_ODIxTDkfxVtZg",
   "title": "The Jim Henson Company",
   "thumb": "https://yt3.ggpht.com/OJ7DJ8h15iYV30RY7RmyueSxEDZ5yMseopklXel3a1yLZMPoDgch86KGpzfmZCVNNDSFjzdD-A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.21,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Michael Moschen",
       "url": "https://en.wikipedia.org/wiki/Michael_Moschen",
       "firstSeenAt": "2026-10-16T11:19:22.905Z"
+    },
+    {
+      "id": "channel:UCPt2hX8TkXcyxdWx7IaQG1w",
+      "type": "channel",
+      "label": "kidsmusicCYP",
+      "url": "https://www.youtube.com/channel/UCPt2hX8TkXcyxdWx7IaQG1w",
+      "firstSeenAt": "2026-12-05T15:33:44.834Z"
     }
   ],
   "recentItems": []

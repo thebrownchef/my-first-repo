@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UC5ujvySyX2svDmsle_--dpA",
   "title": "CBC",
   "thumb": "https://yt3.ggpht.com/4rTVlf4JztIDo3-br5vxyn19V8YuIveL4IhOQxzZdzDDE6SMqA8Zut1N-VeToaylNnE5pajN9A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 2,
   "uploadsPerDay": 1.26,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Betty Friedan",
       "url": "https://en.wikipedia.org/wiki/Betty_Friedan",
       "firstSeenAt": "2026-12-04T14:46:30.977Z"
+    },
+    {
+      "id": "wiki:Linda Evangelista",
+      "type": "wikipedia",
+      "label": "Linda Evangelista",
+      "url": "https://en.wikipedia.org/wiki/Linda_Evangelista",
+      "firstSeenAt": "2026-12-05T15:33:20.361Z"
     }
   ],
   "recentItems": []

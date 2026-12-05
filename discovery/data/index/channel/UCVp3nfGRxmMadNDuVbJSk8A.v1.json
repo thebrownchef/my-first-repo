@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCVp3nfGRxmMadNDuVbJSk8A",
   "title": "Wiz Khalifa",
   "thumb": "https://yt3.ggpht.com/LZwX8hX3grUXHDAbNxoMmsCqHUUAmfhKRbAJQbIcuHxdZ6SHVa7rKxZe9nDTVGCl8vxzj5zWkw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.14,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Go Hard or Go Home (song)",
       "url": "https://en.wikipedia.org/wiki/Go_Hard_or_Go_Home_(song)",
       "firstSeenAt": "2026-11-30T19:05:22.813Z"
+    },
+    {
+      "id": "wiki:Wiz Khalifa discography",
+      "type": "wikipedia",
+      "label": "Wiz Khalifa discography",
+      "url": "https://en.wikipedia.org/wiki/Wiz_Khalifa_discography",
+      "firstSeenAt": "2026-12-05T15:33:24.056Z"
     }
   ],
   "recentItems": []

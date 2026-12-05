@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCxOjoraUPd0Dq9PAyIhC6tQ",
   "title": "Perfume",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nORiN9cWGy9-DgCc3L_CPSlUBHYtPRaUY80hS26Sg1Nw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "Level3 (Perfume album)",
       "url": "https://en.wikipedia.org/wiki/Level3_(Perfume_album)",
       "firstSeenAt": "2026-12-04T14:46:33.611Z"
+    },
+    {
+      "id": "wiki:Relax in the City/Pick Me Up",
+      "type": "wikipedia",
+      "label": "Relax in the City/Pick Me Up",
+      "url": "https://en.wikipedia.org/wiki/Relax_in_the_City%2FPick_Me_Up",
+      "firstSeenAt": "2026-12-05T15:33:20.361Z"
     }
   ],
   "recentItems": []

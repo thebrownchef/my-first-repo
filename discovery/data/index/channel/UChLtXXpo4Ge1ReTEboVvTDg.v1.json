@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UChLtXXpo4Ge1ReTEboVvTDg",
   "title": "Global News",
   "thumb": "https://yt3.ggpht.com/0HLQQOWZ7NCOsJIicFg_3UgyWCg4C_LK27PIAqReZlvkVYY0dp8QzGhp57FON4QeJTH5IrYlCw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 8.66,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Ready or Not (Bridgit Mendler song)",
       "url": "https://en.wikipedia.org/wiki/Ready_or_Not_(Bridgit_Mendler_song)",
       "firstSeenAt": "2026-11-04T14:28:05.801Z"
+    },
+    {
+      "id": "wiki:European Union ban on seal products",
+      "type": "wikipedia",
+      "label": "European Union ban on seal products",
+      "url": "https://en.wikipedia.org/wiki/European_Union_ban_on_seal_products",
+      "firstSeenAt": "2026-12-05T15:33:20.360Z"
     }
   ],
   "recentItems": []

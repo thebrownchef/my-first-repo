@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UC1Zg3lhgb1zGnQGoh3SouWw",
   "title": "Larry Hatteberg",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_loN4kHiA0CJzhKcP0_SUUZAldjzt4SmB5uhH8hMyHf6NI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 32,
-  "distinctSourceCount": 32,
+  "score": 33,
+  "distinctSourceCount": 33,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -232,6 +232,13 @@
       "label": "Concordia, Kansas",
       "url": "https://en.wikipedia.org/wiki/Concordia%2C_Kansas",
       "firstSeenAt": "2026-12-04T14:46:33.611Z"
+    },
+    {
+      "id": "wiki:Greensburg, Kansas",
+      "type": "wikipedia",
+      "label": "Greensburg, Kansas",
+      "url": "https://en.wikipedia.org/wiki/Greensburg%2C_Kansas",
+      "firstSeenAt": "2026-12-05T15:33:24.056Z"
     }
   ],
   "recentItems": [

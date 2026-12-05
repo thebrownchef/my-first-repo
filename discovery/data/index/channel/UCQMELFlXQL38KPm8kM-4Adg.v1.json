@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCQMELFlXQL38KPm8kM-4Adg",
   "title": "Jay Leno's Garage",
   "thumb": "https://yt3.ggpht.com/E8nM-FEvMMcf0JOxhamilnX-oiKrtU0IEFGPY8M7dw_DOmAc2IYHE0sJNQtOBu-WKNwbCemK=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.24,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Jaguar XKSS",
       "url": "https://en.wikipedia.org/wiki/Jaguar_XKSS",
       "firstSeenAt": "2026-11-11T14:16:18.277Z"
+    },
+    {
+      "id": "wiki:Davis Divan",
+      "type": "wikipedia",
+      "label": "Davis Divan",
+      "url": "https://en.wikipedia.org/wiki/Davis_Divan",
+      "firstSeenAt": "2026-12-05T15:33:20.360Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCNqs2VoY5KXMeOm4wo5U2Lw",
   "title": "OfMonstersAndMenVEVO",
   "thumb": "https://yt3.ggpht.com/XyjESWT2l1vpvJC5r9BXPJGK94R1uaOPL38yOg4CaI3Hnm1aOkUHoQQfqGymHL0V8xyxzpqxDA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Crystals (song)",
       "url": "https://en.wikipedia.org/wiki/Crystals_(song)",
       "firstSeenAt": "2026-12-02T02:16:54.872Z"
+    },
+    {
+      "id": "wiki:I of the Storm",
+      "type": "wikipedia",
+      "label": "I of the Storm",
+      "url": "https://en.wikipedia.org/wiki/I_of_the_Storm",
+      "firstSeenAt": "2026-12-05T15:33:20.361Z"
     }
   ],
   "recentItems": []

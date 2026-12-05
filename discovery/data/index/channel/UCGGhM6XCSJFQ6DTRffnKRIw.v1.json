@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCGGhM6XCSJFQ6DTRffnKRIw",
   "title": "Muse",
   "thumb": "https://yt3.ggpht.com/UD0mr1fKL_mIy_BsJt7pUFFe2Ug-jm4ym17zQPnFbJeaIwaRSsfA9rD8EVDgBat-8eQPggOMhg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 1,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "Dead Inside (Muse song)",
       "url": "https://en.wikipedia.org/wiki/Dead_Inside_(Muse_song)",
       "firstSeenAt": "2026-12-02T02:16:56.643Z"
+    },
+    {
+      "id": "wiki:Muse (band)",
+      "type": "wikipedia",
+      "label": "Muse (band)",
+      "url": "https://en.wikipedia.org/wiki/Muse_(band)",
+      "firstSeenAt": "2026-12-05T15:33:20.361Z"
     }
   ],
   "recentItems": []

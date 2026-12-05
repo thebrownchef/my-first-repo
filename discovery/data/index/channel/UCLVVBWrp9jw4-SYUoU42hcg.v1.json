@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCLVVBWrp9jw4-SYUoU42hcg",
   "title": "Robin Schulz",
   "thumb": "https://yt3.ggpht.com/OjH7XVgSfRsPXJoZ4RIZmgzfxUo1_3I6tWV7j4D_0OYoB98LnpovoiG_psBvI5EfvjjcnQsJ1w=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.13,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Headlights (Robin Schulz song)",
       "url": "https://en.wikipedia.org/wiki/Headlights_(Robin_Schulz_song)",
       "firstSeenAt": "2026-12-04T14:46:33.610Z"
+    },
+    {
+      "id": "wiki:Willst du",
+      "type": "wikipedia",
+      "label": "Willst du",
+      "url": "https://en.wikipedia.org/wiki/Willst_du",
+      "firstSeenAt": "2026-12-05T15:33:24.056Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCHS5XKgf2FCBF8pZllE_bjw",
   "title": "Royal Ballet and Opera",
   "thumb": "https://yt3.ggpht.com/zRmC8qRMzimy6KQUWyTdxbFUsMhacSJo8GRYFtJLkHO7rq3PvCKwBtQ2wThHuwlljB_FLKo-Fx0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 2,
   "uploadsPerDay": 0.41,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Bourrée",
       "url": "https://en.wikipedia.org/wiki/Bourr%C3%A9e",
       "firstSeenAt": "2026-12-02T02:16:56.643Z"
+    },
+    {
+      "id": "wiki:Marguerite and Armand",
+      "type": "wikipedia",
+      "label": "Marguerite and Armand",
+      "url": "https://en.wikipedia.org/wiki/Marguerite_and_Armand",
+      "firstSeenAt": "2026-12-05T15:33:20.361Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCF4LEacx9sDvAbEJnlaJfKQ",
   "title": "KPIX | CBS NEWS BAY AREA",
   "thumb": "https://yt3.ggpht.com/KqK-tCP14z1MREd2jAEYn02A0qhg_fT1AQCwUcqIZZ0XCFqkFu301MdsUPJbj4ZZpOStfbDsEw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 14.09,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "CBS News",
       "url": "https://www.youtube.com/channel/UC8p1vwvWtl6T73JiExfWs1g",
       "firstSeenAt": "2026-09-21T12:45:08.974Z"
+    },
+    {
+      "id": "wiki:Tracie Collins",
+      "type": "wikipedia",
+      "label": "Tracie Collins",
+      "url": "https://en.wikipedia.org/wiki/Tracie_Collins",
+      "firstSeenAt": "2026-12-05T15:33:20.361Z"
     }
   ],
   "recentItems": []

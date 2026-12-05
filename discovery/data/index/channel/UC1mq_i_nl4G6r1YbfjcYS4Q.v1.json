@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UC1mq_i_nl4G6r1YbfjcYS4Q",
   "title": "CurzonRoad",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k3JiHKyimEvG71EBRwDZHFrhkuo0e4BnTcKIH27eGUxyo=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 1,
   "uploadsPerDay": 0.16,
   "sources": [
@@ -71,6 +71,20 @@
       "label": "Anna Case",
       "url": "https://en.wikipedia.org/wiki/Anna_Case",
       "firstSeenAt": "2026-11-12T15:08:34.646Z"
+    },
+    {
+      "id": "wiki:Robert C. Hilliard (actor)",
+      "type": "wikipedia",
+      "label": "Robert C. Hilliard (actor)",
+      "url": "https://en.wikipedia.org/wiki/Robert_C._Hilliard_(actor)",
+      "firstSeenAt": "2026-12-05T15:33:24.055Z"
+    },
+    {
+      "id": "wiki:A Fool There Was (1915 film)",
+      "type": "wikipedia",
+      "label": "A Fool There Was (1915 film)",
+      "url": "https://en.wikipedia.org/wiki/A_Fool_There_Was_(1915_film)",
+      "firstSeenAt": "2026-12-05T15:33:24.055Z"
     }
   ],
   "recentItems": []

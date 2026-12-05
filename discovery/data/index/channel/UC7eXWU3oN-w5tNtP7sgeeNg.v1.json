@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UC7eXWU3oN-w5tNtP7sgeeNg",
   "title": "ayumi hamasaki",
   "thumb": "https://yt3.ggpht.com/cH_e4K5pneDMcYiJxRgQKj7Y0lhSIDbECVJnKmT4yVBP2-JsKa9rAx0fi0L7CsKnAuNi-bZtzQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Audience (Ayumi Hamasaki song)",
       "url": "https://en.wikipedia.org/wiki/Audience_(Ayumi_Hamasaki_song)",
       "firstSeenAt": "2026-12-03T07:09:12.756Z"
+    },
+    {
+      "id": "wiki:Zutto.../Last Minute/Walk",
+      "type": "wikipedia",
+      "label": "Zutto.../Last Minute/Walk",
+      "url": "https://en.wikipedia.org/wiki/Zutto...%2FLast_Minute%2FWalk",
+      "firstSeenAt": "2026-12-05T15:33:22.552Z"
     }
   ],
   "recentItems": []

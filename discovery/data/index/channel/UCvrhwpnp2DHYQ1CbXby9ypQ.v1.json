@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCvrhwpnp2DHYQ1CbXby9ypQ",
   "title": "Vijay Television",
   "thumb": "https://yt3.ggpht.com/51CujRpGuudc87gHFhhpRD-tSGPzO0oqAMaDovDZoj-nEgl5lQca5_lC7u62Pn_fTIc2pfIA6UU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
-  "uploadsPerDay": 20.83,
+  "uploadsPerDay": 20.88,
   "sources": [
     {
       "id": "wiki:Handel Manuel",
@@ -29,6 +29,13 @@
       "label": "Padayappa",
       "url": "https://en.wikipedia.org/wiki/Padayappa",
       "firstSeenAt": "2026-11-26T16:50:47.285Z"
+    },
+    {
+      "id": "wiki:Samayal Samayal with Venkatesh Bhat",
+      "type": "wikipedia",
+      "label": "Samayal Samayal with Venkatesh Bhat",
+      "url": "https://en.wikipedia.org/wiki/Samayal_Samayal_with_Venkatesh_Bhat",
+      "firstSeenAt": "2026-12-05T15:33:20.840Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCGwuxdEeCf0TIA2RbPOj-8g",
   "title": "Stanford Graduate School of Business",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lWoHJNSE1UPPiFdCG4_aQZ1apKXrKI7nZ_sFlKwhNwRl0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.6,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Donna Dubinsky",
       "url": "https://en.wikipedia.org/wiki/Donna_Dubinsky",
       "firstSeenAt": "2026-11-21T14:36:42.573Z"
+    },
+    {
+      "id": "wiki:T. A. Barron",
+      "type": "wikipedia",
+      "label": "T. A. Barron",
+      "url": "https://en.wikipedia.org/wiki/T._A._Barron",
+      "firstSeenAt": "2026-12-05T15:33:24.055Z"
     }
   ],
   "recentItems": []

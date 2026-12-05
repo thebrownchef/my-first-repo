@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCKBaOK2MuDY541UHO7Tutkw",
   "title": "irishmusiccentral",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kefD1mAv8YlV8ieP8FIAmsVk5wqXtcDjOjEfL5zu8EjLw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.06,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Night on My Side",
       "url": "https://en.wikipedia.org/wiki/Night_on_My_Side",
       "firstSeenAt": "2026-12-04T14:46:30.976Z"
+    },
+    {
+      "id": "wiki:Undercover (song)",
+      "type": "wikipedia",
+      "label": "Undercover (song)",
+      "url": "https://en.wikipedia.org/wiki/Undercover_(song)",
+      "firstSeenAt": "2026-12-05T15:33:24.056Z"
     }
   ],
   "recentItems": []

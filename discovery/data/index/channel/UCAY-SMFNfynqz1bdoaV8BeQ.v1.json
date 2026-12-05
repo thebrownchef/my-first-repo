@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:47:44.235Z",
+  "generatedAt": "2026-12-05T15:34:45.767Z",
   "id": "UCAY-SMFNfynqz1bdoaV8BeQ",
   "title": "NASA Goddard",
   "thumb": "https://yt3.ggpht.com/EJZ484Y7xcwd36EuhEch1x-nwH5I0YkQ3PSSDCxNOebH4N8zaiQtTI6h3fHAsNfTHiSzJ1uaVWg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 2,
   "uploadsPerDay": 0.34,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Mineral dust",
       "url": "https://en.wikipedia.org/wiki/Mineral_dust",
       "firstSeenAt": "2026-11-30T19:05:22.814Z"
+    },
+    {
+      "id": "wiki:Martin Lass",
+      "type": "wikipedia",
+      "label": "Martin Lass",
+      "url": "https://en.wikipedia.org/wiki/Martin_Lass",
+      "firstSeenAt": "2026-12-05T15:33:22.552Z"
     }
   ],
   "recentItems": []
