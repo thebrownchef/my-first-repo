@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UC4Dq9cxEDnM5WRtJyKlgEyg",
   "title": "Airbus Helicopters",
   "thumb": "https://yt3.ggpht.com/rNgCRIjXObyrgO5TelAMzv2_ALrPEDmiY3b1lVnG9RNuoS1ELb_i0EvF1Xlh1mztPlbqRcucMQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Eurocopter EC130",
       "url": "https://en.wikipedia.org/wiki/Eurocopter_EC130",
       "firstSeenAt": "2026-12-04T14:46:35.561Z"
+    },
+    {
+      "id": "wiki:Eurocopter EC225 Super Puma",
+      "type": "wikipedia",
+      "label": "Eurocopter EC225 Super Puma",
+      "url": "https://en.wikipedia.org/wiki/Eurocopter_EC225_Super_Puma",
+      "firstSeenAt": "2026-12-06T15:36:28.726Z"
     }
   ],
   "recentItems": []

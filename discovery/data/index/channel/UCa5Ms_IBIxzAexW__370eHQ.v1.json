@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCa5Ms_IBIxzAexW__370eHQ",
   "title": "Loreen",
   "thumb": "https://yt3.ggpht.com/mXn6EWzcfY2YsA7aYwFG5UCiTlDzWNRLKnvjp6ziwS91Axtt1dMMGrxoe1Xxsem0KlkvG61Gmw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "We Got the Power (Loreen song)",
       "url": "https://en.wikipedia.org/wiki/We_Got_the_Power_(Loreen_song)",
       "firstSeenAt": "2026-11-04T14:28:05.801Z"
+    },
+    {
+      "id": "wiki:Paper Light (Higher)",
+      "type": "wikipedia",
+      "label": "Paper Light (Higher)",
+      "url": "https://en.wikipedia.org/wiki/Paper_Light_(Higher)",
+      "firstSeenAt": "2026-12-06T15:36:24.336Z"
     }
   ],
   "recentItems": []

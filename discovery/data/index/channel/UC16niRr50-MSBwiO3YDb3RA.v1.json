@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UC16niRr50-MSBwiO3YDb3RA",
   "title": "BBC News",
   "thumb": "https://yt3.ggpht.com/v4JamQ9B-PUiJHjmZQs9UwTaoLQW8vijJMMpV5QvA2wHQ6iwWM8Q1s6O4jgTl0dtDigVWAi7SA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 0,
   "uploadsPerDay": 4.39,
   "sources": [
@@ -106,6 +106,13 @@
       "label": "2014 pro-Russian unrest in Ukraine",
       "url": "https://en.wikipedia.org/wiki/2014_pro-Russian_unrest_in_Ukraine",
       "firstSeenAt": "2026-12-03T07:09:12.756Z"
+    },
+    {
+      "id": "wiki:Great Wall of Sand",
+      "type": "wikipedia",
+      "label": "Great Wall of Sand",
+      "url": "https://en.wikipedia.org/wiki/Great_Wall_of_Sand",
+      "firstSeenAt": "2026-12-06T15:36:28.725Z"
     }
   ],
   "recentItems": []

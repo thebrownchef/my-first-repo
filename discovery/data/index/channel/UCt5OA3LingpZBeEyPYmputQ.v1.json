@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "id": "UCt5OA3LingpZBeEyPYmputQ",
+  "title": "New Scientist",
+  "thumb": "https://yt3.ggpht.com/ytc/AIdro_nyxhbSW03VTQ4gwRlGcVuZs6wLzV97VEZhF2a7TezLX9aM=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 1,
+  "uploadsPerDay": 0.7,
+  "sources": [
+    {
+      "id": "channel:UC03JkcIx6jNK5IviHK6dT2A",
+      "type": "channel",
+      "label": "LibertyInOurTime",
+      "url": "https://www.youtube.com/channel/UC03JkcIx6jNK5IviHK6dT2A",
+      "firstSeenAt": "2026-10-26T12:57:00.803Z"
+    },
+    {
+      "id": "wiki:The Night Café",
+      "type": "wikipedia",
+      "label": "The Night Café",
+      "url": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+      "firstSeenAt": "2026-12-06T15:36:26.561Z"
+    }
+  ],
+  "recentItems": []
+}

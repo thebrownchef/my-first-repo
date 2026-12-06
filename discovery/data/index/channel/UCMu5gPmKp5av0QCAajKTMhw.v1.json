@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCMu5gPmKp5av0QCAajKTMhw",
   "title": "ERB",
   "thumb": "https://yt3.ggpht.com/Ld2BD3gMo62U2fADeFk0jXauQkqElTtFfkmloIJcN7zk94qG68em0jabsHUYtXQkeO5i4WxCHLg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Barack Obama vs. Mitt Romney (song)",
       "url": "https://en.wikipedia.org/wiki/Barack_Obama_vs._Mitt_Romney_(song)",
       "firstSeenAt": "2026-10-31T12:22:02.269Z"
+    },
+    {
+      "id": "wiki:Epic Rap Battles of History",
+      "type": "wikipedia",
+      "label": "Epic Rap Battles of History",
+      "url": "https://en.wikipedia.org/wiki/Epic_Rap_Battles_of_History",
+      "firstSeenAt": "2026-12-06T15:36:28.726Z"
     }
   ],
   "recentItems": []

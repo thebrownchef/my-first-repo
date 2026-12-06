@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UC3XTzVzaHQEd30rQbuvCtTQ",
   "title": "LastWeekTonight",
   "thumb": "https://yt3.ggpht.com/QaQBhlazp19dgOWR8qsqBUmfR1HgDoonchOyWoZAlW68nT6ezDQ75nPdwKT1fjR74uYSvlgX=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
-  "hop": 1,
-  "uploadsPerDay": 0.25,
+  "score": 8,
+  "distinctSourceCount": 8,
+  "hop": 0,
+  "uploadsPerDay": 0.26,
   "sources": [
     {
       "id": "channel:UC2FYk45tydEEiKs-btM0oxQ",
@@ -50,6 +50,20 @@
       "label": "Bust of Edward Snowden",
       "url": "https://en.wikipedia.org/wiki/Bust_of_Edward_Snowden",
       "firstSeenAt": "2026-12-03T07:09:12.757Z"
+    },
+    {
+      "id": "wiki:Last Week Tonight with John Oliver",
+      "type": "wikipedia",
+      "label": "Last Week Tonight with John Oliver",
+      "url": "https://en.wikipedia.org/wiki/Last_Week_Tonight_with_John_Oliver",
+      "firstSeenAt": "2026-12-06T15:36:25.154Z"
+    },
+    {
+      "id": "wiki:Pilgrim's Pride",
+      "type": "wikipedia",
+      "label": "Pilgrim's Pride",
+      "url": "https://en.wikipedia.org/wiki/Pilgrim's_Pride",
+      "firstSeenAt": "2026-12-06T15:36:26.561Z"
     }
   ],
   "recentItems": []

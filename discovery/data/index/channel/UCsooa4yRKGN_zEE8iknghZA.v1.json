@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCsooa4yRKGN_zEE8iknghZA",
   "title": "TED-Ed",
   "thumb": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 1,
   "uploadsPerDay": 0.42,
   "sources": [
@@ -64,6 +64,20 @@
       "label": "LibertyInOurTime",
       "url": "https://www.youtube.com/channel/UC03JkcIx6jNK5IviHK6dT2A",
       "firstSeenAt": "2026-10-26T12:57:00.806Z"
+    },
+    {
+      "id": "wiki:Noxious weed",
+      "type": "wikipedia",
+      "label": "Noxious weed",
+      "url": "https://en.wikipedia.org/wiki/Noxious_weed",
+      "firstSeenAt": "2026-12-06T15:36:28.726Z"
+    },
+    {
+      "id": "wiki:Caulerpa taxifolia",
+      "type": "wikipedia",
+      "label": "Caulerpa taxifolia",
+      "url": "https://en.wikipedia.org/wiki/Caulerpa_taxifolia",
+      "firstSeenAt": "2026-12-06T15:36:28.726Z"
     }
   ],
   "recentItems": []

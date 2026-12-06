@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCwB5KF7QHLk-d7m4rw4drnQ",
   "title": "Ministerio de Cultura",
   "thumb": "https://yt3.ggpht.com/vQZm2NMJdwRQp9wljCvQFjQxucnGnoNUWMnFBGmDnKbYYytHCs7L8TpxClOYMhCcgI1fGwQc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.8,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "List of films produced in the Spanish Revolution",
       "url": "https://en.wikipedia.org/wiki/List_of_films_produced_in_the_Spanish_Revolution",
       "firstSeenAt": "2026-11-26T16:50:44.833Z"
+    },
+    {
+      "id": "wiki:Mike Alfreds",
+      "type": "wikipedia",
+      "label": "Mike Alfreds",
+      "url": "https://en.wikipedia.org/wiki/Mike_Alfreds",
+      "firstSeenAt": "2026-12-06T15:36:26.561Z"
     }
   ],
   "recentItems": []

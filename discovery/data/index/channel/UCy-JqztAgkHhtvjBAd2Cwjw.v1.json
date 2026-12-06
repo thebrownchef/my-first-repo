@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCy-JqztAgkHhtvjBAd2Cwjw",
   "title": "WhatsOnStage",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lbrYXiccq3DckFYf8jiy9AXhRDeXaV8nbYpZhseYKmg0U=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.56,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Yarico",
       "url": "https://en.wikipedia.org/wiki/Yarico",
       "firstSeenAt": "2026-12-05T15:33:24.055Z"
+    },
+    {
+      "id": "wiki:School of Comedy",
+      "type": "wikipedia",
+      "label": "School of Comedy",
+      "url": "https://en.wikipedia.org/wiki/School_of_Comedy",
+      "firstSeenAt": "2026-12-06T15:36:26.561Z"
     }
   ],
   "recentItems": []

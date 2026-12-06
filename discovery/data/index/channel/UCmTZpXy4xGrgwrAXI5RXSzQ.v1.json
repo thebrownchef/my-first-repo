@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCmTZpXy4xGrgwrAXI5RXSzQ",
   "title": "WATCHit UVU",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kd9900fQ-Ps-2ICW1Nkd97tOQWo2i934axsAHsOYmzGg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,20 @@
       "label": "2015 BYU Cougars softball team",
       "url": "https://en.wikipedia.org/wiki/2015_BYU_Cougars_softball_team",
       "firstSeenAt": "2026-12-05T15:33:20.360Z"
+    },
+    {
+      "id": "wiki:2014–15 Utah Valley Wolverines men's basketball team",
+      "type": "wikipedia",
+      "label": "2014–15 Utah Valley Wolverines men's basketball team",
+      "url": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Utah_Valley_Wolverines_men's_basketball_team",
+      "firstSeenAt": "2026-12-06T15:36:24.957Z"
+    },
+    {
+      "id": "wiki:2014–15 Texas–Pan American Broncs men's basketball team",
+      "type": "wikipedia",
+      "label": "2014–15 Texas–Pan American Broncs men's basketball team",
+      "url": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Texas%E2%80%93Pan_American_Broncs_men's_basketball_team",
+      "firstSeenAt": "2026-12-06T15:36:25.101Z"
     }
   ],
   "recentItems": []

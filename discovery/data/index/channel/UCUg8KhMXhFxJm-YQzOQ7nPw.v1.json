@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCUg8KhMXhFxJm-YQzOQ7nPw",
   "title": "James Blunt",
   "thumb": "https://yt3.ggpht.com/Be7xcUW1l9nVIOkU1qvXu38a7jTphRvqC9dglglCtyHe59oSB7Mzf0_YeQ-6N8_2gPrm64DbGA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Heart to Heart (James Blunt song)",
       "url": "https://en.wikipedia.org/wiki/Heart_to_Heart_(James_Blunt_song)",
       "firstSeenAt": "2026-11-07T12:56:33.840Z"
+    },
+    {
+      "id": "wiki:You're Beautiful",
+      "type": "wikipedia",
+      "label": "You're Beautiful",
+      "url": "https://en.wikipedia.org/wiki/You're_Beautiful",
+      "firstSeenAt": "2026-12-06T15:36:28.726Z"
     }
   ],
   "recentItems": []

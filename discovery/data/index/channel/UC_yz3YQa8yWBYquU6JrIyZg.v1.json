@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UC_yz3YQa8yWBYquU6JrIyZg",
   "title": "JessieWareVEVO",
   "thumb": "https://yt3.ggpht.com/DCBegL_6Z9p_fW1PwNVdVH6MZ3W_VzfJKxrrNn9etDnFVmTANUqXkrmrd6AoEn2KgYl5AjwLzw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Tough Love (Jessie Ware album)",
       "url": "https://en.wikipedia.org/wiki/Tough_Love_(Jessie_Ware_album)",
       "firstSeenAt": "2026-12-04T14:46:35.562Z"
+    },
+    {
+      "id": "wiki:Champagne Kisses",
+      "type": "wikipedia",
+      "label": "Champagne Kisses",
+      "url": "https://en.wikipedia.org/wiki/Champagne_Kisses",
+      "firstSeenAt": "2026-12-06T15:36:24.336Z"
     }
   ],
   "recentItems": []

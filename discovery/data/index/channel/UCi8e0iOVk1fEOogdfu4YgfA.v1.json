@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCi8e0iOVk1fEOogdfu4YgfA",
   "title": "Rotten Tomatoes Trailers",
   "thumb": "https://yt3.ggpht.com/Cl5Kc-X9mgoghyYlK2D4kIJFbTuIPbbr7YCy27t3et3IcxlLPPlc1Y8VbNA2EMSAPBV_XYOvHw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 23,
-  "distinctSourceCount": 23,
+  "score": 26,
+  "distinctSourceCount": 26,
   "hop": 0,
   "uploadsPerDay": 2.4,
   "sources": [
@@ -169,6 +169,27 @@
       "label": "L.A. Slasher",
       "url": "https://en.wikipedia.org/wiki/L.A._Slasher",
       "firstSeenAt": "2026-11-26T16:50:49.969Z"
+    },
+    {
+      "id": "wiki:Hush, Hush, Hush, Here Comes the Bogeyman",
+      "type": "wikipedia",
+      "label": "Hush, Hush, Hush, Here Comes the Bogeyman",
+      "url": "https://en.wikipedia.org/wiki/Hush%2C_Hush%2C_Hush%2C_Here_Comes_the_Bogeyman",
+      "firstSeenAt": "2026-12-06T15:36:24.336Z"
+    },
+    {
+      "id": "wiki:Maggie (film)",
+      "type": "wikipedia",
+      "label": "Maggie (film)",
+      "url": "https://en.wikipedia.org/wiki/Maggie_(film)",
+      "firstSeenAt": "2026-12-06T15:36:28.725Z"
+    },
+    {
+      "id": "wiki:Chocolate City (film)",
+      "type": "wikipedia",
+      "label": "Chocolate City (film)",
+      "url": "https://en.wikipedia.org/wiki/Chocolate_City_(film)",
+      "firstSeenAt": "2026-12-06T15:36:28.726Z"
     }
   ],
   "recentItems": [

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UC-P24gdQprBEs4jClRoX-wA",
   "title": "StereophonicsVEVO",
   "thumb": "https://yt3.ggpht.com/_zS9utYq847fYNz9e5m0HF_DBxFvxA8OCJk67kczaBocnGHz6qg52SLuVqlnYd4O-b9B-Lroo0A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 25,
-  "distinctSourceCount": 25,
+  "score": 26,
+  "distinctSourceCount": 26,
   "hop": 2,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -183,6 +183,13 @@
       "label": "Vegas Two Times",
       "url": "https://en.wikipedia.org/wiki/Vegas_Two_Times",
       "firstSeenAt": "2026-11-15T13:53:33.394Z"
+    },
+    {
+      "id": "wiki:Keep the Village Alive",
+      "type": "wikipedia",
+      "label": "Keep the Village Alive",
+      "url": "https://en.wikipedia.org/wiki/Keep_the_Village_Alive",
+      "firstSeenAt": "2026-12-06T15:36:24.336Z"
     }
   ],
   "recentItems": [

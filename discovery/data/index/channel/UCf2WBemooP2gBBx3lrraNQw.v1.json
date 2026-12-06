@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCf2WBemooP2gBBx3lrraNQw",
   "title": "blink182VEVO",
   "thumb": "https://yt3.ggpht.com/LibG3wCv6pzHURjVeCmLEXZ07NF9vBk3GobIYdCOA734aG3QObFaMnnVGwoeDpfMxh_V2dU6WR4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 15,
-  "distinctSourceCount": 15,
+  "score": 16,
+  "distinctSourceCount": 16,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -113,6 +113,13 @@
       "label": "What's My Age Again?",
       "url": "https://en.wikipedia.org/wiki/What's_My_Age_Again%3F",
       "firstSeenAt": "2026-11-09T16:12:22.803Z"
+    },
+    {
+      "id": "wiki:Westlake High School (California)",
+      "type": "wikipedia",
+      "label": "Westlake High School (California)",
+      "url": "https://en.wikipedia.org/wiki/Westlake_High_School_(California)",
+      "firstSeenAt": "2026-12-06T15:36:26.561Z"
     }
   ],
   "recentItems": []

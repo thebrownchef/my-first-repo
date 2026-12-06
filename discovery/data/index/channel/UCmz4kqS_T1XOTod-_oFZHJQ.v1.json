@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCmz4kqS_T1XOTod-_oFZHJQ",
   "title": "StellarKartBand",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kSZjeSsOLtq0InFvDC9945gb3nHoRzxiZXQjzS5PYeSw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Life Is Good: The Best of Stellar Kart",
       "url": "https://en.wikipedia.org/wiki/Life_Is_Good%3A_The_Best_of_Stellar_Kart",
       "firstSeenAt": "2026-12-04T14:46:33.611Z"
+    },
+    {
+      "id": "wiki:All Gas. No Brake.",
+      "type": "wikipedia",
+      "label": "All Gas. No Brake.",
+      "url": "https://en.wikipedia.org/wiki/All_Gas._No_Brake.",
+      "firstSeenAt": "2026-12-06T15:36:24.336Z"
     }
   ],
   "recentItems": []

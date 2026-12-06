@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UC0pRA37JIoRjR047x50fgsA",
   "title": "Makedonier",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mNx22hqszcPz3wM3J-vcmjFf9kQryqOYWykG4wBOU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Tresenica",
       "url": "https://en.wikipedia.org/wiki/Tresenica",
       "firstSeenAt": "2026-12-05T15:33:24.056Z"
+    },
+    {
+      "id": "wiki:Unrest in Gostivar and Tetovo (1997)",
+      "type": "wikipedia",
+      "label": "Unrest in Gostivar and Tetovo (1997)",
+      "url": "https://en.wikipedia.org/wiki/Unrest_in_Gostivar_and_Tetovo_(1997)",
+      "firstSeenAt": "2026-12-06T15:36:24.336Z"
     }
   ],
   "recentItems": []

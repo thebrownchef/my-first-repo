@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCnAsiniI4DF7vAAe7omWWFQ",
   "title": "US National Archives",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lbyMtBC27JVL62Bd9YIeWaT4JbXoTxe6qe46UpgaFivCM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.63,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Marc Leepson",
       "url": "https://en.wikipedia.org/wiki/Marc_Leepson",
       "firstSeenAt": "2026-11-29T15:29:30.117Z"
+    },
+    {
+      "id": "wiki:Joseph Ellis",
+      "type": "wikipedia",
+      "label": "Joseph Ellis",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Ellis",
+      "firstSeenAt": "2026-12-06T15:36:24.337Z"
     }
   ],
   "recentItems": []

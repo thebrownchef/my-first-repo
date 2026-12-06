@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UC1xwwLwm6WSMbUn_Tp597hQ",
   "title": "Disney Parks",
   "thumb": "https://yt3.ggpht.com/__mJ7LzPKm23Rh_4H0AoHYaMKUj5sfnCE7smsY4Z38NIoIu-kQvR3hZPJVl6rJ6L_4gzfb3TG-I=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Disney Parks Jobs",
       "url": "https://www.youtube.com/channel/UCfReBDBmro8xV08F6VUf7RQ",
       "firstSeenAt": "2026-10-15T11:25:19.151Z"
+    },
+    {
+      "id": "wiki:Hatbox Ghost",
+      "type": "wikipedia",
+      "label": "Hatbox Ghost",
+      "url": "https://en.wikipedia.org/wiki/Hatbox_Ghost",
+      "firstSeenAt": "2026-12-06T15:36:24.336Z"
     }
   ],
   "recentItems": []

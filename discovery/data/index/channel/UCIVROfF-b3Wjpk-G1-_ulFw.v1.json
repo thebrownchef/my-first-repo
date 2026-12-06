@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCIVROfF-b3Wjpk-G1-_ulFw",
   "title": "Billy Talent",
   "thumb": "https://yt3.ggpht.com/cK0eOn3NXDY4IMyBw4-_6_OwNlpr8fDeq8TzisVuV7sHC_SZm_ol3R9simPYeX3RLytaJDK5qg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Stand Up and Run",
       "url": "https://en.wikipedia.org/wiki/Stand_Up_and_Run",
       "firstSeenAt": "2026-10-22T11:47:47.034Z"
+    },
+    {
+      "id": "wiki:Dead Silence (album)",
+      "type": "wikipedia",
+      "label": "Dead Silence (album)",
+      "url": "https://en.wikipedia.org/wiki/Dead_Silence_(album)",
+      "firstSeenAt": "2026-12-06T15:36:28.726Z"
     }
   ],
   "recentItems": []

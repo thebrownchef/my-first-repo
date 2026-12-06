@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCjU-Cwjfqbo2hMRItlXwnnQ",
   "title": "This is Dan Bell.",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kcPQn-AVpsw6rCfdciRu8tq20_kD8O_Wy77_FPXm88Qio=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -22,6 +22,27 @@
       "label": "Harborplace",
       "url": "https://en.wikipedia.org/wiki/Harborplace",
       "firstSeenAt": "2026-09-06T10:53:20.278Z"
+    },
+    {
+      "id": "wiki:Landmark Mall",
+      "type": "wikipedia",
+      "label": "Landmark Mall",
+      "url": "https://en.wikipedia.org/wiki/Landmark_Mall",
+      "firstSeenAt": "2026-12-06T15:36:28.726Z"
+    },
+    {
+      "id": "wiki:Centre at Glen Burnie",
+      "type": "wikipedia",
+      "label": "Centre at Glen Burnie",
+      "url": "https://en.wikipedia.org/wiki/Centre_at_Glen_Burnie",
+      "firstSeenAt": "2026-12-06T15:36:28.726Z"
+    },
+    {
+      "id": "wiki:Owings Mills Mall",
+      "type": "wikipedia",
+      "label": "Owings Mills Mall",
+      "url": "https://en.wikipedia.org/wiki/Owings_Mills_Mall",
+      "firstSeenAt": "2026-12-06T15:36:28.726Z"
     }
   ],
   "recentItems": []

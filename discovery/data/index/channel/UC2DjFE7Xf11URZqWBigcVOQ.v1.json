@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UC2DjFE7Xf11URZqWBigcVOQ",
   "title": "EEVblog",
   "thumb": "https://yt3.ggpht.com/dDmTz8y8QMU8cpO47XqqiPtax-0WUMKRY3ORiKLhdM-d1C8TxuOYC_NUYlI-2j8TTiv7CHYQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.34,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "White van speaker scam",
       "url": "https://en.wikipedia.org/wiki/White_van_speaker_scam",
       "firstSeenAt": "2026-12-05T15:33:22.552Z"
+    },
+    {
+      "id": "wiki:Resistance thermometer",
+      "type": "wikipedia",
+      "label": "Resistance thermometer",
+      "url": "https://en.wikipedia.org/wiki/Resistance_thermometer",
+      "firstSeenAt": "2026-12-06T15:36:26.561Z"
     }
   ],
   "recentItems": []

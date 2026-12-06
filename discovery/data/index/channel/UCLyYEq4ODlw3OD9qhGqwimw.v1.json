@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCLyYEq4ODlw3OD9qhGqwimw",
   "title": "Rotten Tomatoes Indie",
   "thumb": "https://yt3.ggpht.com/O3hkk4VZ31o_jh43JvVJpuwz00zxMd7ZsIX5w4rBmlQBhfWbVOenSObXjfEvu6J3TIalfjJD=s88-c-k-c0x00ffffff-no-rj",
-  "score": 15,
-  "distinctSourceCount": 15,
+  "score": 16,
+  "distinctSourceCount": 16,
   "hop": 1,
   "uploadsPerDay": 1.83,
   "sources": [
@@ -113,6 +113,13 @@
       "label": "The Green Prince (film)",
       "url": "https://en.wikipedia.org/wiki/The_Green_Prince_(film)",
       "firstSeenAt": "2026-11-28T15:27:53.073Z"
+    },
+    {
+      "id": "wiki:Bella Thorne",
+      "type": "wikipedia",
+      "label": "Bella Thorne",
+      "url": "https://en.wikipedia.org/wiki/Bella_Thorne",
+      "firstSeenAt": "2026-12-06T15:36:24.336Z"
     }
   ],
   "recentItems": []

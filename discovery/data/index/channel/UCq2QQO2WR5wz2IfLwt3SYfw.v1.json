@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCq2QQO2WR5wz2IfLwt3SYfw",
   "title": "TIVEVO",
   "thumb": "https://yt3.ggpht.com/loWn-3ctzGLQAa-e7nCDc2fu2OdGvinhCyKoT-QV5zzm3qQfmp6BJ4nb2Oq-Op6alNEQipbjekI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Private Show (T.I. song)",
       "url": "https://en.wikipedia.org/wiki/Private_Show_(T.I._song)",
       "firstSeenAt": "2026-12-02T02:16:54.872Z"
+    },
+    {
+      "id": "wiki:Paperwork (album)",
+      "type": "wikipedia",
+      "label": "Paperwork (album)",
+      "url": "https://en.wikipedia.org/wiki/Paperwork_(album)",
+      "firstSeenAt": "2026-12-06T15:36:24.337Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UC7spdtNtUXp1xVdUS1M2Mxg",
   "title": "Icona Pop",
   "thumb": "https://yt3.ggpht.com/P31fg0IbBFp17Uw7AKVQ4wuX0rZiQGuUhnDTSR3UGTbwsZ5PvQo0M73lfewHiQ697Csl2-K8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Get Lost (Icona Pop song)",
       "url": "https://en.wikipedia.org/wiki/Get_Lost_(Icona_Pop_song)",
       "firstSeenAt": "2026-12-03T07:09:12.756Z"
+    },
+    {
+      "id": "wiki:Ty Dolla Sign discography",
+      "type": "wikipedia",
+      "label": "Ty Dolla Sign discography",
+      "url": "https://en.wikipedia.org/wiki/Ty_Dolla_Sign_discography",
+      "firstSeenAt": "2026-12-06T15:36:28.726Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCH_zYYXkJpULueOVZTkY4Bw",
   "title": "Richard Dawkins Foundation for Reason & Science",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nzNBfsDGUc_3xjdUenEQWZxfdmOw49jd_NFLi1tFUnvuYZ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Ian McEwan",
       "url": "https://en.wikipedia.org/wiki/Ian_McEwan",
       "firstSeenAt": "2026-11-20T15:23:41.389Z"
+    },
+    {
+      "id": "wiki:A Universe from Nothing",
+      "type": "wikipedia",
+      "label": "A Universe from Nothing",
+      "url": "https://en.wikipedia.org/wiki/A_Universe_from_Nothing",
+      "firstSeenAt": "2026-12-06T15:36:28.726Z"
     }
   ],
   "recentItems": []

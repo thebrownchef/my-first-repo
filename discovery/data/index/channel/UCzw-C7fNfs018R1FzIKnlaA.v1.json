@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCzw-C7fNfs018R1FzIKnlaA",
   "title": "BIGBANG",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_n0J82ENLVh_wfaD7eOSjwfqloqGswqBxH4H-gg8PscRKw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 1,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "M (single album)",
       "url": "https://en.wikipedia.org/wiki/M_(single_album)",
       "firstSeenAt": "2026-12-05T15:33:22.552Z"
+    },
+    {
+      "id": "wiki:Sungha Jung",
+      "type": "wikipedia",
+      "label": "Sungha Jung",
+      "url": "https://en.wikipedia.org/wiki/Sungha_Jung",
+      "firstSeenAt": "2026-12-06T15:36:28.725Z"
     }
   ],
   "recentItems": []

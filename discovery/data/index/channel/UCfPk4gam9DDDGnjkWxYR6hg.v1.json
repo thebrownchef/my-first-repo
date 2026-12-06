@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCfPk4gam9DDDGnjkWxYR6hg",
   "title": "hirudov",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_n2LvQonXavjmKFxD30eG2wSLfZpmpsQUh_NQCnhxTHuYA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 6.57,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "Manufacturing Commercial Vehicles",
       "url": "https://en.wikipedia.org/wiki/Manufacturing_Commercial_Vehicles",
       "firstSeenAt": "2026-12-03T07:09:12.756Z"
+    },
+    {
+      "id": "wiki:Lagonda",
+      "type": "wikipedia",
+      "label": "Lagonda",
+      "url": "https://en.wikipedia.org/wiki/Lagonda",
+      "firstSeenAt": "2026-12-06T15:36:28.726Z"
     }
   ],
   "recentItems": []

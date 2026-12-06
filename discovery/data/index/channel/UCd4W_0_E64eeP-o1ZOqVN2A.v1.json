@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCd4W_0_E64eeP-o1ZOqVN2A",
   "title": "AiirSource Military",
   "thumb": "https://yt3.ggpht.com/vBQpoOGnxzWoBkt2Sr62jmzQUF-bqdwX02vY6o6WVSgeWuCf1HaFMwv6w3k1K-Om8Z4udb4ASw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.98,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "DARPA Captive Air Amphibious Transporter",
       "url": "https://en.wikipedia.org/wiki/DARPA_Captive_Air_Amphibious_Transporter",
       "firstSeenAt": "2026-11-26T16:50:47.285Z"
+    },
+    {
+      "id": "wiki:Great Wall of Sand",
+      "type": "wikipedia",
+      "label": "Great Wall of Sand",
+      "url": "https://en.wikipedia.org/wiki/Great_Wall_of_Sand",
+      "firstSeenAt": "2026-12-06T15:36:28.725Z"
     }
   ],
   "recentItems": []

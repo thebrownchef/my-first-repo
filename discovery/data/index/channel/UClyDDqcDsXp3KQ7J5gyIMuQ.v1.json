@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UClyDDqcDsXp3KQ7J5gyIMuQ",
   "title": "AIRBOYD",
   "thumb": "https://yt3.ggpht.com/a3BfmLHu-vmtZ0sLSGR_voAN50VfgxzjtFRe4FkX2Ce-I4g9AeE_88j1Yr8MGj3ioQhEamVA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 1,
   "uploadsPerDay": 0.86,
   "sources": [
@@ -99,6 +99,13 @@
       "label": "Carrier onboard delivery",
       "url": "https://en.wikipedia.org/wiki/Carrier_onboard_delivery",
       "firstSeenAt": "2026-11-27T16:35:55.282Z"
+    },
+    {
+      "id": "wiki:Larry LaRose",
+      "type": "wikipedia",
+      "label": "Larry LaRose",
+      "url": "https://en.wikipedia.org/wiki/Larry_LaRose",
+      "firstSeenAt": "2026-12-06T15:36:28.726Z"
     }
   ],
   "recentItems": []

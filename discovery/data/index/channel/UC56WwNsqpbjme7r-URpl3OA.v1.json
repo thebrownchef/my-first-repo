@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UC56WwNsqpbjme7r-URpl3OA",
   "title": "JewishNewsOne",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nerXBmZoDpvWlZH-0CWizCr8yh_JtOI_ekSunyWmkcKQw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 2.72,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "2013 Pakistani general election",
       "url": "https://en.wikipedia.org/wiki/2013_Pakistani_general_election",
       "firstSeenAt": "2026-11-11T14:16:20.749Z"
+    },
+    {
+      "id": "wiki:Yuval Diskin",
+      "type": "wikipedia",
+      "label": "Yuval Diskin",
+      "url": "https://en.wikipedia.org/wiki/Yuval_Diskin",
+      "firstSeenAt": "2026-12-06T15:36:26.561Z"
     }
   ],
   "recentItems": []

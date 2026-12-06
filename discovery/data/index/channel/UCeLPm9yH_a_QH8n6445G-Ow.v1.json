@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCeLPm9yH_a_QH8n6445G-Ow",
   "title": "KBS Kpop",
   "thumb": "https://yt3.ggpht.com/bfuCyrlo74z5K_0A1voFD7leSSlafqfb953tFQ4Oe5X9CFDN23X_vm07yV8f_YCY63dxBjiB=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 1,
   "uploadsPerDay": 12.41,
   "sources": [
@@ -43,6 +43,20 @@
       "label": "Exodus (Exo album)",
       "url": "https://en.wikipedia.org/wiki/Exodus_(Exo_album)",
       "firstSeenAt": "2026-12-05T15:33:20.361Z"
+    },
+    {
+      "id": "wiki:Kiss My Lips",
+      "type": "wikipedia",
+      "label": "Kiss My Lips",
+      "url": "https://en.wikipedia.org/wiki/Kiss_My_Lips",
+      "firstSeenAt": "2026-12-06T15:36:26.561Z"
+    },
+    {
+      "id": "wiki:P.O",
+      "type": "wikipedia",
+      "label": "P.O",
+      "url": "https://en.wikipedia.org/wiki/P.O",
+      "firstSeenAt": "2026-12-06T15:36:28.726Z"
     }
   ],
   "recentItems": []

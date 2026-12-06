@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCrdGjkqTZVMmAOk4YDjFV-w",
   "title": "Periodista Digital",
   "thumb": "https://yt3.ggpht.com/65kHGX1EuoyrM0rD10bd7bJs-G_aQAHVukRr328ZKltdv7pKj9rAn6HBcqVBYw9dsmMCDv0W-w=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 3.2,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "José Luis Uribarri",
       "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Luis_Uribarri",
       "firstSeenAt": "2026-11-10T14:49:44.158Z"
+    },
+    {
+      "id": "wiki:Marcial Cuquerella",
+      "type": "wikipedia",
+      "label": "Marcial Cuquerella",
+      "url": "https://en.wikipedia.org/wiki/Marcial_Cuquerella",
+      "firstSeenAt": "2026-12-06T15:36:26.561Z"
     }
   ],
   "recentItems": []

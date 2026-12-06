@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UC2-BeLxzUBSs0uSrmzWhJuQ",
   "title": "20th Century Studios",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k1TJF0hhPG6pPrOH-xAeLMGXMpkBtVmES06mkXUfoZcWI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.44,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Red Carpet News TV",
       "url": "https://www.youtube.com/channel/UCSI0StWcKt8hhCQFHTaWnQQ",
       "firstSeenAt": "2026-11-22T14:31:08.646Z"
+    },
+    {
+      "id": "wiki:Maze Runner: The Scorch Trials",
+      "type": "wikipedia",
+      "label": "Maze Runner: The Scorch Trials",
+      "url": "https://en.wikipedia.org/wiki/Maze_Runner%3A_The_Scorch_Trials",
+      "firstSeenAt": "2026-12-06T15:36:26.561Z"
     }
   ],
   "recentItems": []

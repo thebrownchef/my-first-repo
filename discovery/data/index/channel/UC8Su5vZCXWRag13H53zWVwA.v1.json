@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UC8Su5vZCXWRag13H53zWVwA",
   "title": "TIME",
   "thumb": "https://yt3.ggpht.com/VIvmcZV8AS2ol9dhW0lCfsBYXhUTS6ODzeKkCYC7ucUKbqhD37WJxTNzHXDcEi7_Zpf8ROuu=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 2.12,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Deerhoof",
       "url": "https://en.wikipedia.org/wiki/Deerhoof",
       "firstSeenAt": "2026-11-23T18:00:31.752Z"
+    },
+    {
+      "id": "wiki:The Science of Interstellar",
+      "type": "wikipedia",
+      "label": "The Science of Interstellar",
+      "url": "https://en.wikipedia.org/wiki/The_Science_of_Interstellar",
+      "firstSeenAt": "2026-12-06T15:36:26.561Z"
     }
   ],
   "recentItems": []

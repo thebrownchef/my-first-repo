@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCGBpxWJr9FNOcFYA5GkKrMg",
   "title": "Boiler Room",
   "thumb": "https://yt3.ggpht.com/_VRBq3twWhR8Phd6a1eU0qfarQKGnH8r-gAdsbMhDt9Qva0eVdpDrXLYhcg31tEVqmnzfW-O=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 1.96,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Creative Control",
       "url": "https://www.youtube.com/channel/UCGOXZwQw4InmSTtxDmfZMpw",
       "firstSeenAt": "2026-11-10T14:50:05.036Z"
+    },
+    {
+      "id": "wiki:The Martinez Brothers",
+      "type": "wikipedia",
+      "label": "The Martinez Brothers",
+      "url": "https://en.wikipedia.org/wiki/The_Martinez_Brothers",
+      "firstSeenAt": "2026-12-06T15:36:26.560Z"
     }
   ],
   "recentItems": []

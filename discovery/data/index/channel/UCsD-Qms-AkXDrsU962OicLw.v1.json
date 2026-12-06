@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "id": "UCsD-Qms-AkXDrsU962OicLw",
+  "title": "The New Yorker",
+  "thumb": "https://yt3.ggpht.com/ytc/AIdro_mBdUuBgEMg-0Z_0kMd4_rvEjii1FbzxhyO1LrWEn2pqlZj=s88-c-k-c0x00ffffff-no-rj",
+  "score": 3,
+  "distinctSourceCount": 3,
+  "hop": 0,
+  "uploadsPerDay": 0.26,
+  "sources": [
+    {
+      "id": "wiki:Stranger at the Gate",
+      "type": "wikipedia",
+      "label": "Stranger at the Gate",
+      "url": "https://en.wikipedia.org/wiki/Stranger_at_the_Gate",
+      "firstSeenAt": "2026-08-31T13:44:53.294Z"
+    },
+    {
+      "id": "wiki:Open Whisper Systems",
+      "type": "wikipedia",
+      "label": "Open Whisper Systems",
+      "url": "https://en.wikipedia.org/wiki/Open_Whisper_Systems",
+      "firstSeenAt": "2026-12-06T15:36:28.726Z"
+    },
+    {
+      "id": "wiki:Signal (software)",
+      "type": "wikipedia",
+      "label": "Signal (software)",
+      "url": "https://en.wikipedia.org/wiki/Signal_(software)",
+      "firstSeenAt": "2026-12-06T15:36:28.726Z"
+    }
+  ],
+  "recentItems": []
+}

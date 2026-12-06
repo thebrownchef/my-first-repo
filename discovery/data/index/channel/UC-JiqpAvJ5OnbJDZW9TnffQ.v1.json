@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "id": "UC-JiqpAvJ5OnbJDZW9TnffQ",
+  "title": "Public TV Digital",
+  "thumb": "https://yt3.ggpht.com/ytc/AIdro_lh9O5FoHh5Y6beWYxACfN0zBALgyMLkKYFQkbh6629AA=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 1,
+  "uploadsPerDay": 0.59,
+  "sources": [
+    {
+      "id": "channel:UCl-OodciBGZ0k8K8rBZGe4w",
+      "type": "channel",
+      "label": "Public TV",
+      "url": "https://www.youtube.com/channel/UCl-OodciBGZ0k8K8rBZGe4w",
+      "firstSeenAt": "2026-09-14T12:42:20.193Z"
+    },
+    {
+      "id": "channel:UCN3Zjx1L9SQK48cRE7PK5Pw",
+      "type": "channel",
+      "label": "Public Music",
+      "url": "https://www.youtube.com/channel/UCN3Zjx1L9SQK48cRE7PK5Pw",
+      "firstSeenAt": "2026-12-06T15:36:39.620Z"
+    }
+  ],
+  "recentItems": []
+}

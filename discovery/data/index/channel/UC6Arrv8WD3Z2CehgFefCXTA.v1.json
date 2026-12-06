@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UC6Arrv8WD3Z2CehgFefCXTA",
   "title": "TEDMED",
   "thumb": "https://yt3.ggpht.com/O5RMoyLNjHmYtxXHcBO6-RevjP-VukCxmZTnFtUkIj2EdlbncWOHh3VRZKrX21v60f4HNREaCA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.11,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "TEDMED",
       "url": "https://en.wikipedia.org/wiki/TEDMED",
       "firstSeenAt": "2026-11-17T15:56:45.707Z"
+    },
+    {
+      "id": "wiki:Andrew F. Read",
+      "type": "wikipedia",
+      "label": "Andrew F. Read",
+      "url": "https://en.wikipedia.org/wiki/Andrew_F._Read",
+      "firstSeenAt": "2026-12-06T15:36:28.726Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCF9imwPMSGz4Vq1NiTWCC7g",
   "title": "Paramount Pictures",
   "thumb": "https://yt3.ggpht.com/lzxV-tKDlJkMGh5ymRwXMQKIvqeYyNvvFJGcdy_CluMZKzyLuSvmp-N32O6cQq0YilLZEPn8EQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.37,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Paramount Movies",
       "url": "https://www.youtube.com/channel/UC9YHyj7QSkkSg2pjQ7M8Khg",
       "firstSeenAt": "2026-10-16T11:19:56.476Z"
+    },
+    {
+      "id": "wiki:Insurge Pictures",
+      "type": "wikipedia",
+      "label": "Insurge Pictures",
+      "url": "https://en.wikipedia.org/wiki/Insurge_Pictures",
+      "firstSeenAt": "2026-12-06T15:36:28.726Z"
     }
   ],
   "recentItems": []

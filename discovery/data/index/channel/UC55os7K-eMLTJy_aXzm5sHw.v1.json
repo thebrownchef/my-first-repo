@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UC55os7K-eMLTJy_aXzm5sHw",
   "title": "Film Companion Studios",
   "thumb": "https://yt3.ggpht.com/IqN0BAJtjCeY8lfUHRrU3OavODKaDY2a_zktzwiT6DUmv58mw9j5NfvuM2tOjwI4HE88BRDsKQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.84,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Katiyabaaz",
       "url": "https://en.wikipedia.org/wiki/Katiyabaaz",
       "firstSeenAt": "2026-11-23T18:00:31.752Z"
+    },
+    {
+      "id": "wiki:Queen (2013 film)",
+      "type": "wikipedia",
+      "label": "Queen (2013 film)",
+      "url": "https://en.wikipedia.org/wiki/Queen_(2013_film)",
+      "firstSeenAt": "2026-12-06T15:36:24.336Z"
     }
   ],
   "recentItems": []

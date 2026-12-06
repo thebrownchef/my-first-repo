@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCb-vZWBeWA5Q2818JmmJiqQ",
   "title": "Oscars",
   "thumb": "https://yt3.ggpht.com/NpO5ACfL4GyjGF4jE6OZwHNatbPnVXIzwzl9gp3bU-avVqygYJXiLzjrLz_hLmbOr2AHV4qyO3o=s88-c-k-c0x00ffffff-no-rj",
-  "score": 35,
-  "distinctSourceCount": 35,
+  "score": 36,
+  "distinctSourceCount": 36,
   "hop": 0,
   "uploadsPerDay": 0.8,
   "sources": [
@@ -253,6 +253,13 @@
       "label": "Jory Prum",
       "url": "https://en.wikipedia.org/wiki/Jory_Prum",
       "firstSeenAt": "2026-11-28T15:27:55.508Z"
+    },
+    {
+      "id": "wiki:Bart the Bear",
+      "type": "wikipedia",
+      "label": "Bart the Bear",
+      "url": "https://en.wikipedia.org/wiki/Bart_the_Bear",
+      "firstSeenAt": "2026-12-06T15:36:26.560Z"
     }
   ],
   "recentItems": [

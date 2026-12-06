@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCbwp5B-uDBy-fS4bDA0TEaw",
   "title": "The Travel Edit",
   "thumb": "https://yt3.ggpht.com/lAKwHkevujbpw2A5XfoqshPr9cTIEuGdhiUXQhGT5RNCySRgK7Xq9yZpr1VBadDsypxGPCITSA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 2,
   "uploadsPerDay": 0.2,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "BBC Studios",
       "url": "https://www.youtube.com/channel/UC2ccm1GajfSujz7T18d7cKA",
       "firstSeenAt": "2026-11-29T15:29:37.790Z"
+    },
+    {
+      "id": "wiki:Siphon",
+      "type": "wikipedia",
+      "label": "Siphon",
+      "url": "https://en.wikipedia.org/wiki/Siphon",
+      "firstSeenAt": "2026-12-06T15:36:28.725Z"
     }
   ],
   "recentItems": []

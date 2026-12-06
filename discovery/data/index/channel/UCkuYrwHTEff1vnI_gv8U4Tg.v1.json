@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCkuYrwHTEff1vnI_gv8U4Tg",
   "title": "LeFauconCrecerelle",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kLZbSPGzUYFqsC8B-_K7XPJvkySrGQ6L8pHP7EHJI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Kosei Ono",
       "url": "https://en.wikipedia.org/wiki/Kosei_Ono",
       "firstSeenAt": "2026-10-30T12:50:07.348Z"
+    },
+    {
+      "id": "wiki:Jonathan Joseph (rugby union)",
+      "type": "wikipedia",
+      "label": "Jonathan Joseph (rugby union)",
+      "url": "https://en.wikipedia.org/wiki/Jonathan_Joseph_(rugby_union)",
+      "firstSeenAt": "2026-12-06T15:36:24.337Z"
     }
   ],
   "recentItems": []

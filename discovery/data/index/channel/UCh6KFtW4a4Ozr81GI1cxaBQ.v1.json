@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCh6KFtW4a4Ozr81GI1cxaBQ",
   "title": "University of California Television (UCTV)",
   "thumb": "https://yt3.ggpht.com/ABuxegbRX6xVmeFnmLMJtPe6IwRRE4Rh6oeVzuT2apDmp4MHb-0psv6EQQZDn50D_SluKZ7th7M=s88-c-k-c0x00ffffff-no-rj",
-  "score": 19,
-  "distinctSourceCount": 19,
+  "score": 20,
+  "distinctSourceCount": 20,
   "hop": 0,
   "uploadsPerDay": 1.52,
   "sources": [
@@ -141,6 +141,13 @@
       "label": "Illusion of validity",
       "url": "https://en.wikipedia.org/wiki/Illusion_of_validity",
       "firstSeenAt": "2026-12-03T07:09:12.757Z"
+    },
+    {
+      "id": "wiki:William Cronon",
+      "type": "wikipedia",
+      "label": "William Cronon",
+      "url": "https://en.wikipedia.org/wiki/William_Cronon",
+      "firstSeenAt": "2026-12-06T15:36:24.337Z"
     }
   ],
   "recentItems": [

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UC_Dm4o5UrbPr2uvM7VPUR6g",
   "title": "4Minute 포미닛(Official YouTube Channel)",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lnJ9_THPylTRRgEWoMP31aix-BRY4Dpkp6coPR0YxXOj8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -50,6 +50,20 @@
       "label": "Crazy (4Minute EP)",
       "url": "https://en.wikipedia.org/wiki/Crazy_(4Minute_EP)",
       "firstSeenAt": "2026-11-29T15:29:27.374Z"
+    },
+    {
+      "id": "wiki:Diamond (4Minute album)",
+      "type": "wikipedia",
+      "label": "Diamond (4Minute album)",
+      "url": "https://en.wikipedia.org/wiki/Diamond_(4Minute_album)",
+      "firstSeenAt": "2026-12-06T15:36:24.336Z"
+    },
+    {
+      "id": "wiki:Best of 4Minute",
+      "type": "wikipedia",
+      "label": "Best of 4Minute",
+      "url": "https://en.wikipedia.org/wiki/Best_of_4Minute",
+      "firstSeenAt": "2026-12-06T15:36:24.336Z"
     }
   ],
   "recentItems": []

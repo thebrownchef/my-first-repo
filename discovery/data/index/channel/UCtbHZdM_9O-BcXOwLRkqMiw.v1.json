@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCtbHZdM_9O-BcXOwLRkqMiw",
   "title": "Super100MPH",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kaZxSe5g9gWqYWSgOfQfpEcQYnDTh9fHA1y9UEiYmwnEE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.11,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "1984 Australian Touring Car Championship",
       "url": "https://en.wikipedia.org/wiki/1984_Australian_Touring_Car_Championship",
       "firstSeenAt": "2026-12-04T14:46:33.611Z"
+    },
+    {
+      "id": "wiki:1985 Pepsi 250",
+      "type": "wikipedia",
+      "label": "1985 Pepsi 250",
+      "url": "https://en.wikipedia.org/wiki/1985_Pepsi_250",
+      "firstSeenAt": "2026-12-06T15:36:24.336Z"
     }
   ],
   "recentItems": []

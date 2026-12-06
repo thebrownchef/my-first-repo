@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UC06JnFeyjkGQWivm8I0slRw",
   "title": "TYT Network",
   "thumb": "https://yt3.ggpht.com/t66_r1koIbCJ-sbFIgZtDMDFPywQdUcJzn5C-r0TSTqzBBdcjy6RXCtDkq1a8mhgbmUZFPWLhA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.46,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "The Young Turks",
       "url": "https://www.youtube.com/channel/UC1yBKRuGpC1tSM73A0ZjYjQ",
       "firstSeenAt": "2026-10-01T13:11:46.522Z"
+    },
+    {
+      "id": "channel:UCvb-DqrtgHRX-hPypnjfkdw",
+      "type": "channel",
+      "label": "The Point with Ana Kasparian",
+      "url": "https://www.youtube.com/channel/UCvb-DqrtgHRX-hPypnjfkdw",
+      "firstSeenAt": "2026-12-06T15:36:49.472Z"
     }
   ],
   "recentItems": []

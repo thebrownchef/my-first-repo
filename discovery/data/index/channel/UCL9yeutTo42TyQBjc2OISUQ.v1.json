@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:34:45.767Z",
+  "generatedAt": "2026-12-06T15:37:36.046Z",
   "id": "UCL9yeutTo42TyQBjc2OISUQ",
   "title": "zlelik",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kV4ztSzwkzDe3P_2g6z7hyu81v-QWhDX0PM_9_9-YQEd4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Solar eclipse",
       "url": "https://en.wikipedia.org/wiki/Solar_eclipse",
       "firstSeenAt": "2026-12-03T07:09:07.965Z"
+    },
+    {
+      "id": "wiki:Biological oxidizer",
+      "type": "wikipedia",
+      "label": "Biological oxidizer",
+      "url": "https://en.wikipedia.org/wiki/Biological_oxidizer",
+      "firstSeenAt": "2026-12-06T15:36:26.561Z"
     }
   ],
   "recentItems": []
