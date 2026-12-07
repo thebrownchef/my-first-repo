@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCrtwzlQDYRs4vReNd_Ro91w",
   "title": "Millennium Cinemas",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kYbWM3qlFAE_7rD8b7iqp6qeSvaEpqAYyEraZ1u2RfMA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.95,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Aayiram Janmangal",
       "url": "https://en.wikipedia.org/wiki/Aayiram_Janmangal",
       "firstSeenAt": "2026-11-21T14:36:42.573Z"
+    },
+    {
+      "id": "wiki:Aranjaanam",
+      "type": "wikipedia",
+      "label": "Aranjaanam",
+      "url": "https://en.wikipedia.org/wiki/Aranjaanam",
+      "firstSeenAt": "2026-12-07T19:10:50.934Z"
     }
   ],
   "recentItems": []

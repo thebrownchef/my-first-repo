@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UC6o-wWU-v2ClFMwougmK7dA",
   "title": "BBC Politics",
   "thumb": "https://yt3.ggpht.com/VYYLNfn52fGQppFjB8zgHeMZCdmbwuQXNZglvHezC4uoQ4C3sWQCrYstb5DyUA3ln_N_pAH65A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.95,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Bradley Garrett",
       "url": "https://en.wikipedia.org/wiki/Bradley_Garrett",
       "firstSeenAt": "2026-11-23T18:00:31.752Z"
+    },
+    {
+      "id": "wiki:Kristin Hallenga",
+      "type": "wikipedia",
+      "label": "Kristin Hallenga",
+      "url": "https://en.wikipedia.org/wiki/Kristin_Hallenga",
+      "firstSeenAt": "2026-12-07T19:10:50.934Z"
     }
   ],
   "recentItems": []

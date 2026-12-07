@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UC6YNWTm6zuMFsjqd0PO3G-Q",
   "title": "Momoiro Clover Z Channel",
   "thumb": "https://yt3.ggpht.com/30INKCvuE5Ek1KGY30od7BKFIaBApzptPfC3Z3MF9FD1nJ1_HszeDHJmdCbFoF2woiqWBsbj=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.27,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "\"Z\" no Chikai",
       "url": "https://en.wikipedia.org/wiki/%22Z%22_no_Chikai",
       "firstSeenAt": "2026-12-05T15:33:22.552Z"
+    },
+    {
+      "id": "wiki:Momoiro Clover Z",
+      "type": "wikipedia",
+      "label": "Momoiro Clover Z",
+      "url": "https://en.wikipedia.org/wiki/Momoiro_Clover_Z",
+      "firstSeenAt": "2026-12-07T19:10:44.527Z"
     }
   ],
   "recentItems": []

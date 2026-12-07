@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UC9dGqMAPJRpA7M0oSdgtQgg",
   "title": "BFI",
   "thumb": "https://yt3.ggpht.com/sR4iA5E1w0QjB_N9WIeynH7hGTStl2mgPxkTEVJhGANXr96ZEex02658pMagMRKV6kFG0LLq=s88-c-k-c0x00ffffff-no-rj",
-  "score": 15,
-  "distinctSourceCount": 15,
+  "score": 16,
+  "distinctSourceCount": 16,
   "hop": 0,
   "uploadsPerDay": 0.87,
   "sources": [
@@ -113,6 +113,13 @@
       "label": "BFIFestivals",
       "url": "https://www.youtube.com/channel/UC3ZZwJa_2hrmTX9AsTWukDQ",
       "firstSeenAt": "2026-12-03T07:09:28.135Z"
+    },
+    {
+      "id": "wiki:Pelican crossing",
+      "type": "wikipedia",
+      "label": "Pelican crossing",
+      "url": "https://en.wikipedia.org/wiki/Pelican_crossing",
+      "firstSeenAt": "2026-12-07T19:10:53.026Z"
     }
   ],
   "recentItems": []

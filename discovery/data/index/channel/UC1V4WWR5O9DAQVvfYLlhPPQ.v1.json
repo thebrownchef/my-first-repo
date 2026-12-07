@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UC1V4WWR5O9DAQVvfYLlhPPQ",
   "title": "The Museum of Contemporary Art",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l-X3zQm6J2Hql-P5g26zxQMk560kpJli7GjDQMM91YzO4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.12,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Ilene Segalove",
       "url": "https://en.wikipedia.org/wiki/Ilene_Segalove",
       "firstSeenAt": "2026-11-22T14:30:47.694Z"
+    },
+    {
+      "id": "wiki:Raymond Pettibon",
+      "type": "wikipedia",
+      "label": "Raymond Pettibon",
+      "url": "https://en.wikipedia.org/wiki/Raymond_Pettibon",
+      "firstSeenAt": "2026-12-07T19:10:53.026Z"
     }
   ],
   "recentItems": []

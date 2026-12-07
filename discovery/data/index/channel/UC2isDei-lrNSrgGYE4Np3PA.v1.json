@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UC2isDei-lrNSrgGYE4Np3PA",
   "title": "Tate",
   "thumb": "https://yt3.ggpht.com/ANH2XNhNMf3b-ZJ6KZOL-B1FcWDXofc2j4T9JATIOk7RR4mdvy-SdcQup1afuUSJfXyNOeWg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.15,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Hamish Fulton",
       "url": "https://en.wikipedia.org/wiki/Hamish_Fulton",
       "firstSeenAt": "2026-11-20T15:23:41.389Z"
+    },
+    {
+      "id": "wiki:Jessica Dismorr",
+      "type": "wikipedia",
+      "label": "Jessica Dismorr",
+      "url": "https://en.wikipedia.org/wiki/Jessica_Dismorr",
+      "firstSeenAt": "2026-12-07T19:10:46.816Z"
     }
   ],
   "recentItems": []

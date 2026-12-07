@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCtI0Hodo5o5dUb67FeUjDeA",
   "title": "SpaceX",
   "thumb": "https://yt3.ggpht.com/rLvyemnqcLYQSsoPj1pPuWoqmICy_A2MoVfUgytiUcpcmvfV4hNHQRNlWa8FMDcIY9Ps_RiD=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 2,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Falcon 9 v1.1",
       "url": "https://en.wikipedia.org/wiki/Falcon_9_v1.1",
       "firstSeenAt": "2026-11-29T15:29:30.117Z"
+    },
+    {
+      "id": "wiki:SpaceX Draco",
+      "type": "wikipedia",
+      "label": "SpaceX Draco",
+      "url": "https://en.wikipedia.org/wiki/SpaceX_Draco",
+      "firstSeenAt": "2026-12-07T19:10:46.816Z"
     }
   ],
   "recentItems": []

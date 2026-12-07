@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCz1D0n02BR3t51KuBOPmfTQ",
   "title": "England & Wales Cricket Board",
   "thumb": "https://yt3.ggpht.com/Kvp63X5q5rUFXpy73Nwj3HYhUnymjVJyZjRGDEhUii26M8Ufr-30l9yekzDPcIj7Hj3bELCSGA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 1.17,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Basin Reserve",
       "url": "https://en.wikipedia.org/wiki/Basin_Reserve",
       "firstSeenAt": "2026-11-29T15:29:30.117Z"
+    },
+    {
+      "id": "wiki:Roses Match",
+      "type": "wikipedia",
+      "label": "Roses Match",
+      "url": "https://en.wikipedia.org/wiki/Roses_Match",
+      "firstSeenAt": "2026-12-07T19:10:50.934Z"
     }
   ],
   "recentItems": []

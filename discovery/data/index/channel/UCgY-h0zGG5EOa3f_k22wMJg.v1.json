@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCgY-h0zGG5EOa3f_k22wMJg",
   "title": "Sainsbury's",
   "thumb": "https://yt3.ggpht.com/CA64RzVJs0bJzbNgSxEid7_bsb10BrA83swdaotgjvnd0dFfZ0KEaF8IlqAxHmV4fcZ0AtoRAg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Life in a Day (2011 film)",
       "url": "https://en.wikipedia.org/wiki/Life_in_a_Day_(2011_film)",
       "firstSeenAt": "2026-11-26T16:50:44.831Z"
+    },
+    {
+      "id": "wiki:Old Men Grooving",
+      "type": "wikipedia",
+      "label": "Old Men Grooving",
+      "url": "https://en.wikipedia.org/wiki/Old_Men_Grooving",
+      "firstSeenAt": "2026-12-07T19:10:46.816Z"
     }
   ],
   "recentItems": []

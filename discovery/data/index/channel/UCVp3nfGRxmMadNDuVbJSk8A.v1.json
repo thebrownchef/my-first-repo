@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCVp3nfGRxmMadNDuVbJSk8A",
   "title": "Wiz Khalifa",
   "thumb": "https://yt3.ggpht.com/LZwX8hX3grUXHDAbNxoMmsCqHUUAmfhKRbAJQbIcuHxdZ6SHVa7rKxZe9nDTVGCl8vxzj5zWkw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 0.14,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "Wiz Khalifa discography",
       "url": "https://en.wikipedia.org/wiki/Wiz_Khalifa_discography",
       "firstSeenAt": "2026-12-05T15:33:24.056Z"
+    },
+    {
+      "id": "wiki:You and Your Friends",
+      "type": "wikipedia",
+      "label": "You and Your Friends",
+      "url": "https://en.wikipedia.org/wiki/You_and_Your_Friends",
+      "firstSeenAt": "2026-12-07T19:10:53.025Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UC_aP7p621ATY_yAa8jMqUVA",
   "title": "NASA Video",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mAavC7uPluTw_kro_ji26VOxzjsQ6FFnAdtaFi6mmJu8A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 2,
   "uploadsPerDay": 2.17,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Asteroid Redirect Mission",
       "url": "https://en.wikipedia.org/wiki/Asteroid_Redirect_Mission",
       "firstSeenAt": "2026-12-03T07:09:07.967Z"
+    },
+    {
+      "id": "wiki:Blazar",
+      "type": "wikipedia",
+      "label": "Blazar",
+      "url": "https://en.wikipedia.org/wiki/Blazar",
+      "firstSeenAt": "2026-12-07T19:10:46.816Z"
     }
   ],
   "recentItems": []

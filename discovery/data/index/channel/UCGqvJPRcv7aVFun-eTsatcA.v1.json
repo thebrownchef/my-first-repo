@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCGqvJPRcv7aVFun-eTsatcA",
   "title": "Star Studios",
   "thumb": "https://yt3.ggpht.com/pj6ZI11GXb2tnXK60ubGCjVfhKHXT8uC1CHfgo4rdgiQIJy4SbPYDFmVyiZfrraQiKSO1GWXzA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.26,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Star Studios Comedy",
       "url": "https://www.youtube.com/channel/UCjvuQ3c9I7-JjENqR0-aGSA",
       "firstSeenAt": "2026-09-20T11:20:11.620Z"
+    },
+    {
+      "id": "wiki:Hamari Adhuri Kahani",
+      "type": "wikipedia",
+      "label": "Hamari Adhuri Kahani",
+      "url": "https://en.wikipedia.org/wiki/Hamari_Adhuri_Kahani",
+      "firstSeenAt": "2026-12-07T19:10:53.026Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCDYfiBTEPexujA5wDWvxUnA",
   "title": "FlorenceMachineVEVO",
   "thumb": "https://yt3.ggpht.com/IK7aKr50CXeYuOKhdi_HgOWkiJ-Jv6m9hE9fM_9hblQ6HOrEq7OjXEoTtGhaVkO0XYYe8uLw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Florence and the Machine",
       "url": "https://en.wikipedia.org/wiki/Florence_and_the_Machine",
       "firstSeenAt": "2026-11-29T15:29:27.374Z"
+    },
+    {
+      "id": "wiki:Dog Days Are Over",
+      "type": "wikipedia",
+      "label": "Dog Days Are Over",
+      "url": "https://en.wikipedia.org/wiki/Dog_Days_Are_Over",
+      "firstSeenAt": "2026-12-07T19:10:53.026Z"
     }
   ],
   "recentItems": []

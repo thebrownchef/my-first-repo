@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UC-nFnXfFtnNVna150WrJGPg",
   "title": "BrandonFlowersVEVO",
   "thumb": "https://yt3.ggpht.com/4q9UvFBU4nCqlRTlQw1zR0qePy_fmILMY8RMxUwfVHkrVqO5PRAXaBAw-Ww4QL15VZDpAVA7=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 0,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "The Desired Effect",
       "url": "https://en.wikipedia.org/wiki/The_Desired_Effect",
       "firstSeenAt": "2026-12-06T15:36:28.726Z"
+    },
+    {
+      "id": "wiki:I Can Change (Brandon Flowers song)",
+      "type": "wikipedia",
+      "label": "I Can Change (Brandon Flowers song)",
+      "url": "https://en.wikipedia.org/wiki/I_Can_Change_(Brandon_Flowers_song)",
+      "firstSeenAt": "2026-12-07T19:10:50.933Z"
     }
   ],
   "recentItems": []

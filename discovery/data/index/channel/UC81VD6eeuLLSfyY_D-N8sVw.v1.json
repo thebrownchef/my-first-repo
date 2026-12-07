@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UC81VD6eeuLLSfyY_D-N8sVw",
   "title": "Madonna",
   "thumb": "https://yt3.ggpht.com/N9-5OOHM8mPIG7Yw5xlOWhh4GYVOhYR1tkk6RgP_fVbVcWOgUYbTNRMofCtEvjT580WJ4uNl=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.06,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Ghosttown (Madonna song)",
       "url": "https://en.wikipedia.org/wiki/Ghosttown_(Madonna_song)",
       "firstSeenAt": "2026-12-03T07:09:12.756Z"
+    },
+    {
+      "id": "wiki:Like a Virgin (song)",
+      "type": "wikipedia",
+      "label": "Like a Virgin (song)",
+      "url": "https://en.wikipedia.org/wiki/Like_a_Virgin_(song)",
+      "firstSeenAt": "2026-12-07T19:10:50.933Z"
     }
   ],
   "recentItems": []

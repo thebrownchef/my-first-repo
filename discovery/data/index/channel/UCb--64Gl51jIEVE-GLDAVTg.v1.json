@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCb--64Gl51jIEVE-GLDAVTg",
   "title": "C-SPAN",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mE7sPnKhbJKbqDc9ESEjaK0Ip3jwQkGY4a3USPkxEXSUw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 16,
-  "distinctSourceCount": 16,
+  "score": 17,
+  "distinctSourceCount": 17,
   "hop": 0,
   "uploadsPerDay": 2.13,
   "sources": [
@@ -120,6 +120,13 @@
       "label": "Patrick Leahy",
       "url": "https://en.wikipedia.org/wiki/Patrick_Leahy",
       "firstSeenAt": "2026-12-03T07:09:07.966Z"
+    },
+    {
+      "id": "wiki:Blood and Thunder (book)",
+      "type": "wikipedia",
+      "label": "Blood and Thunder (book)",
+      "url": "https://en.wikipedia.org/wiki/Blood_and_Thunder_(book)",
+      "firstSeenAt": "2026-12-07T19:10:53.026Z"
     }
   ],
   "recentItems": []

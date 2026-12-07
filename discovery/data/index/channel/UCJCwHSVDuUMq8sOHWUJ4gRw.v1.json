@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCJCwHSVDuUMq8sOHWUJ4gRw",
   "title": "Gräfin von Salamanca",
   "thumb": "https://yt3.ggpht.com/_FN62Gjlsp5xt5VB8dcYY8oOI3DC95ee6wVAKX-Pxode8aBjek7-ImVby6k8eqg1N_eProcx1I4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Leo Slezak",
       "url": "https://en.wikipedia.org/wiki/Leo_Slezak",
       "firstSeenAt": "2026-11-24T17:38:37.541Z"
+    },
+    {
+      "id": "wiki:Meine Schwester und ich",
+      "type": "wikipedia",
+      "label": "Meine Schwester und ich",
+      "url": "https://en.wikipedia.org/wiki/Meine_Schwester_und_ich",
+      "firstSeenAt": "2026-12-07T19:10:46.815Z"
     }
   ],
   "recentItems": []

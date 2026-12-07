@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCu_u-P3cBFO7D-sAjxd_I-w",
   "title": "TVO Today",
   "thumb": "https://yt3.ggpht.com/jA8SGuwlShW5GFY7DTsdhzLW_-4E9U6j3ChwTipgJoebW2y1yT33X9kFj3ZD7BxmCgobD9ypNQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 1.64,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Michael Landsberg",
       "url": "https://en.wikipedia.org/wiki/Michael_Landsberg",
       "firstSeenAt": "2026-11-25T17:09:41.471Z"
+    },
+    {
+      "id": "wiki:Giulia Enders",
+      "type": "wikipedia",
+      "label": "Giulia Enders",
+      "url": "https://en.wikipedia.org/wiki/Giulia_Enders",
+      "firstSeenAt": "2026-12-07T19:10:50.933Z"
     }
   ],
   "recentItems": []

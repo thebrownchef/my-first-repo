@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCZaT_X_mc0BI-djXOlfhqWQ",
   "title": "VICE News",
   "thumb": "https://yt3.ggpht.com/5-T_4OQwbVFrezPHUc3VP3wCyqo8nZ-VMOpJA_nppoxnZ6IhSVx1PrJPgfFkxD4Z8c5eDuQ9XQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 23,
-  "distinctSourceCount": 23,
+  "score": 24,
+  "distinctSourceCount": 24,
   "hop": 0,
   "uploadsPerDay": 1.48,
   "sources": [
@@ -169,6 +169,13 @@
       "label": "Dovzhansky (border checkpoint)",
       "url": "https://en.wikipedia.org/wiki/Dovzhansky_(border_checkpoint)",
       "firstSeenAt": "2026-11-30T19:05:20.233Z"
+    },
+    {
+      "id": "wiki:North Korean People's Liberation Front",
+      "type": "wikipedia",
+      "label": "North Korean People's Liberation Front",
+      "url": "https://en.wikipedia.org/wiki/North_Korean_People's_Liberation_Front",
+      "firstSeenAt": "2026-12-07T19:10:46.815Z"
     }
   ],
   "recentItems": [

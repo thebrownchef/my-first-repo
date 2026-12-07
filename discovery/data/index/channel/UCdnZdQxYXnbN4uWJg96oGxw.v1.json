@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCdnZdQxYXnbN4uWJg96oGxw",
   "title": "Rappler",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lUS5QhCxCjzWD8-jglbVpbKcePZaH2adUNUbG5cCW9k80g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 12.2,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Zulkifli Abdhir",
       "url": "https://en.wikipedia.org/wiki/Zulkifli_Abdhir",
       "firstSeenAt": "2026-11-28T15:27:55.508Z"
+    },
+    {
+      "id": "wiki:Miss Philippines Earth 2015",
+      "type": "wikipedia",
+      "label": "Miss Philippines Earth 2015",
+      "url": "https://en.wikipedia.org/wiki/Miss_Philippines_Earth_2015",
+      "firstSeenAt": "2026-12-07T19:10:46.815Z"
     }
   ],
   "recentItems": []

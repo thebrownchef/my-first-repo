@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCROiXu7Mw8ezoByT8FPYB6Q",
   "title": "harmonieautog",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nzLSMoEzDQdGutsniDnAFr9foP9qYSryUVpB2_62N3wY0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Glück, das mir verblieb",
       "url": "https://en.wikipedia.org/wiki/Gl%C3%BCck%2C_das_mir_verblieb",
       "firstSeenAt": "2026-12-03T07:09:09.867Z"
+    },
+    {
+      "id": "wiki:Christopher Hogwood",
+      "type": "wikipedia",
+      "label": "Christopher Hogwood",
+      "url": "https://en.wikipedia.org/wiki/Christopher_Hogwood",
+      "firstSeenAt": "2026-12-07T19:10:53.027Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCDyHbq3-IDFzKbq88__krPA",
   "title": "FFS (Franz Ferdinand & Sparks)",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mI8NeQs2EuU89gGmXUeLLcki-a2PXSsuMXiQXr3ts9LA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Sparks (band)",
       "url": "https://en.wikipedia.org/wiki/Sparks_(band)",
       "firstSeenAt": "2026-12-02T02:16:52.966Z"
+    },
+    {
+      "id": "wiki:FFS (album)",
+      "type": "wikipedia",
+      "label": "FFS (album)",
+      "url": "https://en.wikipedia.org/wiki/FFS_(album)",
+      "firstSeenAt": "2026-12-07T19:10:50.934Z"
     }
   ],
   "recentItems": []

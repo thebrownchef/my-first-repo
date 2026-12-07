@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCI_b24RN0XviTJSjezOyoSQ",
   "title": "BeaMillerVEVO",
   "thumb": "https://yt3.ggpht.com/kgy1u2nqw5-gpNbZfmiU1ODGrEdLQqioKsmuVXm93lCx5o24BLZ6SDCokGHYo1ig7E6GqeBO=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Young Blood (Bea Miller song)",
       "url": "https://en.wikipedia.org/wiki/Young_Blood_(Bea_Miller_song)",
       "firstSeenAt": "2026-11-27T16:35:55.283Z"
+    },
+    {
+      "id": "wiki:Fire n Gold",
+      "type": "wikipedia",
+      "label": "Fire n Gold",
+      "url": "https://en.wikipedia.org/wiki/Fire_n_Gold",
+      "firstSeenAt": "2026-12-07T19:10:53.026Z"
     }
   ],
   "recentItems": []

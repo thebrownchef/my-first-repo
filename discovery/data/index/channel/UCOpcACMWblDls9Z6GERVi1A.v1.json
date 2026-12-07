@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCOpcACMWblDls9Z6GERVi1A",
   "title": "Screen Junkies",
   "thumb": "https://yt3.ggpht.com/ipqt0YXs_vHVOy6f8B_2fnwuWj8ZdOPse_IEbPrjrpkAk-NYUkX9re9D4ybfdUo5_6G3xKAd=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
-  "hop": 1,
+  "score": 5,
+  "distinctSourceCount": 5,
+  "hop": 0,
   "uploadsPerDay": 0.26,
   "sources": [
     {
@@ -36,6 +36,13 @@
       "label": "GameSpot",
       "url": "https://www.youtube.com/channel/UCbu2SsF-Or3Rsn3NxqODImw",
       "firstSeenAt": "2026-10-18T11:01:00.680Z"
+    },
+    {
+      "id": "wiki:Screen Junkies",
+      "type": "wikipedia",
+      "label": "Screen Junkies",
+      "url": "https://en.wikipedia.org/wiki/Screen_Junkies",
+      "firstSeenAt": "2026-12-07T19:10:49.486Z"
     }
   ],
   "recentItems": []

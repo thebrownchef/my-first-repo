@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCfcp9irZM4H1ISMjnK_auMA",
   "title": "HurtsVEVO",
   "thumb": "https://yt3.ggpht.com/NEDie0-De-KRujLGd394qpaWWXm9NJVTtgyBeSMyTeFoIwBZPxOvywPjEvGY2XfQ2Gkz4LNo=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Somebody to Die For",
       "url": "https://en.wikipedia.org/wiki/Somebody_to_Die_For",
       "firstSeenAt": "2026-10-27T12:06:52.925Z"
+    },
+    {
+      "id": "wiki:Hurts (duo)",
+      "type": "wikipedia",
+      "label": "Hurts (duo)",
+      "url": "https://en.wikipedia.org/wiki/Hurts_(duo)",
+      "firstSeenAt": "2026-12-07T19:10:46.815Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCU-0c1hN3jzWTdIetJCUULw",
   "title": "Warner Music Sweden",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_m8cLAa_996C_OgQ9vnW_WVFuz8VvZE4GELnkshnFV4S-U=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.23,
   "sources": [
@@ -36,6 +36,20 @@
       "label": "Heroes (Måns Zelmerlöw song)",
       "url": "https://en.wikipedia.org/wiki/Heroes_(M%C3%A5ns_Zelmerl%C3%B6w_song)",
       "firstSeenAt": "2026-12-06T15:36:28.726Z"
+    },
+    {
+      "id": "wiki:Run for Your Life (Måns Zelmerlöw song)",
+      "type": "wikipedia",
+      "label": "Run for Your Life (Måns Zelmerlöw song)",
+      "url": "https://en.wikipedia.org/wiki/Run_for_Your_Life_(M%C3%A5ns_Zelmerl%C3%B6w_song)",
+      "firstSeenAt": "2026-12-07T19:10:50.933Z"
+    },
+    {
+      "id": "wiki:Måns Zelmerlöw discography",
+      "type": "wikipedia",
+      "label": "Måns Zelmerlöw discography",
+      "url": "https://en.wikipedia.org/wiki/M%C3%A5ns_Zelmerl%C3%B6w_discography",
+      "firstSeenAt": "2026-12-07T19:10:50.934Z"
     }
   ],
   "recentItems": []

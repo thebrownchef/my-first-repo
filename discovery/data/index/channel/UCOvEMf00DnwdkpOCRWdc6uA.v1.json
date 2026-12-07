@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCOvEMf00DnwdkpOCRWdc6uA",
   "title": "Charli xcx",
   "thumb": "https://yt3.ggpht.com/VYKAe3GOHhrgvsgs-4Ri4YZh0Qjd9Zvh60uAzyr963SDn4PrGr6VnSDyIXMEVOdp91tPOdBoTg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 0.06,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "You (Ha Ha Ha)",
       "url": "https://en.wikipedia.org/wiki/You_(Ha_Ha_Ha)",
       "firstSeenAt": "2026-12-06T15:36:24.336Z"
+    },
+    {
+      "id": "wiki:Famous (Charli XCX song)",
+      "type": "wikipedia",
+      "label": "Famous (Charli XCX song)",
+      "url": "https://en.wikipedia.org/wiki/Famous_(Charli_XCX_song)",
+      "firstSeenAt": "2026-12-07T19:10:50.933Z"
     }
   ],
   "recentItems": []

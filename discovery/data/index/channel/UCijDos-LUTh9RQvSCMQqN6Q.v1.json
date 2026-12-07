@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCijDos-LUTh9RQvSCMQqN6Q",
   "title": "EWTN",
   "thumb": "https://yt3.ggpht.com/aXMeNbOffojVIm0uqTNEUMzmHtA5YxiLzzuj7gAwbuVdsIcv1jx5tkUfMWEEMte4eKT1hasUbJY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 9.53,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Leo Madigan",
       "url": "https://en.wikipedia.org/wiki/Leo_Madigan",
       "firstSeenAt": "2026-11-17T15:56:45.707Z"
+    },
+    {
+      "id": "wiki:Benedict Groeschel",
+      "type": "wikipedia",
+      "label": "Benedict Groeschel",
+      "url": "https://en.wikipedia.org/wiki/Benedict_Groeschel",
+      "firstSeenAt": "2026-12-07T19:10:53.027Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UC4B2YgFex2nERrQDuuCR0Zw",
   "title": "LetsRun",
   "thumb": "https://yt3.ggpht.com/m-Qj4W9ZEm0l3BGTweLVyngF4xCP57jsB5rkcCDKVI-tLy-sXExW6rd3SZn_QHmoN79VKDgwCw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 1.48,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Kennedy Kithuka",
       "url": "https://en.wikipedia.org/wiki/Kennedy_Kithuka",
       "firstSeenAt": "2026-11-12T15:08:37.044Z"
+    },
+    {
+      "id": "wiki:Abbey Cooper",
+      "type": "wikipedia",
+      "label": "Abbey Cooper",
+      "url": "https://en.wikipedia.org/wiki/Abbey_Cooper",
+      "firstSeenAt": "2026-12-07T19:10:50.934Z"
     }
   ],
   "recentItems": []

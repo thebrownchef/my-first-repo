@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "id": "UCK6aWaZl2HXEXBvGplDFxMg",
+  "title": "TV Guide",
+  "thumb": "https://yt3.ggpht.com/ytc/AIdro_mlddnXQO1Y7m8xV7WSasopn1nk0rm4VM8U-vphgoR--5u2=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 1,
+  "uploadsPerDay": 0.42,
+  "sources": [
+    {
+      "id": "channel:UCbu2SsF-Or3Rsn3NxqODImw",
+      "type": "channel",
+      "label": "GameSpot",
+      "url": "https://www.youtube.com/channel/UCbu2SsF-Or3Rsn3NxqODImw",
+      "firstSeenAt": "2026-10-18T11:01:00.678Z"
+    },
+    {
+      "id": "channel:UCOpcACMWblDls9Z6GERVi1A",
+      "type": "channel",
+      "label": "Screen Junkies",
+      "url": "https://www.youtube.com/channel/UCOpcACMWblDls9Z6GERVi1A",
+      "firstSeenAt": "2026-12-07T19:11:04.383Z"
+    }
+  ],
+  "recentItems": []
+}

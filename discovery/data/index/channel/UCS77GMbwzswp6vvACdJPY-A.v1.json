@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCS77GMbwzswp6vvACdJPY-A",
   "title": "R5VEVO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_ls92e6uDTSqCHIU9LVN5cA_aU0HvAvE3k2h0qmaGXNn1o=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "One Last Dance (R5 song)",
       "url": "https://en.wikipedia.org/wiki/One_Last_Dance_(R5_song)",
       "firstSeenAt": "2026-11-27T16:35:50.156Z"
+    },
+    {
+      "id": "wiki:Let's Not Be Alone Tonight",
+      "type": "wikipedia",
+      "label": "Let's Not Be Alone Tonight",
+      "url": "https://en.wikipedia.org/wiki/Let's_Not_Be_Alone_Tonight",
+      "firstSeenAt": "2026-12-07T19:10:46.815Z"
     }
   ],
   "recentItems": []

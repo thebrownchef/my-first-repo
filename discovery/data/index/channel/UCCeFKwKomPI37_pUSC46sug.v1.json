@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCCeFKwKomPI37_pUSC46sug",
   "title": "BobbyBrownVEVO",
   "thumb": "https://yt3.ggpht.com/LdHkihmlPqU7lk69ANXkSTimqpfWE9RFq1dvGD-_9sBKAGjSH-7Y78S9I80FvWQVu79KeJxC0pA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Something in Common",
       "url": "https://en.wikipedia.org/wiki/Something_in_Common",
       "firstSeenAt": "2026-11-07T12:56:33.840Z"
+    },
+    {
+      "id": "wiki:Humpin' Around",
+      "type": "wikipedia",
+      "label": "Humpin' Around",
+      "url": "https://en.wikipedia.org/wiki/Humpin'_Around",
+      "firstSeenAt": "2026-12-07T19:10:50.933Z"
     }
   ],
   "recentItems": []

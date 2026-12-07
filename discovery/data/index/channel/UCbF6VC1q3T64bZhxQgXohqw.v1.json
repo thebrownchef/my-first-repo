@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCbF6VC1q3T64bZhxQgXohqw",
   "title": "Biscoot Regional",
   "thumb": "https://yt3.ggpht.com/H-4zONMO0xP6x046aRecMc2dCPBFpWiTghP3a8ENoc7gkvIfUoA815goNmDR0PslX87q8WvkLg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 1,
   "uploadsPerDay": 0.64,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Kilukilukkam",
       "url": "https://en.wikipedia.org/wiki/Kilukilukkam",
       "firstSeenAt": "2026-11-21T14:36:39.226Z"
+    },
+    {
+      "id": "wiki:Nimishangal",
+      "type": "wikipedia",
+      "label": "Nimishangal",
+      "url": "https://en.wikipedia.org/wiki/Nimishangal",
+      "firstSeenAt": "2026-12-07T19:10:53.026Z"
     }
   ],
   "recentItems": []

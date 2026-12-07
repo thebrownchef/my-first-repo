@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UC7n0uE2O1zUBNUgRfYrkHAQ",
   "title": "militaryarchitecture",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nwfgyXiBl4QuHEFnm9yKA8h7VirAd8Wo1-QHYWJqU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Wignacourt towers",
       "url": "https://en.wikipedia.org/wiki/Wignacourt_towers",
       "firstSeenAt": "2026-12-04T14:46:35.561Z"
+    },
+    {
+      "id": "wiki:Aħrax Tower",
+      "type": "wikipedia",
+      "label": "Aħrax Tower",
+      "url": "https://en.wikipedia.org/wiki/A%C4%A7rax_Tower",
+      "firstSeenAt": "2026-12-07T19:10:46.816Z"
     }
   ],
   "recentItems": []

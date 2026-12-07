@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UC33_tIj4m1_XaqfFcomShvw",
   "title": "BABYMETAL",
   "thumb": "https://yt3.ggpht.com/MMA9n48WFsi5kgHIjY3njgTq5FORyGqLHXFSqg9JLQqO7533uXnwWlYi46bUYd7aPUPD6lD3Rxg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Live at Budokan: Red Night & Black Night Apocalypse",
       "url": "https://en.wikipedia.org/wiki/Live_at_Budokan%3A_Red_Night_%26_Black_Night_Apocalypse",
       "firstSeenAt": "2026-11-28T15:27:53.072Z"
+    },
+    {
+      "id": "wiki:Live in London: Babymetal World Tour 2014",
+      "type": "wikipedia",
+      "label": "Live in London: Babymetal World Tour 2014",
+      "url": "https://en.wikipedia.org/wiki/Live_in_London%3A_Babymetal_World_Tour_2014",
+      "firstSeenAt": "2026-12-07T19:10:46.816Z"
     }
   ],
   "recentItems": []

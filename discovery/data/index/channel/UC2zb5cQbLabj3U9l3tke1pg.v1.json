@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UC2zb5cQbLabj3U9l3tke1pg",
   "title": "smalin",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lJzdGHy2F__ATdpSEU3u-WV589SzyJRL2523CPGXegZw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.25,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Grosse Fuge",
       "url": "https://en.wikipedia.org/wiki/Grosse_Fuge",
       "firstSeenAt": "2026-11-26T16:50:49.970Z"
+    },
+    {
+      "id": "wiki:Alexander Peskanov",
+      "type": "wikipedia",
+      "label": "Alexander Peskanov",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Peskanov",
+      "firstSeenAt": "2026-12-07T19:10:46.816Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UC976cmBIr3xFimgrzPjc8pg",
   "title": "Psychopathic Records",
   "thumb": "https://yt3.ggpht.com/Fkvn7uIhQ1wYUvGgp2Y4Fn1a74DP8-aF_Tx0fQ6-1S4Lp7eFeeD5k7kInA8e9RbkzV9ODfvafA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.11,
   "sources": [
@@ -57,6 +57,20 @@
       "label": "Miracles (Insane Clown Posse song)",
       "url": "https://en.wikipedia.org/wiki/Miracles_(Insane_Clown_Posse_song)",
       "firstSeenAt": "2026-11-23T18:00:31.752Z"
+    },
+    {
+      "id": "wiki:Insane Clown Posse",
+      "type": "wikipedia",
+      "label": "Insane Clown Posse",
+      "url": "https://en.wikipedia.org/wiki/Insane_Clown_Posse",
+      "firstSeenAt": "2026-12-07T19:10:50.934Z"
+    },
+    {
+      "id": "wiki:Ho99o9",
+      "type": "wikipedia",
+      "label": "Ho99o9",
+      "url": "https://en.wikipedia.org/wiki/Ho99o9",
+      "firstSeenAt": "2026-12-07T19:10:53.026Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCA3nrVC6HlfDs414V_SYlbQ",
   "title": "BastilleVEVO",
   "thumb": "https://yt3.ggpht.com/hDgU3xkOgZ0dCNiNqxGM2r11ftaFICmgZgczq5k-3P5t61-rGV0mqF4INO66cRz1Lor1HZEa2g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Oblivion (Bastille song)",
       "url": "https://en.wikipedia.org/wiki/Oblivion_(Bastille_song)",
       "firstSeenAt": "2026-11-16T15:40:09.991Z"
+    },
+    {
+      "id": "wiki:Of the Night",
+      "type": "wikipedia",
+      "label": "Of the Night",
+      "url": "https://en.wikipedia.org/wiki/Of_the_Night",
+      "firstSeenAt": "2026-12-07T19:10:50.933Z"
     }
   ],
   "recentItems": []

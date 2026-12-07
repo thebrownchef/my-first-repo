@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCUUUpaMp8DV6KUOfQwoIiLg",
   "title": "WOWPresents",
   "thumb": "https://yt3.ggpht.com/2kTN8k_ZC5vCSay7epDMR2S5GYy0H2TNnIacnxu9w0gSF9GMzVWyGHESbjg301Ubtn2egeFiJg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 1.3,
   "sources": [
@@ -78,6 +78,20 @@
       "label": "Adore Delano",
       "url": "https://en.wikipedia.org/wiki/Adore_Delano",
       "firstSeenAt": "2026-12-06T15:36:26.560Z"
+    },
+    {
+      "id": "wiki:Violet Chachki",
+      "type": "wikipedia",
+      "label": "Violet Chachki",
+      "url": "https://en.wikipedia.org/wiki/Violet_Chachki",
+      "firstSeenAt": "2026-12-07T19:10:46.816Z"
+    },
+    {
+      "id": "wiki:Beauty Marked",
+      "type": "wikipedia",
+      "label": "Beauty Marked",
+      "url": "https://en.wikipedia.org/wiki/Beauty_Marked",
+      "firstSeenAt": "2026-12-07T19:10:50.933Z"
     }
   ],
   "recentItems": []

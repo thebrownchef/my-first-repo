@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCrfKGpvbEQXcbe68dzXgJuA",
   "title": "Forgotten Weapons",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mIW03OQQgHpn-qTwn2hjwhDEf22q41reXpvfYs0hkDPSo=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 0.82,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "Panzerbüchse 39",
       "url": "https://en.wikipedia.org/wiki/Panzerb%C3%BCchse_39",
       "firstSeenAt": "2026-12-04T14:46:30.975Z"
+    },
+    {
+      "id": "wiki:Sugiura pistol",
+      "type": "wikipedia",
+      "label": "Sugiura pistol",
+      "url": "https://en.wikipedia.org/wiki/Sugiura_pistol",
+      "firstSeenAt": "2026-12-07T19:10:53.025Z"
     }
   ],
   "recentItems": []

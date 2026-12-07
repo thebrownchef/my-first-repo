@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCt-N6BZ25OHGoWHzfvlPhOg",
   "title": "GoogleTalksArchive",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lNY-d8EjVkeCcYpt7B7dykT9vgwL8a6La3x94lxRE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 1,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "Bryan Cantrill",
       "url": "https://en.wikipedia.org/wiki/Bryan_Cantrill",
       "firstSeenAt": "2026-12-03T07:09:12.756Z"
+    },
+    {
+      "id": "wiki:Luis von Ahn",
+      "type": "wikipedia",
+      "label": "Luis von Ahn",
+      "url": "https://en.wikipedia.org/wiki/Luis_von_Ahn",
+      "firstSeenAt": "2026-12-07T19:10:53.026Z"
     }
   ],
   "recentItems": []

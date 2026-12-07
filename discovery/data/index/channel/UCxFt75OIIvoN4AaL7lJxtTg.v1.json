@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCxFt75OIIvoN4AaL7lJxtTg",
   "title": "X Games",
   "thumb": "https://yt3.ggpht.com/-1NU_S6K_zOCjZSCOq9HtKwTu1kNgmsg5BbRtZrD-5_siDKquKrb2UIgBm8jYYlXKdzBIpD6T20=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.89,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Mitchie Brusco",
       "url": "https://en.wikipedia.org/wiki/Mitchie_Brusco",
       "firstSeenAt": "2026-10-23T11:34:37.693Z"
+    },
+    {
+      "id": "wiki:Somebody New (Joywave song)",
+      "type": "wikipedia",
+      "label": "Somebody New (Joywave song)",
+      "url": "https://en.wikipedia.org/wiki/Somebody_New_(Joywave_song)",
+      "firstSeenAt": "2026-12-07T19:10:46.816Z"
     }
   ],
   "recentItems": []

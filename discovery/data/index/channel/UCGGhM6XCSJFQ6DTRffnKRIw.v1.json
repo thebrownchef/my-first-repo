@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCGGhM6XCSJFQ6DTRffnKRIw",
   "title": "Muse",
   "thumb": "https://yt3.ggpht.com/UD0mr1fKL_mIy_BsJt7pUFFe2Ug-jm4ym17zQPnFbJeaIwaRSsfA9rD8EVDgBat-8eQPggOMhg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 1,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -92,6 +92,20 @@
       "label": "Muse (band)",
       "url": "https://en.wikipedia.org/wiki/Muse_(band)",
       "firstSeenAt": "2026-12-05T15:33:20.361Z"
+    },
+    {
+      "id": "wiki:Mercy (Muse song)",
+      "type": "wikipedia",
+      "label": "Mercy (Muse song)",
+      "url": "https://en.wikipedia.org/wiki/Mercy_(Muse_song)",
+      "firstSeenAt": "2026-12-07T19:10:53.025Z"
+    },
+    {
+      "id": "wiki:Reapers (song)",
+      "type": "wikipedia",
+      "label": "Reapers (song)",
+      "url": "https://en.wikipedia.org/wiki/Reapers_(song)",
+      "firstSeenAt": "2026-12-07T19:10:53.026Z"
     }
   ],
   "recentItems": []

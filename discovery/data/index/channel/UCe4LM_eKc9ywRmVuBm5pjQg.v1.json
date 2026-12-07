@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCe4LM_eKc9ywRmVuBm5pjQg",
   "title": "Atlantic Records",
   "thumb": "https://yt3.ggpht.com/6W-mb2efMopcsFp2LcQV2kbp9H_L3CmdOUGfWAsRG21B_AKurkfNk-aM0ZkcPSoGOJ0w0VKAxuA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 22,
-  "distinctSourceCount": 22,
+  "score": 24,
+  "distinctSourceCount": 24,
   "hop": 1,
   "uploadsPerDay": 0.28,
   "sources": [
@@ -162,6 +162,20 @@
       "label": "Everybody's Got Somebody but Me",
       "url": "https://en.wikipedia.org/wiki/Everybody's_Got_Somebody_but_Me",
       "firstSeenAt": "2026-11-27T16:35:50.156Z"
+    },
+    {
+      "id": "wiki:Catch Your Wave",
+      "type": "wikipedia",
+      "label": "Catch Your Wave",
+      "url": "https://en.wikipedia.org/wiki/Catch_Your_Wave",
+      "firstSeenAt": "2026-12-07T19:10:46.815Z"
+    },
+    {
+      "id": "wiki:Jenny (The Click Five song)",
+      "type": "wikipedia",
+      "label": "Jenny (The Click Five song)",
+      "url": "https://en.wikipedia.org/wiki/Jenny_(The_Click_Five_song)",
+      "firstSeenAt": "2026-12-07T19:10:46.815Z"
     }
   ],
   "recentItems": [

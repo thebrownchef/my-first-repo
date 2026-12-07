@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCkSEmKioDTzMU-h3ebEvAkA",
   "title": "Ever After High",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lFUnx40Ot6zomnGB73tea2QMqQ7uqxiJtB-1_1pNm-OQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.41,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "UNO",
       "url": "https://www.youtube.com/channel/UCpCK7jlVAV-tlaMsLFjBUHw",
       "firstSeenAt": "2026-10-16T11:19:50.679Z"
+    },
+    {
+      "id": "wiki:Ever After High",
+      "type": "wikipedia",
+      "label": "Ever After High",
+      "url": "https://en.wikipedia.org/wiki/Ever_After_High",
+      "firstSeenAt": "2026-12-07T19:10:50.934Z"
     }
   ],
   "recentItems": []

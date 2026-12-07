@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:37:36.046Z",
+  "generatedAt": "2026-12-07T19:12:30.444Z",
   "id": "UCGp4u0WHLsK8OAxnvwiTyhA",
   "title": "British Pathé",
   "thumb": "https://yt3.ggpht.com/_x4OxZHFyys6g3HZ5S-KBZ4s82W5jO2p8KhmqL1KwU9qjiJJLN2Ovg9RVc9GzD1O3K01Ujl4lDQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 78,
-  "distinctSourceCount": 78,
+  "score": 80,
+  "distinctSourceCount": 80,
   "hop": 0,
   "uploadsPerDay": 12.88,
   "sources": [
@@ -554,6 +554,20 @@
       "label": "1961 Tour of Flanders",
       "url": "https://en.wikipedia.org/wiki/1961_Tour_of_Flanders",
       "firstSeenAt": "2026-12-06T15:36:28.726Z"
+    },
+    {
+      "id": "wiki:H. Rider Haggard",
+      "type": "wikipedia",
+      "label": "H. Rider Haggard",
+      "url": "https://en.wikipedia.org/wiki/H._Rider_Haggard",
+      "firstSeenAt": "2026-12-07T19:10:53.026Z"
+    },
+    {
+      "id": "wiki:Lympne Airport",
+      "type": "wikipedia",
+      "label": "Lympne Airport",
+      "url": "https://en.wikipedia.org/wiki/Lympne_Airport",
+      "firstSeenAt": "2026-12-07T19:10:53.027Z"
     }
   ],
   "recentItems": [
