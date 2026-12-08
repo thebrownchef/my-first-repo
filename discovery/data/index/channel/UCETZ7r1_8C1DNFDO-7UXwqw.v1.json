@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCETZ7r1_8C1DNFDO-7UXwqw",
   "title": "aliciakeysVEVO",
   "thumb": "https://yt3.ggpht.com/hBij2VnyqjzTh-C1bd_i0HeRluNYJdfnV8T6ZqpBxm6FwAPAg8lhSKkWY_eb8UNjkCBWXxJcJQc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "We Are Here (song)",
       "url": "https://en.wikipedia.org/wiki/We_Are_Here_(song)",
       "firstSeenAt": "2026-11-20T15:23:46.018Z"
+    },
+    {
+      "id": "wiki:Karma (Alicia Keys song)",
+      "type": "wikipedia",
+      "label": "Karma (Alicia Keys song)",
+      "url": "https://en.wikipedia.org/wiki/Karma_(Alicia_Keys_song)",
+      "firstSeenAt": "2026-12-08T18:16:09.659Z"
     }
   ],
   "recentItems": []

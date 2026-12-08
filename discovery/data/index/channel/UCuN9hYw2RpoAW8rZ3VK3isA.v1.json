@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCuN9hYw2RpoAW8rZ3VK3isA",
   "title": "NASCAR",
   "thumb": "https://yt3.ggpht.com/Rt-1OC7HgPw4L6jcKdmo_zpu3vgjBPkD-t7JObwFV4EM1PIQigOIjuNEQ5agIb-WNxDFTNNs-qI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 4.34,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Buschwhacker",
       "url": "https://en.wikipedia.org/wiki/Buschwhacker",
       "firstSeenAt": "2026-12-07T19:10:50.934Z"
+    },
+    {
+      "id": "wiki:NASCAR Driver Development Program",
+      "type": "wikipedia",
+      "label": "NASCAR Driver Development Program",
+      "url": "https://en.wikipedia.org/wiki/NASCAR_Driver_Development_Program",
+      "firstSeenAt": "2026-12-08T18:16:09.659Z"
     }
   ],
   "recentItems": []

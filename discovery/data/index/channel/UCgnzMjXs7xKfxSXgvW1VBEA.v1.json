@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCgnzMjXs7xKfxSXgvW1VBEA",
   "title": "Gerry Anderson",
   "thumb": "https://yt3.ggpht.com/5UeCZbrGmMkprhPfqIgW_qOhRsgZc5FVxaCnH5CuHH04-6Vjfoa0xbpDTq11QT3yJ62nicblqFo=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.29,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Gerry Anderson",
       "url": "https://www.youtube.com/channel/UCgnzMjXs7xKfxSXgvW1VBEA",
       "firstSeenAt": "2026-08-28T18:39:31.283Z"
+    },
+    {
+      "id": "wiki:Terrahawks",
+      "type": "wikipedia",
+      "label": "Terrahawks",
+      "url": "https://en.wikipedia.org/wiki/Terrahawks",
+      "firstSeenAt": "2026-12-08T18:16:12.118Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCui-yIjO0AsrbjYXjeaP0EA",
   "title": "Sheppard",
   "thumb": "https://yt3.ggpht.com/lfNGT-vU6bYqe2SFNH1ozLn0StVH2eYBg4YXJZAyN8IMSQIE1BevaaYMdwn1f4ejIbmyXSCzAw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.15,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Let Me Down Easy (Sheppard song)",
       "url": "https://en.wikipedia.org/wiki/Let_Me_Down_Easy_(Sheppard_song)",
       "firstSeenAt": "2026-12-02T02:16:52.966Z"
+    },
+    {
+      "id": "wiki:Bombs Away (album)",
+      "type": "wikipedia",
+      "label": "Bombs Away (album)",
+      "url": "https://en.wikipedia.org/wiki/Bombs_Away_(album)",
+      "firstSeenAt": "2026-12-08T18:16:14.049Z"
     }
   ],
   "recentItems": []

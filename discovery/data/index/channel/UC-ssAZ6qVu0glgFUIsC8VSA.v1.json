@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UC-ssAZ6qVu0glgFUIsC8VSA",
   "title": "The Museum of Classic Chicago Television (www.FuzzyMemories.TV)",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k7Omh_J-r3Z5-6D7x8iDyMtGE84WyWvAAMNG95uqW-Zw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.76,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Gary Peterson",
       "url": "https://www.youtube.com/channel/UCJJdWL4wH5IzHnCRmxpbr0g",
       "firstSeenAt": "2026-12-05T15:33:48.908Z"
+    },
+    {
+      "id": "wiki:Strike Force (TV series)",
+      "type": "wikipedia",
+      "label": "Strike Force (TV series)",
+      "url": "https://en.wikipedia.org/wiki/Strike_Force_(TV_series)",
+      "firstSeenAt": "2026-12-08T18:16:12.119Z"
     }
   ],
   "recentItems": []

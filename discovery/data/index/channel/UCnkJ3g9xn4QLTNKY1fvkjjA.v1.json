@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCnkJ3g9xn4QLTNKY1fvkjjA",
   "title": "Punkcast",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k-WZJ8ESse_GaGC8Cqt5YFadR99nOKt5LJuMnEQ_TICg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.22,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Alan Vega",
       "url": "https://en.wikipedia.org/wiki/Alan_Vega",
       "firstSeenAt": "2026-11-17T15:56:40.699Z"
+    },
+    {
+      "id": "wiki:Ira Cohen",
+      "type": "wikipedia",
+      "label": "Ira Cohen",
+      "url": "https://en.wikipedia.org/wiki/Ira_Cohen",
+      "firstSeenAt": "2026-12-08T18:16:09.659Z"
     }
   ],
   "recentItems": []

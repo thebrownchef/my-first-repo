@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCyO8Tsjtx_cIHJnCtDzB-bQ",
   "title": "dougmilesmedia",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nQF20JMhFfs8LjhBYpQZPASfa6o6HFYxNXohs_G5jNlQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.59,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Louise DuArt",
       "url": "https://en.wikipedia.org/wiki/Louise_DuArt",
       "firstSeenAt": "2026-11-22T14:30:52.629Z"
+    },
+    {
+      "id": "wiki:Bob Smith (New Hampshire politician)",
+      "type": "wikipedia",
+      "label": "Bob Smith (New Hampshire politician)",
+      "url": "https://en.wikipedia.org/wiki/Bob_Smith_(New_Hampshire_politician)",
+      "firstSeenAt": "2026-12-08T18:16:09.660Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UC8WgwxmL8Q0Xz0cT7RrML_w",
   "title": "WebTwinkle",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lT89EQ20Guv2Fx-l_jalBPK6g12tI90e3zfX1jmSN07g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,20 @@
       "label": "World (Bee Gees song)",
       "url": "https://en.wikipedia.org/wiki/World_(Bee_Gees_song)",
       "firstSeenAt": "2026-11-28T15:27:50.314Z"
+    },
+    {
+      "id": "wiki:Mr. Natural (Bee Gees album)",
+      "type": "wikipedia",
+      "label": "Mr. Natural (Bee Gees album)",
+      "url": "https://en.wikipedia.org/wiki/Mr._Natural_(Bee_Gees_album)",
+      "firstSeenAt": "2026-12-08T18:16:14.049Z"
+    },
+    {
+      "id": "wiki:Spirits Having Flown",
+      "type": "wikipedia",
+      "label": "Spirits Having Flown",
+      "url": "https://en.wikipedia.org/wiki/Spirits_Having_Flown",
+      "firstSeenAt": "2026-12-08T18:16:14.049Z"
     }
   ],
   "recentItems": []

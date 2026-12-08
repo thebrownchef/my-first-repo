@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCKgKphI5m3mA1-4kGN3K5NA",
   "title": "MADWORLD1427",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kuFESh0_Tr0HXel-Yy5pZ5GXKdnQGbjqrIqW7EmTSeAA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Dudley Moore",
       "url": "https://en.wikipedia.org/wiki/Dudley_Moore",
       "firstSeenAt": "2026-11-14T13:28:01.090Z"
+    },
+    {
+      "id": "wiki:Norman Jewison",
+      "type": "wikipedia",
+      "label": "Norman Jewison",
+      "url": "https://en.wikipedia.org/wiki/Norman_Jewison",
+      "firstSeenAt": "2026-12-08T18:16:12.119Z"
     }
   ],
   "recentItems": []

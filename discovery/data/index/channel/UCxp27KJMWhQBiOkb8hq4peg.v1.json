@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCxp27KJMWhQBiOkb8hq4peg",
   "title": "American Friends of Tel Aviv University",
   "thumb": "https://yt3.ggpht.com/nMi2uReo44Wz7HINSUFNyR7e-tApTV73rxLSf4dV_s6bDOdIboiozeKPGkAvJ17G_jFQsXmofmA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Max Webb",
       "url": "https://en.wikipedia.org/wiki/Max_Webb",
       "firstSeenAt": "2026-12-06T15:36:26.560Z"
+    },
+    {
+      "id": "wiki:Izak Parviz Nazarian",
+      "type": "wikipedia",
+      "label": "Izak Parviz Nazarian",
+      "url": "https://en.wikipedia.org/wiki/Izak_Parviz_Nazarian",
+      "firstSeenAt": "2026-12-08T18:16:14.049Z"
     }
   ],
   "recentItems": []

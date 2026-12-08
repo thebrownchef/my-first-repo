@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCkyrSWEcjZKpIwMxiPfOcgg",
   "title": "5 канал",
   "thumb": "https://yt3.ggpht.com/nC8MFAojCH-V-1WQ6GqqUxLz7dr8oCKnl4uAAw7z5CNYnuharnQtB2MISBzfxeKs8vZROSk9=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 24.55,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "Bridge over Instytutska Street",
       "url": "https://en.wikipedia.org/wiki/Bridge_over_Instytutska_Street",
       "firstSeenAt": "2026-11-26T16:50:47.285Z"
+    },
+    {
+      "id": "wiki:List of equipment of the Armed Forces of Ukraine",
+      "type": "wikipedia",
+      "label": "List of equipment of the Armed Forces of Ukraine",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Armed_Forces_of_Ukraine",
+      "firstSeenAt": "2026-12-08T18:16:09.658Z"
     }
   ],
   "recentItems": []

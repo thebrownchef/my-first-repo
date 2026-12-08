@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCaYvVQcC-Zk8EFtuTVnp_xg",
   "title": "Maharishi International University",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mLCYYRPSLIdWSF2ZR7BRbVDMOjxVMD7AyHNAZp6B7odXE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Fairfield Media Center",
       "url": "https://www.youtube.com/channel/UCM2Yfzag4ItKlasmR7hxZWQ",
       "firstSeenAt": "2026-12-07T19:11:15.290Z"
+    },
+    {
+      "id": "wiki:Nat Goldhaber",
+      "type": "wikipedia",
+      "label": "Nat Goldhaber",
+      "url": "https://en.wikipedia.org/wiki/Nat_Goldhaber",
+      "firstSeenAt": "2026-12-08T18:16:09.660Z"
     }
   ],
   "recentItems": []

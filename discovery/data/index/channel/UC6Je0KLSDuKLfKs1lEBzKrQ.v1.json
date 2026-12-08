@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UC6Je0KLSDuKLfKs1lEBzKrQ",
   "title": "Mike Diva",
   "thumb": "https://yt3.ggpht.com/SnM_tKEfMRNqdo7_bpEe1d4CNjepMVxz-NvB2A5CEhBezTr6BsewpviSY6k1Qa2Wzwx7Fqxnyw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
-  "hop": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
+  "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
     {
@@ -22,6 +22,13 @@
       "label": "Jack Conte",
       "url": "https://www.youtube.com/channel/UCXuc4N_UKi5IXNGtHZY8qQA",
       "firstSeenAt": "2026-10-23T11:34:50.630Z"
+    },
+    {
+      "id": "wiki:Mike Diva",
+      "type": "wikipedia",
+      "label": "Mike Diva",
+      "url": "https://en.wikipedia.org/wiki/Mike_Diva",
+      "firstSeenAt": "2026-12-08T18:16:12.423Z"
     }
   ],
   "recentItems": []

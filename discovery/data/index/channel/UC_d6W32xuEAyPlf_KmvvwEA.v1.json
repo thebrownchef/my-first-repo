@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UC_d6W32xuEAyPlf_KmvvwEA",
   "title": "williamVEVO",
   "thumb": "https://yt3.ggpht.com/TgPCOa1qzdbSsISSRavPJpF5fnJ9RHcjM0AgNtNhVAKikPKR-WQRzyYsxoGQHHnXdYqYAKq_-w=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "ThatPower",
       "url": "https://en.wikipedia.org/wiki/ThatPower",
       "firstSeenAt": "2026-11-25T17:09:41.471Z"
+    },
+    {
+      "id": "wiki:Scream & Shout",
+      "type": "wikipedia",
+      "label": "Scream & Shout",
+      "url": "https://en.wikipedia.org/wiki/Scream_%26_Shout",
+      "firstSeenAt": "2026-12-08T18:16:09.659Z"
     }
   ],
   "recentItems": []

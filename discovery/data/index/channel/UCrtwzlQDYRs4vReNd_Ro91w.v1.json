@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCrtwzlQDYRs4vReNd_Ro91w",
   "title": "Millennium Cinemas",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kYbWM3qlFAE_7rD8b7iqp6qeSvaEpqAYyEraZ1u2RfMA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.95,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Aranjaanam",
       "url": "https://en.wikipedia.org/wiki/Aranjaanam",
       "firstSeenAt": "2026-12-07T19:10:50.934Z"
+    },
+    {
+      "id": "wiki:Archana Aaradhana",
+      "type": "wikipedia",
+      "label": "Archana Aaradhana",
+      "url": "https://en.wikipedia.org/wiki/Archana_Aaradhana",
+      "firstSeenAt": "2026-12-08T18:16:12.119Z"
     }
   ],
   "recentItems": []

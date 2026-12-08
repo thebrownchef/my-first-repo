@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCbQ07z3YBi8RUc6nBxJhg2Q",
   "title": "MLB Vault",
   "thumb": "https://yt3.ggpht.com/Rh5uya7qzHJ1tSagSv6Bk8XPleArhO_wRISnkq_20Uae_5aqWykjf02iv0mA0UiFAPlXerhOdA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "1952 World Series",
       "url": "https://en.wikipedia.org/wiki/1952_World_Series",
       "firstSeenAt": "2026-11-13T14:31:10.978Z"
+    },
+    {
+      "id": "wiki:Charley Pride",
+      "type": "wikipedia",
+      "label": "Charley Pride",
+      "url": "https://en.wikipedia.org/wiki/Charley_Pride",
+      "firstSeenAt": "2026-12-08T18:16:14.049Z"
     }
   ],
   "recentItems": []

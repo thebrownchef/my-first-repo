@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCaBop-qGBCPfV1yCvtwrV-Q",
   "title": "Buffalo4k",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_leNFMG4q6UHCacEj3JtoIL2qbwovWWI9C2LeMyAoV-nQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Delaware Park–Front Park System",
       "url": "https://en.wikipedia.org/wiki/Delaware_Park%E2%80%93Front_Park_System",
       "firstSeenAt": "2026-12-06T15:36:28.726Z"
+    },
+    {
+      "id": "wiki:LaSalle station (Buffalo Metro Rail)",
+      "type": "wikipedia",
+      "label": "LaSalle station (Buffalo Metro Rail)",
+      "url": "https://en.wikipedia.org/wiki/LaSalle_station_(Buffalo_Metro_Rail)",
+      "firstSeenAt": "2026-12-08T18:16:14.050Z"
     }
   ],
   "recentItems": []

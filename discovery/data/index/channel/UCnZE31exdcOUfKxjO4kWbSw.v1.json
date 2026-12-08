@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCnZE31exdcOUfKxjO4kWbSw",
   "title": "EastPointPictures",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nj9escPJXy_A7f8Ez7g5Zi6SLIjARYL3rym6lXezWrFg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Party Hard (Andrew W.K. song)",
       "url": "https://en.wikipedia.org/wiki/Party_Hard_(Andrew_W.K._song)",
       "firstSeenAt": "2026-11-29T15:29:30.116Z"
+    },
+    {
+      "id": "wiki:Ken Hoang",
+      "type": "wikipedia",
+      "label": "Ken Hoang",
+      "url": "https://en.wikipedia.org/wiki/Ken_Hoang",
+      "firstSeenAt": "2026-12-08T18:16:14.049Z"
     }
   ],
   "recentItems": []

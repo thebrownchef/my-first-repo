@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCweazuUMMKdL2wwSyrxla9A",
   "title": "RaeSremmurdVEVO",
   "thumb": "https://yt3.ggpht.com/1Q91wvqNr04vzYmPBe8WPYkQ7PzHPDWCLuXztRUaqsXPG0Ft8LyI-dcklhqVm0iqF_P2RzXeV_8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "No Type",
       "url": "https://en.wikipedia.org/wiki/No_Type",
       "firstSeenAt": "2026-11-25T17:09:39.108Z"
+    },
+    {
+      "id": "wiki:This Could Be Us",
+      "type": "wikipedia",
+      "label": "This Could Be Us",
+      "url": "https://en.wikipedia.org/wiki/This_Could_Be_Us",
+      "firstSeenAt": "2026-12-08T18:16:14.049Z"
     }
   ],
   "recentItems": []

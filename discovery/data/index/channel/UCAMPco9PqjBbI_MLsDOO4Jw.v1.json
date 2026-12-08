@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCAMPco9PqjBbI_MLsDOO4Jw",
   "title": "American Idol",
   "thumb": "https://yt3.ggpht.com/tLRN5QJe_iPB-V1tDlY7pMstys4V8mCy-jw-6Cs86v8_whO2VjEJewowbzJTRh6kxOwQfBHD=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.41,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "ABC7 News Bay Area",
       "url": "https://www.youtube.com/channel/UCYUbNjkuE4lsr2v1Id2O1oA",
       "firstSeenAt": "2026-09-14T12:42:20.697Z"
+    },
+    {
+      "id": "wiki:Alex & Sierra",
+      "type": "wikipedia",
+      "label": "Alex & Sierra",
+      "url": "https://en.wikipedia.org/wiki/Alex_%26_Sierra",
+      "firstSeenAt": "2026-12-08T18:16:09.659Z"
     }
   ],
   "recentItems": []

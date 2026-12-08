@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCHqQruhGENdmWy_oeH1f8QA",
   "title": "Michael Bublé",
   "thumb": "https://yt3.ggpht.com/BIbMb6Bt7DZmTJc7-rtjqv6O59VwHZoQFXzimz3F5u_4Qm9qmvklKfEXCuYmyV2T-k_bkpjnZg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "enyatv",
       "url": "https://www.youtube.com/channel/UCNIlkuT0DYEc8aFbv3YcvdQ",
       "firstSeenAt": "2026-11-12T15:09:01.211Z"
+    },
+    {
+      "id": "wiki:Erica Cerra",
+      "type": "wikipedia",
+      "label": "Erica Cerra",
+      "url": "https://en.wikipedia.org/wiki/Erica_Cerra",
+      "firstSeenAt": "2026-12-08T18:16:09.659Z"
     }
   ],
   "recentItems": []

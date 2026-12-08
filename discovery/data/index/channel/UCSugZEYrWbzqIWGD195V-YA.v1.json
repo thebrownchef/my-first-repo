@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCSugZEYrWbzqIWGD195V-YA",
   "title": "Gucci Mane",
   "thumb": "https://yt3.ggpht.com/E6gTFisW11YaAER6W_D2qXULIxduLOhAAN3qWS7Rj_vm-swdX3LbDv7rPoS7w9Dm2EaJ54h39A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Nicki Minaj videography",
       "url": "https://en.wikipedia.org/wiki/Nicki_Minaj_videography",
       "firstSeenAt": "2026-11-18T15:35:42.168Z"
+    },
+    {
+      "id": "wiki:V-Nasty",
+      "type": "wikipedia",
+      "label": "V-Nasty",
+      "url": "https://en.wikipedia.org/wiki/V-Nasty",
+      "firstSeenAt": "2026-12-08T18:16:09.660Z"
     }
   ],
   "recentItems": []

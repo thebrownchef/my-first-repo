@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCxAeHdLDAatFV_vt95MSO-g",
   "title": "AFL",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_n6OKOjbBFoEFTsFb5BqySUAoGcfnbl56BtW9kjVpBcQJ0X=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 2.53,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Spectacular mark",
       "url": "https://en.wikipedia.org/wiki/Spectacular_mark",
       "firstSeenAt": "2026-11-27T16:35:52.950Z"
+    },
+    {
+      "id": "wiki:2015 AFL Mark of the Year",
+      "type": "wikipedia",
+      "label": "2015 AFL Mark of the Year",
+      "url": "https://en.wikipedia.org/wiki/2015_AFL_Mark_of_the_Year",
+      "firstSeenAt": "2026-12-08T18:16:09.660Z"
     }
   ],
   "recentItems": []

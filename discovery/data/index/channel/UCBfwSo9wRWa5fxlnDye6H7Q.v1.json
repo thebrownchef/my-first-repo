@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCBfwSo9wRWa5fxlnDye6H7Q",
   "title": "KasabianVEVO",
   "thumb": "https://yt3.ggpht.com/OHWgHft6W3A9JanNulchuqd4pvdyTu_QF1qN0GKI366QYRvZUj4fsr1UTdo1OGKd46YF4YAX7g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Eez-eh",
       "url": "https://en.wikipedia.org/wiki/Eez-eh",
       "firstSeenAt": "2026-11-11T14:16:26.260Z"
+    },
+    {
+      "id": "wiki:Stevie (Kasabian song)",
+      "type": "wikipedia",
+      "label": "Stevie (Kasabian song)",
+      "url": "https://en.wikipedia.org/wiki/Stevie_(Kasabian_song)",
+      "firstSeenAt": "2026-12-08T18:16:09.659Z"
     }
   ],
   "recentItems": []

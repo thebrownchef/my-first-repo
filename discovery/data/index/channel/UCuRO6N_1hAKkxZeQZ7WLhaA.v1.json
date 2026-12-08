@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCuRO6N_1hAKkxZeQZ7WLhaA",
   "title": "UniversalNewsreels",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mtk-lMAVmcrfZ_FyzrG7Jsms2S4kfSVCIwM8JvfOYB1g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "History of monarchy in Canada",
       "url": "https://en.wikipedia.org/wiki/History_of_monarchy_in_Canada",
       "firstSeenAt": "2026-11-14T13:28:02.868Z"
+    },
+    {
+      "id": "wiki:Korean DMZ Conflict",
+      "type": "wikipedia",
+      "label": "Korean DMZ Conflict",
+      "url": "https://en.wikipedia.org/wiki/Korean_DMZ_Conflict",
+      "firstSeenAt": "2026-12-08T18:16:14.050Z"
     }
   ],
   "recentItems": []

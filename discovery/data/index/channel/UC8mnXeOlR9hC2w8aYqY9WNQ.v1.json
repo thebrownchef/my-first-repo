@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UC8mnXeOlR9hC2w8aYqY9WNQ",
   "title": "Loudwire",
   "thumb": "https://yt3.ggpht.com/0JXycQPdYxRw39oNUgmCAHS6-0of4Owg5XCzDcGqHgwuDDic6LvAjwEjA1m-ZkFxCCkjVWizLA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.74,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Duff McKagan",
       "url": "https://en.wikipedia.org/wiki/Duff_McKagan",
       "firstSeenAt": "2026-12-07T19:10:53.026Z"
+    },
+    {
+      "id": "wiki:Melvins",
+      "type": "wikipedia",
+      "label": "Melvins",
+      "url": "https://en.wikipedia.org/wiki/Melvins",
+      "firstSeenAt": "2026-12-08T18:16:09.659Z"
     }
   ],
   "recentItems": []

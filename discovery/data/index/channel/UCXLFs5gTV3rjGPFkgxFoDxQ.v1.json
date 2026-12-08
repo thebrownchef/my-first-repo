@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCXLFs5gTV3rjGPFkgxFoDxQ",
   "title": "Regina Spektor",
   "thumb": "https://yt3.ggpht.com/2vENsPZKQWWCgHVc7pKxulo-eGY66a3_934hf3Qgu9cebUPejm1QxUekx1bXtRXVEubhiAwJbaI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "enyatv",
       "url": "https://www.youtube.com/channel/UCNIlkuT0DYEc8aFbv3YcvdQ",
       "firstSeenAt": "2026-11-12T15:09:01.211Z"
+    },
+    {
+      "id": "wiki:You've Got Time",
+      "type": "wikipedia",
+      "label": "You've Got Time",
+      "url": "https://en.wikipedia.org/wiki/You've_Got_Time",
+      "firstSeenAt": "2026-12-08T18:16:09.660Z"
     }
   ],
   "recentItems": []

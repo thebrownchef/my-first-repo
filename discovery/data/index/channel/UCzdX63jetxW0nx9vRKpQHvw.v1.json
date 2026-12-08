@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCzdX63jetxW0nx9vRKpQHvw",
   "title": "Arab News Network",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_m72UQEbpQtN7GXhu6ob4qrbtkuWeAu9Hry6xJ0ETU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -29,6 +29,34 @@
       "label": "Nabeel Yasin",
       "url": "https://en.wikipedia.org/wiki/Nabeel_Yasin",
       "firstSeenAt": "2026-12-07T19:10:50.934Z"
+    },
+    {
+      "id": "wiki:Herschel Gluck",
+      "type": "wikipedia",
+      "label": "Herschel Gluck",
+      "url": "https://en.wikipedia.org/wiki/Herschel_Gluck",
+      "firstSeenAt": "2026-12-08T18:16:09.658Z"
+    },
+    {
+      "id": "wiki:Nadim Nassar",
+      "type": "wikipedia",
+      "label": "Nadim Nassar",
+      "url": "https://en.wikipedia.org/wiki/Nadim_Nassar",
+      "firstSeenAt": "2026-12-08T18:16:09.658Z"
+    },
+    {
+      "id": "wiki:June Jacobs",
+      "type": "wikipedia",
+      "label": "June Jacobs",
+      "url": "https://en.wikipedia.org/wiki/June_Jacobs",
+      "firstSeenAt": "2026-12-08T18:16:09.658Z"
+    },
+    {
+      "id": "wiki:Arab News Network",
+      "type": "wikipedia",
+      "label": "Arab News Network",
+      "url": "https://en.wikipedia.org/wiki/Arab_News_Network",
+      "firstSeenAt": "2026-12-08T18:16:09.851Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UC89EuAwhhdI8sxoIhfb2EEw",
   "title": "Eirchive",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_llRlsnYC9o74f2gtL5OsmDyAS6Yibr3XF5LqxCJK8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Michael Fingleton",
       "url": "https://en.wikipedia.org/wiki/Michael_Fingleton",
       "firstSeenAt": "2026-11-17T15:56:45.708Z"
+    },
+    {
+      "id": "wiki:Alice Glenn",
+      "type": "wikipedia",
+      "label": "Alice Glenn",
+      "url": "https://en.wikipedia.org/wiki/Alice_Glenn",
+      "firstSeenAt": "2026-12-08T18:16:09.659Z"
     }
   ],
   "recentItems": []

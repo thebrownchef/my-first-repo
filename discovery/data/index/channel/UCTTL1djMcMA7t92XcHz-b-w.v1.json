@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCTTL1djMcMA7t92XcHz-b-w",
   "title": "Snowgoons",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nIpQ4T19LScACKqXfxOW1Yf6bf4_AC1XNuzToc7Jau_Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Apathy",
       "url": "https://www.youtube.com/channel/UC3-U9j7T17Y6Df-ff3W7y1g",
       "firstSeenAt": "2026-11-19T15:41:54.816Z"
+    },
+    {
+      "id": "wiki:Viro the Virus",
+      "type": "wikipedia",
+      "label": "Viro the Virus",
+      "url": "https://en.wikipedia.org/wiki/Viro_the_Virus",
+      "firstSeenAt": "2026-12-08T18:16:12.119Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCDBAOsRNqsx5kz-w4Im7M5A",
   "title": "HelmerReenberg",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_ni7Bt3JmDSVGQvEclt6cc0C3PK0-joLvo0B4WN1HtGGQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.39,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Alan Collins (sculptor)",
       "url": "https://en.wikipedia.org/wiki/Alan_Collins_(sculptor)",
       "firstSeenAt": "2026-11-15T13:53:33.394Z"
+    },
+    {
+      "id": "wiki:Yad Kennedy",
+      "type": "wikipedia",
+      "label": "Yad Kennedy",
+      "url": "https://en.wikipedia.org/wiki/Yad_Kennedy",
+      "firstSeenAt": "2026-12-08T18:16:14.050Z"
     }
   ],
   "recentItems": []

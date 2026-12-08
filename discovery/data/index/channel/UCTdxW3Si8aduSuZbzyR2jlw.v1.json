@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCTdxW3Si8aduSuZbzyR2jlw",
   "title": "Miss Universe",
   "thumb": "https://yt3.ggpht.com/SvFxu0deAxU1pfkU1taV3kgaPGqaENQGHEoy2RwCelOLtNyPf-GhuLCi6CIs--2y_vPttqtgig=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.62,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Stefanía Fernández",
       "url": "https://en.wikipedia.org/wiki/Stefan%C3%ADa_Fern%C3%A1ndez",
       "firstSeenAt": "2026-10-29T12:56:11.255Z"
+    },
+    {
+      "id": "wiki:Grace Levy",
+      "type": "wikipedia",
+      "label": "Grace Levy",
+      "url": "https://en.wikipedia.org/wiki/Grace_Levy",
+      "firstSeenAt": "2026-12-08T18:16:14.049Z"
     }
   ],
   "recentItems": []

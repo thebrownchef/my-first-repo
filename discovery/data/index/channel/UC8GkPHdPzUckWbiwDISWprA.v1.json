@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UC8GkPHdPzUckWbiwDISWprA",
   "title": "Connie Martinson",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kseBM-o18TBss_4IpK0IwyR5D0Ix8DUiKjjMi6zjwnNA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.21,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Paule Marshall",
       "url": "https://en.wikipedia.org/wiki/Paule_Marshall",
       "firstSeenAt": "2026-11-16T15:40:08.292Z"
+    },
+    {
+      "id": "wiki:Caroline Kennedy",
+      "type": "wikipedia",
+      "label": "Caroline Kennedy",
+      "url": "https://en.wikipedia.org/wiki/Caroline_Kennedy",
+      "firstSeenAt": "2026-12-08T18:16:14.050Z"
     }
   ],
   "recentItems": []

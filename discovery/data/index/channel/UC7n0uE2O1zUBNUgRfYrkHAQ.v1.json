@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UC7n0uE2O1zUBNUgRfYrkHAQ",
   "title": "militaryarchitecture",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nwfgyXiBl4QuHEFnm9yKA8h7VirAd8Wo1-QHYWJqU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -29,6 +29,34 @@
       "label": "Aħrax Tower",
       "url": "https://en.wikipedia.org/wiki/A%C4%A7rax_Tower",
       "firstSeenAt": "2026-12-07T19:10:46.816Z"
+    },
+    {
+      "id": "wiki:Riħama Battery",
+      "type": "wikipedia",
+      "label": "Riħama Battery",
+      "url": "https://en.wikipedia.org/wiki/Ri%C4%A7ama_Battery",
+      "firstSeenAt": "2026-12-08T18:16:14.049Z"
+    },
+    {
+      "id": "wiki:Fort Tigné",
+      "type": "wikipedia",
+      "label": "Fort Tigné",
+      "url": "https://en.wikipedia.org/wiki/Fort_Tign%C3%A9",
+      "firstSeenAt": "2026-12-08T18:16:14.049Z"
+    },
+    {
+      "id": "wiki:Fort Manoel",
+      "type": "wikipedia",
+      "label": "Fort Manoel",
+      "url": "https://en.wikipedia.org/wiki/Fort_Manoel",
+      "firstSeenAt": "2026-12-08T18:16:14.049Z"
+    },
+    {
+      "id": "wiki:Fort St. Angelo",
+      "type": "wikipedia",
+      "label": "Fort St. Angelo",
+      "url": "https://en.wikipedia.org/wiki/Fort_St._Angelo",
+      "firstSeenAt": "2026-12-08T18:16:14.050Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCZkPoyYvwKQFmt5QSlUJXPA",
   "title": "Jewish Remembrance",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_neOd8Oz57UeX2w_FxXX_xEfVysKa80-zJIYLS9YfZnwQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.2,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Leonardo Farkas",
       "url": "https://en.wikipedia.org/wiki/Leonardo_Farkas",
       "firstSeenAt": "2026-11-29T15:29:27.374Z"
+    },
+    {
+      "id": "wiki:Felix Zandman",
+      "type": "wikipedia",
+      "label": "Felix Zandman",
+      "url": "https://en.wikipedia.org/wiki/Felix_Zandman",
+      "firstSeenAt": "2026-12-08T18:16:09.659Z"
     }
   ],
   "recentItems": []

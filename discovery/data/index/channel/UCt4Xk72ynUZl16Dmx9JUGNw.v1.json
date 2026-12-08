@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCt4Xk72ynUZl16Dmx9JUGNw",
   "title": "Archivio Libertario",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kmS4Qlr5AjJ56pNw_GWhH4LyVftDiNu7GO2NcrodgXjw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Si me quieres escribir",
       "url": "https://en.wikipedia.org/wiki/Si_me_quieres_escribir",
       "firstSeenAt": "2026-11-30T19:05:20.233Z"
+    },
+    {
+      "id": "wiki:Chicho Sánchez Ferlosio",
+      "type": "wikipedia",
+      "label": "Chicho Sánchez Ferlosio",
+      "url": "https://en.wikipedia.org/wiki/Chicho_S%C3%A1nchez_Ferlosio",
+      "firstSeenAt": "2026-12-08T18:16:09.658Z"
     }
   ],
   "recentItems": []

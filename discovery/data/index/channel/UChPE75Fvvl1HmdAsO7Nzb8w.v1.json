@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UChPE75Fvvl1HmdAsO7Nzb8w",
   "title": "What's My Line?",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k74HINakk7qcURdIhAkKEvzEV9wqTWEfZpPJTNZPMnCA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 23,
-  "distinctSourceCount": 23,
+  "score": 24,
+  "distinctSourceCount": 24,
   "hop": 0,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -169,6 +169,13 @@
       "label": "Frederick Gordon-Lennox, 9th Duke of Richmond",
       "url": "https://en.wikipedia.org/wiki/Frederick_Gordon-Lennox%2C_9th_Duke_of_Richmond",
       "firstSeenAt": "2026-12-07T19:10:46.816Z"
+    },
+    {
+      "id": "wiki:Johnny Carson",
+      "type": "wikipedia",
+      "label": "Johnny Carson",
+      "url": "https://en.wikipedia.org/wiki/Johnny_Carson",
+      "firstSeenAt": "2026-12-08T18:16:09.658Z"
     }
   ],
   "recentItems": [

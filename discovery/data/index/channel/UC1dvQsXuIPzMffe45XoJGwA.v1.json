@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UC1dvQsXuIPzMffe45XoJGwA",
   "title": "JohnnyRuffoVEVO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nwv4hGnFFvPyqLR9QzaRkpSHFbrF2-S4DWi_kZ0wI0Zt8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Untouchable (Johnny Ruffo song)",
       "url": "https://en.wikipedia.org/wiki/Untouchable_(Johnny_Ruffo_song)",
       "firstSeenAt": "2026-10-25T11:22:08.239Z"
+    },
+    {
+      "id": "wiki:Johnny Ruffo",
+      "type": "wikipedia",
+      "label": "Johnny Ruffo",
+      "url": "https://en.wikipedia.org/wiki/Johnny_Ruffo",
+      "firstSeenAt": "2026-12-08T18:16:12.119Z"
     }
   ],
   "recentItems": []

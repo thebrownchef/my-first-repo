@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCkqsl275hS6qBfZOIZtVUkQ",
   "title": "Riverdance",
   "thumb": "https://yt3.ggpht.com/RaROuLjnLdLgDPlcQM4Ami-08VJCpnYMbtOr1AGZld-n5fdD4_FXHRWLJKibBdcEWSq42aS_r-I=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.06,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Breandán de Gallaí",
       "url": "https://en.wikipedia.org/wiki/Breand%C3%A1n_de_Galla%C3%AD",
       "firstSeenAt": "2026-12-07T19:10:50.934Z"
+    },
+    {
+      "id": "wiki:Joanne Doyle",
+      "type": "wikipedia",
+      "label": "Joanne Doyle",
+      "url": "https://en.wikipedia.org/wiki/Joanne_Doyle",
+      "firstSeenAt": "2026-12-08T18:16:14.049Z"
     }
   ],
   "recentItems": []

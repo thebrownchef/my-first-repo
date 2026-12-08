@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UC9dGqMAPJRpA7M0oSdgtQgg",
   "title": "BFI",
   "thumb": "https://yt3.ggpht.com/sR4iA5E1w0QjB_N9WIeynH7hGTStl2mgPxkTEVJhGANXr96ZEex02658pMagMRKV6kFG0LLq=s88-c-k-c0x00ffffff-no-rj",
-  "score": 16,
-  "distinctSourceCount": 16,
+  "score": 18,
+  "distinctSourceCount": 18,
   "hop": 0,
   "uploadsPerDay": 0.87,
   "sources": [
@@ -120,6 +120,20 @@
       "label": "Pelican crossing",
       "url": "https://en.wikipedia.org/wiki/Pelican_crossing",
       "firstSeenAt": "2026-12-07T19:10:53.026Z"
+    },
+    {
+      "id": "wiki:La Couchette",
+      "type": "wikipedia",
+      "label": "La Couchette",
+      "url": "https://en.wikipedia.org/wiki/La_Couchette",
+      "firstSeenAt": "2026-12-08T18:16:09.658Z"
+    },
+    {
+      "id": "wiki:The 12 Days of Christine",
+      "type": "wikipedia",
+      "label": "The 12 Days of Christine",
+      "url": "https://en.wikipedia.org/wiki/The_12_Days_of_Christine",
+      "firstSeenAt": "2026-12-08T18:16:09.658Z"
     }
   ],
   "recentItems": []

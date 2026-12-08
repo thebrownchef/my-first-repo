@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCAmt29QykFXnuIqQoEEnEFg",
   "title": "Sigur Rós",
   "thumb": "https://yt3.ggpht.com/GJ7Xvuf3-X2uNQSUabnCsRK45Z9yHe6lORQ9dCiZ7ZzmunXZuxSyZB-g-SAx9lrfJNFwZHrV78A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 1,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -57,6 +57,41 @@
       "label": "Kveikur",
       "url": "https://en.wikipedia.org/wiki/Kveikur",
       "firstSeenAt": "2026-10-30T12:50:10.991Z"
+    },
+    {
+      "id": "wiki:Svefn-g-englar",
+      "type": "wikipedia",
+      "label": "Svefn-g-englar",
+      "url": "https://en.wikipedia.org/wiki/Svefn-g-englar",
+      "firstSeenAt": "2026-12-08T18:16:14.048Z"
+    },
+    {
+      "id": "wiki:Vaka (song)",
+      "type": "wikipedia",
+      "label": "Vaka (song)",
+      "url": "https://en.wikipedia.org/wiki/Vaka_(song)",
+      "firstSeenAt": "2026-12-08T18:16:14.048Z"
+    },
+    {
+      "id": "wiki:Brennisteinn",
+      "type": "wikipedia",
+      "label": "Brennisteinn",
+      "url": "https://en.wikipedia.org/wiki/Brennisteinn",
+      "firstSeenAt": "2026-12-08T18:16:14.048Z"
+    },
+    {
+      "id": "wiki:Ísjaki",
+      "type": "wikipedia",
+      "label": "Ísjaki",
+      "url": "https://en.wikipedia.org/wiki/%C3%8Dsjaki",
+      "firstSeenAt": "2026-12-08T18:16:14.048Z"
+    },
+    {
+      "id": "wiki:Rafstraumur",
+      "type": "wikipedia",
+      "label": "Rafstraumur",
+      "url": "https://en.wikipedia.org/wiki/Rafstraumur",
+      "firstSeenAt": "2026-12-08T18:16:14.048Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T19:12:30.444Z",
+  "generatedAt": "2026-12-08T18:17:36.997Z",
   "id": "UCWrtsravWX0ANhHiJXNlyXw",
   "title": "TheSamTsui",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kZqFSWjZg_aI0KRUzhEsmtYYyUSGd9UgHRMCH935doMA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "This Is M.E.",
       "url": "https://en.wikipedia.org/wiki/This_Is_M.E.",
       "firstSeenAt": "2026-11-23T18:00:27.573Z"
+    },
+    {
+      "id": "wiki:Diamond White",
+      "type": "wikipedia",
+      "label": "Diamond White",
+      "url": "https://en.wikipedia.org/wiki/Diamond_White",
+      "firstSeenAt": "2026-12-08T18:16:09.660Z"
     }
   ],
   "recentItems": []
