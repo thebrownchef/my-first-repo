@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCB6sc84dcg6VQGB_d89sx2g",
   "title": "CBC Egypt",
   "thumb": "https://yt3.ggpht.com/yTkHIX47KjjshSfJj5OVmmUD3qJELwuQDw2pSjEKY3iXya30KzwXjbcEfrRSuTQfvpPzlbG69Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 1,
   "uploadsPerDay": 22.95,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Yehia El-Fakharany",
       "url": "https://en.wikipedia.org/wiki/Yehia_El-Fakharany",
       "firstSeenAt": "2026-12-06T15:36:26.561Z"
+    },
+    {
+      "id": "wiki:Nagat El-Sagheera",
+      "type": "wikipedia",
+      "label": "Nagat El-Sagheera",
+      "url": "https://en.wikipedia.org/wiki/Nagat_El-Sagheera",
+      "firstSeenAt": "2026-12-09T20:50:41.504Z"
     }
   ],
   "recentItems": []

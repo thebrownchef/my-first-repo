@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCr8RbU-D7iSvpy0ZO-AasoQ",
   "title": "INNA",
   "thumb": "https://yt3.ggpht.com/3zkun1w1mzqDc6GqaNooYgUOVCbIQ7PLqn06-WHl3Eab4KGMXnwBKZ9VkyPNJALSw09GuEzN9f4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 1,
   "uploadsPerDay": 0.21,
   "sources": [
@@ -71,6 +71,27 @@
       "label": "Diggy Down",
       "url": "https://en.wikipedia.org/wiki/Diggy_Down",
       "firstSeenAt": "2026-12-05T15:33:22.552Z"
+    },
+    {
+      "id": "wiki:Bop Bop",
+      "type": "wikipedia",
+      "label": "Bop Bop",
+      "url": "https://en.wikipedia.org/wiki/Bop_Bop",
+      "firstSeenAt": "2026-12-09T20:50:46.008Z"
+    },
+    {
+      "id": "wiki:Good Time (Inna song)",
+      "type": "wikipedia",
+      "label": "Good Time (Inna song)",
+      "url": "https://en.wikipedia.org/wiki/Good_Time_(Inna_song)",
+      "firstSeenAt": "2026-12-09T20:50:46.008Z"
+    },
+    {
+      "id": "wiki:Cola Song",
+      "type": "wikipedia",
+      "label": "Cola Song",
+      "url": "https://en.wikipedia.org/wiki/Cola_Song",
+      "firstSeenAt": "2026-12-09T20:50:46.008Z"
     }
   ],
   "recentItems": []

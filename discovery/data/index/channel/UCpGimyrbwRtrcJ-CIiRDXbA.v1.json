@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCpGimyrbwRtrcJ-CIiRDXbA",
   "title": "NBA G League",
   "thumb": "https://yt3.ggpht.com/7OB3Qd_1amPSxDw0zA_AuTKS1LeGPSfLKlIK4cIRVUSqmF3fqGiwpiXTaKyjndD5Eh2oNihxhA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 7.19,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Jabari Brown",
       "url": "https://en.wikipedia.org/wiki/Jabari_Brown",
       "firstSeenAt": "2026-12-02T02:16:52.966Z"
+    },
+    {
+      "id": "wiki:Jonathon Simmons",
+      "type": "wikipedia",
+      "label": "Jonathon Simmons",
+      "url": "https://en.wikipedia.org/wiki/Jonathon_Simmons",
+      "firstSeenAt": "2026-12-09T20:50:46.008Z"
     }
   ],
   "recentItems": []

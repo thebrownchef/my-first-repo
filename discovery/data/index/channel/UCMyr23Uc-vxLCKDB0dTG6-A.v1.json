@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCMyr23Uc-vxLCKDB0dTG6-A",
   "title": "Nuclear Threat Initiative",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mbQkQ_IK8JTJj_rTH9W-O3Y7yvayYSWj_QbpVyBN3LsQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Bushehr Nuclear Power Plant",
       "url": "https://en.wikipedia.org/wiki/Bushehr_Nuclear_Power_Plant",
       "firstSeenAt": "2026-11-13T14:31:13.886Z"
+    },
+    {
+      "id": "wiki:Nuclear facilities in Iran",
+      "type": "wikipedia",
+      "label": "Nuclear facilities in Iran",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_facilities_in_Iran",
+      "firstSeenAt": "2026-12-09T20:50:43.843Z"
     }
   ],
   "recentItems": []

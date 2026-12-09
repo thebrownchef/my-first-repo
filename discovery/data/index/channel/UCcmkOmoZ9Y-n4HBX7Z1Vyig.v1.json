@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCcmkOmoZ9Y-n4HBX7Z1Vyig",
   "title": "Carlos Casado Vega",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_no56EY-WJxRY8ygoP2l_IEd2cpuARfM5UQMTYr3La00DU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Antonio Arrúe Zarauz",
       "url": "https://en.wikipedia.org/wiki/Antonio_Arr%C3%BAe_Zarauz",
       "firstSeenAt": "2026-11-28T15:27:50.316Z"
+    },
+    {
+      "id": "wiki:José María Oriol Urquijo",
+      "type": "wikipedia",
+      "label": "José María Oriol Urquijo",
+      "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Oriol_Urquijo",
+      "firstSeenAt": "2026-12-09T20:50:43.843Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UC7n0uE2O1zUBNUgRfYrkHAQ",
   "title": "militaryarchitecture",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nwfgyXiBl4QuHEFnm9yKA8h7VirAd8Wo1-QHYWJqU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -57,6 +57,20 @@
       "label": "Fort St. Angelo",
       "url": "https://en.wikipedia.org/wiki/Fort_St._Angelo",
       "firstSeenAt": "2026-12-08T18:16:14.050Z"
+    },
+    {
+      "id": "wiki:Saint Julian's Tower",
+      "type": "wikipedia",
+      "label": "Saint Julian's Tower",
+      "url": "https://en.wikipedia.org/wiki/Saint_Julian's_Tower",
+      "firstSeenAt": "2026-12-09T20:50:41.503Z"
+    },
+    {
+      "id": "wiki:Tarġa Battery",
+      "type": "wikipedia",
+      "label": "Tarġa Battery",
+      "url": "https://en.wikipedia.org/wiki/Tar%C4%A1a_Battery",
+      "firstSeenAt": "2026-12-09T20:50:46.008Z"
     }
   ],
   "recentItems": []

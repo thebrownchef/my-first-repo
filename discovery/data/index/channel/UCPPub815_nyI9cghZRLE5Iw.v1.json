@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCPPub815_nyI9cghZRLE5Iw",
   "title": "RVNG Intl.",
   "thumb": "https://yt3.ggpht.com/QB-6wji8ZwpPyWh7I6ueSm0zC4-ysYew9ujvydTZEaj6N5GPME3aS8gQ477eA2tIJgro7QNtRw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Helado Negro",
       "url": "https://www.youtube.com/channel/UCLr9Gs9fSHO9zWzgkFY23kw",
       "firstSeenAt": "2026-10-26T12:57:02.272Z"
+    },
+    {
+      "id": "wiki:Movement (Holly Herndon album)",
+      "type": "wikipedia",
+      "label": "Movement (Holly Herndon album)",
+      "url": "https://en.wikipedia.org/wiki/Movement_(Holly_Herndon_album)",
+      "firstSeenAt": "2026-12-09T20:50:43.843Z"
     }
   ],
   "recentItems": []

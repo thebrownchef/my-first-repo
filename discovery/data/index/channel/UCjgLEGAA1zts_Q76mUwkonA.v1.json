@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCjgLEGAA1zts_Q76mUwkonA",
   "title": "Jon B",
   "thumb": "https://yt3.ggpht.com/nGQcoPa2ZVGMORgHEaECr59dh8HsLvJT35sEdmO60HgNhOCeRcbgHS7nGK5UaO0FpHoFXQN5peQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Pretty Girl (Jon B. song)",
       "url": "https://en.wikipedia.org/wiki/Pretty_Girl_(Jon_B._song)",
       "firstSeenAt": "2026-12-05T15:33:24.056Z"
+    },
+    {
+      "id": "wiki:Don't Talk (Jon B. song)",
+      "type": "wikipedia",
+      "label": "Don't Talk (Jon B. song)",
+      "url": "https://en.wikipedia.org/wiki/Don't_Talk_(Jon_B._song)",
+      "firstSeenAt": "2026-12-09T20:50:46.008Z"
     }
   ],
   "recentItems": []

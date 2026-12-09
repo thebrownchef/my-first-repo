@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UC59d_iEW_aUgWyKAqRnj1xg",
   "title": "leannrimesofficial",
   "thumb": "https://yt3.ggpht.com/NBNNXYsaOcLXuc9KRQ09Q6czVIdCq5_-iq_tYw84jGf2Z8R5cLqZDpYPakUukWC4IDjkBnM0AZQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Swingin' (John Anderson song)",
       "url": "https://en.wikipedia.org/wiki/Swingin'_(John_Anderson_song)",
       "firstSeenAt": "2026-11-05T14:35:34.046Z"
+    },
+    {
+      "id": "wiki:I Need You (LeAnn Rimes song)",
+      "type": "wikipedia",
+      "label": "I Need You (LeAnn Rimes song)",
+      "url": "https://en.wikipedia.org/wiki/I_Need_You_(LeAnn_Rimes_song)",
+      "firstSeenAt": "2026-12-09T20:50:41.503Z"
     }
   ],
   "recentItems": []

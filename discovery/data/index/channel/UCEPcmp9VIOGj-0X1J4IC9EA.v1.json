@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCEPcmp9VIOGj-0X1J4IC9EA",
   "title": "TheBeachBoysVEVO",
   "thumb": "https://yt3.ggpht.com/PaC1VZARzkiXm3RK8t29kgKic4v73cldTQTwElmlWyiY_r0MDZtNAd8xkk_2OlaYuQP9lMuJeQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "California Feelin'",
       "url": "https://en.wikipedia.org/wiki/California_Feelin'",
       "firstSeenAt": "2026-11-25T17:09:39.109Z"
+    },
+    {
+      "id": "wiki:Tongal",
+      "type": "wikipedia",
+      "label": "Tongal",
+      "url": "https://en.wikipedia.org/wiki/Tongal",
+      "firstSeenAt": "2026-12-09T20:50:43.844Z"
     }
   ],
   "recentItems": []

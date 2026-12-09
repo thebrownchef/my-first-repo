@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCKQKIY2YlI4L5QVg7hhfjrQ",
   "title": "Dharma Productions",
   "thumb": "https://yt3.ggpht.com/yMmPlAvuuPcs4El5foLRiKm-Yh4OdWMPSN37O93ZYID3xwUkAMNZ_nGuwssGtMqaJfqvkAZUZw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.42,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Wake Up Sid",
       "url": "https://en.wikipedia.org/wiki/Wake_Up_Sid",
       "firstSeenAt": "2026-11-30T19:05:20.233Z"
+    },
+    {
+      "id": "wiki:Shashank Khaitan",
+      "type": "wikipedia",
+      "label": "Shashank Khaitan",
+      "url": "https://en.wikipedia.org/wiki/Shashank_Khaitan",
+      "firstSeenAt": "2026-12-09T20:50:43.844Z"
     }
   ],
   "recentItems": []

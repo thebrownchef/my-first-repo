@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCgRQHK8Ttr1j9xCEpCAlgbQ",
   "title": "Variety",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lUeys_Ht_DIAe_8BwFUqST-fU7kvBdoh5R7oxBlwzJX8Y=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.64,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Going Clear (film)",
       "url": "https://en.wikipedia.org/wiki/Going_Clear_(film)",
       "firstSeenAt": "2026-11-28T15:27:55.507Z"
+    },
+    {
+      "id": "wiki:Birdman (film)",
+      "type": "wikipedia",
+      "label": "Birdman (film)",
+      "url": "https://en.wikipedia.org/wiki/Birdman_(film)",
+      "firstSeenAt": "2026-12-09T20:50:43.843Z"
     }
   ],
   "recentItems": []

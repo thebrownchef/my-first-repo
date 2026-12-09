@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCY3hIHpPLQMOk3zWvpfcr7A",
   "title": "Billy Ingram",
   "thumb": "https://yt3.ggpht.com/NRueT8bZbjSoPFQ3ondneq8a_a5vKgjruaLBKmbK1mZ7F3shyhgddW9iNpl3L7tDGsiL5g8EArc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Brumsic Brandon Jr.",
       "url": "https://en.wikipedia.org/wiki/Brumsic_Brandon_Jr.",
       "firstSeenAt": "2026-12-08T18:16:12.119Z"
+    },
+    {
+      "id": "wiki:Joya's Fun School",
+      "type": "wikipedia",
+      "label": "Joya's Fun School",
+      "url": "https://en.wikipedia.org/wiki/Joya's_Fun_School",
+      "firstSeenAt": "2026-12-09T20:50:41.504Z"
     }
   ],
   "recentItems": []

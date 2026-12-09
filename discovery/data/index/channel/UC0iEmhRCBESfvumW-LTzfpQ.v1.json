@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UC0iEmhRCBESfvumW-LTzfpQ",
   "title": "Rock Sound",
   "thumb": "https://yt3.ggpht.com/Y5Ug_mJ69FPidUgaDf8ru04T1XKSXJihSUxbtWn0fKEDGks_p_K4DXOQiUo-7-SM002X3frA_Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.41,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Rider (theater)",
       "url": "https://en.wikipedia.org/wiki/Rider_(theater)",
       "firstSeenAt": "2026-11-09T16:12:20.260Z"
+    },
+    {
+      "id": "wiki:Changing Tune",
+      "type": "wikipedia",
+      "label": "Changing Tune",
+      "url": "https://en.wikipedia.org/wiki/Changing_Tune",
+      "firstSeenAt": "2026-12-09T20:50:43.844Z"
     }
   ],
   "recentItems": []

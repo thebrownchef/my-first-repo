@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "id": "UCHENUm6Z3ty8xPayJ5kNc5g",
+  "title": "SABC",
+  "thumb": "https://yt3.ggpht.com/zO1As2moQg84-PB88eIHpvcvpYA7SaODmSCbUEvF5CUsavcMagxKhRbYdmHV7x1PFczmBP4F9A=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 0,
+  "uploadsPerDay": 1.25,
+  "sources": [
+    {
+      "id": "wiki:Battle of Cassinga",
+      "type": "wikipedia",
+      "label": "Battle of Cassinga",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Cassinga",
+      "firstSeenAt": "2026-10-05T14:32:47.590Z"
+    },
+    {
+      "id": "wiki:Ben Ammi Ben-Israel",
+      "type": "wikipedia",
+      "label": "Ben Ammi Ben-Israel",
+      "url": "https://en.wikipedia.org/wiki/Ben_Ammi_Ben-Israel",
+      "firstSeenAt": "2026-12-09T20:50:46.008Z"
+    }
+  ],
+  "recentItems": []
+}

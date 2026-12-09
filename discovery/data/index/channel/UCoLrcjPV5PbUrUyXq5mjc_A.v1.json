@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCoLrcjPV5PbUrUyXq5mjc_A",
   "title": "MLB",
   "thumb": "https://yt3.ggpht.com/658nhCATwPt-TNMhFEaP0GY-jvLKK0ASvQuC7X8uSdodwus8NxTJWVFUsobIg5sf34sP3MWBbVg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 41.54,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Steve Bartman incident",
       "url": "https://en.wikipedia.org/wiki/Steve_Bartman_incident",
       "firstSeenAt": "2026-12-08T18:16:09.659Z"
+    },
+    {
+      "id": "wiki:2013 American League Championship Series",
+      "type": "wikipedia",
+      "label": "2013 American League Championship Series",
+      "url": "https://en.wikipedia.org/wiki/2013_American_League_Championship_Series",
+      "firstSeenAt": "2026-12-09T20:50:46.008Z"
     }
   ],
   "recentItems": []

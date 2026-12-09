@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCiifkYAs_bq1pt_zbNAzYGg",
   "title": "DC",
   "thumb": "https://yt3.ggpht.com/GLBLiS_Dd64NNpz32lxypzrSGWoZLBhj6phKhi_zJG-cO1EsucmEBKFWvdqNGwJJDehGFxKR4A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 2,
   "uploadsPerDay": 0.76,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Warner On Demand",
       "url": "https://www.youtube.com/channel/UCSydRCmlHx6na0zWscgAk9w",
       "firstSeenAt": "2026-11-15T13:53:53.323Z"
+    },
+    {
+      "id": "wiki:James Arnold Taylor",
+      "type": "wikipedia",
+      "label": "James Arnold Taylor",
+      "url": "https://en.wikipedia.org/wiki/James_Arnold_Taylor",
+      "firstSeenAt": "2026-12-09T20:50:46.008Z"
     }
   ],
   "recentItems": []

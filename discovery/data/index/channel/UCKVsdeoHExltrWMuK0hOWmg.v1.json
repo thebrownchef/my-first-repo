@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCKVsdeoHExltrWMuK0hOWmg",
   "title": "KTN News Kenya",
   "thumb": "https://yt3.ggpht.com/_mzOQ0PLJxAi8imGLd7sICwGcIN5sDxisZgMftoM4FW0_UuRRGHGCmcWhv8cqPqPcVQcpVKh=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 30.13,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "Joseph Olita",
       "url": "https://en.wikipedia.org/wiki/Joseph_Olita",
       "firstSeenAt": "2026-12-07T19:10:50.934Z"
+    },
+    {
+      "id": "wiki:Mwai Kibaki",
+      "type": "wikipedia",
+      "label": "Mwai Kibaki",
+      "url": "https://en.wikipedia.org/wiki/Mwai_Kibaki",
+      "firstSeenAt": "2026-12-09T20:50:41.503Z"
     }
   ],
   "recentItems": []

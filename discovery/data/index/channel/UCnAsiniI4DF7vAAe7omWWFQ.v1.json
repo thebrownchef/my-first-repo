@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCnAsiniI4DF7vAAe7omWWFQ",
   "title": "US National Archives",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lbyMtBC27JVL62Bd9YIeWaT4JbXoTxe6qe46UpgaFivCM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.63,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Joseph Ellis",
       "url": "https://en.wikipedia.org/wiki/Joseph_Ellis",
       "firstSeenAt": "2026-12-06T15:36:24.337Z"
+    },
+    {
+      "id": "wiki:The True Glory",
+      "type": "wikipedia",
+      "label": "The True Glory",
+      "url": "https://en.wikipedia.org/wiki/The_True_Glory",
+      "firstSeenAt": "2026-12-09T20:50:43.843Z"
     }
   ],
   "recentItems": []

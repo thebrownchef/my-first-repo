@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UC33_tIj4m1_XaqfFcomShvw",
   "title": "BABYMETAL",
   "thumb": "https://yt3.ggpht.com/MMA9n48WFsi5kgHIjY3njgTq5FORyGqLHXFSqg9JLQqO7533uXnwWlYi46bUYd7aPUPD6lD3Rxg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Live in London: Babymetal World Tour 2014",
       "url": "https://en.wikipedia.org/wiki/Live_in_London%3A_Babymetal_World_Tour_2014",
       "firstSeenAt": "2026-12-07T19:10:46.816Z"
+    },
+    {
+      "id": "wiki:Babymetal (album)",
+      "type": "wikipedia",
+      "label": "Babymetal (album)",
+      "url": "https://en.wikipedia.org/wiki/Babymetal_(album)",
+      "firstSeenAt": "2026-12-09T20:50:41.503Z"
     }
   ],
   "recentItems": []

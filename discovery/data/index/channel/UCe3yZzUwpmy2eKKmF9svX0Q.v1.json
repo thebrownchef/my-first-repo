@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCe3yZzUwpmy2eKKmF9svX0Q",
   "title": "Jason Derulo",
   "thumb": "https://yt3.ggpht.com/IghFAuWuRuClXClC4624ESpJEftVbSVga1tRPAw07xH2gXwXCazs922F0b57qSJg24iE5NuEag=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 0.95,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "NONONO",
       "url": "https://www.youtube.com/channel/UCwm5nfF3A0WxF6QCL1R0qRA",
       "firstSeenAt": "2026-12-04T14:46:48.887Z"
+    },
+    {
+      "id": "wiki:Want to Want Me",
+      "type": "wikipedia",
+      "label": "Want to Want Me",
+      "url": "https://en.wikipedia.org/wiki/Want_to_Want_Me",
+      "firstSeenAt": "2026-12-09T20:50:46.008Z"
     }
   ],
   "recentItems": []

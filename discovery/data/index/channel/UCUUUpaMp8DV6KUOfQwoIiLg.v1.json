@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCUUUpaMp8DV6KUOfQwoIiLg",
   "title": "WOWPresents",
   "thumb": "https://yt3.ggpht.com/2kTN8k_ZC5vCSay7epDMR2S5GYy0H2TNnIacnxu9w0gSF9GMzVWyGHESbjg301Ubtn2egeFiJg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 0,
   "uploadsPerDay": 1.3,
   "sources": [
@@ -99,6 +99,13 @@
       "label": "Pearl (drag queen)",
       "url": "https://en.wikipedia.org/wiki/Pearl_(drag_queen)",
       "firstSeenAt": "2026-12-08T18:16:12.119Z"
+    },
+    {
+      "id": "wiki:I Adore U",
+      "type": "wikipedia",
+      "label": "I Adore U",
+      "url": "https://en.wikipedia.org/wiki/I_Adore_U",
+      "firstSeenAt": "2026-12-09T20:50:43.843Z"
     }
   ],
   "recentItems": []

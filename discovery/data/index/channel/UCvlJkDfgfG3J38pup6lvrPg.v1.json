@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCvlJkDfgfG3J38pup6lvrPg",
   "title": "Hopsintv",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_krODpSueVVaJzuNpfGF2LBDROGKkuFlPtSQV9PxOI2-VI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Hop Is Back",
       "url": "https://en.wikipedia.org/wiki/Hop_Is_Back",
       "firstSeenAt": "2026-11-04T14:28:05.801Z"
+    },
+    {
+      "id": "wiki:Pound Syndrome",
+      "type": "wikipedia",
+      "label": "Pound Syndrome",
+      "url": "https://en.wikipedia.org/wiki/Pound_Syndrome",
+      "firstSeenAt": "2026-12-09T20:50:43.844Z"
     }
   ],
   "recentItems": []

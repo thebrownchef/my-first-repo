@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCWEtnEiVwUy7mwFeshyAWLA",
   "title": "RHINO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mxQB53igN-gR_Q2dWOlCNXSYNymscE78I3pfQo9pkNkc0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 2,
   "uploadsPerDay": 0.24,
   "sources": [
@@ -64,6 +64,20 @@
       "label": "BrownPrider Funk",
       "url": "https://www.youtube.com/channel/UCwzZ1fC3PI2Y22AJKZB-PVA",
       "firstSeenAt": "2026-12-04T14:46:55.699Z"
+    },
+    {
+      "id": "wiki:You Make Me Feel So Good",
+      "type": "wikipedia",
+      "label": "You Make Me Feel So Good",
+      "url": "https://en.wikipedia.org/wiki/You_Make_Me_Feel_So_Good",
+      "firstSeenAt": "2026-12-09T20:50:41.503Z"
+    },
+    {
+      "id": "wiki:Pretty Boys and Pretty Girls",
+      "type": "wikipedia",
+      "label": "Pretty Boys and Pretty Girls",
+      "url": "https://en.wikipedia.org/wiki/Pretty_Boys_and_Pretty_Girls",
+      "firstSeenAt": "2026-12-09T20:50:41.503Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCkUH7561EMz4BkLN5jgZBRg",
   "title": "varadero1839",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lAOCyRzG0DmNdwtvVN2RNpn3u3IIvpUeFmxriegzPaNQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Manhã de Carnaval",
       "url": "https://en.wikipedia.org/wiki/Manh%C3%A3_de_Carnaval",
       "firstSeenAt": "2026-11-05T14:35:34.047Z"
+    },
+    {
+      "id": "wiki:Timbuktu!",
+      "type": "wikipedia",
+      "label": "Timbuktu!",
+      "url": "https://en.wikipedia.org/wiki/Timbuktu!",
+      "firstSeenAt": "2026-12-09T20:50:41.504Z"
     }
   ],
   "recentItems": []

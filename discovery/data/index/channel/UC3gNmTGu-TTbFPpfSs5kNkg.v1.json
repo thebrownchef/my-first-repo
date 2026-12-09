@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UC3gNmTGu-TTbFPpfSs5kNkg",
   "title": "Movieclips",
   "thumb": "https://yt3.ggpht.com/1uIk9g0sODh4NzeUK86fyEa67EUfZLNDa3FRLfSV0JzvmWrFSZeQVlGQmOnDEcjMZoGFb8MqVQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 17,
-  "distinctSourceCount": 17,
+  "score": 18,
+  "distinctSourceCount": 18,
   "hop": 1,
   "uploadsPerDay": 6.13,
   "sources": [
@@ -127,6 +127,13 @@
       "label": "James Daughton",
       "url": "https://en.wikipedia.org/wiki/James_Daughton",
       "firstSeenAt": "2026-11-22T14:30:49.887Z"
+    },
+    {
+      "id": "wiki:Jheri curl",
+      "type": "wikipedia",
+      "label": "Jheri curl",
+      "url": "https://en.wikipedia.org/wiki/Jheri_curl",
+      "firstSeenAt": "2026-12-09T20:50:43.843Z"
     }
   ],
   "recentItems": []

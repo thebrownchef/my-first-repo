@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UC5_VcHfFHHh6y68bzaIwEzA",
   "title": "Film & TV Director, Producer Dr Kamran Qureshi",
   "thumb": "https://yt3.ggpht.com/MUPuKLWg3wKxKTfq2dgbhaG_vuirsXwOSABQGUiig0AtdlYGzsqmEKO0qXpQxPwgM5CI9jxZiQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -29,6 +29,20 @@
       "label": "Mahnoor",
       "url": "https://en.wikipedia.org/wiki/Mahnoor",
       "firstSeenAt": "2026-12-08T18:16:14.049Z"
+    },
+    {
+      "id": "wiki:Ariel Mothers",
+      "type": "wikipedia",
+      "label": "Ariel Mothers",
+      "url": "https://en.wikipedia.org/wiki/Ariel_Mothers",
+      "firstSeenAt": "2026-12-09T20:50:43.843Z"
+    },
+    {
+      "id": "wiki:Meharun Nisa",
+      "type": "wikipedia",
+      "label": "Meharun Nisa",
+      "url": "https://en.wikipedia.org/wiki/Meharun_Nisa",
+      "firstSeenAt": "2026-12-09T20:50:46.008Z"
     }
   ],
   "recentItems": []

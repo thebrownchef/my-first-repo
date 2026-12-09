@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UC8JvT2osp6pU4AOEmlGuYkw",
   "title": "Waka Flocka",
   "thumb": "https://yt3.ggpht.com/VSK5ZJSU6uR7zkRdC_pQBTprGh8kS7uVH99Vh-BlVre5sljpJPYV1kAi51jNqVJucpZKYdtxCg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Round of Applause (Waka Flocka Flame song)",
       "url": "https://en.wikipedia.org/wiki/Round_of_Applause_(Waka_Flocka_Flame_song)",
       "firstSeenAt": "2026-10-09T13:13:04.342Z"
+    },
+    {
+      "id": "wiki:I Don't Really Care (Waka Flocka Flame song)",
+      "type": "wikipedia",
+      "label": "I Don't Really Care (Waka Flocka Flame song)",
+      "url": "https://en.wikipedia.org/wiki/I_Don't_Really_Care_(Waka_Flocka_Flame_song)",
+      "firstSeenAt": "2026-12-09T20:50:43.843Z"
     }
   ],
   "recentItems": []

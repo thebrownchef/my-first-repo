@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCsD7zvGKkqB7GvQpygW2few",
   "title": "T.I.",
   "thumb": "https://yt3.ggpht.com/loWn-3ctzGLQAa-e7nCDc2fu2OdGvinhCyKoT-QV5zzm3qQfmp6BJ4nb2Oq-Op6alNEQipbjekI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Ball (song)",
       "url": "https://en.wikipedia.org/wiki/Ball_(song)",
       "firstSeenAt": "2026-11-06T14:13:06.883Z"
+    },
+    {
+      "id": "wiki:Let's Get Away",
+      "type": "wikipedia",
+      "label": "Let's Get Away",
+      "url": "https://en.wikipedia.org/wiki/Let's_Get_Away",
+      "firstSeenAt": "2026-12-09T20:50:41.504Z"
     }
   ],
   "recentItems": []

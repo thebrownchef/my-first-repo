@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCe4LM_eKc9ywRmVuBm5pjQg",
   "title": "Atlantic Records",
   "thumb": "https://yt3.ggpht.com/6W-mb2efMopcsFp2LcQV2kbp9H_L3CmdOUGfWAsRG21B_AKurkfNk-aM0ZkcPSoGOJ0w0VKAxuA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 24,
-  "distinctSourceCount": 24,
+  "score": 25,
+  "distinctSourceCount": 25,
   "hop": 1,
   "uploadsPerDay": 0.28,
   "sources": [
@@ -176,6 +176,13 @@
       "label": "Jenny (The Click Five song)",
       "url": "https://en.wikipedia.org/wiki/Jenny_(The_Click_Five_song)",
       "firstSeenAt": "2026-12-07T19:10:46.815Z"
+    },
+    {
+      "id": "wiki:Ride Out",
+      "type": "wikipedia",
+      "label": "Ride Out",
+      "url": "https://en.wikipedia.org/wiki/Ride_Out",
+      "firstSeenAt": "2026-12-09T20:50:41.503Z"
     }
   ],
   "recentItems": [

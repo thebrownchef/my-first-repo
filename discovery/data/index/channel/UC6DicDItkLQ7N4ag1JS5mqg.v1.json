@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UC6DicDItkLQ7N4ag1JS5mqg",
   "title": "Die Antwoord",
   "thumb": "https://yt3.ggpht.com/7Qy-IHnlz_yV-bwn_b78s2VmCYktyBdJIa47CeRu1QyRHaPtjAMt4OqKFG63HxqX4ikuCATJng=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Donker Mag",
       "url": "https://en.wikipedia.org/wiki/Donker_Mag",
       "firstSeenAt": "2026-11-23T18:00:31.752Z"
+    },
+    {
+      "id": "wiki:Zef",
+      "type": "wikipedia",
+      "label": "Zef",
+      "url": "https://en.wikipedia.org/wiki/Zef",
+      "firstSeenAt": "2026-12-09T20:50:43.843Z"
     }
   ],
   "recentItems": []

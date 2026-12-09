@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCepVy23t8l-CEaASZzfo9Jg",
   "title": "Fashion Channel",
   "thumb": "https://yt3.ggpht.com/d7TyXahJE4pjvvBIU3yHgQjDLGvZEbAwJNM8g8Q6W1dJgFEfvx5fwRTBBnXcl9NIcoZkGh5kmw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 7.24,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Lampshade hat",
       "url": "https://en.wikipedia.org/wiki/Lampshade_hat",
       "firstSeenAt": "2026-11-27T16:35:55.283Z"
+    },
+    {
+      "id": "wiki:John Flett (fashion designer)",
+      "type": "wikipedia",
+      "label": "John Flett (fashion designer)",
+      "url": "https://en.wikipedia.org/wiki/John_Flett_(fashion_designer)",
+      "firstSeenAt": "2026-12-09T20:50:41.504Z"
     }
   ],
   "recentItems": []

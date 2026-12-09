@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCDsgLzBDn0f4TR8XSz7hnFg",
   "title": "tatu",
   "thumb": "https://yt3.ggpht.com/sidowef2xa3Xewp3q6N_RCR4nL93zZVGHKDzn_Sxzu3w4MR8F8SgnSRygNxn-7tPXS-1j6pW=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "You and I (2008 film)",
       "url": "https://en.wikipedia.org/wiki/You_and_I_(2008_film)",
       "firstSeenAt": "2026-11-04T14:28:02.598Z"
+    },
+    {
+      "id": "wiki:Not Gonna Get Us",
+      "type": "wikipedia",
+      "label": "Not Gonna Get Us",
+      "url": "https://en.wikipedia.org/wiki/Not_Gonna_Get_Us",
+      "firstSeenAt": "2026-12-09T20:50:46.008Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCljvE59H9IHvSYJjpDgjdGw",
   "title": "BonnieMcKeeVEVO",
   "thumb": "https://yt3.ggpht.com/-lldDtnNOhIFIxDUSj4mpsjWJETaUuH1svPMvIzo1jdTd-uihxzxIKIffPSs5TBkkb8AFn5uFA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "American Girl (Bonnie McKee song)",
       "url": "https://en.wikipedia.org/wiki/American_Girl_(Bonnie_McKee_song)",
       "firstSeenAt": "2026-09-01T11:37:15.728Z"
+    },
+    {
+      "id": "wiki:List of songs written by Bonnie McKee",
+      "type": "wikipedia",
+      "label": "List of songs written by Bonnie McKee",
+      "url": "https://en.wikipedia.org/wiki/List_of_songs_written_by_Bonnie_McKee",
+      "firstSeenAt": "2026-12-09T20:50:43.843Z"
     }
   ],
   "recentItems": []

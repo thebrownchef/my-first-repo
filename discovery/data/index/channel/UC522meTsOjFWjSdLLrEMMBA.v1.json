@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UC522meTsOjFWjSdLLrEMMBA",
   "title": "Google Zeitgeist",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_knUWrzSq7NNAoqw6TNFevH_6QJbtdWI1WTsderqSuNVw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.17,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Frans Johansson",
       "url": "https://en.wikipedia.org/wiki/Frans_Johansson",
       "firstSeenAt": "2026-12-08T18:16:14.049Z"
+    },
+    {
+      "id": "wiki:Impossible.com",
+      "type": "wikipedia",
+      "label": "Impossible.com",
+      "url": "https://en.wikipedia.org/wiki/Impossible.com",
+      "firstSeenAt": "2026-12-09T20:50:43.843Z"
     }
   ],
   "recentItems": []

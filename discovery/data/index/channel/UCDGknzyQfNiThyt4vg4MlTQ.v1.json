@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCDGknzyQfNiThyt4vg4MlTQ",
   "title": "The Obama White House",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lDMNIxOLy185JOInu9TeQ5NilS0XBYrL8dIsnc_GYOZ57d=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 0,
   "uploadsPerDay": 1.98,
   "sources": [
@@ -99,6 +99,13 @@
       "label": "David Simon",
       "url": "https://en.wikipedia.org/wiki/David_Simon",
       "firstSeenAt": "2026-12-03T07:09:07.967Z"
+    },
+    {
+      "id": "wiki:Emily's Entourage",
+      "type": "wikipedia",
+      "label": "Emily's Entourage",
+      "url": "https://en.wikipedia.org/wiki/Emily's_Entourage",
+      "firstSeenAt": "2026-12-09T20:50:46.009Z"
     }
   ],
   "recentItems": []

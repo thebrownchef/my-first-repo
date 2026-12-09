@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCmWyesNAlftV3kJlFhD6q6w",
   "title": "The Walking Dead",
   "thumb": "https://yt3.ggpht.com/oKgNC5cplMzYX3MfeYDQYfof1MWnRH6q9M1k8AZhxiVA3tN7_G_7ixHZ3hulApUkB_Q-Z41zuQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.35,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "BEYONDreality",
       "url": "https://www.youtube.com/channel/UCAKaUMPv7RWiy3JfhbbSK2Q",
       "firstSeenAt": "2026-09-30T12:31:15.534Z"
+    },
+    {
+      "id": "channel:UCBUPMYbDqh_wlk4BLVuA7NQ",
+      "type": "channel",
+      "label": "SundanceTV",
+      "url": "https://www.youtube.com/channel/UCBUPMYbDqh_wlk4BLVuA7NQ",
+      "firstSeenAt": "2026-12-09T20:50:57.210Z"
     }
   ],
   "recentItems": []

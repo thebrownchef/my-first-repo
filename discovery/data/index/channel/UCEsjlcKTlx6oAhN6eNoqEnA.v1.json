@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCEsjlcKTlx6oAhN6eNoqEnA",
   "title": "HKTVNetwork",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mK8re8JyjF4C8wqB0ScBVy4UnQs1Lm0JBFOYT2Elpylj4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.13,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Doom+5",
       "url": "https://en.wikipedia.org/wiki/Doom%2B5",
       "firstSeenAt": "2026-12-07T19:10:53.026Z"
+    },
+    {
+      "id": "wiki:The Wicked League",
+      "type": "wikipedia",
+      "label": "The Wicked League",
+      "url": "https://en.wikipedia.org/wiki/The_Wicked_League",
+      "firstSeenAt": "2026-12-09T20:50:41.503Z"
     }
   ],
   "recentItems": []

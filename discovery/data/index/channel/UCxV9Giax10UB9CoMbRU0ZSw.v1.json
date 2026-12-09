@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCxV9Giax10UB9CoMbRU0ZSw",
   "title": "MusicRadar",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_meVNs7rFo0Nq-EQryeUffSF6FEav0CvaIP8_szpSsNFQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 1,
   "uploadsPerDay": 0.13,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "MusicRadar Tech",
       "url": "https://www.youtube.com/channel/UC23xW9iC-ADQBLABJ9uIZww",
       "firstSeenAt": "2026-10-02T12:30:37.334Z"
+    },
+    {
+      "id": "wiki:Lower Than Atlantis (album)",
+      "type": "wikipedia",
+      "label": "Lower Than Atlantis (album)",
+      "url": "https://en.wikipedia.org/wiki/Lower_Than_Atlantis_(album)",
+      "firstSeenAt": "2026-12-09T20:50:46.009Z"
     }
   ],
   "recentItems": []

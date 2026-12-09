@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UC3XTzVzaHQEd30rQbuvCtTQ",
   "title": "LastWeekTonight",
   "thumb": "https://yt3.ggpht.com/QaQBhlazp19dgOWR8qsqBUmfR1HgDoonchOyWoZAlW68nT6ezDQ75nPdwKT1fjR74uYSvlgX=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.26,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Pilgrim's Pride",
       "url": "https://en.wikipedia.org/wiki/Pilgrim's_Pride",
       "firstSeenAt": "2026-12-06T15:36:26.561Z"
+    },
+    {
+      "id": "wiki:Dog the Bounty Hunter",
+      "type": "wikipedia",
+      "label": "Dog the Bounty Hunter",
+      "url": "https://en.wikipedia.org/wiki/Dog_the_Bounty_Hunter",
+      "firstSeenAt": "2026-12-09T20:50:41.504Z"
     }
   ],
   "recentItems": []

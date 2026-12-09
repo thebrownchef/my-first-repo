@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCTCjFFoX1un-j7ni4B6HJ3Q",
   "title": "Rotten Tomatoes Classic Trailers",
   "thumb": "https://yt3.ggpht.com/pVvKWiwE7Q3lFc9IJDIlOCIt0fgc-27QMsUzl5E4SZ4dA5cJPw0TW5bhPYVvnEkiOCabXxNHtw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 19,
-  "distinctSourceCount": 19,
+  "score": 20,
+  "distinctSourceCount": 20,
   "hop": 1,
   "uploadsPerDay": 0.85,
   "sources": [
@@ -141,6 +141,13 @@
       "label": "Of Mice and Men (1992 film)",
       "url": "https://en.wikipedia.org/wiki/Of_Mice_and_Men_(1992_film)",
       "firstSeenAt": "2026-12-03T07:09:07.966Z"
+    },
+    {
+      "id": "wiki:John King (author)",
+      "type": "wikipedia",
+      "label": "John King (author)",
+      "url": "https://en.wikipedia.org/wiki/John_King_(author)",
+      "firstSeenAt": "2026-12-09T20:50:41.503Z"
     }
   ],
   "recentItems": [

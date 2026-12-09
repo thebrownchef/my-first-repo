@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCb-vZWBeWA5Q2818JmmJiqQ",
   "title": "Oscars",
   "thumb": "https://yt3.ggpht.com/NpO5ACfL4GyjGF4jE6OZwHNatbPnVXIzwzl9gp3bU-avVqygYJXiLzjrLz_hLmbOr2AHV4qyO3o=s88-c-k-c0x00ffffff-no-rj",
-  "score": 37,
-  "distinctSourceCount": 37,
+  "score": 38,
+  "distinctSourceCount": 38,
   "hop": 0,
   "uploadsPerDay": 0.8,
   "sources": [
@@ -267,6 +267,13 @@
       "label": "Andrés Vicente Gómez",
       "url": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Vicente_G%C3%B3mez",
       "firstSeenAt": "2026-12-08T18:16:14.049Z"
+    },
+    {
+      "id": "wiki:Tony de Peltrie",
+      "type": "wikipedia",
+      "label": "Tony de Peltrie",
+      "url": "https://en.wikipedia.org/wiki/Tony_de_Peltrie",
+      "firstSeenAt": "2026-12-09T20:50:46.008Z"
     }
   ],
   "recentItems": [

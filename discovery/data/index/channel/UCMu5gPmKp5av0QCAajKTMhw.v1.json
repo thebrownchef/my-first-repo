@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCMu5gPmKp5av0QCAajKTMhw",
   "title": "ERB",
   "thumb": "https://yt3.ggpht.com/Ld2BD3gMo62U2fADeFk0jXauQkqElTtFfkmloIJcN7zk94qG68em0jabsHUYtXQkeO5i4WxCHLg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 2,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Epic Rap Battles of History",
       "url": "https://en.wikipedia.org/wiki/Epic_Rap_Battles_of_History",
       "firstSeenAt": "2026-12-06T15:36:28.726Z"
+    },
+    {
+      "id": "wiki:List of Epic Rap Battles of History episodes",
+      "type": "wikipedia",
+      "label": "List of Epic Rap Battles of History episodes",
+      "url": "https://en.wikipedia.org/wiki/List_of_Epic_Rap_Battles_of_History_episodes",
+      "firstSeenAt": "2026-12-09T20:50:43.843Z"
     }
   ],
   "recentItems": []

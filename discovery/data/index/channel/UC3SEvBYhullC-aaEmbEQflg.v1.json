@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UC3SEvBYhullC-aaEmbEQflg",
   "title": "Mac Miller",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lGZU4gzebYS305Roy3e2NV-lJtAabdn6I6FZDmG6KyaxQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Party on Fifth Ave.",
       "url": "https://en.wikipedia.org/wiki/Party_on_Fifth_Ave.",
       "firstSeenAt": "2026-10-09T13:13:02.334Z"
+    },
+    {
+      "id": "wiki:Tay Walker",
+      "type": "wikipedia",
+      "label": "Tay Walker",
+      "url": "https://en.wikipedia.org/wiki/Tay_Walker",
+      "firstSeenAt": "2026-12-09T20:50:43.843Z"
     }
   ],
   "recentItems": []

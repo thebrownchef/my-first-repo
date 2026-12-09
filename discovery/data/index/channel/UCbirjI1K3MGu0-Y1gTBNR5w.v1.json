@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCbirjI1K3MGu0-Y1gTBNR5w",
   "title": "Marilyn Manson",
   "thumb": "https://yt3.ggpht.com/3d-4fYC2xXyblF6-6ZK6fZ8Ik_WhsXH4xxQwYyyi8mKYb_JYBsuEFh-D6yMd7sLTSZ6Kdrmzwg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Cupid Carries a Gun",
       "url": "https://en.wikipedia.org/wiki/Cupid_Carries_a_Gun",
       "firstSeenAt": "2026-12-03T07:09:07.966Z"
+    },
+    {
+      "id": "wiki:Third Day of a Seven Day Binge",
+      "type": "wikipedia",
+      "label": "Third Day of a Seven Day Binge",
+      "url": "https://en.wikipedia.org/wiki/Third_Day_of_a_Seven_Day_Binge",
+      "firstSeenAt": "2026-12-09T20:50:46.008Z"
     }
   ],
   "recentItems": []

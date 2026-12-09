@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCf-COwmdNelXvbj-KaMCuLw",
   "title": "Carnegie Mellon University",
   "thumb": "https://yt3.ggpht.com/iBHEIzsxt-5sdlxIzTeMdV8VCe2TNpgLGi79h5yHrpoizbl7YcxbB54uMsoN7KEVKTDQPpRecMM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "INI CMU",
       "url": "https://www.youtube.com/channel/UCaXWh2HArZ8FiaIrcW7sVYw",
       "firstSeenAt": "2026-11-29T15:29:44.522Z"
+    },
+    {
+      "id": "wiki:David A. Tirrell",
+      "type": "wikipedia",
+      "label": "David A. Tirrell",
+      "url": "https://en.wikipedia.org/wiki/David_A._Tirrell",
+      "firstSeenAt": "2026-12-09T20:50:41.503Z"
     }
   ],
   "recentItems": []

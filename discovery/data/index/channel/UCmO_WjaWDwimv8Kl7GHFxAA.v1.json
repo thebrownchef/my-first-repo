@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCmO_WjaWDwimv8Kl7GHFxAA",
   "title": "American Film Institute",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nf6meJOej1jm2xkyxjD4rE5Q1sJicRK5HbJmo0SZubDOI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.46,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "List of Disney's Beauty and the Beast characters",
       "url": "https://en.wikipedia.org/wiki/List_of_Disney's_Beauty_and_the_Beast_characters",
       "firstSeenAt": "2026-12-08T18:16:14.049Z"
+    },
+    {
+      "id": "wiki:Beauty and the Beast (Disney song)",
+      "type": "wikipedia",
+      "label": "Beauty and the Beast (Disney song)",
+      "url": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(Disney_song)",
+      "firstSeenAt": "2026-12-09T20:50:41.504Z"
     }
   ],
   "recentItems": []

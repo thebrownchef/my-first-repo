@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCO9Q5_D6tItyoilmDogexng",
   "title": "PublicResourceOrg",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lN8msoL_nLAxHUy2pwTKFRXZjHhPiX76565DKcqbvUhw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 16,
-  "distinctSourceCount": 16,
+  "score": 17,
+  "distinctSourceCount": 17,
   "hop": 0,
   "uploadsPerDay": 0.87,
   "sources": [
@@ -120,6 +120,13 @@
       "label": "Fluid coupling",
       "url": "https://en.wikipedia.org/wiki/Fluid_coupling",
       "firstSeenAt": "2026-11-24T17:38:35.590Z"
+    },
+    {
+      "id": "wiki:Federal Law Enforcement Training Centers",
+      "type": "wikipedia",
+      "label": "Federal Law Enforcement Training Centers",
+      "url": "https://en.wikipedia.org/wiki/Federal_Law_Enforcement_Training_Centers",
+      "firstSeenAt": "2026-12-09T20:50:43.844Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCa6vGFO9ty8v5KZJXQxdhaw",
   "title": "Jimmy Kimmel Live",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lhbMFP_RRAtTgX-58mKKhuVG_P-qESOBnMDiPE0vhJgEMm=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 1.11,
   "sources": [
@@ -85,6 +85,20 @@
       "label": "Jimmy Kimmel Live!",
       "url": "https://en.wikipedia.org/wiki/Jimmy_Kimmel_Live!",
       "firstSeenAt": "2026-12-03T07:09:12.757Z"
+    },
+    {
+      "id": "wiki:Give Them 20",
+      "type": "wikipedia",
+      "label": "Give Them 20",
+      "url": "https://en.wikipedia.org/wiki/Give_Them_20",
+      "firstSeenAt": "2026-12-09T20:50:41.504Z"
+    },
+    {
+      "id": "wiki:Charlie Bit My Finger",
+      "type": "wikipedia",
+      "label": "Charlie Bit My Finger",
+      "url": "https://en.wikipedia.org/wiki/Charlie_Bit_My_Finger",
+      "firstSeenAt": "2026-12-09T20:50:41.504Z"
     }
   ],
   "recentItems": []

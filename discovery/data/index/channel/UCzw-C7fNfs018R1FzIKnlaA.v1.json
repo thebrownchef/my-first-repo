@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCzw-C7fNfs018R1FzIKnlaA",
   "title": "BIGBANG",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_n0J82ENLVh_wfaD7eOSjwfqloqGswqBxH4H-gg8PscRKw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 1,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -85,6 +85,20 @@
       "label": "Sungha Jung",
       "url": "https://en.wikipedia.org/wiki/Sungha_Jung",
       "firstSeenAt": "2026-12-06T15:36:28.725Z"
+    },
+    {
+      "id": "wiki:A (single album)",
+      "type": "wikipedia",
+      "label": "A (single album)",
+      "url": "https://en.wikipedia.org/wiki/A_(single_album)",
+      "firstSeenAt": "2026-12-09T20:50:46.008Z"
+    },
+    {
+      "id": "wiki:Bang Bang Bang (BigBang song)",
+      "type": "wikipedia",
+      "label": "Bang Bang Bang (BigBang song)",
+      "url": "https://en.wikipedia.org/wiki/Bang_Bang_Bang_(BigBang_song)",
+      "firstSeenAt": "2026-12-09T20:50:46.009Z"
     }
   ],
   "recentItems": []

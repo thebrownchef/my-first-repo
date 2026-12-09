@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCBKIrKI8ezApiTVkEknu6xg",
   "title": "Power 106 Los Angeles",
   "thumb": "https://yt3.ggpht.com/76qlLxYJn6L1KbturOQ5cVoVOvexb_pRxhTTqG_oQIh7nhPORZPJXl-2yhbmMeK7p4Un1YwdLQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.95,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Calm Down (Busta Rhymes song)",
       "url": "https://en.wikipedia.org/wiki/Calm_Down_(Busta_Rhymes_song)",
       "firstSeenAt": "2026-11-17T15:56:43.258Z"
+    },
+    {
+      "id": "wiki:Pia Mia",
+      "type": "wikipedia",
+      "label": "Pia Mia",
+      "url": "https://en.wikipedia.org/wiki/Pia_Mia",
+      "firstSeenAt": "2026-12-09T20:50:43.843Z"
     }
   ],
   "recentItems": []

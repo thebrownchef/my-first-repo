@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UCYeF244yNGuFefuFKqxIAXw",
   "title": "The Royal Institution",
   "thumb": "https://yt3.ggpht.com/MLoJXco9yJtL6yyTzJND1kQzj1xQkIivfnGgmerfxFgxP-43uAgJbMLfgVFdrHkMRSISr7-E=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.31,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Danielle George",
       "url": "https://en.wikipedia.org/wiki/Danielle_George",
       "firstSeenAt": "2026-12-04T14:46:33.611Z"
+    },
+    {
+      "id": "wiki:Jordan Ellenberg",
+      "type": "wikipedia",
+      "label": "Jordan Ellenberg",
+      "url": "https://en.wikipedia.org/wiki/Jordan_Ellenberg",
+      "firstSeenAt": "2026-12-09T20:50:46.008Z"
     }
   ],
   "recentItems": []

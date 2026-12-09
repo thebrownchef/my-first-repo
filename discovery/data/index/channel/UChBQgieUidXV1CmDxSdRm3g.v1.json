@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:17:36.997Z",
+  "generatedAt": "2026-12-09T20:52:07.150Z",
   "id": "UChBQgieUidXV1CmDxSdRm3g",
   "title": "Citizen TV Kenya",
   "thumb": "https://yt3.ggpht.com/wj5XPSPtxg2oy9kdzdfRFRtyebgfB5mirkM8QmLR0TFqdzxga7iSWImBZo0DyQQ16zUvmDHr=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 34.45,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "Joseph Olita",
       "url": "https://en.wikipedia.org/wiki/Joseph_Olita",
       "firstSeenAt": "2026-11-25T17:09:39.108Z"
+    },
+    {
+      "id": "wiki:Kinoti Gatobu",
+      "type": "wikipedia",
+      "label": "Kinoti Gatobu",
+      "url": "https://en.wikipedia.org/wiki/Kinoti_Gatobu",
+      "firstSeenAt": "2026-12-09T20:50:41.504Z"
     }
   ],
   "recentItems": []
