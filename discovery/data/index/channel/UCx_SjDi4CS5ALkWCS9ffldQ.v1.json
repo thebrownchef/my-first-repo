@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCx_SjDi4CS5ALkWCS9ffldQ",
   "title": "GBH News",
   "thumb": "https://yt3.ggpht.com/zKsTr1fvJll-ArgJcdm0M0z7Qus9c4Z6KoeJXOoLAP6-LDNkQRF0Wlri_1sVPg6AIlBqXfI-ig=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 2.19,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "John Abdallah Wambere",
       "url": "https://en.wikipedia.org/wiki/John_Abdallah_Wambere",
       "firstSeenAt": "2026-11-23T18:00:33.859Z"
+    },
+    {
+      "id": "wiki:World Gone By",
+      "type": "wikipedia",
+      "label": "World Gone By",
+      "url": "https://en.wikipedia.org/wiki/World_Gone_By",
+      "firstSeenAt": "2026-12-10T22:33:53.141Z"
     }
   ],
   "recentItems": []

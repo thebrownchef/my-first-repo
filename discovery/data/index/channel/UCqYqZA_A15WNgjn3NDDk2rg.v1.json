@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCqYqZA_A15WNgjn3NDDk2rg",
   "title": "Evelin Lindner",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kzGOHzAnVPr2FeCM9wZ55Pd8I-luzibouz9mUPUgj8PLY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Organization workshop",
       "url": "https://en.wikipedia.org/wiki/Organization_workshop",
       "firstSeenAt": "2026-11-10T14:49:46.639Z"
+    },
+    {
+      "id": "wiki:Howard Richards (academic)",
+      "type": "wikipedia",
+      "label": "Howard Richards (academic)",
+      "url": "https://en.wikipedia.org/wiki/Howard_Richards_(academic)",
+      "firstSeenAt": "2026-12-10T22:33:53.142Z"
     }
   ],
   "recentItems": []

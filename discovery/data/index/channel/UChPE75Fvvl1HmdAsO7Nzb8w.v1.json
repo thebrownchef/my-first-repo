@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UChPE75Fvvl1HmdAsO7Nzb8w",
   "title": "What's My Line?",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k74HINakk7qcURdIhAkKEvzEV9wqTWEfZpPJTNZPMnCA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 26,
-  "distinctSourceCount": 26,
+  "score": 27,
+  "distinctSourceCount": 27,
   "hop": 0,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -190,6 +190,13 @@
       "label": "Fred Allen",
       "url": "https://en.wikipedia.org/wiki/Fred_Allen",
       "firstSeenAt": "2026-12-09T20:50:46.008Z"
+    },
+    {
+      "id": "wiki:Phillip Crosby",
+      "type": "wikipedia",
+      "label": "Phillip Crosby",
+      "url": "https://en.wikipedia.org/wiki/Phillip_Crosby",
+      "firstSeenAt": "2026-12-10T22:33:48.475Z"
     }
   ],
   "recentItems": [

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCzQNgpWWPLuoAC6zA3VejzA",
   "title": "NellyVEVO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mKOwrFVV4un1Un60PhCf7sueOgnKjz4ZO0LyvZuFIx8A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Grammy Award for Best Male Rap Solo Performance",
       "url": "https://en.wikipedia.org/wiki/Grammy_Award_for_Best_Male_Rap_Solo_Performance",
       "firstSeenAt": "2026-11-02T15:44:49.636Z"
+    },
+    {
+      "id": "wiki:Kat Graham",
+      "type": "wikipedia",
+      "label": "Kat Graham",
+      "url": "https://en.wikipedia.org/wiki/Kat_Graham",
+      "firstSeenAt": "2026-12-10T22:33:48.475Z"
     }
   ],
   "recentItems": []

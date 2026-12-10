@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCtuLKvBOePea47aTV7WRQYw",
   "title": "mtainfo",
   "thumb": "https://yt3.ggpht.com/OIrvbZVNUPgv_59vX-dzypfJoMLaCm37bxeJKCHuABWsCQa5TftPrEk7OEVOTAUyT6gXCk9x=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.22,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Tom Otterness",
       "url": "https://en.wikipedia.org/wiki/Tom_Otterness",
       "firstSeenAt": "2026-11-25T17:09:41.470Z"
+    },
+    {
+      "id": "wiki:Signaling of the New York City Subway",
+      "type": "wikipedia",
+      "label": "Signaling of the New York City Subway",
+      "url": "https://en.wikipedia.org/wiki/Signaling_of_the_New_York_City_Subway",
+      "firstSeenAt": "2026-12-10T22:33:51.040Z"
     }
   ],
   "recentItems": []

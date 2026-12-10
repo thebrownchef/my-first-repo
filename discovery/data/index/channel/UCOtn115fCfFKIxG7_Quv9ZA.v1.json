@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCOtn115fCfFKIxG7_Quv9ZA",
   "title": "Death Cab for Cutie",
   "thumb": "https://yt3.ggpht.com/Q9C8ic8jN0evvhCiZXU--6DFFZ31N-_Q5pdhNsli75JcByt_Yi8zmKIjG5qiZZ6Kz-qIiViAGw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Barsuk Records",
       "url": "https://www.youtube.com/channel/UC0XYdp4TzsrWMt79Pm811bw",
       "firstSeenAt": "2026-11-10T14:50:00.031Z"
+    },
+    {
+      "id": "wiki:Black Sun (Death Cab for Cutie song)",
+      "type": "wikipedia",
+      "label": "Black Sun (Death Cab for Cutie song)",
+      "url": "https://en.wikipedia.org/wiki/Black_Sun_(Death_Cab_for_Cutie_song)",
+      "firstSeenAt": "2026-12-10T22:33:51.040Z"
     }
   ],
   "recentItems": []

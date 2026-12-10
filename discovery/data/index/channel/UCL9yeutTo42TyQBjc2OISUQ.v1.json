@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCL9yeutTo42TyQBjc2OISUQ",
   "title": "zlelik",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kV4ztSzwkzDe3P_2g6z7hyu81v-QWhDX0PM_9_9-YQEd4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Biological oxidizer",
       "url": "https://en.wikipedia.org/wiki/Biological_oxidizer",
       "firstSeenAt": "2026-12-06T15:36:26.561Z"
+    },
+    {
+      "id": "wiki:Cabin pressurization",
+      "type": "wikipedia",
+      "label": "Cabin pressurization",
+      "url": "https://en.wikipedia.org/wiki/Cabin_pressurization",
+      "firstSeenAt": "2026-12-10T22:33:53.142Z"
     }
   ],
   "recentItems": []

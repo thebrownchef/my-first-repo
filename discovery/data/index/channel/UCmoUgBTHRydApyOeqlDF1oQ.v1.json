@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCmoUgBTHRydApyOeqlDF1oQ",
   "title": "Cher",
   "thumb": "https://yt3.ggpht.com/eFTaMrm3RbiFwtYS-vYtAXYDIQKFKCtIYhzjn96m_M3pz_drUR2QV4MlIww1xy-vdp-wkejuEQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.06,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Take It Like a Man (Cher song)",
       "url": "https://en.wikipedia.org/wiki/Take_It_Like_a_Man_(Cher_song)",
       "firstSeenAt": "2026-10-31T12:21:59.961Z"
+    },
+    {
+      "id": "wiki:Maya Eshet",
+      "type": "wikipedia",
+      "label": "Maya Eshet",
+      "url": "https://en.wikipedia.org/wiki/Maya_Eshet",
+      "firstSeenAt": "2026-12-10T22:33:48.474Z"
     }
   ],
   "recentItems": []

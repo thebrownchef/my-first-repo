@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCIjSUWHWp6KohfnR5OQTXnQ",
   "title": "FOX 5 New York",
   "thumb": "https://yt3.ggpht.com/bOD4tcubNE9sPF9xeMSxRu25qHlt87XrxF3YoJovbog-6cpAhGQEy--D1zsx44zKwOhtxR3B=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 1,
   "uploadsPerDay": 6.48,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "FOX 35 Orlando",
       "url": "https://www.youtube.com/channel/UCuXT13wiqK56NR7QSfDWpvg",
       "firstSeenAt": "2026-10-17T10:40:16.976Z"
+    },
+    {
+      "id": "wiki:Ashprihanal Pekka Aalto",
+      "type": "wikipedia",
+      "label": "Ashprihanal Pekka Aalto",
+      "url": "https://en.wikipedia.org/wiki/Ashprihanal_Pekka_Aalto",
+      "firstSeenAt": "2026-12-10T22:33:53.141Z"
     }
   ],
   "recentItems": []

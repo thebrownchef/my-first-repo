@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCZh2V-JNW_adTDY3j9FgFEw",
   "title": "UnidiscMusic",
   "thumb": "https://yt3.ggpht.com/iJd4Y31cwNvIdP58VZEqeQRGOqZdPFDnQTnAnZoN9tj77uzHg9-G2mZCaLPb3cGqLKl44vIxCw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 1,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "BrownPrider Funk",
       "url": "https://www.youtube.com/channel/UCwzZ1fC3PI2Y22AJKZB-PVA",
       "firstSeenAt": "2026-12-04T14:46:55.698Z"
+    },
+    {
+      "id": "wiki:Paul Kalkbrenner",
+      "type": "wikipedia",
+      "label": "Paul Kalkbrenner",
+      "url": "https://en.wikipedia.org/wiki/Paul_Kalkbrenner",
+      "firstSeenAt": "2026-12-10T22:33:53.141Z"
     }
   ],
   "recentItems": []

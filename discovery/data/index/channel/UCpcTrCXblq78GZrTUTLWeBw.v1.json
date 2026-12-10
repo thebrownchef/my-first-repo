@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCpcTrCXblq78GZrTUTLWeBw",
   "title": "FIFA",
   "thumb": "https://yt3.ggpht.com/9UB1blxIJIz-OQmtHTsGEvYnMSYU3i77CRrYyD4EIA34kxseG0z5BYebP_P7KkWniL1W-7ZN=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 2.18,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Rita Gani",
       "url": "https://en.wikipedia.org/wiki/Rita_Gani",
       "firstSeenAt": "2026-12-07T19:10:53.026Z"
+    },
+    {
+      "id": "wiki:Ishaq Al-Qassmi",
+      "type": "wikipedia",
+      "label": "Ishaq Al-Qassmi",
+      "url": "https://en.wikipedia.org/wiki/Ishaq_Al-Qassmi",
+      "firstSeenAt": "2026-12-10T22:33:48.474Z"
     }
   ],
   "recentItems": []

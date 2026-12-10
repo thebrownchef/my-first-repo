@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCxAICW_LdkfFYwTqTHHE0vg",
   "title": "MTV",
   "thumb": "https://yt3.ggpht.com/IddRuVuOf3ElbyV6BC0R4bXh9r30uDTCbZsENR6V4xF9Uj7yFxRw3cLcnssfPAHLlWqNdeO9EA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 23,
-  "distinctSourceCount": 23,
+  "score": 25,
+  "distinctSourceCount": 25,
   "hop": 1,
   "uploadsPerDay": 0.7,
   "sources": [
@@ -169,6 +169,20 @@
       "label": "Mystique (character)",
       "url": "https://en.wikipedia.org/wiki/Mystique_(character)",
       "firstSeenAt": "2026-12-03T07:09:07.966Z"
+    },
+    {
+      "id": "wiki:White People (film)",
+      "type": "wikipedia",
+      "label": "White People (film)",
+      "url": "https://en.wikipedia.org/wiki/White_People_(film)",
+      "firstSeenAt": "2026-12-10T22:33:53.141Z"
+    },
+    {
+      "id": "wiki:Shannara",
+      "type": "wikipedia",
+      "label": "Shannara",
+      "url": "https://en.wikipedia.org/wiki/Shannara",
+      "firstSeenAt": "2026-12-10T22:33:53.142Z"
     }
   ],
   "recentItems": [

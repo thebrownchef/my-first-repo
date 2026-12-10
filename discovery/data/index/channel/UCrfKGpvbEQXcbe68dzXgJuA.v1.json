@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCrfKGpvbEQXcbe68dzXgJuA",
   "title": "Forgotten Weapons",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mIW03OQQgHpn-qTwn2hjwhDEf22q41reXpvfYs0hkDPSo=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 0,
   "uploadsPerDay": 0.82,
   "sources": [
@@ -99,6 +99,20 @@
       "label": "Sugiura pistol",
       "url": "https://en.wikipedia.org/wiki/Sugiura_pistol",
       "firstSeenAt": "2026-12-07T19:10:53.025Z"
+    },
+    {
+      "id": "wiki:Schwarzlose Model 1898",
+      "type": "wikipedia",
+      "label": "Schwarzlose Model 1898",
+      "url": "https://en.wikipedia.org/wiki/Schwarzlose_Model_1898",
+      "firstSeenAt": "2026-12-10T22:33:51.040Z"
+    },
+    {
+      "id": "wiki:Colt Machine Gun",
+      "type": "wikipedia",
+      "label": "Colt Machine Gun",
+      "url": "https://en.wikipedia.org/wiki/Colt_Machine_Gun",
+      "firstSeenAt": "2026-12-10T22:33:53.141Z"
     }
   ],
   "recentItems": []

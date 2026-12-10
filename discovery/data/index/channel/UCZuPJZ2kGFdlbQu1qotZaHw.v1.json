@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCZuPJZ2kGFdlbQu1qotZaHw",
   "title": "KAROL G",
   "thumb": "https://yt3.ggpht.com/LzXnsCnbbJGyaqDUwDWbgCNus4XJ02kG8Tw2CNeoD0P5i8Enji4CDFpF2TCJpxwIGs_HvOZD=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Universal Music Spain",
       "url": "https://www.youtube.com/channel/UCk9T30SlKa4S0OlLE3oK9FA",
       "firstSeenAt": "2026-10-04T12:18:57.708Z"
+    },
+    {
+      "id": "channel:UCalGfZx7eqOv1d3nzFeQkNg",
+      "type": "channel",
+      "label": "LAMASKEPRODUCE",
+      "url": "https://www.youtube.com/channel/UCalGfZx7eqOv1d3nzFeQkNg",
+      "firstSeenAt": "2026-12-10T22:34:14.959Z"
     }
   ],
   "recentItems": []

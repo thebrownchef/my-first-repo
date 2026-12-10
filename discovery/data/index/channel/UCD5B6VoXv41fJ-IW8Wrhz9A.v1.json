@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCD5B6VoXv41fJ-IW8Wrhz9A",
   "title": "Fermilab",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l2TEB3XsPTzMTGVxLB18mLaTHkf7K8IZAmY1XH6ukfs7k=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "LibertyInOurTime",
       "url": "https://www.youtube.com/channel/UC03JkcIx6jNK5IviHK6dT2A",
       "firstSeenAt": "2026-10-26T12:57:00.820Z"
+    },
+    {
+      "id": "channel:UCGINcKuFbysZAslgL46KeOA",
+      "type": "channel",
+      "label": "The University of Chicago",
+      "url": "https://www.youtube.com/channel/UCGINcKuFbysZAslgL46KeOA",
+      "firstSeenAt": "2026-12-10T22:34:06.380Z"
     }
   ],
   "recentItems": []

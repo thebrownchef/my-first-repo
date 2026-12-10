@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCxnS0WDBVfBnTP2e97DYDSA",
   "title": "riserecords",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nU6_yPbHlwf2K5uwf_CIUXpiXKXXBR-EaY51SOxol6VIQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 17,
-  "distinctSourceCount": 17,
+  "score": 18,
+  "distinctSourceCount": 18,
   "hop": 0,
   "uploadsPerDay": 0.7,
   "sources": [
@@ -127,6 +127,13 @@
       "label": "Man Overboard (band)",
       "url": "https://en.wikipedia.org/wiki/Man_Overboard_(band)",
       "firstSeenAt": "2026-12-06T15:36:26.561Z"
+    },
+    {
+      "id": "wiki:The Devil Wears Prada (band)",
+      "type": "wikipedia",
+      "label": "The Devil Wears Prada (band)",
+      "url": "https://en.wikipedia.org/wiki/The_Devil_Wears_Prada_(band)",
+      "firstSeenAt": "2026-12-10T22:33:51.040Z"
     }
   ],
   "recentItems": []

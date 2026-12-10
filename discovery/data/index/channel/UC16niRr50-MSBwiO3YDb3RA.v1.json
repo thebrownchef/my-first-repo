@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UC16niRr50-MSBwiO3YDb3RA",
   "title": "BBC News",
   "thumb": "https://yt3.ggpht.com/v4JamQ9B-PUiJHjmZQs9UwTaoLQW8vijJMMpV5QvA2wHQ6iwWM8Q1s6O4jgTl0dtDigVWAi7SA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 15,
-  "distinctSourceCount": 15,
+  "score": 16,
+  "distinctSourceCount": 16,
   "hop": 0,
   "uploadsPerDay": 4.39,
   "sources": [
@@ -113,6 +113,13 @@
       "label": "Great Wall of Sand",
       "url": "https://en.wikipedia.org/wiki/Great_Wall_of_Sand",
       "firstSeenAt": "2026-12-06T15:36:28.725Z"
+    },
+    {
+      "id": "wiki:Monica Grady",
+      "type": "wikipedia",
+      "label": "Monica Grady",
+      "url": "https://en.wikipedia.org/wiki/Monica_Grady",
+      "firstSeenAt": "2026-12-10T22:33:51.040Z"
     }
   ],
   "recentItems": []

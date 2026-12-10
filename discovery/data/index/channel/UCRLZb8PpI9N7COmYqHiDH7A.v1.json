@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCRLZb8PpI9N7COmYqHiDH7A",
   "title": "Sofar Sounds",
   "thumb": "https://yt3.ggpht.com/YOFhLAIjVeOXGFxU154Hb2XpEpBCe-ewjegwwQcn1m84V65OI6eNt-YxO-SR2ZQiG9npsFO13Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
-  "uploadsPerDay": 4.1,
+  "uploadsPerDay": 4.06,
   "sources": [
     {
       "id": "wiki:Jahméne",
@@ -29,6 +29,13 @@
       "label": "Sofar Global",
       "url": "https://www.youtube.com/channel/UCHc2JX_PyiWIsiRU_xJoUDg",
       "firstSeenAt": "2026-11-20T15:24:03.724Z"
+    },
+    {
+      "id": "wiki:Sofar Sounds",
+      "type": "wikipedia",
+      "label": "Sofar Sounds",
+      "url": "https://en.wikipedia.org/wiki/Sofar_Sounds",
+      "firstSeenAt": "2026-12-10T22:33:51.553Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCY14-R0pMrQzLne7lbTqRvA",
   "title": "Vevo UK",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kxN5h7xUhZ7ZJAPZpm_1tk-0NVKX3nUbQowWu3y4eCyHg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 27,
-  "distinctSourceCount": 27,
+  "score": 28,
+  "distinctSourceCount": 28,
   "hop": 1,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -197,6 +197,13 @@
       "label": "MalloryKnoxVEVO",
       "url": "https://www.youtube.com/channel/UC4JFS8nUvcYg9kRGechOHwg",
       "firstSeenAt": "2026-12-09T20:51:04.861Z"
+    },
+    {
+      "id": "channel:UCnjo2MLC9YgaWXeRKEJAvYw",
+      "type": "channel",
+      "label": "ExampleVEVO",
+      "url": "https://www.youtube.com/channel/UCnjo2MLC9YgaWXeRKEJAvYw",
+      "firstSeenAt": "2026-12-10T22:34:16.879Z"
     }
   ],
   "recentItems": [

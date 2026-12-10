@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCjXfz0RBwagVrDo7uL6liqg",
   "title": "WeezerVEVO",
   "thumb": "https://yt3.ggpht.com/ZqON-hAYL-JxjiisvJBgs93aoq1SwIWbxNXGVqimKr-niwpIF93UV7EBlM3JJKq_Oc-wiHs=s88-c-k-c0x00ffffff-no-rj",
-  "score": 15,
-  "distinctSourceCount": 15,
+  "score": 16,
+  "distinctSourceCount": 16,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -113,6 +113,13 @@
       "label": "I'm Your Daddy",
       "url": "https://en.wikipedia.org/wiki/I'm_Your_Daddy",
       "firstSeenAt": "2026-10-05T14:32:46.433Z"
+    },
+    {
+      "id": "wiki:Go Away (Weezer song)",
+      "type": "wikipedia",
+      "label": "Go Away (Weezer song)",
+      "url": "https://en.wikipedia.org/wiki/Go_Away_(Weezer_song)",
+      "firstSeenAt": "2026-12-10T22:33:53.141Z"
     }
   ],
   "recentItems": []

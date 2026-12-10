@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCpPwodiYc4ceaqEBB54trHQ",
   "title": "HollywoodRecordsVEVO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kFufz__RMSOHj_FTXKOasloMRwx6P2tkjXaw2gDmtFg9k=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 0.17,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "Party in the U.S.A.",
       "url": "https://en.wikipedia.org/wiki/Party_in_the_U.S.A.",
       "firstSeenAt": "2026-12-08T18:16:09.659Z"
+    },
+    {
+      "id": "wiki:Falling Down (Selena Gomez & the Scene song)",
+      "type": "wikipedia",
+      "label": "Falling Down (Selena Gomez & the Scene song)",
+      "url": "https://en.wikipedia.org/wiki/Falling_Down_(Selena_Gomez_%26_the_Scene_song)",
+      "firstSeenAt": "2026-12-10T22:33:51.040Z"
     }
   ],
   "recentItems": []

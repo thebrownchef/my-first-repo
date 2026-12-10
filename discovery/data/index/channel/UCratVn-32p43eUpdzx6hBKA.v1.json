@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCratVn-32p43eUpdzx6hBKA",
   "title": "Broadcast Pioneers",
   "thumb": "https://yt3.ggpht.com/o-mCStN_8-ef0kPKpEA-gpO05edPnmPJhwALjXiwqKNBNefVP7JGNZm9wXlMIa7w8SUWQ1IyeQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.06,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Peggy King",
       "url": "https://en.wikipedia.org/wiki/Peggy_King",
       "firstSeenAt": "2026-11-16T15:40:12.269Z"
+    },
+    {
+      "id": "wiki:W. Carter Merbreier",
+      "type": "wikipedia",
+      "label": "W. Carter Merbreier",
+      "url": "https://en.wikipedia.org/wiki/W._Carter_Merbreier",
+      "firstSeenAt": "2026-12-10T22:33:53.141Z"
     }
   ],
   "recentItems": []

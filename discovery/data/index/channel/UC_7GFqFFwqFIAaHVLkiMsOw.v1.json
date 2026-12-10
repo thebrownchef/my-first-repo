@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UC_7GFqFFwqFIAaHVLkiMsOw",
   "title": "Walker Art Center",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l_CY62E2yFdvaHygZSsvhtSQSeEhHmbhupNunQi6m0Zyg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.13,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Kent Johnson (poet)",
       "url": "https://en.wikipedia.org/wiki/Kent_Johnson_(poet)",
       "firstSeenAt": "2026-11-25T17:09:41.470Z"
+    },
+    {
+      "id": "wiki:Ingrid Sischy",
+      "type": "wikipedia",
+      "label": "Ingrid Sischy",
+      "url": "https://en.wikipedia.org/wiki/Ingrid_Sischy",
+      "firstSeenAt": "2026-12-10T22:33:53.141Z"
     }
   ],
   "recentItems": []

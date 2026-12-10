@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCP0uG-mcMImgKnJz-VjJZmQ",
   "title": "Manorama News",
   "thumb": "https://yt3.ggpht.com/ZYxJvUMw4-3IZvUc7JP9IsZjOUbHQv5zJ9Tg4qZqSQF5ly2l28J8xekqgHFL7TtrUe1Rkh1Wsg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 141.4,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "K. C. Mammen Mappillai",
       "url": "https://en.wikipedia.org/wiki/K._C._Mammen_Mappillai",
       "firstSeenAt": "2026-08-29T12:40:10.330Z"
+    },
+    {
+      "id": "wiki:Nedumangad Sivanandan",
+      "type": "wikipedia",
+      "label": "Nedumangad Sivanandan",
+      "url": "https://en.wikipedia.org/wiki/Nedumangad_Sivanandan",
+      "firstSeenAt": "2026-12-10T22:33:48.474Z"
     }
   ],
   "recentItems": []

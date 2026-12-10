@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCDvRaXuldy78CiL0YbLq5Gg",
   "title": "Lee Kernaghan",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kZuWf0_R49Wm9Mjx0GrOsqGEbMmFK5r5uX_7FR8vl9jA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Jessica Mauboy videography",
       "url": "https://en.wikipedia.org/wiki/Jessica_Mauboy_videography",
       "firstSeenAt": "2026-12-07T19:10:46.816Z"
+    },
+    {
+      "id": "wiki:Sheppard discography",
+      "type": "wikipedia",
+      "label": "Sheppard discography",
+      "url": "https://en.wikipedia.org/wiki/Sheppard_discography",
+      "firstSeenAt": "2026-12-10T22:33:48.474Z"
     }
   ],
   "recentItems": []

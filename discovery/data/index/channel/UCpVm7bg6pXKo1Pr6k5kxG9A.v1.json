@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
   "title": "National Geographic",
   "thumb": "https://yt3.ggpht.com/-FOFg8o1y4dAHDB2MvhORHnLMOaaOKnaNUNsrU-U57Eac6gjB5VO8sYJQC1KkULGQvKP2XpArA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 16,
-  "distinctSourceCount": 16,
+  "score": 17,
+  "distinctSourceCount": 17,
   "hop": 0,
   "uploadsPerDay": 1.55,
   "sources": [
@@ -120,6 +120,13 @@
       "label": "Wei-Assipu-tepui",
       "url": "https://en.wikipedia.org/wiki/Wei-Assipu-tepui",
       "firstSeenAt": "2026-11-28T15:27:53.072Z"
+    },
+    {
+      "id": "wiki:Kavachi",
+      "type": "wikipedia",
+      "label": "Kavachi",
+      "url": "https://en.wikipedia.org/wiki/Kavachi",
+      "firstSeenAt": "2026-12-10T22:33:48.475Z"
     }
   ],
   "recentItems": []

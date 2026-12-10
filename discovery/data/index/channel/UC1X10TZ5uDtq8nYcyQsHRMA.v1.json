@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UC1X10TZ5uDtq8nYcyQsHRMA",
   "title": "Newfields",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mGH3PtfC2XoCpNTyKjD9DfBulNUhcbVqHd_pB8h-Ux1Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Salvador González Escalona",
       "url": "https://en.wikipedia.org/wiki/Salvador_Gonz%C3%A1lez_Escalona",
       "firstSeenAt": "2026-11-21T14:36:39.225Z"
+    },
+    {
+      "id": "wiki:Elizabeth A. T. Smith",
+      "type": "wikipedia",
+      "label": "Elizabeth A. T. Smith",
+      "url": "https://en.wikipedia.org/wiki/Elizabeth_A._T._Smith",
+      "firstSeenAt": "2026-12-10T22:33:51.039Z"
     }
   ],
   "recentItems": []

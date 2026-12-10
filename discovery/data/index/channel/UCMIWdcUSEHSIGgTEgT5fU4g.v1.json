@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCMIWdcUSEHSIGgTEgT5fU4g",
   "title": "Yad Vashem",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nRyWleNxQHzNfhyIPp_4xYXONz3PMOjDqkTvDQScmYxeI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 0.31,
   "sources": [
@@ -64,6 +64,27 @@
       "label": "EichmannTrialEN",
       "url": "https://www.youtube.com/channel/UCD_fEkq4bCuyoJ0pN3n4edw",
       "firstSeenAt": "2026-12-08T18:16:25.556Z"
+    },
+    {
+      "id": "wiki:Lutsk Ghetto",
+      "type": "wikipedia",
+      "label": "Lutsk Ghetto",
+      "url": "https://en.wikipedia.org/wiki/Lutsk_Ghetto",
+      "firstSeenAt": "2026-12-10T22:33:51.040Z"
+    },
+    {
+      "id": "wiki:Shmuel Shilo",
+      "type": "wikipedia",
+      "label": "Shmuel Shilo",
+      "url": "https://en.wikipedia.org/wiki/Shmuel_Shilo",
+      "firstSeenAt": "2026-12-10T22:33:51.040Z"
+    },
+    {
+      "id": "wiki:Lutsk",
+      "type": "wikipedia",
+      "label": "Lutsk",
+      "url": "https://en.wikipedia.org/wiki/Lutsk",
+      "firstSeenAt": "2026-12-10T22:33:53.141Z"
     }
   ],
   "recentItems": []

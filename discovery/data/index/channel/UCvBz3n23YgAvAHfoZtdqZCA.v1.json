@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCvBz3n23YgAvAHfoZtdqZCA",
   "title": "TizianoFerroVEVO",
   "thumb": "https://yt3.ggpht.com/tBR5eo0FQFmWmPZR2GFm-lw8Wt4lfrNgjbOF8MuQixtuqfQViqwb0UjKiJOprdTZy1uUWidAxQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Senza scappare mai più",
       "url": "https://en.wikipedia.org/wiki/Senza_scappare_mai_pi%C3%B9",
       "firstSeenAt": "2026-12-04T14:46:33.611Z"
+    },
+    {
+      "id": "wiki:Incanto (Tiziano Ferro song)",
+      "type": "wikipedia",
+      "label": "Incanto (Tiziano Ferro song)",
+      "url": "https://en.wikipedia.org/wiki/Incanto_(Tiziano_Ferro_song)",
+      "firstSeenAt": "2026-12-10T22:33:48.475Z"
     }
   ],
   "recentItems": []

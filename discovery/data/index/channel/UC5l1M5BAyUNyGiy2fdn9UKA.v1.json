@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UC5l1M5BAyUNyGiy2fdn9UKA",
   "title": "BabyfaceVEVO",
   "thumb": "https://yt3.ggpht.com/vk-nedPGtp8LanYQcy5Fa8TyntWa97HcXnjByFXjkmyHZqc6fsaglVRdxERFTWRYPtf_r9-5zQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "There She Goes (Babyface song)",
       "url": "https://en.wikipedia.org/wiki/There_She_Goes_(Babyface_song)",
       "firstSeenAt": "2026-12-06T15:36:28.725Z"
+    },
+    {
+      "id": "wiki:What If (Babyface song)",
+      "type": "wikipedia",
+      "label": "What If (Babyface song)",
+      "url": "https://en.wikipedia.org/wiki/What_If_(Babyface_song)",
+      "firstSeenAt": "2026-12-10T22:33:53.142Z"
     }
   ],
   "recentItems": []

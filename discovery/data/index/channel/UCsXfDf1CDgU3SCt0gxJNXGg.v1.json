@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCsXfDf1CDgU3SCt0gxJNXGg",
   "title": "justintimberlakeVEVO",
   "thumb": "https://yt3.ggpht.com/FxjAZ42xkJ0N8SZ7x5xxCruQDmLwoHRjx-8O6-48UG0TIlOV4gc6D6E9sl5bowPl0aTrXaBF=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Not a Bad Thing",
       "url": "https://en.wikipedia.org/wiki/Not_a_Bad_Thing",
       "firstSeenAt": "2026-11-08T13:19:09.247Z"
+    },
+    {
+      "id": "wiki:Suit & Tie",
+      "type": "wikipedia",
+      "label": "Suit & Tie",
+      "url": "https://en.wikipedia.org/wiki/Suit_%26_Tie",
+      "firstSeenAt": "2026-12-10T22:33:51.040Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCPbqb1jQ7cgkUqX2m33d6uw",
   "title": "Historic Films Stock Footage Archive",
   "thumb": "https://yt3.ggpht.com/0JKEnsVc3U4Hv26b23HLn64RMt4yAECwDHIGHB61GylgXfUgjU2ee6GnLHxtG-MdFALSRx8a=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.71,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Elysian Park",
       "url": "https://en.wikipedia.org/wiki/Elysian_Park",
       "firstSeenAt": "2026-09-01T11:37:12.180Z"
+    },
+    {
+      "id": "wiki:Theodore Bikel",
+      "type": "wikipedia",
+      "label": "Theodore Bikel",
+      "url": "https://en.wikipedia.org/wiki/Theodore_Bikel",
+      "firstSeenAt": "2026-12-10T22:33:51.040Z"
     }
   ],
   "recentItems": []

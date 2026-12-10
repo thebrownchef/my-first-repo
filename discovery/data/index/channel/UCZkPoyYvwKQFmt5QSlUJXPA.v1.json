@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCZkPoyYvwKQFmt5QSlUJXPA",
   "title": "Jewish Remembrance",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_neOd8Oz57UeX2w_FxXX_xEfVysKa80-zJIYLS9YfZnwQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.2,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Felix Zandman",
       "url": "https://en.wikipedia.org/wiki/Felix_Zandman",
       "firstSeenAt": "2026-12-08T18:16:09.659Z"
+    },
+    {
+      "id": "wiki:Sigmund Rolat",
+      "type": "wikipedia",
+      "label": "Sigmund Rolat",
+      "url": "https://en.wikipedia.org/wiki/Sigmund_Rolat",
+      "firstSeenAt": "2026-12-10T22:33:51.040Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCFgFRk_6jae5D6KUokxIPfg",
   "title": "WTNH News8",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kfnszxizgh-UMsHm4tVFG8N68jaRvcHozpD3OSLltz_CQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 9.71,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Camomile Hixon",
       "url": "https://en.wikipedia.org/wiki/Camomile_Hixon",
       "firstSeenAt": "2026-12-05T15:33:20.360Z"
+    },
+    {
+      "id": "wiki:Mianus River Bridge",
+      "type": "wikipedia",
+      "label": "Mianus River Bridge",
+      "url": "https://en.wikipedia.org/wiki/Mianus_River_Bridge",
+      "firstSeenAt": "2026-12-10T22:33:53.141Z"
     }
   ],
   "recentItems": []

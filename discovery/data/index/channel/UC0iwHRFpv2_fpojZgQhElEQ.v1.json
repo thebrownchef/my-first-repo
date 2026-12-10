@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UC0iwHRFpv2_fpojZgQhElEQ",
   "title": "Noisey",
   "thumb": "https://yt3.ggpht.com/9NdoHEWQKAba3mRcPZuDKazQ0qW0wIwws1Wwo6hNbgzX3DtkjecqcV9M9ABi38sPtdVtN2MXbA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 25,
-  "distinctSourceCount": 25,
+  "score": 26,
+  "distinctSourceCount": 26,
   "hop": 0,
   "uploadsPerDay": 0.32,
   "sources": [
@@ -183,6 +183,13 @@
       "label": "Zachary Cole Smith",
       "url": "https://en.wikipedia.org/wiki/Zachary_Cole_Smith",
       "firstSeenAt": "2026-12-06T15:36:28.726Z"
+    },
+    {
+      "id": "wiki:New Paths to Helicon, Pt. 1",
+      "type": "wikipedia",
+      "label": "New Paths to Helicon, Pt. 1",
+      "url": "https://en.wikipedia.org/wiki/New_Paths_to_Helicon%2C_Pt._1",
+      "firstSeenAt": "2026-12-10T22:33:51.040Z"
     }
   ],
   "recentItems": [

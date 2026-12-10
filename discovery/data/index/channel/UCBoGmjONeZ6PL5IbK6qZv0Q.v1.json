@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCBoGmjONeZ6PL5IbK6qZv0Q",
   "title": "SHANT TV Armenia",
   "thumb": "https://yt3.ggpht.com/oW2f5RAo-igrQuoeo4Xxuvdpk-aWDDuPvmbLFUoa-PaXYLHnchAi1VKktlrUA4kgKZoddVaxYA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 5.03,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "100th anniversary of the Armenian genocide",
       "url": "https://en.wikipedia.org/wiki/100th_anniversary_of_the_Armenian_genocide",
       "firstSeenAt": "2026-12-05T15:33:22.552Z"
+    },
+    {
+      "id": "wiki:Alex Yemenidjian",
+      "type": "wikipedia",
+      "label": "Alex Yemenidjian",
+      "url": "https://en.wikipedia.org/wiki/Alex_Yemenidjian",
+      "firstSeenAt": "2026-12-10T22:33:48.474Z"
     }
   ],
   "recentItems": []

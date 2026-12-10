@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCprhX_G7Ksas92zvcOKObEA",
   "title": "Happy Music",
   "thumb": "https://yt3.ggpht.com/SHaDNB0108hXvFPcyagpOCs5fqCxVSpHqJwW_SL89zlFrEgb7trdvd1fvDzHwJywsMhte-oa=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.13,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "We Are Beautiful",
       "url": "https://en.wikipedia.org/wiki/We_Are_Beautiful",
       "firstSeenAt": "2026-11-25T17:09:36.640Z"
+    },
+    {
+      "id": "wiki:Teenage Crime (song)",
+      "type": "wikipedia",
+      "label": "Teenage Crime (song)",
+      "url": "https://en.wikipedia.org/wiki/Teenage_Crime_(song)",
+      "firstSeenAt": "2026-12-10T22:33:53.142Z"
     }
   ],
   "recentItems": []

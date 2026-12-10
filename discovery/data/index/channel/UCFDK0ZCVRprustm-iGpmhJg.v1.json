@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCFDK0ZCVRprustm-iGpmhJg",
   "title": "Some folk",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_n4c0DigAKm--L5r_n2yswHC85omJTVmXnniynXr8Y6sQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -71,6 +71,20 @@
       "label": "The Hundred Pipers",
       "url": "https://en.wikipedia.org/wiki/The_Hundred_Pipers",
       "firstSeenAt": "2026-12-09T20:50:43.843Z"
+    },
+    {
+      "id": "wiki:Men of Harlech",
+      "type": "wikipedia",
+      "label": "Men of Harlech",
+      "url": "https://en.wikipedia.org/wiki/Men_of_Harlech",
+      "firstSeenAt": "2026-12-10T22:33:48.474Z"
+    },
+    {
+      "id": "wiki:A830 road",
+      "type": "wikipedia",
+      "label": "A830 road",
+      "url": "https://en.wikipedia.org/wiki/A830_road",
+      "firstSeenAt": "2026-12-10T22:33:48.474Z"
     }
   ],
   "recentItems": []

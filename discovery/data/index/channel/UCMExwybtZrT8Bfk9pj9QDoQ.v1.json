@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCMExwybtZrT8Bfk9pj9QDoQ",
   "title": "ACC84 Metro & Trains",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nY05L_njhR6TWD0scZGT5N0bUkSh0M7AEaGvrvnAqtjfc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 0.59,
   "sources": [
@@ -22,6 +22,76 @@
       "label": "Vallvidrera Funicular",
       "url": "https://en.wikipedia.org/wiki/Vallvidrera_Funicular",
       "firstSeenAt": "2026-12-09T20:50:41.504Z"
+    },
+    {
+      "id": "wiki:Gornal station",
+      "type": "wikipedia",
+      "label": "Gornal station",
+      "url": "https://en.wikipedia.org/wiki/Gornal_station",
+      "firstSeenAt": "2026-12-10T22:33:53.141Z"
+    },
+    {
+      "id": "wiki:Bellvitge railway station",
+      "type": "wikipedia",
+      "label": "Bellvitge railway station",
+      "url": "https://en.wikipedia.org/wiki/Bellvitge_railway_station",
+      "firstSeenAt": "2026-12-10T22:33:53.142Z"
+    },
+    {
+      "id": "wiki:Plaça d'Espanya station",
+      "type": "wikipedia",
+      "label": "Plaça d'Espanya station",
+      "url": "https://en.wikipedia.org/wiki/Pla%C3%A7a_d'Espanya_station",
+      "firstSeenAt": "2026-12-10T22:33:53.142Z"
+    },
+    {
+      "id": "wiki:Magòria-La Campana station",
+      "type": "wikipedia",
+      "label": "Magòria-La Campana station",
+      "url": "https://en.wikipedia.org/wiki/Mag%C3%B2ria-La_Campana_station",
+      "firstSeenAt": "2026-12-10T22:33:53.142Z"
+    },
+    {
+      "id": "wiki:Ildefons Cerdà station",
+      "type": "wikipedia",
+      "label": "Ildefons Cerdà station",
+      "url": "https://en.wikipedia.org/wiki/Ildefons_Cerd%C3%A0_station",
+      "firstSeenAt": "2026-12-10T22:33:53.142Z"
+    },
+    {
+      "id": "wiki:Europa/Fira station",
+      "type": "wikipedia",
+      "label": "Europa/Fira station",
+      "url": "https://en.wikipedia.org/wiki/Europa%2FFira_station",
+      "firstSeenAt": "2026-12-10T22:33:53.142Z"
+    },
+    {
+      "id": "wiki:Almeda station",
+      "type": "wikipedia",
+      "label": "Almeda station",
+      "url": "https://en.wikipedia.org/wiki/Almeda_station",
+      "firstSeenAt": "2026-12-10T22:33:53.142Z"
+    },
+    {
+      "id": "wiki:Cornellà Riera station",
+      "type": "wikipedia",
+      "label": "Cornellà Riera station",
+      "url": "https://en.wikipedia.org/wiki/Cornell%C3%A0_Riera_station",
+      "firstSeenAt": "2026-12-10T22:33:53.142Z"
+    },
+    {
+      "id": "wiki:Sant Boi station",
+      "type": "wikipedia",
+      "label": "Sant Boi station",
+      "url": "https://en.wikipedia.org/wiki/Sant_Boi_station",
+      "firstSeenAt": "2026-12-10T22:33:53.142Z"
+    },
+    {
+      "id": "wiki:Molí Nou-Ciutat Cooperativa station",
+      "type": "wikipedia",
+      "label": "Molí Nou-Ciutat Cooperativa station",
+      "url": "https://en.wikipedia.org/wiki/Mol%C3%AD_Nou-Ciutat_Cooperativa_station",
+      "firstSeenAt": "2026-12-10T22:33:53.142Z"
     }
   ],
   "recentItems": []

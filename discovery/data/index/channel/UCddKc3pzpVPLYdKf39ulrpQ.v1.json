@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCddKc3pzpVPLYdKf39ulrpQ",
   "title": "hudsonunionsociety",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kGyaKDZaRqxdJIdgrbqGybnpDQ1ACrBv7O0Qs5ckRbpA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.45,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Terms of Endearment",
       "url": "https://en.wikipedia.org/wiki/Terms_of_Endearment",
       "firstSeenAt": "2026-12-07T19:10:50.934Z"
+    },
+    {
+      "id": "wiki:Straight Up (Paula Abdul song)",
+      "type": "wikipedia",
+      "label": "Straight Up (Paula Abdul song)",
+      "url": "https://en.wikipedia.org/wiki/Straight_Up_(Paula_Abdul_song)",
+      "firstSeenAt": "2026-12-10T22:33:53.142Z"
     }
   ],
   "recentItems": []

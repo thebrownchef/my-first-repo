@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCLdfTpBoh9G_DI3OURnIFOQ",
   "title": "Blur",
   "thumb": "https://yt3.ggpht.com/zDqC_Z4g_Pslq4IFdlGTkslL2BBuNiqHkyu2Ne5FEA6zZ2hVnlDuC4EmvFCiFND9i55oQXIS=s88-c-k-c0x00ffffff-no-rj",
-  "score": 24,
-  "distinctSourceCount": 24,
+  "score": 25,
+  "distinctSourceCount": 25,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -176,6 +176,13 @@
       "label": "Coffee & TV",
       "url": "https://en.wikipedia.org/wiki/Coffee_%26_TV",
       "firstSeenAt": "2026-11-28T15:27:53.073Z"
+    },
+    {
+      "id": "wiki:Lonesome Street",
+      "type": "wikipedia",
+      "label": "Lonesome Street",
+      "url": "https://en.wikipedia.org/wiki/Lonesome_Street",
+      "firstSeenAt": "2026-12-10T22:33:53.141Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UC3N5y6UWKJaKqoU2b_0MfTQ",
   "title": "LanaDelReyVEVO",
   "thumb": "https://yt3.ggpht.com/v7FFBCqWHtvh-_wLtWV2vOrgBI7p7puXjiZgZJ1bOcwdGUkP8DjHVdt6U-QvSDjEMtYa0aSw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "Big Eyes (song)",
       "url": "https://en.wikipedia.org/wiki/Big_Eyes_(song)",
       "firstSeenAt": "2026-11-26T16:50:44.832Z"
+    },
+    {
+      "id": "wiki:Ultraviolence (song)",
+      "type": "wikipedia",
+      "label": "Ultraviolence (song)",
+      "url": "https://en.wikipedia.org/wiki/Ultraviolence_(song)",
+      "firstSeenAt": "2026-12-10T22:33:51.039Z"
     }
   ],
   "recentItems": []

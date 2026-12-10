@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCr8RbU-D7iSvpy0ZO-AasoQ",
   "title": "INNA",
   "thumb": "https://yt3.ggpht.com/3zkun1w1mzqDc6GqaNooYgUOVCbIQ7PLqn06-WHl3Eab4KGMXnwBKZ9VkyPNJALSw09GuEzN9f4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 1,
   "uploadsPerDay": 0.21,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "Cola Song",
       "url": "https://en.wikipedia.org/wiki/Cola_Song",
       "firstSeenAt": "2026-12-09T20:50:46.008Z"
+    },
+    {
+      "id": "wiki:Inna discography",
+      "type": "wikipedia",
+      "label": "Inna discography",
+      "url": "https://en.wikipedia.org/wiki/Inna_discography",
+      "firstSeenAt": "2026-12-10T22:33:53.142Z"
     }
   ],
   "recentItems": []

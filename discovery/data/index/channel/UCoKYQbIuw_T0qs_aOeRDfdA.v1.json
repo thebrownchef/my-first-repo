@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCoKYQbIuw_T0qs_aOeRDfdA",
   "title": "imusiciki",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l_e0-dSNUitA6NRGR5Gh1_oWiBAOjS6K4eiw2LaVOeKg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.06,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Geneviève Joy",
       "url": "https://en.wikipedia.org/wiki/Genevi%C3%A8ve_Joy",
       "firstSeenAt": "2026-11-11T14:16:26.259Z"
+    },
+    {
+      "id": "wiki:Rafael Druian",
+      "type": "wikipedia",
+      "label": "Rafael Druian",
+      "url": "https://en.wikipedia.org/wiki/Rafael_Druian",
+      "firstSeenAt": "2026-12-10T22:33:48.474Z"
     }
   ],
   "recentItems": []

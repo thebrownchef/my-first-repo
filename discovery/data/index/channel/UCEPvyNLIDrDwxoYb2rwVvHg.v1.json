@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCEPvyNLIDrDwxoYb2rwVvHg",
   "title": "LITT Live",
   "thumb": "https://yt3.ggpht.com/98lHfK51K2miZHJbryILqGm2KxtVQEZ6irVvTIX0EbjDLVXoT0B2sseXk6WNGUKg2j2xR1nmLg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.24,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "VII (Teyana Taylor album)",
       "url": "https://en.wikipedia.org/wiki/VII_(Teyana_Taylor_album)",
       "firstSeenAt": "2026-11-23T18:00:31.752Z"
+    },
+    {
+      "id": "wiki:Lil Wayne",
+      "type": "wikipedia",
+      "label": "Lil Wayne",
+      "url": "https://en.wikipedia.org/wiki/Lil_Wayne",
+      "firstSeenAt": "2026-12-10T22:33:51.040Z"
     }
   ],
   "recentItems": []

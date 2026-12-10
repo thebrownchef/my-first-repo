@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCBfwSo9wRWa5fxlnDye6H7Q",
   "title": "KasabianVEVO",
   "thumb": "https://yt3.ggpht.com/OHWgHft6W3A9JanNulchuqd4pvdyTu_QF1qN0GKI366QYRvZUj4fsr1UTdo1OGKd46YF4YAX7g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Stevie (Kasabian song)",
       "url": "https://en.wikipedia.org/wiki/Stevie_(Kasabian_song)",
       "firstSeenAt": "2026-12-08T18:16:09.659Z"
+    },
+    {
+      "id": "wiki:Noomi Rapace",
+      "type": "wikipedia",
+      "label": "Noomi Rapace",
+      "url": "https://en.wikipedia.org/wiki/Noomi_Rapace",
+      "firstSeenAt": "2026-12-10T22:33:53.141Z"
     }
   ],
   "recentItems": []

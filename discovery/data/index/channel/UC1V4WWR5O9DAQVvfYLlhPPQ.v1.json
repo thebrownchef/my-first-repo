@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UC1V4WWR5O9DAQVvfYLlhPPQ",
   "title": "The Museum of Contemporary Art",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l-X3zQm6J2Hql-P5g26zxQMk560kpJli7GjDQMM91YzO4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.12,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Raymond Pettibon",
       "url": "https://en.wikipedia.org/wiki/Raymond_Pettibon",
       "firstSeenAt": "2026-12-07T19:10:53.026Z"
+    },
+    {
+      "id": "wiki:Sterling Ruby",
+      "type": "wikipedia",
+      "label": "Sterling Ruby",
+      "url": "https://en.wikipedia.org/wiki/Sterling_Ruby",
+      "firstSeenAt": "2026-12-10T22:33:48.475Z"
     }
   ],
   "recentItems": []

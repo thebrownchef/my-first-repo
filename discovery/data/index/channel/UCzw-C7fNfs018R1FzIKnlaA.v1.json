@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCzw-C7fNfs018R1FzIKnlaA",
   "title": "BIGBANG",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_n0J82ENLVh_wfaD7eOSjwfqloqGswqBxH4H-gg8PscRKw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 17,
+  "distinctSourceCount": 17,
   "hop": 1,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -99,6 +99,34 @@
       "label": "Bang Bang Bang (BigBang song)",
       "url": "https://en.wikipedia.org/wiki/Bang_Bang_Bang_(BigBang_song)",
       "firstSeenAt": "2026-12-09T20:50:46.009Z"
+    },
+    {
+      "id": "wiki:Loser (BigBang song)",
+      "type": "wikipedia",
+      "label": "Loser (BigBang song)",
+      "url": "https://en.wikipedia.org/wiki/Loser_(BigBang_song)",
+      "firstSeenAt": "2026-12-10T22:33:48.474Z"
+    },
+    {
+      "id": "wiki:Bae Bae",
+      "type": "wikipedia",
+      "label": "Bae Bae",
+      "url": "https://en.wikipedia.org/wiki/Bae_Bae",
+      "firstSeenAt": "2026-12-10T22:33:48.474Z"
+    },
+    {
+      "id": "wiki:Sober (BigBang song)",
+      "type": "wikipedia",
+      "label": "Sober (BigBang song)",
+      "url": "https://en.wikipedia.org/wiki/Sober_(BigBang_song)",
+      "firstSeenAt": "2026-12-10T22:33:48.474Z"
+    },
+    {
+      "id": "wiki:MichiGO",
+      "type": "wikipedia",
+      "label": "MichiGO",
+      "url": "https://en.wikipedia.org/wiki/MichiGO",
+      "firstSeenAt": "2026-12-10T22:33:53.142Z"
     }
   ],
   "recentItems": []

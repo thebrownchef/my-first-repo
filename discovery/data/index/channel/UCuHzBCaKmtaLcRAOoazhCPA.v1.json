@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCuHzBCaKmtaLcRAOoazhCPA",
   "title": "Beyoncé",
   "thumb": "https://yt3.ggpht.com/4UxYRy4fJ0Fo54TRPkw19_W6uCCnzTBSkzm75vGIiEObg4IgY5Ie1BIsNcflFNqofAjxEpTRcQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "7/11 (song)",
       "url": "https://en.wikipedia.org/wiki/7%2F11_(song)",
       "firstSeenAt": "2026-11-24T17:38:35.590Z"
+    },
+    {
+      "id": "channel:UC1VYb0EKcZuy9rG3q0VR57Q",
+      "type": "channel",
+      "label": "todrickhall",
+      "url": "https://www.youtube.com/channel/UC1VYb0EKcZuy9rG3q0VR57Q",
+      "firstSeenAt": "2026-12-10T22:34:01.085Z"
     }
   ],
   "recentItems": []

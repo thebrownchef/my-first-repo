@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCmzAvLjPYUfY0ELVz-TOPbw",
   "title": "Dartmouth",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nQN6IEeoznGLPiD3OUTW2puDc17TxOJ463MmUR5_nd8wQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.42,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Roald Hoffmann",
       "url": "https://en.wikipedia.org/wiki/Roald_Hoffmann",
       "firstSeenAt": "2026-12-02T02:16:56.642Z"
+    },
+    {
+      "id": "wiki:Donald E. Pease",
+      "type": "wikipedia",
+      "label": "Donald E. Pease",
+      "url": "https://en.wikipedia.org/wiki/Donald_E._Pease",
+      "firstSeenAt": "2026-12-10T22:33:51.040Z"
     }
   ],
   "recentItems": []

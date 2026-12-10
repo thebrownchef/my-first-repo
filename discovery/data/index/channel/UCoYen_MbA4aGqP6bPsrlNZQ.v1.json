@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCoYen_MbA4aGqP6bPsrlNZQ",
   "title": "92NY Plus",
   "thumb": "https://yt3.ggpht.com/4pdz9ictQh_80YQ6-QXBP2IceoipajRDJkYyhzCJglqP2z4yfANKl-52KVld-ldNBRhNdah9PQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.12,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "A Song of Ice and Fire fandom",
       "url": "https://en.wikipedia.org/wiki/A_Song_of_Ice_and_Fire_fandom",
       "firstSeenAt": "2026-11-24T17:38:33.295Z"
+    },
+    {
+      "id": "wiki:92nd Street Y",
+      "type": "wikipedia",
+      "label": "92nd Street Y",
+      "url": "https://en.wikipedia.org/wiki/92nd_Street_Y",
+      "firstSeenAt": "2026-12-10T22:33:53.142Z"
     }
   ],
   "recentItems": []

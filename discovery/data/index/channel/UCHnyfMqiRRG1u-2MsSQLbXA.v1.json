@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCHnyfMqiRRG1u-2MsSQLbXA",
   "title": "Veritasium",
   "thumb": "https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "bionerd23",
       "url": "https://www.youtube.com/channel/UC966ccV08PVAmZRhcC0SU8Q",
       "firstSeenAt": "2026-11-07T12:57:17.528Z"
+    },
+    {
+      "id": "wiki:Magnus effect",
+      "type": "wikipedia",
+      "label": "Magnus effect",
+      "url": "https://en.wikipedia.org/wiki/Magnus_effect",
+      "firstSeenAt": "2026-12-10T22:33:53.141Z"
     }
   ],
   "recentItems": []

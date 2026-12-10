@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UC3BGlwmI-Vk6PWyMt15dKGw",
   "title": "O'Reilly",
   "thumb": "https://yt3.ggpht.com/9mXgCo6oQkKHVGnZDNo4WiBreYPeY4m5kpE0IrNQCbEowMGQE5vo9BVvujqIQ4KeYmXmKogDJck=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 1.01,
   "sources": [
@@ -57,6 +57,20 @@
       "label": "Bruce Eckel",
       "url": "https://en.wikipedia.org/wiki/Bruce_Eckel",
       "firstSeenAt": "2026-11-26T16:50:49.969Z"
+    },
+    {
+      "id": "wiki:Doug Cutting",
+      "type": "wikipedia",
+      "label": "Doug Cutting",
+      "url": "https://en.wikipedia.org/wiki/Doug_Cutting",
+      "firstSeenAt": "2026-12-10T22:33:53.141Z"
+    },
+    {
+      "id": "wiki:Stefano Zacchiroli",
+      "type": "wikipedia",
+      "label": "Stefano Zacchiroli",
+      "url": "https://en.wikipedia.org/wiki/Stefano_Zacchiroli",
+      "firstSeenAt": "2026-12-10T22:33:53.141Z"
     }
   ],
   "recentItems": []

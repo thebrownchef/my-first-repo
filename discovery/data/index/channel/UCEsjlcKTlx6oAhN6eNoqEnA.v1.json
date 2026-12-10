@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCEsjlcKTlx6oAhN6eNoqEnA",
   "title": "HKTVNetwork",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mK8re8JyjF4C8wqB0ScBVy4UnQs1Lm0JBFOYT2Elpylj4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.13,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "The Wicked League",
       "url": "https://en.wikipedia.org/wiki/The_Wicked_League",
       "firstSeenAt": "2026-12-09T20:50:41.503Z"
+    },
+    {
+      "id": "wiki:Hidden Faces (Hong Kong TV series)",
+      "type": "wikipedia",
+      "label": "Hidden Faces (Hong Kong TV series)",
+      "url": "https://en.wikipedia.org/wiki/Hidden_Faces_(Hong_Kong_TV_series)",
+      "firstSeenAt": "2026-12-10T22:33:48.475Z"
     }
   ],
   "recentItems": []

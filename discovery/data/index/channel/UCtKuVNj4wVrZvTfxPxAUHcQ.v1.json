@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCtKuVNj4wVrZvTfxPxAUHcQ",
   "title": "CarlyRaeJepsenVEVO",
   "thumb": "https://yt3.ggpht.com/bHBxpSyouZYHzOy--3zHNnmv42GTDk4qrnjPoN99MpncHIutfL5F3evKfEeFAs7KkNlckT3L=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "I Really Like You",
       "url": "https://en.wikipedia.org/wiki/I_Really_Like_You",
       "firstSeenAt": "2026-12-02T02:16:52.967Z"
+    },
+    {
+      "id": "wiki:Run Away with Me",
+      "type": "wikipedia",
+      "label": "Run Away with Me",
+      "url": "https://en.wikipedia.org/wiki/Run_Away_with_Me",
+      "firstSeenAt": "2026-12-10T22:33:48.475Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCKMYrg58k3muz90hG0OSVhA",
   "title": "Fearless Records",
   "thumb": "https://yt3.ggpht.com/j2yZ4NeQBSA5GAaYNJmMo1WKwlSMdUrpe-lSAbQWfwJglBSv35H_8bc1i-TyJ75jz_ulCX69mQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 15,
-  "distinctSourceCount": 15,
+  "score": 16,
+  "distinctSourceCount": 16,
   "hop": 0,
   "uploadsPerDay": 0.39,
   "sources": [
@@ -113,6 +113,13 @@
       "label": "Never Happy, Ever After",
       "url": "https://en.wikipedia.org/wiki/Never_Happy%2C_Ever_After",
       "firstSeenAt": "2026-12-08T18:16:14.049Z"
+    },
+    {
+      "id": "wiki:Maybe This Place Is the Same and We're Just Changing",
+      "type": "wikipedia",
+      "label": "Maybe This Place Is the Same and We're Just Changing",
+      "url": "https://en.wikipedia.org/wiki/Maybe_This_Place_Is_the_Same_and_We're_Just_Changing",
+      "firstSeenAt": "2026-12-10T22:33:48.474Z"
     }
   ],
   "recentItems": []

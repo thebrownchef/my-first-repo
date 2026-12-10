@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCQMELFlXQL38KPm8kM-4Adg",
   "title": "Jay Leno's Garage",
   "thumb": "https://yt3.ggpht.com/E8nM-FEvMMcf0JOxhamilnX-oiKrtU0IEFGPY8M7dw_DOmAc2IYHE0sJNQtOBu-WKNwbCemK=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.24,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Chrysler Imperial Parade Phaeton",
       "url": "https://en.wikipedia.org/wiki/Chrysler_Imperial_Parade_Phaeton",
       "firstSeenAt": "2026-12-08T18:16:14.049Z"
+    },
+    {
+      "id": "wiki:AMC AMX",
+      "type": "wikipedia",
+      "label": "AMC AMX",
+      "url": "https://en.wikipedia.org/wiki/AMC_AMX",
+      "firstSeenAt": "2026-12-10T22:33:53.142Z"
     }
   ],
   "recentItems": []

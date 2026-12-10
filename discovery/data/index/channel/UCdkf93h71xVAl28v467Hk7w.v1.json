@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCdkf93h71xVAl28v467Hk7w",
   "title": "UKSupremeCourt",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kjT1jPVtHh-8yP5hAsDWvPdQ_KX51kn6KHZmKSFKW75Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.71,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Judicial Committee of the Privy Council",
       "url": "https://en.wikipedia.org/wiki/Judicial_Committee_of_the_Privy_Council",
       "firstSeenAt": "2026-12-04T14:46:33.611Z"
+    },
+    {
+      "id": "wiki:Rhodes v OPO",
+      "type": "wikipedia",
+      "label": "Rhodes v OPO",
+      "url": "https://en.wikipedia.org/wiki/Rhodes_v_OPO",
+      "firstSeenAt": "2026-12-10T22:33:51.040Z"
     }
   ],
   "recentItems": []

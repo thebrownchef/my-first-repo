@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCEne3aAgie57IvOZKKSxi9Q",
   "title": "Science, Technology & the Future",
   "thumb": "https://yt3.ggpht.com/Uc2yQ8ljOcId3n-FxuogYqTnTWK2_ffpaeMRiLyhrIbZEBVbf2P8M1gJg_OYkg1LWk00zPQt=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.23,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Stelarc",
       "url": "https://en.wikipedia.org/wiki/Stelarc",
       "firstSeenAt": "2026-11-21T14:36:39.225Z"
+    },
+    {
+      "id": "wiki:PJ Manney",
+      "type": "wikipedia",
+      "label": "PJ Manney",
+      "url": "https://en.wikipedia.org/wiki/PJ_Manney",
+      "firstSeenAt": "2026-12-10T22:33:51.039Z"
     }
   ],
   "recentItems": []

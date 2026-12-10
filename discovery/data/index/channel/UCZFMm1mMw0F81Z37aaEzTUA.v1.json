@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCZFMm1mMw0F81Z37aaEzTUA",
   "title": "NDTV",
   "thumb": "https://yt3.ggpht.com/mOb3OXPZO0-7LmZ0Y4o_wz2imPJ7aFa_isYXg0awkLyL1ehglmsiQD4rWxwrUrfXLK9jlh35=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 1,
   "uploadsPerDay": 39.85,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Piyush Tewari",
       "url": "https://en.wikipedia.org/wiki/Piyush_Tewari",
       "firstSeenAt": "2026-11-29T15:29:24.629Z"
+    },
+    {
+      "id": "wiki:Landour",
+      "type": "wikipedia",
+      "label": "Landour",
+      "url": "https://en.wikipedia.org/wiki/Landour",
+      "firstSeenAt": "2026-12-10T22:33:53.142Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UC522meTsOjFWjSdLLrEMMBA",
   "title": "Google Zeitgeist",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_knUWrzSq7NNAoqw6TNFevH_6QJbtdWI1WTsderqSuNVw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.17,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Impossible.com",
       "url": "https://en.wikipedia.org/wiki/Impossible.com",
       "firstSeenAt": "2026-12-09T20:50:43.843Z"
+    },
+    {
+      "id": "wiki:James H. Fallon",
+      "type": "wikipedia",
+      "label": "James H. Fallon",
+      "url": "https://en.wikipedia.org/wiki/James_H._Fallon",
+      "firstSeenAt": "2026-12-10T22:33:51.040Z"
     }
   ],
   "recentItems": []

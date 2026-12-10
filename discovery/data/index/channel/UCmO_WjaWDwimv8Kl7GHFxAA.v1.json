@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCmO_WjaWDwimv8Kl7GHFxAA",
   "title": "American Film Institute",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nf6meJOej1jm2xkyxjD4rE5Q1sJicRK5HbJmo0SZubDOI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.46,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Beauty and the Beast (Disney song)",
       "url": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(Disney_song)",
       "firstSeenAt": "2026-12-09T20:50:41.504Z"
+    },
+    {
+      "id": "wiki:Street Smart (1987 film)",
+      "type": "wikipedia",
+      "label": "Street Smart (1987 film)",
+      "url": "https://en.wikipedia.org/wiki/Street_Smart_(1987_film)",
+      "firstSeenAt": "2026-12-10T22:33:51.039Z"
     }
   ],
   "recentItems": []

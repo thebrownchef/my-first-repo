@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCGaVdbSav8xWuFWTadK6loA",
   "title": "vlogbrothers",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kRgkKL2CrQ4Ix8eIcTVlL7kQtdiePYEmYeCHq126dk4TE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 17,
-  "distinctSourceCount": 17,
+  "score": 18,
+  "distinctSourceCount": 18,
   "hop": 0,
   "uploadsPerDay": 0.35,
   "sources": [
@@ -127,6 +127,13 @@
       "label": "Rosianna Halse Rojas",
       "url": "https://en.wikipedia.org/wiki/Rosianna_Halse_Rojas",
       "firstSeenAt": "2026-11-22T14:30:49.887Z"
+    },
+    {
+      "id": "wiki:Paper Towns (film)",
+      "type": "wikipedia",
+      "label": "Paper Towns (film)",
+      "url": "https://en.wikipedia.org/wiki/Paper_Towns_(film)",
+      "firstSeenAt": "2026-12-10T22:33:51.039Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCQHx7L4WZP6lVKh-z7mRMbA",
   "title": "inesvigo",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lx8makYa2lmlp15cv9L35_RijuCIfqlv3kAdHhfIwOIA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.54,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Edmund C. Tarbell",
       "url": "https://en.wikipedia.org/wiki/Edmund_C._Tarbell",
       "firstSeenAt": "2026-11-08T13:19:06.562Z"
+    },
+    {
+      "id": "wiki:Harriet Backer",
+      "type": "wikipedia",
+      "label": "Harriet Backer",
+      "url": "https://en.wikipedia.org/wiki/Harriet_Backer",
+      "firstSeenAt": "2026-12-10T22:33:53.141Z"
     }
   ],
   "recentItems": []

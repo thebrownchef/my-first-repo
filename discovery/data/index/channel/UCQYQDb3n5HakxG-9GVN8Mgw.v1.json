@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "id": "UCQYQDb3n5HakxG-9GVN8Mgw",
+  "title": "MARTA",
+  "thumb": "https://yt3.ggpht.com/ytc/AIdro_k35TRErRk33_9i-yJVpWvo92-4FOkvfSPzrG_bFy8Ugg=s88-c-k-c0x00ffffff-no-rj",
+  "score": 3,
+  "distinctSourceCount": 3,
+  "hop": 0,
+  "uploadsPerDay": 0.09,
+  "sources": [
+    {
+      "id": "wiki:Arts Center station (MARTA)",
+      "type": "wikipedia",
+      "label": "Arts Center station (MARTA)",
+      "url": "https://en.wikipedia.org/wiki/Arts_Center_station_(MARTA)",
+      "firstSeenAt": "2026-12-10T22:33:51.040Z"
+    },
+    {
+      "id": "wiki:Bankhead station",
+      "type": "wikipedia",
+      "label": "Bankhead station",
+      "url": "https://en.wikipedia.org/wiki/Bankhead_station",
+      "firstSeenAt": "2026-12-10T22:33:51.040Z"
+    },
+    {
+      "id": "wiki:Buckhead station",
+      "type": "wikipedia",
+      "label": "Buckhead station",
+      "url": "https://en.wikipedia.org/wiki/Buckhead_station",
+      "firstSeenAt": "2026-12-10T22:33:51.040Z"
+    }
+  ],
+  "recentItems": []
+}

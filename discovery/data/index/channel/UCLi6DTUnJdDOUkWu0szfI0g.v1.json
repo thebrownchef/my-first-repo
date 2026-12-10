@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCLi6DTUnJdDOUkWu0szfI0g",
   "title": "ScHoolBoyQVEVO",
   "thumb": "https://yt3.ggpht.com/f5mI3Nd4h6ErHbRQAoD86FhJZkjYw2uWw6YQx7nFgvXOb8wvc5Z8ydR0xWWcXHnU_RvUY-JVwCI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Hell of a Night (Schoolboy Q song)",
       "url": "https://en.wikipedia.org/wiki/Hell_of_a_Night_(Schoolboy_Q_song)",
       "firstSeenAt": "2026-11-23T18:00:33.858Z"
+    },
+    {
+      "id": "wiki:Matt Revolter",
+      "type": "wikipedia",
+      "label": "Matt Revolter",
+      "url": "https://en.wikipedia.org/wiki/Matt_Revolter",
+      "firstSeenAt": "2026-12-10T22:33:53.142Z"
     }
   ],
   "recentItems": []

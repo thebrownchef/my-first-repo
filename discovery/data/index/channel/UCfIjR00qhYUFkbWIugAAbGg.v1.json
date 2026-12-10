@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UCfIjR00qhYUFkbWIugAAbGg",
   "title": "ABC 7 News - WJLA",
   "thumb": "https://yt3.ggpht.com/4ENaMtu51_99obOsPf-gGspWP-EOnSG0EI7vYoOQagRY_yo3n5bnBbMXUSYSFMNhZIb6N32Ejvw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 6.82,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Duvall Farm",
       "url": "https://en.wikipedia.org/wiki/Duvall_Farm",
       "firstSeenAt": "2026-11-20T15:23:46.019Z"
+    },
+    {
+      "id": "wiki:I-5 Skagit River bridge collapse",
+      "type": "wikipedia",
+      "label": "I-5 Skagit River bridge collapse",
+      "url": "https://en.wikipedia.org/wiki/I-5_Skagit_River_bridge_collapse",
+      "firstSeenAt": "2026-12-10T22:33:53.141Z"
     }
   ],
   "recentItems": []

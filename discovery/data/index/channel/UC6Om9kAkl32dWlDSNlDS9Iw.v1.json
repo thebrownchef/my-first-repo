@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:52:07.150Z",
+  "generatedAt": "2026-12-10T22:35:09.400Z",
   "id": "UC6Om9kAkl32dWlDSNlDS9Iw",
   "title": "DEFCONConference",
   "thumb": "https://yt3.ggpht.com/X8ib6tmLxiuvmGCtDVBtSQKX9EY0zPB5o-NURCPc_uZSQXfFqF6FyRrQ7OkMHR35KldBLJ0AKeY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 1.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "INI CMU",
       "url": "https://www.youtube.com/channel/UCaXWh2HArZ8FiaIrcW7sVYw",
       "firstSeenAt": "2026-11-29T15:29:44.522Z"
+    },
+    {
+      "id": "wiki:Dark Mail Alliance",
+      "type": "wikipedia",
+      "label": "Dark Mail Alliance",
+      "url": "https://en.wikipedia.org/wiki/Dark_Mail_Alliance",
+      "firstSeenAt": "2026-12-10T22:33:53.141Z"
     }
   ],
   "recentItems": []
