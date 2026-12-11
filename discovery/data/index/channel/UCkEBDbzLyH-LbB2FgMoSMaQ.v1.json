@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "id": "UCkEBDbzLyH-LbB2FgMoSMaQ",
+  "title": "Animal Planet",
+  "thumb": "https://yt3.ggpht.com/mgv0mC1bviOylGyuUOLveaJhWI1uGCaJ7gpLNAuIFtjcK_H13OsrKDIieTXYPnu7qpovt_peBA=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 2,
+  "uploadsPerDay": 0.82,
+  "sources": [
+    {
+      "id": "channel:UCqf2gzmKtH3PaAbt-qgFFsw",
+      "type": "channel",
+      "label": "TLC",
+      "url": "https://www.youtube.com/channel/UCqf2gzmKtH3PaAbt-qgFFsw",
+      "firstSeenAt": "2026-10-15T11:25:20.973Z"
+    },
+    {
+      "id": "wiki:Val Plumwood",
+      "type": "wikipedia",
+      "label": "Val Plumwood",
+      "url": "https://en.wikipedia.org/wiki/Val_Plumwood",
+      "firstSeenAt": "2026-12-11T23:23:03.243Z"
+    }
+  ],
+  "recentItems": []
+}

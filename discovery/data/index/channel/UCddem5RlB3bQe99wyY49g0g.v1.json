@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCddem5RlB3bQe99wyY49g0g",
   "title": "PeriscopeFilm",
   "thumb": "https://yt3.ggpht.com/Z3ce3koMksEVi7oZLNaPHPIOz5WXD0WAoybjeuwSZVG254OiCRl8oGAKyucf-PtcHCtWeI0UpQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 1.86,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Johnny Hyde (RAF officer)",
       "url": "https://en.wikipedia.org/wiki/Johnny_Hyde_(RAF_officer)",
       "firstSeenAt": "2026-11-28T15:27:50.314Z"
+    },
+    {
+      "id": "wiki:Kevin McClory",
+      "type": "wikipedia",
+      "label": "Kevin McClory",
+      "url": "https://en.wikipedia.org/wiki/Kevin_McClory",
+      "firstSeenAt": "2026-12-11T23:23:03.243Z"
     }
   ],
   "recentItems": []

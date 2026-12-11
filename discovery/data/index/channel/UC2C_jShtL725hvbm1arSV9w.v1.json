@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UC2C_jShtL725hvbm1arSV9w",
   "title": "CGP Grey",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nxrDGcxMGo8yKf2_Dw0eaGEWj39IAIdZQjAuz-_mBHjUI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Nocebo",
       "url": "https://en.wikipedia.org/wiki/Nocebo",
       "firstSeenAt": "2026-11-22T14:30:52.629Z"
+    },
+    {
+      "id": "channel:UCxZIhg8lGdMKrQKSu6juCtg",
+      "type": "channel",
+      "label": "Technograpgy ",
+      "url": "https://www.youtube.com/channel/UCxZIhg8lGdMKrQKSu6juCtg",
+      "firstSeenAt": "2026-12-11T23:23:21.011Z"
     }
   ],
   "recentItems": []

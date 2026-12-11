@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCFOkYWi3a396izfWGJJ2UGQ",
   "title": "The Dollyrots",
   "thumb": "https://yt3.ggpht.com/nRwqzSCTqmblCjh_M6QFRCPRD7iiQ2RcguKuI1wOaulZH_Hk65xbQt_ck8jLP0iAi_YZZRanKw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "A Little Messed Up",
       "url": "https://en.wikipedia.org/wiki/A_Little_Messed_Up",
       "firstSeenAt": "2026-11-03T14:08:01.516Z"
+    },
+    {
+      "id": "wiki:The Dollyrots",
+      "type": "wikipedia",
+      "label": "The Dollyrots",
+      "url": "https://en.wikipedia.org/wiki/The_Dollyrots",
+      "firstSeenAt": "2026-12-11T23:23:01.097Z"
     }
   ],
   "recentItems": []

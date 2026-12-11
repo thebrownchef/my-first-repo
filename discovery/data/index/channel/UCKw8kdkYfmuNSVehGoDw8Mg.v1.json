@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCKw8kdkYfmuNSVehGoDw8Mg",
   "title": "TYT's The Conversation",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lHogT-RKTweyH8lBCFcn6lW-WYLx4rVm12XX8VlX9TXw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.44,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "The Point with Ana Kasparian",
       "url": "https://www.youtube.com/channel/UCvb-DqrtgHRX-hPypnjfkdw",
       "firstSeenAt": "2026-12-06T15:36:49.462Z"
+    },
+    {
+      "id": "wiki:Reza Aslan",
+      "type": "wikipedia",
+      "label": "Reza Aslan",
+      "url": "https://en.wikipedia.org/wiki/Reza_Aslan",
+      "firstSeenAt": "2026-12-11T23:23:05.180Z"
     }
   ],
   "recentItems": []

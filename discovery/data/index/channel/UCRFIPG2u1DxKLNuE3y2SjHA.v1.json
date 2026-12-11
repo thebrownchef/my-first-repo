@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCRFIPG2u1DxKLNuE3y2SjHA",
   "title": "SciShow Kids",
   "thumb": "https://yt3.ggpht.com/9RKKCG2JPialTt7Aks6PPjLuETae_Yf-_Und4NERTGdn4tHV7xCr1JzJQc0-ir63DYcvK_cYTA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
-  "hop": 2,
+  "score": 6,
+  "distinctSourceCount": 6,
+  "hop": 0,
   "uploadsPerDay": 0.14,
   "sources": [
     {
@@ -43,6 +43,13 @@
       "label": "SciShow Space",
       "url": "https://www.youtube.com/channel/UCrMePiHCWG4Vwqv3t7W9EFg",
       "firstSeenAt": "2026-09-16T11:29:14.294Z"
+    },
+    {
+      "id": "wiki:SciShow",
+      "type": "wikipedia",
+      "label": "SciShow",
+      "url": "https://en.wikipedia.org/wiki/SciShow",
+      "firstSeenAt": "2026-12-11T23:22:59.564Z"
     }
   ],
   "recentItems": []

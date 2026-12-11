@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCeLFPGSFgq43IhZOOCAJZFw",
   "title": "212 Brdska Brigada Srebrenik",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_niO0HALZWMktxvN424DE4iMc7ohy5NKDgBzY4AbQ8WVw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Kurt Schork",
       "url": "https://en.wikipedia.org/wiki/Kurt_Schork",
       "firstSeenAt": "2026-11-15T13:53:31.354Z"
+    },
+    {
+      "id": "wiki:M79 Osa",
+      "type": "wikipedia",
+      "label": "M79 Osa",
+      "url": "https://en.wikipedia.org/wiki/M79_Osa",
+      "firstSeenAt": "2026-12-11T23:23:05.180Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCrfKGpvbEQXcbe68dzXgJuA",
   "title": "Forgotten Weapons",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mIW03OQQgHpn-qTwn2hjwhDEf22q41reXpvfYs0hkDPSo=s88-c-k-c0x00ffffff-no-rj",
-  "score": 15,
-  "distinctSourceCount": 15,
+  "score": 17,
+  "distinctSourceCount": 17,
   "hop": 0,
   "uploadsPerDay": 0.82,
   "sources": [
@@ -113,6 +113,20 @@
       "label": "Colt Machine Gun",
       "url": "https://en.wikipedia.org/wiki/Colt_Machine_Gun",
       "firstSeenAt": "2026-12-10T22:33:53.141Z"
+    },
+    {
+      "id": "wiki:Walther MP",
+      "type": "wikipedia",
+      "label": "Walther MP",
+      "url": "https://en.wikipedia.org/wiki/Walther_MP",
+      "firstSeenAt": "2026-12-11T23:23:01.096Z"
+    },
+    {
+      "id": "wiki:Chassepot",
+      "type": "wikipedia",
+      "label": "Chassepot",
+      "url": "https://en.wikipedia.org/wiki/Chassepot",
+      "firstSeenAt": "2026-12-11T23:23:01.096Z"
     }
   ],
   "recentItems": []

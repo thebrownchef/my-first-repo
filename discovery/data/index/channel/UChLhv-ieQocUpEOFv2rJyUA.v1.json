@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UChLhv-ieQocUpEOFv2rJyUA",
   "title": "KIM HYUN JOONG.official",
   "thumb": "https://yt3.ggpht.com/By9Jmr7HjbQKAN52jrxXaNkd9JEQHqA5Gh3vNE8bXsBHLIBrnoxLvCgGvMUCbpQL6cpis-kPdQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Timing (EP)",
       "url": "https://en.wikipedia.org/wiki/Timing_(EP)",
       "firstSeenAt": "2026-11-17T15:56:41.360Z"
+    },
+    {
+      "id": "wiki:Imademo",
+      "type": "wikipedia",
+      "label": "Imademo",
+      "url": "https://en.wikipedia.org/wiki/Imademo",
+      "firstSeenAt": "2026-12-11T23:23:01.567Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCHq777_waKMJw6SZdABmyaA",
   "title": "British Movietone",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_niuR7N4BLMMzZ1rA1tQZL_GU7gaxDG2DWnnjcAC29JVw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 12.38,
   "sources": [
@@ -71,6 +71,27 @@
       "label": "British Movietone Royals",
       "url": "https://www.youtube.com/channel/UC1W5U5jJFkqYTlRmA-sK-zw",
       "firstSeenAt": "2026-09-21T12:44:57.969Z"
+    },
+    {
+      "id": "wiki:In Which We Serve",
+      "type": "wikipedia",
+      "label": "In Which We Serve",
+      "url": "https://en.wikipedia.org/wiki/In_Which_We_Serve",
+      "firstSeenAt": "2026-12-11T23:23:01.095Z"
+    },
+    {
+      "id": "wiki:HM Prison Northallerton",
+      "type": "wikipedia",
+      "label": "HM Prison Northallerton",
+      "url": "https://en.wikipedia.org/wiki/HM_Prison_Northallerton",
+      "firstSeenAt": "2026-12-11T23:23:01.096Z"
+    },
+    {
+      "id": "wiki:Attack on Pearl Harbor",
+      "type": "wikipedia",
+      "label": "Attack on Pearl Harbor",
+      "url": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor",
+      "firstSeenAt": "2026-12-11T23:23:01.096Z"
     }
   ],
   "recentItems": []

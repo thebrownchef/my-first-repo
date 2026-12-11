@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCuq9-C3ibwwWx-ieivxRVJA",
   "title": "Rick Allen",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lbUhu6VY7yug62sx4S81G3Us9R31wmdX6VNsxpIeEtUiM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -57,6 +57,20 @@
       "label": "Sand shark",
       "url": "https://en.wikipedia.org/wiki/Sand_shark",
       "firstSeenAt": "2026-12-08T18:16:12.118Z"
+    },
+    {
+      "id": "wiki:German submarine U-166 (1941)",
+      "type": "wikipedia",
+      "label": "German submarine U-166 (1941)",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-166_(1941)",
+      "firstSeenAt": "2026-12-11T23:23:01.096Z"
+    },
+    {
+      "id": "wiki:German submarine U-352",
+      "type": "wikipedia",
+      "label": "German submarine U-352",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-352",
+      "firstSeenAt": "2026-12-11T23:23:05.180Z"
     }
   ],
   "recentItems": []

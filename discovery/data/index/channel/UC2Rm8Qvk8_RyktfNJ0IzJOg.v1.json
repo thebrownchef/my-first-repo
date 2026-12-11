@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UC2Rm8Qvk8_RyktfNJ0IzJOg",
   "title": "Whistling Woods International",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lPRbg_apBHyxvA6vYH4LpfaT5tpYVJN5XzIss0bbgZ1HM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 1,
   "uploadsPerDay": 0.13,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Shashank Khaitan",
       "url": "https://en.wikipedia.org/wiki/Shashank_Khaitan",
       "firstSeenAt": "2026-12-09T20:50:43.844Z"
+    },
+    {
+      "id": "wiki:Dekh Le",
+      "type": "wikipedia",
+      "label": "Dekh Le",
+      "url": "https://en.wikipedia.org/wiki/Dekh_Le",
+      "firstSeenAt": "2026-12-11T23:23:01.096Z"
     }
   ],
   "recentItems": []

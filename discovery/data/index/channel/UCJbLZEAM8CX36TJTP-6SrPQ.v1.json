@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCJbLZEAM8CX36TJTP-6SrPQ",
   "title": "90.9 The Bridge",
   "thumb": "https://yt3.ggpht.com/AOfcYygG6xZE3Rk9BFAj55FgFZa7vlgA7jPuBqEmCmENrk7hwHDz6qBiJFE5jraEyCA6mBYz=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.15,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Kansas City PBS",
       "url": "https://www.youtube.com/channel/UCwbwG_xm4Hhr-laGtzRux7Q",
       "firstSeenAt": "2026-10-16T11:19:47.916Z"
+    },
+    {
+      "id": "wiki:Anderson East",
+      "type": "wikipedia",
+      "label": "Anderson East",
+      "url": "https://en.wikipedia.org/wiki/Anderson_East",
+      "firstSeenAt": "2026-12-11T23:23:05.180Z"
     }
   ],
   "recentItems": []

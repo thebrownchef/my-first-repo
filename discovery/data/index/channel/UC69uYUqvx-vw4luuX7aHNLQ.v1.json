@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "id": "UC69uYUqvx-vw4luuX7aHNLQ",
+  "title": "True Crime News",
+  "thumb": "https://yt3.ggpht.com/6ZNG1l-RA5MR7gmAoXzyylprRaSETqcgK64zxDUyLkzYx8ibt8OHVaijlZLUttKkB23ZfPzc=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 2,
+  "uploadsPerDay": 0.99,
+  "sources": [
+    {
+      "id": "channel:UCp0hYYBW6IMayGgR-WeoCvQ",
+      "type": "channel",
+      "label": "TheEllenShow",
+      "url": "https://www.youtube.com/channel/UCp0hYYBW6IMayGgR-WeoCvQ",
+      "firstSeenAt": "2026-10-15T11:25:14.889Z"
+    },
+    {
+      "id": "wiki:Crime Watch Daily",
+      "type": "wikipedia",
+      "label": "Crime Watch Daily",
+      "url": "https://en.wikipedia.org/wiki/Crime_Watch_Daily",
+      "firstSeenAt": "2026-12-11T23:23:05.181Z"
+    }
+  ],
+  "recentItems": []
+}

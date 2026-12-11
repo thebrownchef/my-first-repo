@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCdM2u7BsDfp72I_g1B9Pf7A",
   "title": "Social and Public Art Resource Center (SPARC)",
   "thumb": "https://yt3.ggpht.com/sahOkFrSndek7F_I9WEM_lsEF0pIDaCFvq_1X6E0BHmdBIUKIVt2rWRp285voUfwI-LxG6Y-=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Christina Schlesinger",
       "url": "https://en.wikipedia.org/wiki/Christina_Schlesinger",
       "firstSeenAt": "2026-12-04T14:46:35.561Z"
+    },
+    {
+      "id": "wiki:Alice Patrick",
+      "type": "wikipedia",
+      "label": "Alice Patrick",
+      "url": "https://en.wikipedia.org/wiki/Alice_Patrick",
+      "firstSeenAt": "2026-12-11T23:23:01.096Z"
     }
   ],
   "recentItems": []

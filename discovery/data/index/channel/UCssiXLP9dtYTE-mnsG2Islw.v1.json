@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCssiXLP9dtYTE-mnsG2Islw",
   "title": "jaglavaksoldier",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k_X1pve3IfsVQYgmYcwu-kG3zIlmx_H8DdxgcKMJ6qVg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.21,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Saab 32 Lansen",
       "url": "https://en.wikipedia.org/wiki/Saab_32_Lansen",
       "firstSeenAt": "2026-12-04T14:46:35.561Z"
+    },
+    {
+      "id": "wiki:Buffel",
+      "type": "wikipedia",
+      "label": "Buffel",
+      "url": "https://en.wikipedia.org/wiki/Buffel",
+      "firstSeenAt": "2026-12-11T23:23:01.097Z"
     }
   ],
   "recentItems": []

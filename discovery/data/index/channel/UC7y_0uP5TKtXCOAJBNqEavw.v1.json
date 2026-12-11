@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UC7y_0uP5TKtXCOAJBNqEavw",
   "title": "Giuseppe Galante",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_khs43g5YMcHOgilpZehIyMN80mTQdNJCG0weHZ7fE9H6E=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Johann Ernst Altenburg",
       "url": "https://en.wikipedia.org/wiki/Johann_Ernst_Altenburg",
       "firstSeenAt": "2026-11-30T19:05:25.290Z"
+    },
+    {
+      "id": "wiki:George Antheil",
+      "type": "wikipedia",
+      "label": "George Antheil",
+      "url": "https://en.wikipedia.org/wiki/George_Antheil",
+      "firstSeenAt": "2026-12-11T23:23:01.097Z"
     }
   ],
   "recentItems": []

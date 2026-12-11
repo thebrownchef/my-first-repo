@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCrNnk0wFBnCS1awGjq_ijGQ",
   "title": "PBS KIDS",
   "thumb": "https://yt3.ggpht.com/ZBcGbfxSEOigEe07nPd5AsSrYRO9NLqyxBZ1rGLtFC4Fr6eUqoL5D97U_aHLN4wO-p66Q7sO0g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 1,
   "uploadsPerDay": 1.03,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Arizona PBS",
       "url": "https://www.youtube.com/channel/UCKA96CEncEYIkocsdwaMt-w",
       "firstSeenAt": "2026-11-20T15:24:07.038Z"
+    },
+    {
+      "id": "channel:UCRFIPG2u1DxKLNuE3y2SjHA",
+      "type": "channel",
+      "label": "SciShow Kids",
+      "url": "https://www.youtube.com/channel/UCRFIPG2u1DxKLNuE3y2SjHA",
+      "firstSeenAt": "2026-12-11T23:23:13.623Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCkR0GY0ue02aMyM-oxwgg9g",
   "title": "Rotten Tomatoes Coming Soon",
   "thumb": "https://yt3.ggpht.com/FEpStjMGgxz4SGbwWQ7ITqPvvZV-Tkxby2I6uyOnA-XaDL0moHb2j1VMdt9G9-hk3NfikDzY0Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 1,
   "uploadsPerDay": 4.51,
   "sources": [
@@ -106,6 +106,13 @@
       "label": "Hansel & Gretel: Witch Hunters",
       "url": "https://en.wikipedia.org/wiki/Hansel_%26_Gretel%3A_Witch_Hunters",
       "firstSeenAt": "2026-10-19T13:08:27.521Z"
+    },
+    {
+      "id": "wiki:By the Sea (2015 film)",
+      "type": "wikipedia",
+      "label": "By the Sea (2015 film)",
+      "url": "https://en.wikipedia.org/wiki/By_the_Sea_(2015_film)",
+      "firstSeenAt": "2026-12-11T23:23:03.242Z"
     }
   ],
   "recentItems": []

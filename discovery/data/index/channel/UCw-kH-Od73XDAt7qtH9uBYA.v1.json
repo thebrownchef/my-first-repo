@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCw-kH-Od73XDAt7qtH9uBYA",
   "title": "World Economic Forum",
   "thumb": "https://yt3.ggpht.com/IZt6rJxlvGmTE1lxo9UNtYXzr_AaJ75YtTsVruXB8FKAPbg6SMJiaxZ3i5PKmB4LLWBGNKOUqw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 1.38,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Eurasian Economic Union",
       "url": "https://en.wikipedia.org/wiki/Eurasian_Economic_Union",
       "firstSeenAt": "2026-11-28T15:27:53.072Z"
+    },
+    {
+      "id": "wiki:Chinese Banking Liquidity Crisis of 2013",
+      "type": "wikipedia",
+      "label": "Chinese Banking Liquidity Crisis of 2013",
+      "url": "https://en.wikipedia.org/wiki/Chinese_Banking_Liquidity_Crisis_of_2013",
+      "firstSeenAt": "2026-12-11T23:23:05.180Z"
     }
   ],
   "recentItems": []

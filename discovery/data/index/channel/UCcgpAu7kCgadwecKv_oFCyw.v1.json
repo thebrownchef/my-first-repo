@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCcgpAu7kCgadwecKv_oFCyw",
   "title": "Popverse",
   "thumb": "https://yt3.ggpht.com/SQbZmSUbIDdT-8XDckSrMYGrSWFrOkRwM7iFbDPixip77oTuUM3ijW1n7qU9XZycUJWoCNOnlg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.38,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Lauren Landa",
       "url": "https://en.wikipedia.org/wiki/Lauren_Landa",
       "firstSeenAt": "2026-12-03T07:09:07.967Z"
+    },
+    {
+      "id": "wiki:Beauty and the Beast (Disney song)",
+      "type": "wikipedia",
+      "label": "Beauty and the Beast (Disney song)",
+      "url": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(Disney_song)",
+      "firstSeenAt": "2026-12-11T23:23:01.097Z"
     }
   ],
   "recentItems": []

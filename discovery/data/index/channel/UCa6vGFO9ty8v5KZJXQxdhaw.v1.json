@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCa6vGFO9ty8v5KZJXQxdhaw",
   "title": "Jimmy Kimmel Live",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lhbMFP_RRAtTgX-58mKKhuVG_P-qESOBnMDiPE0vhJgEMm=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 0,
   "uploadsPerDay": 1.11,
   "sources": [
@@ -99,6 +99,13 @@
       "label": "Charlie Bit My Finger",
       "url": "https://en.wikipedia.org/wiki/Charlie_Bit_My_Finger",
       "firstSeenAt": "2026-12-09T20:50:41.504Z"
+    },
+    {
+      "id": "wiki:Natasha Leggero",
+      "type": "wikipedia",
+      "label": "Natasha Leggero",
+      "url": "https://en.wikipedia.org/wiki/Natasha_Leggero",
+      "firstSeenAt": "2026-12-11T23:23:03.242Z"
     }
   ],
   "recentItems": []

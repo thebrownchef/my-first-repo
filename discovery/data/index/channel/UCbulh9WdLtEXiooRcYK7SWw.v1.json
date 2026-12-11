@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCbulh9WdLtEXiooRcYK7SWw",
   "title": "Metallica",
   "thumb": "https://yt3.ggpht.com/fK2IIcXxpselcbHY6CfS5wadTo51L8kUkRTzvysvZDUGuFNBimIgnsiKu7gz6GhvESySpCAQCw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 16,
-  "distinctSourceCount": 16,
+  "score": 17,
+  "distinctSourceCount": 17,
   "hop": 0,
   "uploadsPerDay": 0.35,
   "sources": [
@@ -120,6 +120,13 @@
       "label": "Vulturous",
       "url": "https://www.youtube.com/channel/UCMb9Kz-Duc59UHZLH7o2SCQ",
       "firstSeenAt": "2026-11-13T14:31:41.857Z"
+    },
+    {
+      "id": "wiki:Whiskey in the Jar",
+      "type": "wikipedia",
+      "label": "Whiskey in the Jar",
+      "url": "https://en.wikipedia.org/wiki/Whiskey_in_the_Jar",
+      "firstSeenAt": "2026-12-11T23:23:05.180Z"
     }
   ],
   "recentItems": []

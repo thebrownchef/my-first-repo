@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCsgEkEWaXKQwrhlLHFbcQFw",
   "title": "Sub Pop",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kaD6FuxSeY4TJ53io3868YCaM8Efk3tldqO5U1dp5ZXQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 21,
-  "distinctSourceCount": 21,
+  "score": 22,
+  "distinctSourceCount": 22,
   "hop": 0,
   "uploadsPerDay": 0.35,
   "sources": [
@@ -155,6 +155,13 @@
       "label": "Ones and Sixes",
       "url": "https://en.wikipedia.org/wiki/Ones_and_Sixes",
       "firstSeenAt": "2026-12-09T20:50:46.008Z"
+    },
+    {
+      "id": "wiki:American Goldwing",
+      "type": "wikipedia",
+      "label": "American Goldwing",
+      "url": "https://en.wikipedia.org/wiki/American_Goldwing",
+      "firstSeenAt": "2026-12-11T23:23:05.180Z"
     }
   ],
   "recentItems": [

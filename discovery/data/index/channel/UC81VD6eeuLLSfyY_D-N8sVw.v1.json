@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UC81VD6eeuLLSfyY_D-N8sVw",
   "title": "Madonna",
   "thumb": "https://yt3.ggpht.com/N9-5OOHM8mPIG7Yw5xlOWhh4GYVOhYR1tkk6RgP_fVbVcWOgUYbTNRMofCtEvjT580WJ4uNl=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.06,
   "sources": [
@@ -64,6 +64,20 @@
       "label": "Like a Virgin (song)",
       "url": "https://en.wikipedia.org/wiki/Like_a_Virgin_(song)",
       "firstSeenAt": "2026-12-07T19:10:50.933Z"
+    },
+    {
+      "id": "wiki:Erotica (song)",
+      "type": "wikipedia",
+      "label": "Erotica (song)",
+      "url": "https://en.wikipedia.org/wiki/Erotica_(song)",
+      "firstSeenAt": "2026-12-11T23:23:03.242Z"
+    },
+    {
+      "id": "wiki:Hold Tight (Madonna song)",
+      "type": "wikipedia",
+      "label": "Hold Tight (Madonna song)",
+      "url": "https://en.wikipedia.org/wiki/Hold_Tight_(Madonna_song)",
+      "firstSeenAt": "2026-12-11T23:23:05.180Z"
     }
   ],
   "recentItems": []

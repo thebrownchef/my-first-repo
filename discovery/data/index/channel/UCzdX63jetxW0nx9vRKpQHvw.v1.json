@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCzdX63jetxW0nx9vRKpQHvw",
   "title": "Arab News Network",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_m72UQEbpQtN7GXhu6ob4qrbtkuWeAu9Hry6xJ0ETU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Arab News Network",
       "url": "https://en.wikipedia.org/wiki/Arab_News_Network",
       "firstSeenAt": "2026-12-08T18:16:09.851Z"
+    },
+    {
+      "id": "wiki:Michael Ipgrave",
+      "type": "wikipedia",
+      "label": "Michael Ipgrave",
+      "url": "https://en.wikipedia.org/wiki/Michael_Ipgrave",
+      "firstSeenAt": "2026-12-11T23:23:01.097Z"
     }
   ],
   "recentItems": []

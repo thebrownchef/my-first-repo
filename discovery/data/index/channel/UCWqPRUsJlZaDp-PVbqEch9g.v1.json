@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCWqPRUsJlZaDp-PVbqEch9g",
   "title": "Smithsonian Channel",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mej33cYIqIZDw0-JNgFVB39H9mLmdKjxfsddaodXaHoDBR=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.49,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Smithsonian Channel",
       "url": "https://en.wikipedia.org/wiki/Smithsonian_Channel",
       "firstSeenAt": "2026-12-03T07:09:08.553Z"
+    },
+    {
+      "id": "wiki:Caroline Sturdy Colls",
+      "type": "wikipedia",
+      "label": "Caroline Sturdy Colls",
+      "url": "https://en.wikipedia.org/wiki/Caroline_Sturdy_Colls",
+      "firstSeenAt": "2026-12-11T23:23:05.180Z"
     }
   ],
   "recentItems": []

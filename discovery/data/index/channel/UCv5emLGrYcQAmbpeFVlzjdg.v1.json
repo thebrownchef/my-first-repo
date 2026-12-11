@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCv5emLGrYcQAmbpeFVlzjdg",
   "title": "Warner Records Vault",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kwhxgCaoiEuCoR9h7xBgEYPfPBsql-eTHazbiTVHm0OQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 0.21,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "Heavy metal subculture",
       "url": "https://en.wikipedia.org/wiki/Heavy_metal_subculture",
       "firstSeenAt": "2026-11-11T14:16:26.260Z"
+    },
+    {
+      "id": "wiki:Forever Man",
+      "type": "wikipedia",
+      "label": "Forever Man",
+      "url": "https://en.wikipedia.org/wiki/Forever_Man",
+      "firstSeenAt": "2026-12-11T23:23:05.181Z"
     }
   ],
   "recentItems": []

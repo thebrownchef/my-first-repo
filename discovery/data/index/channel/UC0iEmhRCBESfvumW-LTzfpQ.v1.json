@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UC0iEmhRCBESfvumW-LTzfpQ",
   "title": "Rock Sound",
   "thumb": "https://yt3.ggpht.com/Y5Ug_mJ69FPidUgaDf8ru04T1XKSXJihSUxbtWn0fKEDGks_p_K4DXOQiUo-7-SM002X3frA_Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.41,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Changing Tune",
       "url": "https://en.wikipedia.org/wiki/Changing_Tune",
       "firstSeenAt": "2026-12-09T20:50:43.844Z"
+    },
+    {
+      "id": "wiki:Never Happy, Ever After",
+      "type": "wikipedia",
+      "label": "Never Happy, Ever After",
+      "url": "https://en.wikipedia.org/wiki/Never_Happy%2C_Ever_After",
+      "firstSeenAt": "2026-12-11T23:23:01.096Z"
     }
   ],
   "recentItems": []

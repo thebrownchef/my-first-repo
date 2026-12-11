@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UC-LqvZMkzlQIT2Wy6LyE1_A",
   "title": "DC Shoes",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kTUX2UjiWr42G4hK2A6Nh8xqIdrFVRCygm4JS9H5blUks=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "MikeMoCapaldiVideos",
       "url": "https://www.youtube.com/channel/UCn-X1fSOwFXbuXGLG6p-2tg",
       "firstSeenAt": "2026-10-29T12:56:47.816Z"
+    },
+    {
+      "id": "wiki:Robbie Maddison",
+      "type": "wikipedia",
+      "label": "Robbie Maddison",
+      "url": "https://en.wikipedia.org/wiki/Robbie_Maddison",
+      "firstSeenAt": "2026-12-11T23:23:01.097Z"
     }
   ],
   "recentItems": []

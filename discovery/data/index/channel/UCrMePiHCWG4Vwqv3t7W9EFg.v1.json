@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCrMePiHCWG4Vwqv3t7W9EFg",
   "title": "SciShow Space",
   "thumb": "https://yt3.ggpht.com/eNkl_l8VyZhw9UN6cW5MGg5KW8BzPdT0V7_FvNLITk9MmuJ0Dsz3YrL0trASWHexOoZ5mDuS=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
-  "hop": 1,
-  "uploadsPerDay": 0.2,
+  "score": 8,
+  "distinctSourceCount": 8,
+  "hop": 0,
+  "uploadsPerDay": 0.19,
   "sources": [
     {
       "id": "channel:UCGaVdbSav8xWuFWTadK6loA",
@@ -57,6 +57,13 @@
       "label": "LibertyInOurTime",
       "url": "https://www.youtube.com/channel/UC03JkcIx6jNK5IviHK6dT2A",
       "firstSeenAt": "2026-10-26T12:57:00.801Z"
+    },
+    {
+      "id": "wiki:SciShow",
+      "type": "wikipedia",
+      "label": "SciShow",
+      "url": "https://en.wikipedia.org/wiki/SciShow",
+      "firstSeenAt": "2026-12-11T23:22:59.492Z"
     }
   ],
   "recentItems": []

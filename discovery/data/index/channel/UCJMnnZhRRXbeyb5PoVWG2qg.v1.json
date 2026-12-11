@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCJMnnZhRRXbeyb5PoVWG2qg",
   "title": "MkasiTV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nQ_2ms8bsDCmSku4fDJB8rdAKfPcwztnkrXbH2ULmWROk=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Popatlal Secondary School",
       "url": "https://en.wikipedia.org/wiki/Popatlal_Secondary_School",
       "firstSeenAt": "2026-12-09T20:50:41.504Z"
+    },
+    {
+      "id": "wiki:Zitto Kabwe",
+      "type": "wikipedia",
+      "label": "Zitto Kabwe",
+      "url": "https://en.wikipedia.org/wiki/Zitto_Kabwe",
+      "firstSeenAt": "2026-12-11T23:23:01.097Z"
     }
   ],
   "recentItems": []

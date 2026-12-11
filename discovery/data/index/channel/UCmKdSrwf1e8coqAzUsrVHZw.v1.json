@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCmKdSrwf1e8coqAzUsrVHZw",
   "title": "SiaVEVO",
   "thumb": "https://yt3.ggpht.com/AI1Y-Z_HVxIvVOhxhON46eKWUcKjRrhrK7OVrnfPM-5uq3lihpxtf6CvuJr_lklsIuER65jMAQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Buttons (Sia song)",
       "url": "https://en.wikipedia.org/wiki/Buttons_(Sia_song)",
       "firstSeenAt": "2026-12-08T18:16:14.049Z"
+    },
+    {
+      "id": "wiki:The Girl You Lost to Cocaine",
+      "type": "wikipedia",
+      "label": "The Girl You Lost to Cocaine",
+      "url": "https://en.wikipedia.org/wiki/The_Girl_You_Lost_to_Cocaine",
+      "firstSeenAt": "2026-12-11T23:23:01.097Z"
     }
   ],
   "recentItems": []

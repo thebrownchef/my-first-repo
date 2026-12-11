@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UC6nSFpj9HTCZ5t-N3Rm3-HA",
   "title": "Vsauce",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mpYedipdXUXCKkwjQEeFrepFlDHZ0LiczqWeKyG0YmJvA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 1,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "The Key of Awesome",
       "url": "https://www.youtube.com/channel/UCEmCXnbNYz-MOtXi3lZ7W1Q",
       "firstSeenAt": "2026-11-02T15:45:00.508Z"
+    },
+    {
+      "id": "channel:UCxZIhg8lGdMKrQKSu6juCtg",
+      "type": "channel",
+      "label": "Technograpgy ",
+      "url": "https://www.youtube.com/channel/UCxZIhg8lGdMKrQKSu6juCtg",
+      "firstSeenAt": "2026-12-11T23:23:21.014Z"
     }
   ],
   "recentItems": []

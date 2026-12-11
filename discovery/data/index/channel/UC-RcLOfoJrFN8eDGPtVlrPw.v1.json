@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UC-RcLOfoJrFN8eDGPtVlrPw",
   "title": "Otto Knows",
   "thumb": "https://yt3.ggpht.com/yJ5CljfXGn0OmKHka75X-XKzsFs4VDTYevPfxySNgWv-gcq2VGhULAlibsIcTdH6J4gKAvKS0A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 2,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "LindseyTime",
       "url": "https://www.youtube.com/channel/UCWTD3EHR2SWV4D8WplDWFVg",
       "firstSeenAt": "2026-11-22T14:31:05.285Z"
+    },
+    {
+      "id": "wiki:Next to Me (Otto Knows song)",
+      "type": "wikipedia",
+      "label": "Next to Me (Otto Knows song)",
+      "url": "https://en.wikipedia.org/wiki/Next_to_Me_(Otto_Knows_song)",
+      "firstSeenAt": "2026-12-11T23:23:05.180Z"
     }
   ],
   "recentItems": []

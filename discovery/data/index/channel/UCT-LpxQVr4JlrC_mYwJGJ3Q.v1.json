@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCT-LpxQVr4JlrC_mYwJGJ3Q",
   "title": "Theme Park Review",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kr1ymsR7uvgufmCMRrvEWkNQBjstDN8haaS1x_DyC3Dc0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.48,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Wildfire (Kolmården Wildlife Park)",
       "url": "https://en.wikipedia.org/wiki/Wildfire_(Kolm%C3%A5rden_Wildlife_Park)",
       "firstSeenAt": "2026-11-22T14:30:49.887Z"
+    },
+    {
+      "id": "wiki:Skyscraper (roller coaster)",
+      "type": "wikipedia",
+      "label": "Skyscraper (roller coaster)",
+      "url": "https://en.wikipedia.org/wiki/Skyscraper_(roller_coaster)",
+      "firstSeenAt": "2026-12-11T23:23:05.181Z"
     }
   ],
   "recentItems": []

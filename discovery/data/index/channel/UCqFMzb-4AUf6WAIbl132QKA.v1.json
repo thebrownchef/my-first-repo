@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCqFMzb-4AUf6WAIbl132QKA",
   "title": "NHL",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lmoSnNwqVQXXQmdpb29k1jUpvCEdI1T6qR0w8EOJ2-o7GW=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 6.19,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "SPTimesForum",
       "url": "https://www.youtube.com/channel/UCeSY-gvZ5ErEC38ui4CoQdA",
       "firstSeenAt": "2026-11-18T15:36:01.456Z"
+    },
+    {
+      "id": "wiki:Johnny Gaudreau",
+      "type": "wikipedia",
+      "label": "Johnny Gaudreau",
+      "url": "https://en.wikipedia.org/wiki/Johnny_Gaudreau",
+      "firstSeenAt": "2026-12-11T23:23:05.181Z"
     }
   ],
   "recentItems": []

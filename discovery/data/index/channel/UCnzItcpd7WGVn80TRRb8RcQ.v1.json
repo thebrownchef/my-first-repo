@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCnzItcpd7WGVn80TRRb8RcQ",
   "title": "FORA.tv",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mwP6738qEgP7uUrLxAtp02lKJEoCL30PFmmtDMkDgUfww=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.73,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Joe Eszterhas",
       "url": "https://en.wikipedia.org/wiki/Joe_Eszterhas",
       "firstSeenAt": "2026-11-19T15:41:22.286Z"
+    },
+    {
+      "id": "wiki:Political gaffe",
+      "type": "wikipedia",
+      "label": "Political gaffe",
+      "url": "https://en.wikipedia.org/wiki/Political_gaffe",
+      "firstSeenAt": "2026-12-11T23:23:03.243Z"
     }
   ],
   "recentItems": []

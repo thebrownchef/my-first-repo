@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCRmjtDQlW0-TyWY38jWcIvQ",
   "title": "Warner Music Finland",
   "thumb": "https://yt3.ggpht.com/IOPQcAmdY7deONRvP6jNeIXE7C9gVJUt9S32kMRBXAzlwVOnabPJLtXeGraQaf9rjuaY89m4vg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.53,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Reborn (Northern Kings album)",
       "url": "https://en.wikipedia.org/wiki/Reborn_(Northern_Kings_album)",
       "firstSeenAt": "2026-11-04T14:28:02.597Z"
+    },
+    {
+      "id": "channel:UCj8Xahq1wag5diGpb3sJ3mA",
+      "type": "channel",
+      "label": "ABREU",
+      "url": "https://www.youtube.com/channel/UCj8Xahq1wag5diGpb3sJ3mA",
+      "firstSeenAt": "2026-12-11T23:23:25.260Z"
     }
   ],
   "recentItems": []

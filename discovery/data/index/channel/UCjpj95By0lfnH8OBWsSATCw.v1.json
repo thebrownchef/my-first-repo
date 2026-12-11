@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCjpj95By0lfnH8OBWsSATCw",
   "title": "Yale Divinity School",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kGoNWxb6FwITogwOobXXORFk1K3e6olSbM4mI8ROTd7A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Brevard Childs",
       "url": "https://en.wikipedia.org/wiki/Brevard_Childs",
       "firstSeenAt": "2026-12-06T15:36:26.561Z"
+    },
+    {
+      "id": "wiki:Regina Schwartz",
+      "type": "wikipedia",
+      "label": "Regina Schwartz",
+      "url": "https://en.wikipedia.org/wiki/Regina_Schwartz",
+      "firstSeenAt": "2026-12-11T23:23:03.242Z"
     }
   ],
   "recentItems": []

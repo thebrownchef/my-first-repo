@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCo9Soieb8nFpRoDHobeFcpA",
   "title": "armyreco",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k38g4Pfw-12jVPuyU2cxjP7KUZP5aOlRHhh4p2fr2HrQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Heavy Expanded Mobility Tactical Truck",
       "url": "https://en.wikipedia.org/wiki/Heavy_Expanded_Mobility_Tactical_Truck",
       "firstSeenAt": "2026-12-09T20:50:41.503Z"
+    },
+    {
+      "id": "wiki:Casspir",
+      "type": "wikipedia",
+      "label": "Casspir",
+      "url": "https://en.wikipedia.org/wiki/Casspir",
+      "firstSeenAt": "2026-12-11T23:23:01.097Z"
     }
   ],
   "recentItems": []

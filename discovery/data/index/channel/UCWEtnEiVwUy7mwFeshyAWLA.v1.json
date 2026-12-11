@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCWEtnEiVwUy7mwFeshyAWLA",
   "title": "RHINO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mxQB53igN-gR_Q2dWOlCNXSYNymscE78I3pfQo9pkNkc0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 2,
   "uploadsPerDay": 0.24,
   "sources": [
@@ -78,6 +78,20 @@
       "label": "Pretty Boys and Pretty Girls",
       "url": "https://en.wikipedia.org/wiki/Pretty_Boys_and_Pretty_Girls",
       "firstSeenAt": "2026-12-09T20:50:41.503Z"
+    },
+    {
+      "id": "wiki:Boy (Book of Love song)",
+      "type": "wikipedia",
+      "label": "Boy (Book of Love song)",
+      "url": "https://en.wikipedia.org/wiki/Boy_(Book_of_Love_song)",
+      "firstSeenAt": "2026-12-11T23:23:01.096Z"
+    },
+    {
+      "id": "wiki:Hunny Hunny",
+      "type": "wikipedia",
+      "label": "Hunny Hunny",
+      "url": "https://en.wikipedia.org/wiki/Hunny_Hunny",
+      "firstSeenAt": "2026-12-11T23:23:03.242Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UCWjNEyACopWeZX5CBNa4Iiw",
   "title": "TheMarches09",
   "thumb": "https://yt3.ggpht.com/6c7J6l1ObcC3bJnWGET-BIctJJEr_EBe6-cYH3IlA59_Tuer4xU6-kNAFNVqeZm4g6Eaepzbrg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.15,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Lied von der blauen Fahne",
       "url": "https://en.wikipedia.org/wiki/Lied_von_der_blauen_Fahne",
       "firstSeenAt": "2026-11-08T13:19:11.789Z"
+    },
+    {
+      "id": "wiki:French Foreign Legion",
+      "type": "wikipedia",
+      "label": "French Foreign Legion",
+      "url": "https://en.wikipedia.org/wiki/French_Foreign_Legion",
+      "firstSeenAt": "2026-12-11T23:23:03.242Z"
     }
   ],
   "recentItems": []

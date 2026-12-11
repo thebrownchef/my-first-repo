@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:35:09.400Z",
+  "generatedAt": "2026-12-11T23:24:26.408Z",
   "id": "UC6ly_u2ufiHGpYzC_28-8zw",
   "title": "KoRn",
   "thumb": "https://yt3.ggpht.com/vfQMpVVHMecSmmOyV0-m29DbXZy_oa2ioxnv83wobLZHRzqkkBfnldDkRXe2bCBfGVFYphfaCA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "underyourskin",
       "url": "https://www.youtube.com/channel/UCJuvhpBsV8YZOTREUCOb4PQ",
       "firstSeenAt": "2026-10-23T11:34:48.930Z"
+    },
+    {
+      "id": "wiki:Daddy (Korn song)",
+      "type": "wikipedia",
+      "label": "Daddy (Korn song)",
+      "url": "https://en.wikipedia.org/wiki/Daddy_(Korn_song)",
+      "firstSeenAt": "2026-12-11T23:23:03.243Z"
     }
   ],
   "recentItems": []
