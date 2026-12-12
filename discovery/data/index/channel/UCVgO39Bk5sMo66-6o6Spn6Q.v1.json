@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCVgO39Bk5sMo66-6o6Spn6Q",
   "title": "ABC News (Australia)",
   "thumb": "https://yt3.ggpht.com/sc9xa2bYk6pIuKX3qgMHSrxEkuPmg57JMl_lRaJqCZxuSIeQt1B6BV23c-16Q3b7Aep0on1b=s88-c-k-c0x00ffffff-no-rj",
-  "score": 16,
-  "distinctSourceCount": 16,
+  "score": 17,
+  "distinctSourceCount": 17,
   "hop": 0,
   "uploadsPerDay": 17.23,
   "sources": [
@@ -120,6 +120,13 @@
       "label": "Tsutomu Yamaguchi",
       "url": "https://en.wikipedia.org/wiki/Tsutomu_Yamaguchi",
       "firstSeenAt": "2026-12-11T23:23:03.243Z"
+    },
+    {
+      "id": "wiki:Skye's Law",
+      "type": "wikipedia",
+      "label": "Skye's Law",
+      "url": "https://en.wikipedia.org/wiki/Skye's_Law",
+      "firstSeenAt": "2026-12-12T22:04:01.376Z"
     }
   ],
   "recentItems": []

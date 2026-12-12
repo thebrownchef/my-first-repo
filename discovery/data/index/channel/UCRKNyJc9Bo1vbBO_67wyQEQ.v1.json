@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCRKNyJc9Bo1vbBO_67wyQEQ",
   "title": "Jess Glynne",
   "thumb": "https://yt3.ggpht.com/4wEuSbQ_0-gE_jGhCO4qcfiHSz5SMiwLVABhQjWKGqTe516LgttEBu35dP3U2WKux2wBEwnkhEg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -29,6 +29,20 @@
       "label": "Right Here (Jess Glynne song)",
       "url": "https://en.wikipedia.org/wiki/Right_Here_(Jess_Glynne_song)",
       "firstSeenAt": "2026-11-14T13:28:00.334Z"
+    },
+    {
+      "id": "wiki:Don't Be So Hard on Yourself",
+      "type": "wikipedia",
+      "label": "Don't Be So Hard on Yourself",
+      "url": "https://en.wikipedia.org/wiki/Don't_Be_So_Hard_on_Yourself",
+      "firstSeenAt": "2026-12-12T22:03:59.514Z"
+    },
+    {
+      "id": "wiki:Jess Glynne discography",
+      "type": "wikipedia",
+      "label": "Jess Glynne discography",
+      "url": "https://en.wikipedia.org/wiki/Jess_Glynne_discography",
+      "firstSeenAt": "2026-12-12T22:04:03.210Z"
     }
   ],
   "recentItems": []

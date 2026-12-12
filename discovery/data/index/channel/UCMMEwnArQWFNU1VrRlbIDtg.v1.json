@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCMMEwnArQWFNU1VrRlbIDtg",
   "title": "Kyary Pamyu Pamyu ( きゃりーぱみゅぱみゅ )",
   "thumb": "https://yt3.ggpht.com/iBw5BY4poLU4SNceqF6R83g7_oUZjDhb8lbXZYBYALt3Mlw_YFdqM20xpmQtRNWEmokg7nQupA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Tsukematsukeru",
       "url": "https://en.wikipedia.org/wiki/Tsukematsukeru",
       "firstSeenAt": "2026-12-06T15:36:28.726Z"
+    },
+    {
+      "id": "wiki:Crazy Party Night (Pumpkin no Gyakushū)",
+      "type": "wikipedia",
+      "label": "Crazy Party Night (Pumpkin no Gyakushū)",
+      "url": "https://en.wikipedia.org/wiki/Crazy_Party_Night_(Pumpkin_no_Gyakush%C5%AB)",
+      "firstSeenAt": "2026-12-12T22:04:01.376Z"
     }
   ],
   "recentItems": []

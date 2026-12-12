@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCEGJtJpwHlpUoMlAOlCWdAA",
   "title": "tameimpalaVEVO",
   "thumb": "https://yt3.ggpht.com/QIQOPtYmMvl4t2nXxj_L7s5_tropkh3kVxri80CbaVqQ-8tfO0ZtfG6CBpMObkM60cfPbYcreeM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,20 @@
       "label": "Lucidity (song)",
       "url": "https://en.wikipedia.org/wiki/Lucidity_(song)",
       "firstSeenAt": "2026-10-14T11:48:17.150Z"
+    },
+    {
+      "id": "wiki:'Cause I'm a Man",
+      "type": "wikipedia",
+      "label": "'Cause I'm a Man",
+      "url": "https://en.wikipedia.org/wiki/'Cause_I'm_a_Man",
+      "firstSeenAt": "2026-12-12T22:03:59.515Z"
+    },
+    {
+      "id": "wiki:Let It Happen",
+      "type": "wikipedia",
+      "label": "Let It Happen",
+      "url": "https://en.wikipedia.org/wiki/Let_It_Happen",
+      "firstSeenAt": "2026-12-12T22:03:59.515Z"
     }
   ],
   "recentItems": []

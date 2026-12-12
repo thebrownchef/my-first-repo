@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UC5O114-PQNYkurlTg6hekZw",
   "title": "United Nations",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mhklaGL8Bhv52CUPcBs7hkD_NvL1T6b98voTSC0aCTxmM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 2.82,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Jordan McLean (musician)",
       "url": "https://en.wikipedia.org/wiki/Jordan_McLean_(musician)",
       "firstSeenAt": "2026-11-28T15:27:55.508Z"
+    },
+    {
+      "id": "wiki:International Day of Remembrance of the Victims of Slavery and the Transatlantic Slave Trade",
+      "type": "wikipedia",
+      "label": "International Day of Remembrance of the Victims of Slavery and the Transatlantic Slave Trade",
+      "url": "https://en.wikipedia.org/wiki/International_Day_of_Remembrance_of_the_Victims_of_Slavery_and_the_Transatlantic_Slave_Trade",
+      "firstSeenAt": "2026-12-12T22:03:59.514Z"
     }
   ],
   "recentItems": []

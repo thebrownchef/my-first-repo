@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCXYRdIXDdeZIf816EWAr5zQ",
   "title": "Macklemore",
   "thumb": "https://yt3.ggpht.com/Fpympcm8Yt_qWAkofXu8pcI58e47EMlHPOKzZoVTeK6hU0MUtfKmzayadIaCZzJAXVfY-nDD=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -43,6 +43,20 @@
       "label": "Same Love",
       "url": "https://en.wikipedia.org/wiki/Same_Love",
       "firstSeenAt": "2026-11-03T14:08:01.516Z"
+    },
+    {
+      "id": "wiki:Macklemore & Ryan Lewis discography",
+      "type": "wikipedia",
+      "label": "Macklemore & Ryan Lewis discography",
+      "url": "https://en.wikipedia.org/wiki/Macklemore_%26_Ryan_Lewis_discography",
+      "firstSeenAt": "2026-12-12T22:04:03.210Z"
+    },
+    {
+      "id": "wiki:Macklemore discography",
+      "type": "wikipedia",
+      "label": "Macklemore discography",
+      "url": "https://en.wikipedia.org/wiki/Macklemore_discography",
+      "firstSeenAt": "2026-12-12T22:04:03.211Z"
     }
   ],
   "recentItems": []

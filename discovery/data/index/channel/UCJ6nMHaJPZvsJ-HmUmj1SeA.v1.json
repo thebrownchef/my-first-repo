@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCJ6nMHaJPZvsJ-HmUmj1SeA",
   "title": "Lionsgate Movies",
   "thumb": "https://yt3.ggpht.com/GV6IoQRuKN2anaXInjyB9EX1s8YN2XuG3GVW-SMMxTSU7gsSskMSJxmQO0IFCrGo9I8GG0WEyAs=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.45,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "JDFFFN",
       "url": "https://www.youtube.com/channel/UC1n1Sv0swp1bX8RHUH_wjKw",
       "firstSeenAt": "2026-11-07T12:56:57.880Z"
+    },
+    {
+      "id": "channel:UCv7YFWATebnJ1ty4cwMKgsQ",
+      "type": "channel",
+      "label": "Wendy Williams Show",
+      "url": "https://www.youtube.com/channel/UCv7YFWATebnJ1ty4cwMKgsQ",
+      "firstSeenAt": "2026-12-12T22:04:21.483Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UC5BMQOsAB8hKUyHu9KI6yig",
   "title": "KBS WORLD TV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kWAyYX8IuruW0YuQuEK6Jn-cfqZZ8oFZCcpy7HnzB3C_FA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 15,
-  "distinctSourceCount": 15,
+  "score": 17,
+  "distinctSourceCount": 17,
   "hop": 0,
   "uploadsPerDay": 12.23,
   "sources": [
@@ -113,6 +113,20 @@
       "label": "Jung Dong-ha",
       "url": "https://en.wikipedia.org/wiki/Jung_Dong-ha",
       "firstSeenAt": "2026-11-28T15:27:53.073Z"
+    },
+    {
+      "id": "wiki:Park Seong-ho (comedian)",
+      "type": "wikipedia",
+      "label": "Park Seong-ho (comedian)",
+      "url": "https://en.wikipedia.org/wiki/Park_Seong-ho_(comedian)",
+      "firstSeenAt": "2026-12-12T22:03:59.513Z"
+    },
+    {
+      "id": "wiki:Kim Jun-ho (comedian)",
+      "type": "wikipedia",
+      "label": "Kim Jun-ho (comedian)",
+      "url": "https://en.wikipedia.org/wiki/Kim_Jun-ho_(comedian)",
+      "firstSeenAt": "2026-12-12T22:03:59.513Z"
     }
   ],
   "recentItems": []

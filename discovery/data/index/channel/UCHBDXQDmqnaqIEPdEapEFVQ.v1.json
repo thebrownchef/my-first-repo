@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCHBDXQDmqnaqIEPdEapEFVQ",
   "title": "New China TV",
   "thumb": "https://yt3.ggpht.com/62ds-BI4X8ze3CoKQMhEl6JJGImdxs8oLoxi_5HVp6DFg_mhecygP6LBtcLqlvGmuhiW1NDD=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 16.42,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Liaoning Ruixiang RX1E",
       "url": "https://en.wikipedia.org/wiki/Liaoning_Ruixiang_RX1E",
       "firstSeenAt": "2026-11-24T17:38:35.590Z"
+    },
+    {
+      "id": "wiki:2015 Tianjin explosions",
+      "type": "wikipedia",
+      "label": "2015 Tianjin explosions",
+      "url": "https://en.wikipedia.org/wiki/2015_Tianjin_explosions",
+      "firstSeenAt": "2026-12-12T22:03:59.513Z"
     }
   ],
   "recentItems": []

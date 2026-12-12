@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCTUPsBBQA4Am8k23BYETRJg",
   "title": "Songkick",
   "thumb": "https://yt3.ggpht.com/ki_41gtUzLSbqVo-p4V1VGqNnC-axcO8MKnjC4E9cN3AcgrUrOv7qJbZWoleI_yiBEvdJWAxSA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 1,
   "uploadsPerDay": 0.22,
   "sources": [
@@ -106,6 +106,13 @@
       "label": "Ed Sheeran",
       "url": "https://en.wikipedia.org/wiki/Ed_Sheeran",
       "firstSeenAt": "2026-11-27T16:35:50.155Z"
+    },
+    {
+      "id": "channel:UCONOAhfiP64S2DyXnqJ3ilw",
+      "type": "channel",
+      "label": "CrownTheEmpire",
+      "url": "https://www.youtube.com/channel/UCONOAhfiP64S2DyXnqJ3ilw",
+      "firstSeenAt": "2026-12-12T22:04:19.818Z"
     }
   ],
   "recentItems": []

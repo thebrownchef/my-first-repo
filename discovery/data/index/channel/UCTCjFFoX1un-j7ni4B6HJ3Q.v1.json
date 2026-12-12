@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCTCjFFoX1un-j7ni4B6HJ3Q",
   "title": "Rotten Tomatoes Classic Trailers",
   "thumb": "https://yt3.ggpht.com/pVvKWiwE7Q3lFc9IJDIlOCIt0fgc-27QMsUzl5E4SZ4dA5cJPw0TW5bhPYVvnEkiOCabXxNHtw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 20,
-  "distinctSourceCount": 20,
+  "score": 21,
+  "distinctSourceCount": 21,
   "hop": 1,
   "uploadsPerDay": 0.85,
   "sources": [
@@ -148,6 +148,13 @@
       "label": "John King (author)",
       "url": "https://en.wikipedia.org/wiki/John_King_(author)",
       "firstSeenAt": "2026-12-09T20:50:41.503Z"
+    },
+    {
+      "id": "wiki:Jack Nicholson",
+      "type": "wikipedia",
+      "label": "Jack Nicholson",
+      "url": "https://en.wikipedia.org/wiki/Jack_Nicholson",
+      "firstSeenAt": "2026-12-12T22:03:59.514Z"
     }
   ],
   "recentItems": [

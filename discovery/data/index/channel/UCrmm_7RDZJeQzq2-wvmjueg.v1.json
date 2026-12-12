@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCrmm_7RDZJeQzq2-wvmjueg",
   "title": "The Real News Network",
   "thumb": "https://yt3.ggpht.com/XykdDAUjGrcoHl_O8I2UX3uZeqgMbtwiotCG28xS1qZp57WOBdavgQIEBhzDKmeFqlyH0qoR5Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 2.1,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "TranscendMedia",
       "url": "https://www.youtube.com/channel/UCzd5mHfscL2IlvzWgm4yiAQ",
       "firstSeenAt": "2026-12-10T22:34:12.723Z"
+    },
+    {
+      "id": "wiki:List of government mass surveillance projects",
+      "type": "wikipedia",
+      "label": "List of government mass surveillance projects",
+      "url": "https://en.wikipedia.org/wiki/List_of_government_mass_surveillance_projects",
+      "firstSeenAt": "2026-12-12T22:03:59.515Z"
     }
   ],
   "recentItems": []

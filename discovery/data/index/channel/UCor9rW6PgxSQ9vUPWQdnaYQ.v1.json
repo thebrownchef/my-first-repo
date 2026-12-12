@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCor9rW6PgxSQ9vUPWQdnaYQ",
   "title": "SearchlightPictures",
   "thumb": "https://yt3.ggpht.com/NJLifmPzxlxslQCFAGS0qnp8knDuBDvOa1xkULJzWkOYcZmzZJUpT1WVDSharUIGhNKx3KXWpw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 1,
   "uploadsPerDay": 0.41,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Falling Slowly",
       "url": "https://en.wikipedia.org/wiki/Falling_Slowly",
       "firstSeenAt": "2026-11-24T17:38:37.541Z"
+    },
+    {
+      "id": "wiki:The Do-Deca-Pentathlon",
+      "type": "wikipedia",
+      "label": "The Do-Deca-Pentathlon",
+      "url": "https://en.wikipedia.org/wiki/The_Do-Deca-Pentathlon",
+      "firstSeenAt": "2026-12-12T22:04:03.210Z"
     }
   ],
   "recentItems": []

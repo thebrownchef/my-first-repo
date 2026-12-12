@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCKmqYReXoCMbVgxaT5XuM4w",
   "title": "Frontline by ITN",
   "thumb": "https://yt3.ggpht.com/arUl-G2zKSBkGfSdFmp9TQYu5xyIu2uzZAN9mI4JgaOMcOw30X-2Jt_bQ_H8ntKgYgK87v5rgQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.31,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "The Music 411",
       "url": "https://www.youtube.com/channel/UCrV5qhJKJtbBcVRcGX6Xq6g",
       "firstSeenAt": "2026-11-06T14:13:31.921Z"
+    },
+    {
+      "id": "wiki:Michael Nicholson",
+      "type": "wikipedia",
+      "label": "Michael Nicholson",
+      "url": "https://en.wikipedia.org/wiki/Michael_Nicholson",
+      "firstSeenAt": "2026-12-12T22:04:09.584Z"
     }
   ],
   "recentItems": []

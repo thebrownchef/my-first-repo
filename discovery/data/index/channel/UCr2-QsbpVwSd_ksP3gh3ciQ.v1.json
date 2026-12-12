@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCr2-QsbpVwSd_ksP3gh3ciQ",
   "title": "החדשות",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_n-mDtcUzzLabI7Uh96imnilBWSMZ9OkPHg1_7FIPyxT2_t=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.35,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Liran Dan",
       "url": "https://en.wikipedia.org/wiki/Liran_Dan",
       "firstSeenAt": "2026-12-06T15:36:24.337Z"
+    },
+    {
+      "id": "wiki:Michael Cherney",
+      "type": "wikipedia",
+      "label": "Michael Cherney",
+      "url": "https://en.wikipedia.org/wiki/Michael_Cherney",
+      "firstSeenAt": "2026-12-12T22:04:01.376Z"
     }
   ],
   "recentItems": []

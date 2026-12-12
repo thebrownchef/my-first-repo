@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCCcVQKtF8zHVQoTJt8NNMJA",
   "title": "AfterBuzz TV",
   "thumb": "https://yt3.ggpht.com/u8UAzL-SDd26jLZuCJNcx8c4TrYY9-kfF4tRVEO5mgtcvT8a2M3OKQ5ga8bx9mmSfa57TtgX=s88-c-k-c0x00ffffff-no-rj",
-  "score": 121,
-  "distinctSourceCount": 121,
+  "score": 123,
+  "distinctSourceCount": 123,
   "hop": 1,
   "uploadsPerDay": 4.46,
   "sources": [
@@ -855,6 +855,20 @@
       "label": "Adventure Time season 7",
       "url": "https://en.wikipedia.org/wiki/Adventure_Time_season_7",
       "firstSeenAt": "2026-12-10T22:33:48.474Z"
+    },
+    {
+      "id": "wiki:Crying Out Loud",
+      "type": "wikipedia",
+      "label": "Crying Out Loud",
+      "url": "https://en.wikipedia.org/wiki/Crying_Out_Loud",
+      "firstSeenAt": "2026-12-12T22:04:01.377Z"
+    },
+    {
+      "id": "wiki:American Skyper",
+      "type": "wikipedia",
+      "label": "American Skyper",
+      "url": "https://en.wikipedia.org/wiki/American_Skyper",
+      "firstSeenAt": "2026-12-12T22:04:01.377Z"
     }
   ],
   "recentItems": [

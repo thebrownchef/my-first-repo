@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCbLd_GVzZaFSb7ZqY0iz2TA",
   "title": "Warner Beyond the Lot",
   "thumb": "https://yt3.ggpht.com/QlPG0HGWSXZmhQWkR3K9a0oEuABCeEUvHT2EnOcCA1C9LsLlDSLJbH61cue--oCd1qRQ7SPlWA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Warner On Demand",
       "url": "https://www.youtube.com/channel/UCSydRCmlHx6na0zWscgAk9w",
       "firstSeenAt": "2026-11-15T13:53:53.321Z"
+    },
+    {
+      "id": "wiki:List of Batman family enemies",
+      "type": "wikipedia",
+      "label": "List of Batman family enemies",
+      "url": "https://en.wikipedia.org/wiki/List_of_Batman_family_enemies",
+      "firstSeenAt": "2026-12-12T22:04:01.376Z"
     }
   ],
   "recentItems": []

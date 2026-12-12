@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UChPzV-uAKhVMguKI7RB8uGQ",
   "title": "MumfordAndSonsVEVO",
   "thumb": "https://yt3.ggpht.com/fwq8qPdNSswJs285YJ3teC4mgfZDkXcsbIQh-_wehR3ZfPmx9IOvOYGMHv17x2yf2PBbyvHEOF8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Wilder Mind",
       "url": "https://en.wikipedia.org/wiki/Wilder_Mind",
       "firstSeenAt": "2026-12-05T15:33:24.055Z"
+    },
+    {
+      "id": "wiki:The Wolf (song)",
+      "type": "wikipedia",
+      "label": "The Wolf (song)",
+      "url": "https://en.wikipedia.org/wiki/The_Wolf_(song)",
+      "firstSeenAt": "2026-12-12T22:04:03.211Z"
     }
   ],
   "recentItems": []

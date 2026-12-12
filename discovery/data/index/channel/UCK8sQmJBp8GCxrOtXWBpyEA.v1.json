@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCK8sQmJBp8GCxrOtXWBpyEA",
   "title": "Google",
   "thumb": "https://yt3.ggpht.com/bAseQlKvNmjdLQrvYWm_q3QDp8C8YKyYI-nYJewgOkPi0JU1_3X9oFgjrEdzkOlXzLGFxFbnsw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 16,
-  "distinctSourceCount": 16,
+  "score": 17,
+  "distinctSourceCount": 17,
   "hop": 1,
   "uploadsPerDay": 0.36,
   "sources": [
@@ -120,6 +120,13 @@
       "label": "Jeremy Turner (composer)",
       "url": "https://en.wikipedia.org/wiki/Jeremy_Turner_(composer)",
       "firstSeenAt": "2026-12-11T23:23:03.242Z"
+    },
+    {
+      "id": "wiki:Project Sunroof",
+      "type": "wikipedia",
+      "label": "Project Sunroof",
+      "url": "https://en.wikipedia.org/wiki/Project_Sunroof",
+      "firstSeenAt": "2026-12-12T22:03:59.515Z"
     }
   ],
   "recentItems": []

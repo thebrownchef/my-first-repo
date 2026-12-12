@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCmW1Pq56lA-k-GWpX1z8WPg",
   "title": "Apink (에이핑크)",
   "thumb": "https://yt3.ggpht.com/8ZbMdj8hdNuw4gSvg2un_moKbNfQIU2klWphIdyRC-T2AJpngCBZa3p3NwLpMAqhfdxI_Z1gCA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.22,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Mr. Chu",
       "url": "https://en.wikipedia.org/wiki/Mr._Chu",
       "firstSeenAt": "2026-12-02T02:16:52.966Z"
+    },
+    {
+      "id": "wiki:Pink Memory",
+      "type": "wikipedia",
+      "label": "Pink Memory",
+      "url": "https://en.wikipedia.org/wiki/Pink_Memory",
+      "firstSeenAt": "2026-12-12T22:03:59.514Z"
     }
   ],
   "recentItems": []

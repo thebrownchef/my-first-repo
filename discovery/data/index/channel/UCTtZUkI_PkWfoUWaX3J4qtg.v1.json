@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCTtZUkI_PkWfoUWaX3J4qtg",
   "title": "RitaOraVEVO",
   "thumb": "https://yt3.ggpht.com/snA_iUj0TkKVA4iXZmNVGz1bs1H-X7VvmB0e1gc9U3kp9mrzQurrbxZSS124XthS9LkspyxlEI8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Shine Ya Light",
       "url": "https://en.wikipedia.org/wiki/Shine_Ya_Light",
       "firstSeenAt": "2026-11-04T14:28:05.801Z"
+    },
+    {
+      "id": "wiki:Body on Me (Rita Ora song)",
+      "type": "wikipedia",
+      "label": "Body on Me (Rita Ora song)",
+      "url": "https://en.wikipedia.org/wiki/Body_on_Me_(Rita_Ora_song)",
+      "firstSeenAt": "2026-12-12T22:04:01.377Z"
     }
   ],
   "recentItems": []

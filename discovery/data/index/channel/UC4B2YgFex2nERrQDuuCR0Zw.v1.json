@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UC4B2YgFex2nERrQDuuCR0Zw",
   "title": "LetsRun",
   "thumb": "https://yt3.ggpht.com/m-Qj4W9ZEm0l3BGTweLVyngF4xCP57jsB5rkcCDKVI-tLy-sXExW6rd3SZn_QHmoN79VKDgwCw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 1.48,
   "sources": [
@@ -29,6 +29,27 @@
       "label": "Abbey Cooper",
       "url": "https://en.wikipedia.org/wiki/Abbey_Cooper",
       "firstSeenAt": "2026-12-07T19:10:50.934Z"
+    },
+    {
+      "id": "wiki:Chris Derrick",
+      "type": "wikipedia",
+      "label": "Chris Derrick",
+      "url": "https://en.wikipedia.org/wiki/Chris_Derrick",
+      "firstSeenAt": "2026-12-12T22:03:59.514Z"
+    },
+    {
+      "id": "wiki:Stanley Kebenei",
+      "type": "wikipedia",
+      "label": "Stanley Kebenei",
+      "url": "https://en.wikipedia.org/wiki/Stanley_Kebenei",
+      "firstSeenAt": "2026-12-12T22:03:59.515Z"
+    },
+    {
+      "id": "wiki:Jenny Simpson",
+      "type": "wikipedia",
+      "label": "Jenny Simpson",
+      "url": "https://en.wikipedia.org/wiki/Jenny_Simpson",
+      "firstSeenAt": "2026-12-12T22:04:03.209Z"
     }
   ],
   "recentItems": []

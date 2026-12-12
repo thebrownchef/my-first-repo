@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCzS3-65Y91JhOxFiM7j6grg",
   "title": "Funny Or Die",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lzHtpdi2V752SFQD4l_0oxYEOK-kUAuRrZYqYsQxxqYlHr=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.75,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Tied to a Star",
       "url": "https://en.wikipedia.org/wiki/Tied_to_a_Star",
       "firstSeenAt": "2026-12-03T07:09:07.966Z"
+    },
+    {
+      "id": "wiki:City Slickers",
+      "type": "wikipedia",
+      "label": "City Slickers",
+      "url": "https://en.wikipedia.org/wiki/City_Slickers",
+      "firstSeenAt": "2026-12-12T22:04:09.585Z"
     }
   ],
   "recentItems": []

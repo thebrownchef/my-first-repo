@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCoxcjq-8xIDTYp3uz647V5A",
   "title": "Numberphile",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nmbQSAGKk1OZCBBf_sPJqLoFfYOVDWRDzALocBjGQtHeI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 23,
-  "distinctSourceCount": 23,
+  "score": 24,
+  "distinctSourceCount": 24,
   "hop": 0,
   "uploadsPerDay": 0.15,
   "sources": [
@@ -169,6 +169,13 @@
       "label": "Ford circle",
       "url": "https://en.wikipedia.org/wiki/Ford_circle",
       "firstSeenAt": "2026-12-07T19:10:53.025Z"
+    },
+    {
+      "id": "wiki:Lychrel number",
+      "type": "wikipedia",
+      "label": "Lychrel number",
+      "url": "https://en.wikipedia.org/wiki/Lychrel_number",
+      "firstSeenAt": "2026-12-12T22:04:03.211Z"
     }
   ],
   "recentItems": [

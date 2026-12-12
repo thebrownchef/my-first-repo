@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCk5sgYKRNsRGJESQ-K2teeA",
   "title": "militaryvideocom",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nb0O6qn373Q09HJCYpvXTMH7XgcHjsKlNsrvGROYdE4Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Lowell Bayles",
       "url": "https://en.wikipedia.org/wiki/Lowell_Bayles",
       "firstSeenAt": "2026-11-08T13:19:06.562Z"
+    },
+    {
+      "id": "wiki:Granville Brothers Aircraft",
+      "type": "wikipedia",
+      "label": "Granville Brothers Aircraft",
+      "url": "https://en.wikipedia.org/wiki/Granville_Brothers_Aircraft",
+      "firstSeenAt": "2026-12-12T22:04:03.211Z"
     }
   ],
   "recentItems": []

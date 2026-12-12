@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCNEjjFoX8M3aIz416Ep90XA",
   "title": "RealVIXX",
   "thumb": "https://yt3.ggpht.com/LFb9ASGazGZ8hIJE7r3GvFT_5EE2cD8N6tza3VNdPrbsxHEWMwhf50fCM1TQn9sP5EjYoC-Xjv8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Error (VIXX EP)",
       "url": "https://en.wikipedia.org/wiki/Error_(VIXX_EP)",
       "firstSeenAt": "2026-12-05T15:33:24.056Z"
+    },
+    {
+      "id": "wiki:Beautiful Liar (EP)",
+      "type": "wikipedia",
+      "label": "Beautiful Liar (EP)",
+      "url": "https://en.wikipedia.org/wiki/Beautiful_Liar_(EP)",
+      "firstSeenAt": "2026-12-12T22:03:59.515Z"
     }
   ],
   "recentItems": []

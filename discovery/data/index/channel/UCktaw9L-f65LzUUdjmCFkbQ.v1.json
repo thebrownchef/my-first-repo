@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCktaw9L-f65LzUUdjmCFkbQ",
   "title": "Disney Channel",
   "thumb": "https://yt3.ggpht.com/oFrAbWveSRbde-CXBK7IiZc82Jc66uUSJfG137_ur_du9m7bODrKQGdH0gYBmJTARtpvnYuh=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.7,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Disney Channel Music",
       "url": "https://www.youtube.com/channel/UCJVnKZWT3WXxfG8T6EUdezw",
       "firstSeenAt": "2026-09-26T11:21:51.837Z"
+    },
+    {
+      "id": "wiki:How to Build a Better Boy",
+      "type": "wikipedia",
+      "label": "How to Build a Better Boy",
+      "url": "https://en.wikipedia.org/wiki/How_to_Build_a_Better_Boy",
+      "firstSeenAt": "2026-12-12T22:04:03.210Z"
     }
   ],
   "recentItems": []

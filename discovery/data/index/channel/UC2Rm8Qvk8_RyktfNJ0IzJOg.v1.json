@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UC2Rm8Qvk8_RyktfNJ0IzJOg",
   "title": "Whistling Woods International",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lPRbg_apBHyxvA6vYH4LpfaT5tpYVJN5XzIss0bbgZ1HM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 0.13,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Dekh Le",
       "url": "https://en.wikipedia.org/wiki/Dekh_Le",
       "firstSeenAt": "2026-12-11T23:23:01.096Z"
+    },
+    {
+      "id": "wiki:Bey Yaar",
+      "type": "wikipedia",
+      "label": "Bey Yaar",
+      "url": "https://en.wikipedia.org/wiki/Bey_Yaar",
+      "firstSeenAt": "2026-12-12T22:03:59.515Z"
     }
   ],
   "recentItems": []

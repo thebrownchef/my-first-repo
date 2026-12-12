@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCTrQ7HXWRRxr7OsOtodr2_w",
   "title": "Channel 4 News",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mNdhtpAi0ZQmCqfkDSq6MQVdbfZe-c70nZ1qqdyQNzK3c=s88-c-k-c0x00ffffff-no-rj",
-  "score": 16,
-  "distinctSourceCount": 16,
+  "score": 18,
+  "distinctSourceCount": 18,
   "hop": 1,
   "uploadsPerDay": 3.57,
   "sources": [
@@ -120,6 +120,20 @@
       "label": "Johann Heinrich Walch",
       "url": "https://en.wikipedia.org/wiki/Johann_Heinrich_Walch",
       "firstSeenAt": "2026-12-07T19:10:53.026Z"
+    },
+    {
+      "id": "wiki:Endorsements in the 2015 Labour Party leadership election (UK)",
+      "type": "wikipedia",
+      "label": "Endorsements in the 2015 Labour Party leadership election (UK)",
+      "url": "https://en.wikipedia.org/wiki/Endorsements_in_the_2015_Labour_Party_leadership_election_(UK)",
+      "firstSeenAt": "2026-12-12T22:03:59.515Z"
+    },
+    {
+      "id": "wiki:Jeremy Corbyn 2015 Labour Party leadership campaign",
+      "type": "wikipedia",
+      "label": "Jeremy Corbyn 2015 Labour Party leadership campaign",
+      "url": "https://en.wikipedia.org/wiki/Jeremy_Corbyn_2015_Labour_Party_leadership_campaign",
+      "firstSeenAt": "2026-12-12T22:04:03.211Z"
     }
   ],
   "recentItems": []

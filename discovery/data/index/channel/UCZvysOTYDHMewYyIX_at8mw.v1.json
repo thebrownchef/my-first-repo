@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCZvysOTYDHMewYyIX_at8mw",
   "title": "Farm Aid",
   "thumb": "https://yt3.ggpht.com/AeAHOV2PrDU34aYA_mMxO6ONHoYvcbGLAQrH6iozqv93N2dnZ_ySByosJ8zwDHeLuxnT3k9Jaxs=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.4,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Pete Seeger",
       "url": "https://en.wikipedia.org/wiki/Pete_Seeger",
       "firstSeenAt": "2026-12-08T18:16:09.658Z"
+    },
+    {
+      "id": "wiki:Robert Francis (musician)",
+      "type": "wikipedia",
+      "label": "Robert Francis (musician)",
+      "url": "https://en.wikipedia.org/wiki/Robert_Francis_(musician)",
+      "firstSeenAt": "2026-12-12T22:04:01.377Z"
     }
   ],
   "recentItems": []

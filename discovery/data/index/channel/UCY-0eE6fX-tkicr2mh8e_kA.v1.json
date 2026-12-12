@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCY-0eE6fX-tkicr2mh8e_kA",
   "title": "C-SPAN's Book TV",
   "thumb": "https://yt3.ggpht.com/aFTqg3pC3WOO-aiYN3hPN7BRxw4gS4qT2wdrSuALBu-wSPwA4xvVFIFcJRgJ04qi1neYbfnS6g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.76,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Military history of Asian Americans",
       "url": "https://en.wikipedia.org/wiki/Military_history_of_Asian_Americans",
       "firstSeenAt": "2026-11-20T15:23:46.017Z"
+    },
+    {
+      "id": "wiki:Knocking on Heaven's Door (book)",
+      "type": "wikipedia",
+      "label": "Knocking on Heaven's Door (book)",
+      "url": "https://en.wikipedia.org/wiki/Knocking_on_Heaven's_Door_(book)",
+      "firstSeenAt": "2026-12-12T22:03:59.515Z"
     }
   ],
   "recentItems": []

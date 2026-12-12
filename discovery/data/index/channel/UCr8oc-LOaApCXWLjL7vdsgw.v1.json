@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCr8oc-LOaApCXWLjL7vdsgw",
   "title": "UKF Drum & Bass",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k3nN68nlBpzWfkmEb4WYvDLPiYPc5l3aS4MQKnoyT4JiY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.63,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Live Life Living",
       "url": "https://en.wikipedia.org/wiki/Live_Life_Living",
       "firstSeenAt": "2026-11-17T15:56:45.708Z"
+    },
+    {
+      "id": "wiki:The Prototypes",
+      "type": "wikipedia",
+      "label": "The Prototypes",
+      "url": "https://en.wikipedia.org/wiki/The_Prototypes",
+      "firstSeenAt": "2026-12-12T22:03:59.514Z"
     }
   ],
   "recentItems": []

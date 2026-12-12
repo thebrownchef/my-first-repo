@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UC8l9frL61Yl5KFOl87nIm2w",
   "title": "BlankTV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_ncpfaMstuqfHF2SAsKzZ3hXmrNY-FiLYU2geOzuYEZC1U=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 3.09,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "ForThemAsses",
       "url": "https://en.wikipedia.org/wiki/ForThemAsses",
       "firstSeenAt": "2026-12-08T18:16:14.049Z"
+    },
+    {
+      "id": "wiki:Red City Radio",
+      "type": "wikipedia",
+      "label": "Red City Radio",
+      "url": "https://en.wikipedia.org/wiki/Red_City_Radio",
+      "firstSeenAt": "2026-12-12T22:04:03.210Z"
     }
   ],
   "recentItems": []

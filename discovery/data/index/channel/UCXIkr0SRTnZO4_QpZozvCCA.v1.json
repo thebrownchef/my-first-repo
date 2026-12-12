@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCXIkr0SRTnZO4_QpZozvCCA",
   "title": "USCSB",
   "thumb": "https://yt3.ggpht.com/z5u5gbyVdNY5NCfvkQICfH228uB8W4t4zULx8BldPnjsAYMgDIBcv7PRdu5MDtclq0cE0kCyew=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Belvidere, Illinois",
       "url": "https://en.wikipedia.org/wiki/Belvidere%2C_Illinois",
       "firstSeenAt": "2026-12-07T19:10:46.816Z"
+    },
+    {
+      "id": "wiki:2009 Cataño oil refinery fire",
+      "type": "wikipedia",
+      "label": "2009 Cataño oil refinery fire",
+      "url": "https://en.wikipedia.org/wiki/2009_Cata%C3%B1o_oil_refinery_fire",
+      "firstSeenAt": "2026-12-12T22:03:59.515Z"
     }
   ],
   "recentItems": []

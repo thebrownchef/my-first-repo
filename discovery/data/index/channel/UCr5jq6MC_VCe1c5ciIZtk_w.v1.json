@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCr5jq6MC_VCe1c5ciIZtk_w",
   "title": "Center for Strategic & International Studies",
   "thumb": "https://yt3.ggpht.com/o9pn2TsF4xO0-gla_rp_mW5s7K_r1Jj7ZQ5SQ4QD1X16aS1YGC7BktpvtVcNJr5QOrE3lPXP=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 1.71,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "U.S. Fleet Cyber Command",
       "url": "https://en.wikipedia.org/wiki/U.S._Fleet_Cyber_Command",
       "firstSeenAt": "2026-11-26T16:50:47.285Z"
+    },
+    {
+      "id": "wiki:Laura DeNardis",
+      "type": "wikipedia",
+      "label": "Laura DeNardis",
+      "url": "https://en.wikipedia.org/wiki/Laura_DeNardis",
+      "firstSeenAt": "2026-12-12T22:04:01.378Z"
     }
   ],
   "recentItems": []

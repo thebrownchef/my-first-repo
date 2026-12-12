@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCb-vZWBeWA5Q2818JmmJiqQ",
   "title": "Oscars",
   "thumb": "https://yt3.ggpht.com/NpO5ACfL4GyjGF4jE6OZwHNatbPnVXIzwzl9gp3bU-avVqygYJXiLzjrLz_hLmbOr2AHV4qyO3o=s88-c-k-c0x00ffffff-no-rj",
-  "score": 39,
-  "distinctSourceCount": 39,
+  "score": 41,
+  "distinctSourceCount": 41,
   "hop": 0,
-  "uploadsPerDay": 0.8,
+  "uploadsPerDay": 0.79,
   "sources": [
     {
       "id": "wiki:Tango (1981 film)",
@@ -281,6 +281,20 @@
       "label": "Boys Don't Cry (1999 film)",
       "url": "https://en.wikipedia.org/wiki/Boys_Don't_Cry_(1999_film)",
       "firstSeenAt": "2026-12-10T22:33:48.474Z"
+    },
+    {
+      "id": "wiki:78th Academy Awards",
+      "type": "wikipedia",
+      "label": "78th Academy Awards",
+      "url": "https://en.wikipedia.org/wiki/78th_Academy_Awards",
+      "firstSeenAt": "2026-12-12T22:03:58.265Z"
+    },
+    {
+      "id": "wiki:87th Academy Awards",
+      "type": "wikipedia",
+      "label": "87th Academy Awards",
+      "url": "https://en.wikipedia.org/wiki/87th_Academy_Awards",
+      "firstSeenAt": "2026-12-12T22:04:01.999Z"
     }
   ],
   "recentItems": [

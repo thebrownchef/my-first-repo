@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCGBpxWJr9FNOcFYA5GkKrMg",
   "title": "Boiler Room",
   "thumb": "https://yt3.ggpht.com/_VRBq3twWhR8Phd6a1eU0qfarQKGnH8r-gAdsbMhDt9Qva0eVdpDrXLYhcg31tEVqmnzfW-O=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 1.96,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Emika",
       "url": "https://en.wikipedia.org/wiki/Emika",
       "firstSeenAt": "2026-12-07T19:10:50.933Z"
+    },
+    {
+      "id": "wiki:Deniz Kurtel",
+      "type": "wikipedia",
+      "label": "Deniz Kurtel",
+      "url": "https://en.wikipedia.org/wiki/Deniz_Kurtel",
+      "firstSeenAt": "2026-12-12T22:04:03.210Z"
     }
   ],
   "recentItems": []

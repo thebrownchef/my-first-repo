@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCuq9-C3ibwwWx-ieivxRVJA",
   "title": "Rick Allen",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lbUhu6VY7yug62sx4S81G3Us9R31wmdX6VNsxpIeEtUiM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "German submarine U-352",
       "url": "https://en.wikipedia.org/wiki/German_submarine_U-352",
       "firstSeenAt": "2026-12-11T23:23:05.180Z"
+    },
+    {
+      "id": "wiki:Florida Public Archaeology Network",
+      "type": "wikipedia",
+      "label": "Florida Public Archaeology Network",
+      "url": "https://en.wikipedia.org/wiki/Florida_Public_Archaeology_Network",
+      "firstSeenAt": "2026-12-12T22:03:59.514Z"
     }
   ],
   "recentItems": []

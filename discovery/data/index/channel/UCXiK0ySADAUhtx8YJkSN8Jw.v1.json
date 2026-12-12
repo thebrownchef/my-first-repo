@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCXiK0ySADAUhtx8YJkSN8Jw",
   "title": "Vintage Magic Archives",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lcG6DPfhPR079MEZDY_K3RWEXDodaTtlEUXGyNbFtpyg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Joseph Dunninger",
       "url": "https://en.wikipedia.org/wiki/Joseph_Dunninger",
       "firstSeenAt": "2026-11-12T15:08:31.512Z"
+    },
+    {
+      "id": "wiki:Tony Slydini",
+      "type": "wikipedia",
+      "label": "Tony Slydini",
+      "url": "https://en.wikipedia.org/wiki/Tony_Slydini",
+      "firstSeenAt": "2026-12-12T22:04:01.378Z"
     }
   ],
   "recentItems": []

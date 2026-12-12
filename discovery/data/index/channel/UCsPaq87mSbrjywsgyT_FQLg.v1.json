@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCsPaq87mSbrjywsgyT_FQLg",
   "title": "RadianskaUkraina",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_ksWTQJN0Mw6xYWYwvuv-VMJ-6QbWHqP-o_U8SsLMkKDe0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.11,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Oleksandr Riabokrys",
       "url": "https://en.wikipedia.org/wiki/Oleksandr_Riabokrys",
       "firstSeenAt": "2026-11-23T18:00:31.752Z"
+    },
+    {
+      "id": "wiki:Ternopil Castle",
+      "type": "wikipedia",
+      "label": "Ternopil Castle",
+      "url": "https://en.wikipedia.org/wiki/Ternopil_Castle",
+      "firstSeenAt": "2026-12-12T22:04:03.211Z"
     }
   ],
   "recentItems": []

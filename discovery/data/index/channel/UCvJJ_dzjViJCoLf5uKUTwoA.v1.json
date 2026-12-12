@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "id": "UCvJJ_dzjViJCoLf5uKUTwoA",
+  "title": "CNBC",
+  "thumb": "https://yt3.ggpht.com/sS9OtcPLL1vQNfGnRudALfNzfpHVy7qwRRKTYF4HEfyICGTfXfHsfP2hhIPgKK0iBxW7p1lH1g=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 2,
+  "uploadsPerDay": 2.19,
+  "sources": [
+    {
+      "id": "channel:UCu3sKtOW9TGaErPsAYVPplA",
+      "type": "channel",
+      "label": "Dateline NBC",
+      "url": "https://www.youtube.com/channel/UCu3sKtOW9TGaErPsAYVPplA",
+      "firstSeenAt": "2026-09-16T11:29:08.884Z"
+    },
+    {
+      "id": "wiki:Delivery drone",
+      "type": "wikipedia",
+      "label": "Delivery drone",
+      "url": "https://en.wikipedia.org/wiki/Delivery_drone",
+      "firstSeenAt": "2026-12-12T22:04:01.378Z"
+    }
+  ],
+  "recentItems": []
+}

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCbu2SsF-Or3Rsn3NxqODImw",
   "title": "GameSpot",
   "thumb": "https://yt3.ggpht.com/2q8-YlqtAs3pWHamRcooAOvt_M88afnTwo7DYwqvHV9OSGlf2pBa5h3QJGeHrBkBidUjaL0mpA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 0,
   "uploadsPerDay": 5.66,
   "sources": [
@@ -92,6 +92,20 @@
       "label": "Screen Junkies",
       "url": "https://www.youtube.com/channel/UCOpcACMWblDls9Z6GERVi1A",
       "firstSeenAt": "2026-12-07T19:11:04.383Z"
+    },
+    {
+      "id": "wiki:Tim Willits",
+      "type": "wikipedia",
+      "label": "Tim Willits",
+      "url": "https://en.wikipedia.org/wiki/Tim_Willits",
+      "firstSeenAt": "2026-12-12T22:03:59.515Z"
+    },
+    {
+      "id": "wiki:Far Cry 4",
+      "type": "wikipedia",
+      "label": "Far Cry 4",
+      "url": "https://en.wikipedia.org/wiki/Far_Cry_4",
+      "firstSeenAt": "2026-12-12T22:04:03.210Z"
     }
   ],
   "recentItems": []

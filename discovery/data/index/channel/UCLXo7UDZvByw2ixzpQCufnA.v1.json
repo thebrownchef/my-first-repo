@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCLXo7UDZvByw2ixzpQCufnA",
   "title": "Vox",
   "thumb": "https://yt3.ggpht.com/iak9xjDjDoQHn9UNWSvkobPuxAzK1ApefjPH7HGObwo71AbaiEqdafMjmUJCgOoBFWNKPS2t2eI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.52,
   "sources": [
@@ -29,6 +29,20 @@
       "label": "LibertyInOurTime",
       "url": "https://www.youtube.com/channel/UC03JkcIx6jNK5IviHK6dT2A",
       "firstSeenAt": "2026-10-26T12:57:00.816Z"
+    },
+    {
+      "id": "wiki:Ta-Nehisi Coates",
+      "type": "wikipedia",
+      "label": "Ta-Nehisi Coates",
+      "url": "https://en.wikipedia.org/wiki/Ta-Nehisi_Coates",
+      "firstSeenAt": "2026-12-12T22:03:59.513Z"
+    },
+    {
+      "id": "wiki:Contract Buyers League",
+      "type": "wikipedia",
+      "label": "Contract Buyers League",
+      "url": "https://en.wikipedia.org/wiki/Contract_Buyers_League",
+      "firstSeenAt": "2026-12-12T22:03:59.513Z"
     }
   ],
   "recentItems": []

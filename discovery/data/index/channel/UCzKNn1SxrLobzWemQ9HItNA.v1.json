@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCzKNn1SxrLobzWemQ9HItNA",
   "title": "earMUSIC",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_m02CRClrl_IZ89q8oh9HRrg6DE17YX6azLK2t9xIsnOKo=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 0,
   "uploadsPerDay": 0.32,
   "sources": [
@@ -106,6 +106,13 @@
       "label": "Claudio Oyarzo",
       "url": "https://en.wikipedia.org/wiki/Claudio_Oyarzo",
       "firstSeenAt": "2026-11-07T12:56:36.816Z"
+    },
+    {
+      "id": "wiki:Ave Maria – En Plein Air",
+      "type": "wikipedia",
+      "label": "Ave Maria – En Plein Air",
+      "url": "https://en.wikipedia.org/wiki/Ave_Maria_%E2%80%93_En_Plein_Air",
+      "firstSeenAt": "2026-12-12T22:03:59.515Z"
     }
   ],
   "recentItems": []

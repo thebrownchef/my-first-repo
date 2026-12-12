@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCDsO-0Yo5zpJk575nKXgMVA",
   "title": "RocketJump",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mFUj3y9JNtF4CORA6ZoVOp8ztmh-miQt_axQkl4NXALLc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 1,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Jimmy Wong",
       "url": "https://www.youtube.com/channel/UC3UECavcpHnR7U_wUOtHd3A",
       "firstSeenAt": "2026-11-29T15:29:42.749Z"
+    },
+    {
+      "id": "wiki:Video Game High School",
+      "type": "wikipedia",
+      "label": "Video Game High School",
+      "url": "https://en.wikipedia.org/wiki/Video_Game_High_School",
+      "firstSeenAt": "2026-12-12T22:04:01.378Z"
     }
   ],
   "recentItems": []

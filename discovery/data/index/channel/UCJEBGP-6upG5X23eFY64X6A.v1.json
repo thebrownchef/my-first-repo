@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCJEBGP-6upG5X23eFY64X6A",
   "title": "Rayo Kril",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_npdjryB-4hS31x-yovWIQvPb8ZvXRmv3II8fNcCkvdLz8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Oswald Hussein",
       "url": "https://en.wikipedia.org/wiki/Oswald_Hussein",
       "firstSeenAt": "2026-11-23T18:00:27.572Z"
+    },
+    {
+      "id": "wiki:Bogle-L'Ouverture Publications",
+      "type": "wikipedia",
+      "label": "Bogle-L'Ouverture Publications",
+      "url": "https://en.wikipedia.org/wiki/Bogle-L'Ouverture_Publications",
+      "firstSeenAt": "2026-12-12T22:04:03.211Z"
     }
   ],
   "recentItems": []

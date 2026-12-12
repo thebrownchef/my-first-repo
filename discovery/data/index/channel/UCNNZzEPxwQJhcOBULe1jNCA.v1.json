@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCNNZzEPxwQJhcOBULe1jNCA",
   "title": "PaulSimonVEVO",
   "thumb": "https://yt3.ggpht.com/6vGXzATzxwfNAeKCdb9kEWzGKCB_Q6ObUCGvivGE6jrapJnKokSlprY-tk5QRjmFxNQXEOnfl10=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "The Boy in the Bubble",
       "url": "https://en.wikipedia.org/wiki/The_Boy_in_the_Bubble",
       "firstSeenAt": "2026-12-11T23:23:05.181Z"
+    },
+    {
+      "id": "wiki:Late in the Evening",
+      "type": "wikipedia",
+      "label": "Late in the Evening",
+      "url": "https://en.wikipedia.org/wiki/Late_in_the_Evening",
+      "firstSeenAt": "2026-12-12T22:03:59.514Z"
     }
   ],
   "recentItems": []

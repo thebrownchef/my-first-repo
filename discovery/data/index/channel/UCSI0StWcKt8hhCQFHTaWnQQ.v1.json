@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCSI0StWcKt8hhCQFHTaWnQQ",
   "title": "Red Carpet News TV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lVe-DwqMhJ_wDK2uJa8xlMUdRQMFeiy2zJ_Ctog23H0g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 3.22,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Claudia Cardinale",
       "url": "https://en.wikipedia.org/wiki/Claudia_Cardinale",
       "firstSeenAt": "2026-12-09T20:50:43.843Z"
+    },
+    {
+      "id": "wiki:Christina Chong",
+      "type": "wikipedia",
+      "label": "Christina Chong",
+      "url": "https://en.wikipedia.org/wiki/Christina_Chong",
+      "firstSeenAt": "2026-12-12T22:04:03.210Z"
     }
   ],
   "recentItems": []

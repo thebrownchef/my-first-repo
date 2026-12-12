@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCXJryYh6xcW5iEeJGzK191A",
   "title": "CBS Miami",
   "thumb": "https://yt3.ggpht.com/00TeCeXPSFi6vH4fzjhWryOY5U3HZxKXIs0sAWpxwVs2h8Zpumr60EWmlwQGtuoYS0okSnB0NOQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 25.42,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "CBS News",
       "url": "https://www.youtube.com/channel/UC8p1vwvWtl6T73JiExfWs1g",
       "firstSeenAt": "2026-09-21T12:45:08.975Z"
+    },
+    {
+      "id": "wiki:Larry and Penny Thompson Memorial Park",
+      "type": "wikipedia",
+      "label": "Larry and Penny Thompson Memorial Park",
+      "url": "https://en.wikipedia.org/wiki/Larry_and_Penny_Thompson_Memorial_Park",
+      "firstSeenAt": "2026-12-12T22:03:59.515Z"
     }
   ],
   "recentItems": []

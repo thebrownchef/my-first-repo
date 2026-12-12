@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:24:26.408Z",
+  "generatedAt": "2026-12-12T22:05:19.240Z",
   "id": "UCtbHZdM_9O-BcXOwLRkqMiw",
   "title": "Super100MPH",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kaZxSe5g9gWqYWSgOfQfpEcQYnDTh9fHA1y9UEiYmwnEE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 0.11,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "1985 Pepsi 250",
       "url": "https://en.wikipedia.org/wiki/1985_Pepsi_250",
       "firstSeenAt": "2026-12-06T15:36:24.336Z"
+    },
+    {
+      "id": "wiki:Phillip Island Grand Prix Circuit",
+      "type": "wikipedia",
+      "label": "Phillip Island Grand Prix Circuit",
+      "url": "https://en.wikipedia.org/wiki/Phillip_Island_Grand_Prix_Circuit",
+      "firstSeenAt": "2026-12-12T22:03:59.514Z"
     }
   ],
   "recentItems": []
