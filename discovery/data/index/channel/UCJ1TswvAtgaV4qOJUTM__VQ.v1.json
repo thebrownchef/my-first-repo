@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCJ1TswvAtgaV4qOJUTM__VQ",
   "title": "wilner nau",
   "thumb": "https://yt3.ggpht.com/uL8zRx8JOcCsFmByrxISX0tXpH82K-n8IXmuX-lEx_dqLAKVX1Y0jvHUWXkb0YfoBBMTpQMj1g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.15,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Jean-Claude Duvalier",
       "url": "https://en.wikipedia.org/wiki/Jean-Claude_Duvalier",
       "firstSeenAt": "2026-11-22T14:30:49.887Z"
+    },
+    {
+      "id": "wiki:Tonton Macoute",
+      "type": "wikipedia",
+      "label": "Tonton Macoute",
+      "url": "https://en.wikipedia.org/wiki/Tonton_Macoute",
+      "firstSeenAt": "2026-12-13T21:27:06.016Z"
     }
   ],
   "recentItems": []

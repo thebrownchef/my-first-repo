@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCd_uV1LZOdOeTUuehv10-ZA",
   "title": "Marae",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l94NCI97QR3wZEoJwalSz2Q1KUaSTpZwcbwHTQy5dJPBc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.2,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Albert Kewene",
       "url": "https://en.wikipedia.org/wiki/Albert_Kewene",
       "firstSeenAt": "2026-11-21T14:36:42.573Z"
+    },
+    {
+      "id": "wiki:Manahi Nitama Paewai",
+      "type": "wikipedia",
+      "label": "Manahi Nitama Paewai",
+      "url": "https://en.wikipedia.org/wiki/Manahi_Nitama_Paewai",
+      "firstSeenAt": "2026-12-13T21:27:06.016Z"
     }
   ],
   "recentItems": []

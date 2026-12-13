@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCpdK1NLHxEUGXc1gq2NxkTw",
   "title": "The Voice",
   "thumb": "https://yt3.ggpht.com/gXzjSqpS261i2wPryOtuAv2GSZnKcNPMbZL-NkgrRGMdOJ7c4A3aFhehYXDrzeLg620zXcfw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.51,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Jay Leno's Garage",
       "url": "https://www.youtube.com/channel/UCQMELFlXQL38KPm8kM-4Adg",
       "firstSeenAt": "2026-10-21T11:44:59.596Z"
+    },
+    {
+      "id": "wiki:Christina Grimmie",
+      "type": "wikipedia",
+      "label": "Christina Grimmie",
+      "url": "https://en.wikipedia.org/wiki/Christina_Grimmie",
+      "firstSeenAt": "2026-12-13T21:27:03.522Z"
     }
   ],
   "recentItems": []

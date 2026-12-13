@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCzBW68I7Wq5TApqR1-xtKAA",
   "title": "Asian Art Museum",
   "thumb": "https://yt3.ggpht.com/NV7uX-xsfdtUk_l3mQIPGwvmWev5i3V-eTQGob7FTtWZKq3ZgTFdpS3S-OgdVyOvr1vdQXwLNQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Travancore royal family",
       "url": "https://en.wikipedia.org/wiki/Travancore_royal_family",
       "firstSeenAt": "2026-11-07T12:56:36.816Z"
+    },
+    {
+      "id": "wiki:Jenifer K. Wofford",
+      "type": "wikipedia",
+      "label": "Jenifer K. Wofford",
+      "url": "https://en.wikipedia.org/wiki/Jenifer_K._Wofford",
+      "firstSeenAt": "2026-12-13T21:27:01.351Z"
     }
   ],
   "recentItems": []

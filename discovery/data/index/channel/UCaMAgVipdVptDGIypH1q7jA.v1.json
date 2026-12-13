@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCaMAgVipdVptDGIypH1q7jA",
   "title": "Autumn Hill",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k8Z8JcBtnlZWU4Sicgaj42uLbN-SMliezME2U1K2oafHI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Anchor (Autumn Hill album)",
       "url": "https://en.wikipedia.org/wiki/Anchor_(Autumn_Hill_album)",
       "firstSeenAt": "2026-12-07T19:10:53.026Z"
+    },
+    {
+      "id": "wiki:Return Policy",
+      "type": "wikipedia",
+      "label": "Return Policy",
+      "url": "https://en.wikipedia.org/wiki/Return_Policy",
+      "firstSeenAt": "2026-12-13T21:27:01.350Z"
     }
   ],
   "recentItems": []

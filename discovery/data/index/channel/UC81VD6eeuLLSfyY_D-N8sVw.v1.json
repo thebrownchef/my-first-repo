@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UC81VD6eeuLLSfyY_D-N8sVw",
   "title": "Madonna",
   "thumb": "https://yt3.ggpht.com/N9-5OOHM8mPIG7Yw5xlOWhh4GYVOhYR1tkk6RgP_fVbVcWOgUYbTNRMofCtEvjT580WJ4uNl=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 0.06,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "Hold Tight (Madonna song)",
       "url": "https://en.wikipedia.org/wiki/Hold_Tight_(Madonna_song)",
       "firstSeenAt": "2026-12-11T23:23:05.180Z"
+    },
+    {
+      "id": "wiki:Devil Pray",
+      "type": "wikipedia",
+      "label": "Devil Pray",
+      "url": "https://en.wikipedia.org/wiki/Devil_Pray",
+      "firstSeenAt": "2026-12-13T21:27:06.016Z"
     }
   ],
   "recentItems": []

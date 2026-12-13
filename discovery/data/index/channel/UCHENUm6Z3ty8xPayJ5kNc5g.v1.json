@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCHENUm6Z3ty8xPayJ5kNc5g",
   "title": "SABC",
   "thumb": "https://yt3.ggpht.com/zO1As2moQg84-PB88eIHpvcvpYA7SaODmSCbUEvF5CUsavcMagxKhRbYdmHV7x1PFczmBP4F9A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 1.25,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Ben Ammi Ben-Israel",
       "url": "https://en.wikipedia.org/wiki/Ben_Ammi_Ben-Israel",
       "firstSeenAt": "2026-12-09T20:50:46.008Z"
+    },
+    {
+      "id": "wiki:Johannesburg Central Police Station",
+      "type": "wikipedia",
+      "label": "Johannesburg Central Police Station",
+      "url": "https://en.wikipedia.org/wiki/Johannesburg_Central_Police_Station",
+      "firstSeenAt": "2026-12-13T21:27:06.016Z"
     }
   ],
   "recentItems": []

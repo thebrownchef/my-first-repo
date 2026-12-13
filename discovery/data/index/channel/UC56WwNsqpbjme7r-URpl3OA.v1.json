@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UC56WwNsqpbjme7r-URpl3OA",
   "title": "JewishNewsOne",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nerXBmZoDpvWlZH-0CWizCr8yh_JtOI_ekSunyWmkcKQw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 2.72,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Yuval Diskin",
       "url": "https://en.wikipedia.org/wiki/Yuval_Diskin",
       "firstSeenAt": "2026-12-06T15:36:26.561Z"
+    },
+    {
+      "id": "wiki:Lara Berman",
+      "type": "wikipedia",
+      "label": "Lara Berman",
+      "url": "https://en.wikipedia.org/wiki/Lara_Berman",
+      "firstSeenAt": "2026-12-13T21:27:03.522Z"
     }
   ],
   "recentItems": []

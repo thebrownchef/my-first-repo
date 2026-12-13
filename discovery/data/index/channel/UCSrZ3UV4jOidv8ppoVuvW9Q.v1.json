@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCSrZ3UV4jOidv8ppoVuvW9Q",
   "title": "euronews",
   "thumb": "https://yt3.ggpht.com/8MyE7rxMBfLZOpYkJVJFm1C8I9jxbceBbOJS9OhrepZMVGxGV-OEJU-UdLOew_qR_l-knETWeu4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 16.26,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Molokans",
       "url": "https://en.wikipedia.org/wiki/Molokans",
       "firstSeenAt": "2026-12-06T15:36:28.726Z"
+    },
+    {
+      "id": "wiki:Defence Force of Haiti",
+      "type": "wikipedia",
+      "label": "Defence Force of Haiti",
+      "url": "https://en.wikipedia.org/wiki/Defence_Force_of_Haiti",
+      "firstSeenAt": "2026-12-13T21:27:03.522Z"
     }
   ],
   "recentItems": []

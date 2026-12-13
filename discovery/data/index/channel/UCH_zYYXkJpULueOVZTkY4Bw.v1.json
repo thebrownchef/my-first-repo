@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCH_zYYXkJpULueOVZTkY4Bw",
   "title": "Richard Dawkins Foundation for Reason & Science",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nzNBfsDGUc_3xjdUenEQWZxfdmOw49jd_NFLi1tFUnvuYZ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "A Universe from Nothing",
       "url": "https://en.wikipedia.org/wiki/A_Universe_from_Nothing",
       "firstSeenAt": "2026-12-06T15:36:28.726Z"
+    },
+    {
+      "id": "wiki:Teresa MacBain",
+      "type": "wikipedia",
+      "label": "Teresa MacBain",
+      "url": "https://en.wikipedia.org/wiki/Teresa_MacBain",
+      "firstSeenAt": "2026-12-13T21:27:06.016Z"
     }
   ],
   "recentItems": []

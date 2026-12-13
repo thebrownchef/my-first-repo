@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UC_6zPf4uuteHFFctnQtEaXQ",
   "title": "ARIRANG K-POP",
   "thumb": "https://yt3.ggpht.com/GHTwk2AOz-tafgMs3PVgblajlpuJNtOqq_d_hHN5zo5jUAwalLK272uQxZx6YG-0lH706I4PtQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 6.14,
   "sources": [
@@ -43,6 +43,20 @@
       "label": "Thanks To",
       "url": "https://en.wikipedia.org/wiki/Thanks_To",
       "firstSeenAt": "2026-12-02T02:16:56.643Z"
+    },
+    {
+      "id": "wiki:Lion Heart (song)",
+      "type": "wikipedia",
+      "label": "Lion Heart (song)",
+      "url": "https://en.wikipedia.org/wiki/Lion_Heart_(song)",
+      "firstSeenAt": "2026-12-13T21:27:01.350Z"
+    },
+    {
+      "id": "wiki:You Think",
+      "type": "wikipedia",
+      "label": "You Think",
+      "url": "https://en.wikipedia.org/wiki/You_Think",
+      "firstSeenAt": "2026-12-13T21:27:01.350Z"
     }
   ],
   "recentItems": []

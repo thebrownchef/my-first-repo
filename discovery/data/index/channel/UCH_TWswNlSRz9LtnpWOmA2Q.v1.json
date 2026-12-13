@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCH_TWswNlSRz9LtnpWOmA2Q",
   "title": "Alternative Press",
   "thumb": "https://yt3.ggpht.com/Ggm1eWkM8TIV5wZVET-Klv5ARrERW7po4MGJoX57ZqedtdFhgnjJBUu8NxYyYDgU0_dz3K_I-AI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.39,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Wishful Thinking (Neck Deep album)",
       "url": "https://en.wikipedia.org/wiki/Wishful_Thinking_(Neck_Deep_album)",
       "firstSeenAt": "2026-12-10T22:33:51.039Z"
+    },
+    {
+      "id": "wiki:Oli Sykes",
+      "type": "wikipedia",
+      "label": "Oli Sykes",
+      "url": "https://en.wikipedia.org/wiki/Oli_Sykes",
+      "firstSeenAt": "2026-12-13T21:27:06.016Z"
     }
   ],
   "recentItems": []

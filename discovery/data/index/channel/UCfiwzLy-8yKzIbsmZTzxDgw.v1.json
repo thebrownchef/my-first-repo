@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCfiwzLy-8yKzIbsmZTzxDgw",
   "title": "AlJazeera Arabic  قناة الجزيرة",
   "thumb": "https://yt3.ggpht.com/oN_i26ADOuQ4PdypHo8yjVXh6QSXZ1kMeYzaRH3hNOlQE1uEUUQ-gkCh0o1rUQ2PM7Qx6QvY2g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 1,
   "uploadsPerDay": 45.5,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Mohammed Murad Ghaleb",
       "url": "https://en.wikipedia.org/wiki/Mohammed_Murad_Ghaleb",
       "firstSeenAt": "2026-11-13T14:31:13.887Z"
+    },
+    {
+      "id": "wiki:Siege of Abu al-Duhur Airbase",
+      "type": "wikipedia",
+      "label": "Siege of Abu al-Duhur Airbase",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Abu_al-Duhur_Airbase",
+      "firstSeenAt": "2026-12-13T21:27:03.522Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCON5bhfeUZbWhqo7k6tUR5g",
   "title": "FunX",
   "thumb": "https://yt3.ggpht.com/SUCa7ov6SEGE30Vm4RzE5dINSrjR6nVFS3uXJqJYcUkke_ZGX0_cknVBbOnBIdCMspnwyOCrU4k=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.46,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "All Hands on Deck (song)",
       "url": "https://en.wikipedia.org/wiki/All_Hands_on_Deck_(song)",
       "firstSeenAt": "2026-12-02T02:16:52.967Z"
+    },
+    {
+      "id": "wiki:Imperial Blaze",
+      "type": "wikipedia",
+      "label": "Imperial Blaze",
+      "url": "https://en.wikipedia.org/wiki/Imperial_Blaze",
+      "firstSeenAt": "2026-12-13T21:27:01.351Z"
     }
   ],
   "recentItems": []

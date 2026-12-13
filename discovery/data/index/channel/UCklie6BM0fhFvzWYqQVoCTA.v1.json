@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCklie6BM0fhFvzWYqQVoCTA",
   "title": "SQUASHTV",
   "thumb": "https://yt3.ggpht.com/wGVd3VftBIq5c6Iyki7MIB9uQEI40rlD-YRiUSooGdekZBLIIpPy7lWuqkZ_qKt2nToqCDs9Hw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 1.87,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Women's Tournament of Champions 2015",
       "url": "https://en.wikipedia.org/wiki/Women's_Tournament_of_Champions_2015",
       "firstSeenAt": "2026-11-28T15:27:50.314Z"
+    },
+    {
+      "id": "wiki:British Grand Prix (squash) 2015",
+      "type": "wikipedia",
+      "label": "British Grand Prix (squash) 2015",
+      "url": "https://en.wikipedia.org/wiki/British_Grand_Prix_(squash)_2015",
+      "firstSeenAt": "2026-12-13T21:27:06.016Z"
     }
   ],
   "recentItems": []

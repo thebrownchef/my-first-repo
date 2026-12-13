@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UC_fUfLFo31WTFZPxgr1EcLA",
   "title": "כאן חינוכית",
   "thumb": "https://yt3.ggpht.com/2ar8IuWjF20rEq8qEGf96FXLeDgRp4hrYT1BC6MS77f4aeehTO60Ec3im9_8E5v7yy9J8tRHH9c=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 3.13,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Farewell Baghdad (2013 film)",
       "url": "https://en.wikipedia.org/wiki/Farewell_Baghdad_(2013_film)",
       "firstSeenAt": "2026-12-08T18:16:12.119Z"
+    },
+    {
+      "id": "wiki:Shanah Tova (song)",
+      "type": "wikipedia",
+      "label": "Shanah Tova (song)",
+      "url": "https://en.wikipedia.org/wiki/Shanah_Tova_(song)",
+      "firstSeenAt": "2026-12-13T21:27:03.521Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UC2isDei-lrNSrgGYE4Np3PA",
   "title": "Tate",
   "thumb": "https://yt3.ggpht.com/ANH2XNhNMf3b-ZJ6KZOL-B1FcWDXofc2j4T9JATIOk7RR4mdvy-SdcQup1afuUSJfXyNOeWg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.15,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Jessica Dismorr",
       "url": "https://en.wikipedia.org/wiki/Jessica_Dismorr",
       "firstSeenAt": "2026-12-07T19:10:46.816Z"
+    },
+    {
+      "id": "wiki:Charlie Phillips (photographer)",
+      "type": "wikipedia",
+      "label": "Charlie Phillips (photographer)",
+      "url": "https://en.wikipedia.org/wiki/Charlie_Phillips_(photographer)",
+      "firstSeenAt": "2026-12-13T21:27:01.351Z"
     }
   ],
   "recentItems": []

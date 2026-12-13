@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCNEjjFoX8M3aIz416Ep90XA",
   "title": "RealVIXX",
   "thumb": "https://yt3.ggpht.com/LFb9ASGazGZ8hIJE7r3GvFT_5EE2cD8N6tza3VNdPrbsxHEWMwhf50fCM1TQn9sP5EjYoC-Xjv8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 1,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Beautiful Liar (EP)",
       "url": "https://en.wikipedia.org/wiki/Beautiful_Liar_(EP)",
       "firstSeenAt": "2026-12-12T22:03:59.515Z"
+    },
+    {
+      "id": "wiki:Y.Bird from Jellyfish Island",
+      "type": "wikipedia",
+      "label": "Y.Bird from Jellyfish Island",
+      "url": "https://en.wikipedia.org/wiki/Y.Bird_from_Jellyfish_Island",
+      "firstSeenAt": "2026-12-13T21:27:03.522Z"
     }
   ],
   "recentItems": []

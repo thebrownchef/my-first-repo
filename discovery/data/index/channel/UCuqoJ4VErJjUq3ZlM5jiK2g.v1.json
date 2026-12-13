@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCuqoJ4VErJjUq3ZlM5jiK2g",
   "title": "Naval Postgraduate School",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lQJTQgsSZAJHl36bAxBoq-23Dxs9iu5q6SV_3dln3t55U=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.11,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Optimal control",
       "url": "https://en.wikipedia.org/wiki/Optimal_control",
       "firstSeenAt": "2026-12-08T18:16:12.118Z"
+    },
+    {
+      "id": "wiki:Pseudospectral optimal control",
+      "type": "wikipedia",
+      "label": "Pseudospectral optimal control",
+      "url": "https://en.wikipedia.org/wiki/Pseudospectral_optimal_control",
+      "firstSeenAt": "2026-12-13T21:27:03.522Z"
     }
   ],
   "recentItems": []

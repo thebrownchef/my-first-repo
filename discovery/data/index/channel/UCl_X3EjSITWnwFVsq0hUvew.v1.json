@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCl_X3EjSITWnwFVsq0hUvew",
   "title": "TobyMac",
   "thumb": "https://yt3.ggpht.com/j9wbkk5MRRB2IDyVokgI3lyWXi5kUGc3vxxVCj3hpQmX-iLSB4FUx_t4hfkTayxIP75tNUbNow=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "TobyMacVEVO",
       "url": "https://www.youtube.com/channel/UCT8-g1d11o6fkxMNk2p5tWA",
       "firstSeenAt": "2026-12-09T20:51:03.920Z"
+    },
+    {
+      "id": "wiki:City on Our Knees",
+      "type": "wikipedia",
+      "label": "City on Our Knees",
+      "url": "https://en.wikipedia.org/wiki/City_on_Our_Knees",
+      "firstSeenAt": "2026-12-13T21:27:03.522Z"
     }
   ],
   "recentItems": []

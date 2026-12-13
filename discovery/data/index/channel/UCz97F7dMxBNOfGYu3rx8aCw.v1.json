@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCz97F7dMxBNOfGYu3rx8aCw",
   "title": "Sony Pictures Entertainment",
   "thumb": "https://yt3.ggpht.com/Kv_B3VAb1rzA-qu3JxxxV1QFJNhg_DMHpMsSpaMgJHEC8WhuU2Y1ijyG75n0gMJeMq7twfYE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 1,
   "uploadsPerDay": 0.74,
   "sources": [
@@ -99,6 +99,20 @@
       "label": "No Way Jose",
       "url": "https://en.wikipedia.org/wiki/No_Way_Jose",
       "firstSeenAt": "2026-12-08T18:16:14.048Z"
+    },
+    {
+      "id": "wiki:Concussion (2015 film)",
+      "type": "wikipedia",
+      "label": "Concussion (2015 film)",
+      "url": "https://en.wikipedia.org/wiki/Concussion_(2015_film)",
+      "firstSeenAt": "2026-12-13T21:27:01.350Z"
+    },
+    {
+      "id": "wiki:I'm in Love with a Monster",
+      "type": "wikipedia",
+      "label": "I'm in Love with a Monster",
+      "url": "https://en.wikipedia.org/wiki/I'm_in_Love_with_a_Monster",
+      "firstSeenAt": "2026-12-13T21:27:03.521Z"
     }
   ],
   "recentItems": []

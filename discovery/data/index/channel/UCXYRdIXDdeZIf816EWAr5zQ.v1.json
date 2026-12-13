@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCXYRdIXDdeZIf816EWAr5zQ",
   "title": "Macklemore",
   "thumb": "https://yt3.ggpht.com/Fpympcm8Yt_qWAkofXu8pcI58e47EMlHPOKzZoVTeK6hU0MUtfKmzayadIaCZzJAXVfY-nDD=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Macklemore discography",
       "url": "https://en.wikipedia.org/wiki/Macklemore_discography",
       "firstSeenAt": "2026-12-12T22:04:03.211Z"
+    },
+    {
+      "id": "wiki:Downtown (Macklemore & Ryan Lewis song)",
+      "type": "wikipedia",
+      "label": "Downtown (Macklemore & Ryan Lewis song)",
+      "url": "https://en.wikipedia.org/wiki/Downtown_(Macklemore_%26_Ryan_Lewis_song)",
+      "firstSeenAt": "2026-12-13T21:27:03.522Z"
     }
   ],
   "recentItems": []

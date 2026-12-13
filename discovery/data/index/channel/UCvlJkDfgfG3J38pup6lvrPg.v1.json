@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCvlJkDfgfG3J38pup6lvrPg",
   "title": "Hopsintv",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_krODpSueVVaJzuNpfGF2LBDROGKkuFlPtSQV9PxOI2-VI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Pound Syndrome",
       "url": "https://en.wikipedia.org/wiki/Pound_Syndrome",
       "firstSeenAt": "2026-12-09T20:50:43.844Z"
+    },
+    {
+      "id": "wiki:Sag My Pants",
+      "type": "wikipedia",
+      "label": "Sag My Pants",
+      "url": "https://en.wikipedia.org/wiki/Sag_My_Pants",
+      "firstSeenAt": "2026-12-13T21:27:03.522Z"
     }
   ],
   "recentItems": []

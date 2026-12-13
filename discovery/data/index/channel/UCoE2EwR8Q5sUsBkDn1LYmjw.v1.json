@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCoE2EwR8Q5sUsBkDn1LYmjw",
   "title": "Mega Records",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lXfK_LQvF0Q2Fxhdxu_umS6pIbf9bKsrpSgawhrNNriQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Friends (Stella Getz song)",
       "url": "https://en.wikipedia.org/wiki/Friends_(Stella_Getz_song)",
       "firstSeenAt": "2026-12-12T22:04:03.210Z"
+    },
+    {
+      "id": "wiki:Dr. Love (song)",
+      "type": "wikipedia",
+      "label": "Dr. Love (song)",
+      "url": "https://en.wikipedia.org/wiki/Dr._Love_(song)",
+      "firstSeenAt": "2026-12-13T21:27:06.016Z"
     }
   ],
   "recentItems": []

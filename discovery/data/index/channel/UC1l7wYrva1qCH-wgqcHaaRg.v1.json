@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UC1l7wYrva1qCH-wgqcHaaRg",
   "title": "David Guetta",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nVKPoGkfw44ICB715GPlzNDsmqZdlwewB1QGa9K4vD94o=s88-c-k-c0x00ffffff-no-rj",
-  "score": 15,
-  "distinctSourceCount": 15,
+  "score": 16,
+  "distinctSourceCount": 16,
   "hop": 0,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -113,6 +113,13 @@
       "label": "Sia discography",
       "url": "https://en.wikipedia.org/wiki/Sia_discography",
       "firstSeenAt": "2026-12-09T20:50:46.008Z"
+    },
+    {
+      "id": "wiki:Quentin Mosimann",
+      "type": "wikipedia",
+      "label": "Quentin Mosimann",
+      "url": "https://en.wikipedia.org/wiki/Quentin_Mosimann",
+      "firstSeenAt": "2026-12-13T21:27:01.350Z"
     }
   ],
   "recentItems": []

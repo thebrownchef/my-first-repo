@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCEKWXRsfUHkan-D_ljU8Asw",
   "title": "Rajshri",
   "thumb": "https://yt3.ggpht.com/UBBW7F1bqPsJtZk2hKj-g7Nr-t0Lt2P6OjBBLgVu_oKumf-N_ZtcVccNJCPh6op9hvVwLvP_=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.74,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Vivah",
       "url": "https://en.wikipedia.org/wiki/Vivah",
       "firstSeenAt": "2026-12-03T07:09:09.866Z"
+    },
+    {
+      "id": "wiki:Didi Tera Devar Deewana",
+      "type": "wikipedia",
+      "label": "Didi Tera Devar Deewana",
+      "url": "https://en.wikipedia.org/wiki/Didi_Tera_Devar_Deewana",
+      "firstSeenAt": "2026-12-13T21:27:01.351Z"
     }
   ],
   "recentItems": []

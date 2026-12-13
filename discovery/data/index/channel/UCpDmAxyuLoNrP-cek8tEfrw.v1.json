@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCpDmAxyuLoNrP-cek8tEfrw",
   "title": "celldweller",
   "thumb": "https://yt3.ggpht.com/2ZnP0zxQsvXRgGWT4-hrRxc2KI4Wm3WcWuSvjKfXwgbSdz-mJWQgk4LMFrsubwkiyzaDGrWAgA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.13,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Celldweller",
       "url": "https://en.wikipedia.org/wiki/Celldweller",
       "firstSeenAt": "2026-11-20T15:23:44.482Z"
+    },
+    {
+      "id": "wiki:Switchback (Celldweller song)",
+      "type": "wikipedia",
+      "label": "Switchback (Celldweller song)",
+      "url": "https://en.wikipedia.org/wiki/Switchback_(Celldweller_song)",
+      "firstSeenAt": "2026-12-13T21:27:01.350Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCl4h_3qTOIUnUX8KCICRM3A",
   "title": "On Air With Ryan Seacrest",
   "thumb": "https://yt3.ggpht.com/tPzMU0NB9Nn1pSvKNkJLxSSZkaMI0ld4gFCYDZLiX6UfyxJ-HONuKwmcM8AliF_SN8ZsZtZdFQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.51,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "iHeartRadio",
       "url": "https://www.youtube.com/channel/UCoBMK97ZfZmRCqIwMQYdicA",
       "firstSeenAt": "2026-09-19T10:55:43.348Z"
+    },
+    {
+      "id": "wiki:Alex Tanas",
+      "type": "wikipedia",
+      "label": "Alex Tanas",
+      "url": "https://en.wikipedia.org/wiki/Alex_Tanas",
+      "firstSeenAt": "2026-12-13T21:27:01.351Z"
     }
   ],
   "recentItems": []

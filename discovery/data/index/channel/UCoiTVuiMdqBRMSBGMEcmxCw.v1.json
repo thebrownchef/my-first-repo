@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCoiTVuiMdqBRMSBGMEcmxCw",
   "title": "The Aspen Institute",
   "thumb": "https://yt3.ggpht.com/LfJ1YRNsnlma23y2LyQ-6OglakZCrbTU5mvyP3uqxHkFAdiqeWeeZ3GNQpYHp1NswrKSE7lccQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 1.5,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Dambisa Moyo, Baroness Moyo",
       "url": "https://en.wikipedia.org/wiki/Dambisa_Moyo%2C_Baroness_Moyo",
       "firstSeenAt": "2026-12-09T20:50:46.009Z"
+    },
+    {
+      "id": "wiki:James Radcliffe Squires",
+      "type": "wikipedia",
+      "label": "James Radcliffe Squires",
+      "url": "https://en.wikipedia.org/wiki/James_Radcliffe_Squires",
+      "firstSeenAt": "2026-12-13T21:27:03.522Z"
     }
   ],
   "recentItems": []

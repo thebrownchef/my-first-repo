@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UC0GnZ40gZON2-sIuGR0Pxhw",
   "title": "SPIETV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nA-B7Z303MF4ZE8cLIGpYkJ9gugfdGX8y7BJL0sO00ICA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.14,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Miles Padgett",
       "url": "https://en.wikipedia.org/wiki/Miles_Padgett",
       "firstSeenAt": "2026-11-29T15:29:27.374Z"
+    },
+    {
+      "id": "wiki:Sajeev John",
+      "type": "wikipedia",
+      "label": "Sajeev John",
+      "url": "https://en.wikipedia.org/wiki/Sajeev_John",
+      "firstSeenAt": "2026-12-13T21:27:01.350Z"
     }
   ],
   "recentItems": []

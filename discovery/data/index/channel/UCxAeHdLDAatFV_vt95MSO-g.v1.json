@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCxAeHdLDAatFV_vt95MSO-g",
   "title": "AFL",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_n6OKOjbBFoEFTsFb5BqySUAoGcfnbl56BtW9kjVpBcQJ0X=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 2.53,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "2015 AFL Mark of the Year",
       "url": "https://en.wikipedia.org/wiki/2015_AFL_Mark_of_the_Year",
       "firstSeenAt": "2026-12-08T18:16:09.660Z"
+    },
+    {
+      "id": "wiki:AFL Draft Combine",
+      "type": "wikipedia",
+      "label": "AFL Draft Combine",
+      "url": "https://en.wikipedia.org/wiki/AFL_Draft_Combine",
+      "firstSeenAt": "2026-12-13T21:27:01.351Z"
     }
   ],
   "recentItems": []

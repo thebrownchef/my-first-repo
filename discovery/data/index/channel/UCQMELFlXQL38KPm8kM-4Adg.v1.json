@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCQMELFlXQL38KPm8kM-4Adg",
   "title": "Jay Leno's Garage",
   "thumb": "https://yt3.ggpht.com/E8nM-FEvMMcf0JOxhamilnX-oiKrtU0IEFGPY8M7dw_DOmAc2IYHE0sJNQtOBu-WKNwbCemK=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.24,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Ogden H. Hammond",
       "url": "https://en.wikipedia.org/wiki/Ogden_H._Hammond",
       "firstSeenAt": "2026-12-12T22:03:59.515Z"
+    },
+    {
+      "id": "wiki:Victoria Vetri",
+      "type": "wikipedia",
+      "label": "Victoria Vetri",
+      "url": "https://en.wikipedia.org/wiki/Victoria_Vetri",
+      "firstSeenAt": "2026-12-13T21:27:03.522Z"
     }
   ],
   "recentItems": []

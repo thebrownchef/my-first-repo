@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCN5dSZVxZtDULZ-ogtbEh4Q",
   "title": "Wale",
   "thumb": "https://yt3.ggpht.com/t0GacvYk6if42BQaJv5WCYXdDaLRMZv7BEPPauGParcPicwnjicbhyBYOSVxoARzhpS4jDDI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "MMG",
       "url": "https://www.youtube.com/channel/UCZ4lL740aLgbW9-bbfK1diA",
       "firstSeenAt": "2026-10-24T10:55:03.283Z"
+    },
+    {
+      "id": "wiki:The Matrimony (song)",
+      "type": "wikipedia",
+      "label": "The Matrimony (song)",
+      "url": "https://en.wikipedia.org/wiki/The_Matrimony_(song)",
+      "firstSeenAt": "2026-12-13T21:27:01.350Z"
     }
   ],
   "recentItems": []

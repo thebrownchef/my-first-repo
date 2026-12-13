@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UC7ULQB0DaDTlG0XTvzYEOcA",
   "title": "Natheer khlaif Gharaibeh",
   "thumb": "https://yt3.ggpht.com/yLZR7Sq5Mk7a4TB0dMcor3UnEr7BW9fi9_cS8gY5V9zLs4ooCX_21BBo-mjyzUv6XtSlCtchtw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Duba, Saudi Arabia",
       "url": "https://en.wikipedia.org/wiki/Duba%2C_Saudi_Arabia",
       "firstSeenAt": "2026-12-09T20:50:41.503Z"
+    },
+    {
+      "id": "wiki:Tell Mar Elias",
+      "type": "wikipedia",
+      "label": "Tell Mar Elias",
+      "url": "https://en.wikipedia.org/wiki/Tell_Mar_Elias",
+      "firstSeenAt": "2026-12-13T21:27:01.350Z"
     }
   ],
   "recentItems": []

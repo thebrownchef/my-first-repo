@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCoxcjq-8xIDTYp3uz647V5A",
   "title": "Numberphile",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nmbQSAGKk1OZCBBf_sPJqLoFfYOVDWRDzALocBjGQtHeI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 24,
-  "distinctSourceCount": 24,
+  "score": 25,
+  "distinctSourceCount": 25,
   "hop": 0,
   "uploadsPerDay": 0.15,
   "sources": [
@@ -176,6 +176,13 @@
       "label": "Lychrel number",
       "url": "https://en.wikipedia.org/wiki/Lychrel_number",
       "firstSeenAt": "2026-12-12T22:04:03.211Z"
+    },
+    {
+      "id": "wiki:Monad (nonstandard analysis)",
+      "type": "wikipedia",
+      "label": "Monad (nonstandard analysis)",
+      "url": "https://en.wikipedia.org/wiki/Monad_(nonstandard_analysis)",
+      "firstSeenAt": "2026-12-13T21:27:03.521Z"
     }
   ],
   "recentItems": [

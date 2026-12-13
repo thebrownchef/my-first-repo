@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCCcVQKtF8zHVQoTJt8NNMJA",
   "title": "AfterBuzz TV",
   "thumb": "https://yt3.ggpht.com/u8UAzL-SDd26jLZuCJNcx8c4TrYY9-kfF4tRVEO5mgtcvT8a2M3OKQ5ga8bx9mmSfa57TtgX=s88-c-k-c0x00ffffff-no-rj",
-  "score": 123,
-  "distinctSourceCount": 123,
+  "score": 125,
+  "distinctSourceCount": 125,
   "hop": 1,
   "uploadsPerDay": 4.46,
   "sources": [
@@ -869,6 +869,20 @@
       "label": "American Skyper",
       "url": "https://en.wikipedia.org/wiki/American_Skyper",
       "firstSeenAt": "2026-12-12T22:04:01.377Z"
+    },
+    {
+      "id": "wiki:Chandler Massey",
+      "type": "wikipedia",
+      "label": "Chandler Massey",
+      "url": "https://en.wikipedia.org/wiki/Chandler_Massey",
+      "firstSeenAt": "2026-12-13T21:27:03.521Z"
+    },
+    {
+      "id": "wiki:Kirk Thornton",
+      "type": "wikipedia",
+      "label": "Kirk Thornton",
+      "url": "https://en.wikipedia.org/wiki/Kirk_Thornton",
+      "firstSeenAt": "2026-12-13T21:27:03.521Z"
     }
   ],
   "recentItems": [

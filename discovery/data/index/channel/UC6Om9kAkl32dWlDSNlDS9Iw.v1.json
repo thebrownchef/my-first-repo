@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UC6Om9kAkl32dWlDSNlDS9Iw",
   "title": "DEFCONConference",
   "thumb": "https://yt3.ggpht.com/X8ib6tmLxiuvmGCtDVBtSQKX9EY0zPB5o-NURCPc_uZSQXfFqF6FyRrQ7OkMHR35KldBLJ0AKeY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 1.01,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Dark Mail Alliance",
       "url": "https://en.wikipedia.org/wiki/Dark_Mail_Alliance",
       "firstSeenAt": "2026-12-10T22:33:53.141Z"
+    },
+    {
+      "id": "wiki:Lavabit",
+      "type": "wikipedia",
+      "label": "Lavabit",
+      "url": "https://en.wikipedia.org/wiki/Lavabit",
+      "firstSeenAt": "2026-12-13T21:27:03.522Z"
     }
   ],
   "recentItems": []

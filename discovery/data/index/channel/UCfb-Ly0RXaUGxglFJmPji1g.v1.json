@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCfb-Ly0RXaUGxglFJmPji1g",
   "title": "Warner Music Japan",
   "thumb": "https://yt3.ggpht.com/Ci65MZ0vW_N-FTskkQ76g-V-CZ-tKe7yQVv2Umvd6UfBc6_zsSM8-Kq-iQ5BCNQ6mvwfvQsk7Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.42,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Tsukematsukeru",
       "url": "https://en.wikipedia.org/wiki/Tsukematsukeru",
       "firstSeenAt": "2026-12-06T15:36:28.726Z"
+    },
+    {
+      "id": "wiki:White (CNBLUE song)",
+      "type": "wikipedia",
+      "label": "White (CNBLUE song)",
+      "url": "https://en.wikipedia.org/wiki/White_(CNBLUE_song)",
+      "firstSeenAt": "2026-12-13T21:27:06.016Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UCfIXdjDQH9Fau7y99_Orpjw",
   "title": "Gorillaz",
   "thumb": "https://yt3.ggpht.com/4dzF1bVcaSuwNOsa63GprfaUnpmkCecoS9NYUM_QHIRwcpxfTUtZdAVAa5ic45Wh7kXPwl7y8g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "5/4 (song)",
       "url": "https://en.wikipedia.org/wiki/5%2F4_(song)",
       "firstSeenAt": "2026-11-05T14:35:30.322Z"
+    },
+    {
+      "id": "wiki:Stylo (song)",
+      "type": "wikipedia",
+      "label": "Stylo (song)",
+      "url": "https://en.wikipedia.org/wiki/Stylo_(song)",
+      "firstSeenAt": "2026-12-13T21:27:03.522Z"
     }
   ],
   "recentItems": []

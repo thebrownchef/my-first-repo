@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UC0sL86jDLgs2fGRD-XBnPQA",
   "title": "50CentVEVO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nUT2Zpl79457QkI-Fz0L-6_riVXpZFyZHQuMUllM56TYQV=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 1,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "Pilot (song)",
       "url": "https://en.wikipedia.org/wiki/Pilot_(song)",
       "firstSeenAt": "2026-11-07T12:56:33.840Z"
+    },
+    {
+      "id": "wiki:Smoke (50 Cent song)",
+      "type": "wikipedia",
+      "label": "Smoke (50 Cent song)",
+      "url": "https://en.wikipedia.org/wiki/Smoke_(50_Cent_song)",
+      "firstSeenAt": "2026-12-13T21:27:03.522Z"
     }
   ],
   "recentItems": []

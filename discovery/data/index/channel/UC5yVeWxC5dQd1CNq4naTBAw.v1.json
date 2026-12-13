@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:05:19.240Z",
+  "generatedAt": "2026-12-13T21:28:19.795Z",
   "id": "UC5yVeWxC5dQd1CNq4naTBAw",
   "title": "TROPFEST",
   "thumb": "https://yt3.ggpht.com/ESYAiBKoEEfmtAOPuqjHOeitZ4rjROUtniIFrzLq3VyicdwK-ZtpJCvFCY-QKWa-bXamgmTShb8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Cargo (2013 film)",
       "url": "https://en.wikipedia.org/wiki/Cargo_(2013_film)",
       "firstSeenAt": "2026-11-27T16:35:52.950Z"
+    },
+    {
+      "id": "wiki:Western Union Short Film Competition",
+      "type": "wikipedia",
+      "label": "Western Union Short Film Competition",
+      "url": "https://en.wikipedia.org/wiki/Western_Union_Short_Film_Competition",
+      "firstSeenAt": "2026-12-13T21:27:01.350Z"
     }
   ],
   "recentItems": []
