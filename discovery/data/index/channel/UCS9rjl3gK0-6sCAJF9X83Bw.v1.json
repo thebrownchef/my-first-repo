@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCS9rjl3gK0-6sCAJF9X83Bw",
   "title": "mymusicfootage",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kRksjuHKMddMwkNBWwVWbLygkWNDE_0h3TwqLi2xg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.32,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Monkey Business (Black Eyed Peas album)",
       "url": "https://en.wikipedia.org/wiki/Monkey_Business_(Black_Eyed_Peas_album)",
       "firstSeenAt": "2026-08-31T13:44:53.294Z"
+    },
+    {
+      "id": "wiki:OPM (band)",
+      "type": "wikipedia",
+      "label": "OPM (band)",
+      "url": "https://en.wikipedia.org/wiki/OPM_(band)",
+      "firstSeenAt": "2026-12-15T01:31:09.458Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCAXR2zenCwvRIyQd9ydtfaA",
   "title": "Beyond The Trailer",
   "thumb": "https://yt3.ggpht.com/NR27dFrTZWnS2es2oxUiZ1KsZtC46USC7mJ7e7ryBQxTWvrR9kfjRrZxFSKfN4Y_FiA8FLkjEw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 1.26,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "t",
       "url": "https://www.youtube.com/channel/UCgNY34evarGdcS9nqIutfsQ",
       "firstSeenAt": "2026-09-24T11:42:44.809Z"
+    },
+    {
+      "id": "channel:UCL4NqoTi6xcQT4IzUzBwsLg",
+      "type": "channel",
+      "label": "TVLine",
+      "url": "https://www.youtube.com/channel/UCL4NqoTi6xcQT4IzUzBwsLg",
+      "firstSeenAt": "2026-12-15T01:31:28.587Z"
     }
   ],
   "recentItems": []

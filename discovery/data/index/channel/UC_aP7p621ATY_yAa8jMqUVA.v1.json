@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UC_aP7p621ATY_yAa8jMqUVA",
   "title": "NASA Video",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mAavC7uPluTw_kro_ji26VOxzjsQ6FFnAdtaFi6mmJu8A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 2,
   "uploadsPerDay": 2.17,
   "sources": [
@@ -57,6 +57,20 @@
       "label": "Hillary Montes",
       "url": "https://en.wikipedia.org/wiki/Hillary_Montes",
       "firstSeenAt": "2026-12-10T22:33:53.141Z"
+    },
+    {
+      "id": "wiki:2015 in science",
+      "type": "wikipedia",
+      "label": "2015 in science",
+      "url": "https://en.wikipedia.org/wiki/2015_in_science",
+      "firstSeenAt": "2026-12-15T01:31:13.370Z"
+    },
+    {
+      "id": "wiki:Perchlorate",
+      "type": "wikipedia",
+      "label": "Perchlorate",
+      "url": "https://en.wikipedia.org/wiki/Perchlorate",
+      "firstSeenAt": "2026-12-15T01:31:13.371Z"
     }
   ],
   "recentItems": []

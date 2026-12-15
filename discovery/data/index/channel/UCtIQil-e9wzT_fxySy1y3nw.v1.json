@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCtIQil-e9wzT_fxySy1y3nw",
   "title": "Harold Channer",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mN5O1wu72LNB-kKZZLV9tcAtvpxum9EM_d5vH6rpgVEg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.2,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Mayer Schiller",
       "url": "https://en.wikipedia.org/wiki/Mayer_Schiller",
       "firstSeenAt": "2026-11-22T14:30:52.629Z"
+    },
+    {
+      "id": "wiki:Florence M. Rice",
+      "type": "wikipedia",
+      "label": "Florence M. Rice",
+      "url": "https://en.wikipedia.org/wiki/Florence_M._Rice",
+      "firstSeenAt": "2026-12-15T01:31:09.459Z"
     }
   ],
   "recentItems": []

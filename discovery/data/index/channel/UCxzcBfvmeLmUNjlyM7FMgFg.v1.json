@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCxzcBfvmeLmUNjlyM7FMgFg",
   "title": "Larry King",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lkk5TV7J0uPiO6B3AkcuM15ju1n3WtQLxZx4ulQTgzEChN=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 1.32,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Josh Robert Thompson",
       "url": "https://en.wikipedia.org/wiki/Josh_Robert_Thompson",
       "firstSeenAt": "2026-11-23T18:00:27.573Z"
+    },
+    {
+      "id": "wiki:Women in Buddhism",
+      "type": "wikipedia",
+      "label": "Women in Buddhism",
+      "url": "https://en.wikipedia.org/wiki/Women_in_Buddhism",
+      "firstSeenAt": "2026-12-15T01:31:11.219Z"
     }
   ],
   "recentItems": []

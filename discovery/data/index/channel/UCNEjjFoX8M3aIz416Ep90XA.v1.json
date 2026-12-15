@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCNEjjFoX8M3aIz416Ep90XA",
   "title": "RealVIXX",
   "thumb": "https://yt3.ggpht.com/LFb9ASGazGZ8hIJE7r3GvFT_5EE2cD8N6tza3VNdPrbsxHEWMwhf50fCM1TQn9sP5EjYoC-Xjv8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
-  "hop": 1,
+  "score": 11,
+  "distinctSourceCount": 11,
+  "hop": 0,
   "uploadsPerDay": 0.18,
   "sources": [
     {
@@ -78,6 +78,13 @@
       "label": "Y.Bird from Jellyfish Island",
       "url": "https://en.wikipedia.org/wiki/Y.Bird_from_Jellyfish_Island",
       "firstSeenAt": "2026-12-13T21:27:03.522Z"
+    },
+    {
+      "id": "wiki:VIXX videography",
+      "type": "wikipedia",
+      "label": "VIXX videography",
+      "url": "https://en.wikipedia.org/wiki/VIXX_videography",
+      "firstSeenAt": "2026-12-15T01:31:09.851Z"
     }
   ],
   "recentItems": []

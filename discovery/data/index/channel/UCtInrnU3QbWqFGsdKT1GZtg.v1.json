@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCtInrnU3QbWqFGsdKT1GZtg",
   "title": "FIBA Basketball",
   "thumb": "https://yt3.ggpht.com/J09pwEf655991JjUDUvEqBb24t5oYoLeihQ0FL9AP06KEo-w58J8v8AgxiCVIky_I5J4Ly19=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 6.53,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Syla Swords",
       "url": "https://en.wikipedia.org/wiki/Syla_Swords",
       "firstSeenAt": "2026-12-12T22:04:09.584Z"
+    },
+    {
+      "id": "wiki:Lithuania men's national basketball team",
+      "type": "wikipedia",
+      "label": "Lithuania men's national basketball team",
+      "url": "https://en.wikipedia.org/wiki/Lithuania_men's_national_basketball_team",
+      "firstSeenAt": "2026-12-15T01:31:09.459Z"
     }
   ],
   "recentItems": []

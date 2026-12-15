@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCfinHjS88WlaWJSLiXU-aWQ",
   "title": "Imagination Strikes",
   "thumb": "https://yt3.ggpht.com/iNieiOGhu_17ecDa1EbLoTR3bTr2CvBV4pG2oiafWCrkuh_jHv3vXVLQuKYZsryPzdKaMB8G=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "Granville Brothers Aircraft",
       "url": "https://en.wikipedia.org/wiki/Granville_Brothers_Aircraft",
       "firstSeenAt": "2026-12-12T22:04:03.211Z"
+    },
+    {
+      "id": "wiki:1940 Brocklesby mid-air collision",
+      "type": "wikipedia",
+      "label": "1940 Brocklesby mid-air collision",
+      "url": "https://en.wikipedia.org/wiki/1940_Brocklesby_mid-air_collision",
+      "firstSeenAt": "2026-12-15T01:31:13.370Z"
     }
   ],
   "recentItems": []

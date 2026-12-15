@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCzWMG-r8FbwDUyiAD9cvnDg",
   "title": "Bar-Ilan University - אוניברסיטת בר-אילן",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_n--LSrYImqtSUFh04uYleFpeB-V7oTddEmbIAQi_hyb4M=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 1.05,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Shai Halevi",
       "url": "https://en.wikipedia.org/wiki/Shai_Halevi",
       "firstSeenAt": "2026-11-27T16:35:50.155Z"
+    },
+    {
+      "id": "wiki:Baruch Barzel",
+      "type": "wikipedia",
+      "label": "Baruch Barzel",
+      "url": "https://en.wikipedia.org/wiki/Baruch_Barzel",
+      "firstSeenAt": "2026-12-15T01:31:09.459Z"
     }
   ],
   "recentItems": []

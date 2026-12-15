@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCFDK0ZCVRprustm-iGpmhJg",
   "title": "Some folk",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_n4c0DigAKm--L5r_n2yswHC85omJTVmXnniynXr8Y6sQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -85,6 +85,27 @@
       "label": "A830 road",
       "url": "https://en.wikipedia.org/wiki/A830_road",
       "firstSeenAt": "2026-12-10T22:33:48.474Z"
+    },
+    {
+      "id": "wiki:The British Grenadiers",
+      "type": "wikipedia",
+      "label": "The British Grenadiers",
+      "url": "https://en.wikipedia.org/wiki/The_British_Grenadiers",
+      "firstSeenAt": "2026-12-15T01:31:11.219Z"
+    },
+    {
+      "id": "wiki:Irish Guards",
+      "type": "wikipedia",
+      "label": "Irish Guards",
+      "url": "https://en.wikipedia.org/wiki/Irish_Guards",
+      "firstSeenAt": "2026-12-15T01:31:11.219Z"
+    },
+    {
+      "id": "wiki:Garryowen (air)",
+      "type": "wikipedia",
+      "label": "Garryowen (air)",
+      "url": "https://en.wikipedia.org/wiki/Garryowen_(air)",
+      "firstSeenAt": "2026-12-15T01:31:11.219Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCQMELFlXQL38KPm8kM-4Adg",
   "title": "Jay Leno's Garage",
   "thumb": "https://yt3.ggpht.com/E8nM-FEvMMcf0JOxhamilnX-oiKrtU0IEFGPY8M7dw_DOmAc2IYHE0sJNQtOBu-WKNwbCemK=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.24,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Victoria Vetri",
       "url": "https://en.wikipedia.org/wiki/Victoria_Vetri",
       "firstSeenAt": "2026-12-13T21:27:03.522Z"
+    },
+    {
+      "id": "wiki:Lynsi Snyder",
+      "type": "wikipedia",
+      "label": "Lynsi Snyder",
+      "url": "https://en.wikipedia.org/wiki/Lynsi_Snyder",
+      "firstSeenAt": "2026-12-15T01:31:09.459Z"
     }
   ],
   "recentItems": []

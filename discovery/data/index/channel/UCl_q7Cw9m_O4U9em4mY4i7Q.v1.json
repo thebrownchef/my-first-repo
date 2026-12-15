@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCl_q7Cw9m_O4U9em4mY4i7Q",
   "title": "ReiganVEVO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l29FsVTHqJif_GPY92Md26Qc71DQqpmiEZzt59rl5o7Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Reigan Derry",
       "url": "https://en.wikipedia.org/wiki/Reigan_Derry",
       "firstSeenAt": "2026-11-26T16:50:49.970Z"
+    },
+    {
+      "id": "wiki:Feels Like Heaven (Reigan Derry song)",
+      "type": "wikipedia",
+      "label": "Feels Like Heaven (Reigan Derry song)",
+      "url": "https://en.wikipedia.org/wiki/Feels_Like_Heaven_(Reigan_Derry_song)",
+      "firstSeenAt": "2026-12-15T01:31:09.459Z"
     }
   ],
   "recentItems": []

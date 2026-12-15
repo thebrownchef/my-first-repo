@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCg_JwOXFtu3iEtbr4ttXm9g",
   "title": "PlayStation Europe",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k8IbowrU-zpk1MOdHegH5yHiBCeh_sifQufdqaJ56iU6I=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 2,
   "uploadsPerDay": 0.95,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Bruce Straley",
       "url": "https://en.wikipedia.org/wiki/Bruce_Straley",
       "firstSeenAt": "2026-12-09T20:50:43.843Z"
+    },
+    {
+      "id": "wiki:The Last of Us (video game)",
+      "type": "wikipedia",
+      "label": "The Last of Us (video game)",
+      "url": "https://en.wikipedia.org/wiki/The_Last_of_Us_(video_game)",
+      "firstSeenAt": "2026-12-15T01:31:09.459Z"
     }
   ],
   "recentItems": []

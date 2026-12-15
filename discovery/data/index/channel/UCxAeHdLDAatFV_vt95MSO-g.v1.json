@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCxAeHdLDAatFV_vt95MSO-g",
   "title": "AFL",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_n6OKOjbBFoEFTsFb5BqySUAoGcfnbl56BtW9kjVpBcQJ0X=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 2.53,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "AFL Draft Combine",
       "url": "https://en.wikipedia.org/wiki/AFL_Draft_Combine",
       "firstSeenAt": "2026-12-13T21:27:01.351Z"
+    },
+    {
+      "id": "wiki:Goal of the Year (AFL)",
+      "type": "wikipedia",
+      "label": "Goal of the Year (AFL)",
+      "url": "https://en.wikipedia.org/wiki/Goal_of_the_Year_(AFL)",
+      "firstSeenAt": "2026-12-15T01:31:13.370Z"
     }
   ],
   "recentItems": []

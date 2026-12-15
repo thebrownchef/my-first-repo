@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCddem5RlB3bQe99wyY49g0g",
   "title": "PeriscopeFilm",
   "thumb": "https://yt3.ggpht.com/Z3ce3koMksEVi7oZLNaPHPIOz5WXD0WAoybjeuwSZVG254OiCRl8oGAKyucf-PtcHCtWeI0UpQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 1.86,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Professional Medical Film",
       "url": "https://en.wikipedia.org/wiki/Professional_Medical_Film",
       "firstSeenAt": "2026-12-12T22:03:59.513Z"
+    },
+    {
+      "id": "wiki:History of Eglin Air Force Base",
+      "type": "wikipedia",
+      "label": "History of Eglin Air Force Base",
+      "url": "https://en.wikipedia.org/wiki/History_of_Eglin_Air_Force_Base",
+      "firstSeenAt": "2026-12-15T01:31:11.219Z"
     }
   ],
   "recentItems": []

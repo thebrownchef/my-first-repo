@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCGp4u0WHLsK8OAxnvwiTyhA",
   "title": "British Pathé",
   "thumb": "https://yt3.ggpht.com/_x4OxZHFyys6g3HZ5S-KBZ4s82W5jO2p8KhmqL1KwU9qjiJJLN2Ovg9RVc9GzD1O3K01Ujl4lDQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 100,
-  "distinctSourceCount": 100,
+  "score": 101,
+  "distinctSourceCount": 101,
   "hop": 0,
   "uploadsPerDay": 12.67,
   "sources": [
@@ -708,6 +708,13 @@
       "label": "Farnborough Airshow crash",
       "url": "https://en.wikipedia.org/wiki/Farnborough_Airshow_crash",
       "firstSeenAt": "2026-12-12T22:04:03.211Z"
+    },
+    {
+      "id": "wiki:German submarine U-843",
+      "type": "wikipedia",
+      "label": "German submarine U-843",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-843",
+      "firstSeenAt": "2026-12-15T01:31:13.370Z"
     }
   ],
   "recentItems": [

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "id": "UCNKTLrfQJzpH-cyOu3snbVA",
+  "title": "Docker TV",
+  "thumb": "https://yt3.ggpht.com/uo0p0Y9o4a17sj2WD2a1R5aWVxRfRaEQazMNTiLGn75Lx4pHHa7Y2m5NX-ImESyF3edMtQVO=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 1,
+  "uploadsPerDay": 1.62,
+  "sources": [
+    {
+      "id": "channel:UCxAeHdLDAatFV_vt95MSO-g",
+      "type": "channel",
+      "label": "AFL",
+      "url": "https://www.youtube.com/channel/UCxAeHdLDAatFV_vt95MSO-g",
+      "firstSeenAt": "2026-10-29T12:56:37.710Z"
+    },
+    {
+      "id": "wiki:Luke McPharlin",
+      "type": "wikipedia",
+      "label": "Luke McPharlin",
+      "url": "https://en.wikipedia.org/wiki/Luke_McPharlin",
+      "firstSeenAt": "2026-12-15T01:31:13.370Z"
+    }
+  ],
+  "recentItems": []
+}

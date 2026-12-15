@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCHq777_waKMJw6SZdABmyaA",
   "title": "British Movietone",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_niuR7N4BLMMzZ1rA1tQZL_GU7gaxDG2DWnnjcAC29JVw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 0,
   "uploadsPerDay": 12.38,
   "sources": [
@@ -99,6 +99,13 @@
       "label": "Alan Howland",
       "url": "https://en.wikipedia.org/wiki/Alan_Howland",
       "firstSeenAt": "2026-12-12T22:04:03.210Z"
+    },
+    {
+      "id": "wiki:Calutron",
+      "type": "wikipedia",
+      "label": "Calutron",
+      "url": "https://en.wikipedia.org/wiki/Calutron",
+      "firstSeenAt": "2026-12-15T01:31:13.370Z"
     }
   ],
   "recentItems": []

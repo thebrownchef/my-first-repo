@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCUmC7gXciukRv73CQRQ5QGQ",
   "title": "BMTHOfficialVEVO",
   "thumb": "https://yt3.ggpht.com/DtwWuhUvK1w3kmOAp7TY9JappfQOE6_V8hOguWketQW66x-ha92H7c2-cZWkNYAd_OXNWUGx=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,20 @@
       "label": "Sleepwalking (Bring Me the Horizon song)",
       "url": "https://en.wikipedia.org/wiki/Sleepwalking_(Bring_Me_the_Horizon_song)",
       "firstSeenAt": "2026-10-21T11:44:40.898Z"
+    },
+    {
+      "id": "wiki:Throne (song)",
+      "type": "wikipedia",
+      "label": "Throne (song)",
+      "url": "https://en.wikipedia.org/wiki/Throne_(song)",
+      "firstSeenAt": "2026-12-15T01:31:09.460Z"
+    },
+    {
+      "id": "wiki:Happy Song (Bring Me the Horizon song)",
+      "type": "wikipedia",
+      "label": "Happy Song (Bring Me the Horizon song)",
+      "url": "https://en.wikipedia.org/wiki/Happy_Song_(Bring_Me_the_Horizon_song)",
+      "firstSeenAt": "2026-12-15T01:31:11.219Z"
     }
   ],
   "recentItems": []

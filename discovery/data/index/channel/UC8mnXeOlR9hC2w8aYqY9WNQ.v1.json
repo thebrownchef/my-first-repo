@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UC8mnXeOlR9hC2w8aYqY9WNQ",
   "title": "Loudwire",
   "thumb": "https://yt3.ggpht.com/0JXycQPdYxRw39oNUgmCAHS6-0of4Owg5XCzDcGqHgwuDDic6LvAjwEjA1m-ZkFxCCkjVWizLA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.74,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Melvins",
       "url": "https://en.wikipedia.org/wiki/Melvins",
       "firstSeenAt": "2026-12-08T18:16:09.659Z"
+    },
+    {
+      "id": "wiki:All That Remains (band)",
+      "type": "wikipedia",
+      "label": "All That Remains (band)",
+      "url": "https://en.wikipedia.org/wiki/All_That_Remains_(band)",
+      "firstSeenAt": "2026-12-15T01:31:11.220Z"
     }
   ],
   "recentItems": []

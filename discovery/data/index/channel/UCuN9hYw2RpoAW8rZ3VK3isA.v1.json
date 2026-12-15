@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCuN9hYw2RpoAW8rZ3VK3isA",
   "title": "NASCAR",
   "thumb": "https://yt3.ggpht.com/Rt-1OC7HgPw4L6jcKdmo_zpu3vgjBPkD-t7JObwFV4EM1PIQigOIjuNEQ5agIb-WNxDFTNNs-qI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 32,
-  "distinctSourceCount": 32,
+  "score": 34,
+  "distinctSourceCount": 34,
   "hop": 0,
   "uploadsPerDay": 4.34,
   "sources": [
@@ -232,6 +232,20 @@
       "label": "2015 Bojangles' Southern 500",
       "url": "https://en.wikipedia.org/wiki/2015_Bojangles'_Southern_500",
       "firstSeenAt": "2026-12-13T21:27:06.017Z"
+    },
+    {
+      "id": "wiki:2015 Federated Auto Parts 400",
+      "type": "wikipedia",
+      "label": "2015 Federated Auto Parts 400",
+      "url": "https://en.wikipedia.org/wiki/2015_Federated_Auto_Parts_400",
+      "firstSeenAt": "2026-12-15T01:31:09.460Z"
+    },
+    {
+      "id": "wiki:2015 myAFibRisk.com 400",
+      "type": "wikipedia",
+      "label": "2015 myAFibRisk.com 400",
+      "url": "https://en.wikipedia.org/wiki/2015_myAFibRisk.com_400",
+      "firstSeenAt": "2026-12-15T01:31:13.370Z"
     }
   ],
   "recentItems": [

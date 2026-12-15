@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UC5iLnYoF4Ryb63YdGD9RfWQ",
   "title": "ABC Australia",
   "thumb": "https://yt3.ggpht.com/c6Z71VoR6C7DRXkFE73ajGfjSOfl6kMvqtc4NLQiURHc9_YJ8GvOVX7TWLA2DgM-RgAwtAQq9A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.72,
   "sources": [
@@ -29,6 +29,20 @@
       "label": "ABC中文",
       "url": "https://www.youtube.com/channel/UC6Sq_majkP19J5YGjhMndtg",
       "firstSeenAt": "2026-10-13T14:08:27.132Z"
+    },
+    {
+      "id": "wiki:Droving",
+      "type": "wikipedia",
+      "label": "Droving",
+      "url": "https://en.wikipedia.org/wiki/Droving",
+      "firstSeenAt": "2026-12-15T01:31:11.219Z"
+    },
+    {
+      "id": "wiki:Drover (Australian)",
+      "type": "wikipedia",
+      "label": "Drover (Australian)",
+      "url": "https://en.wikipedia.org/wiki/Drover_(Australian)",
+      "firstSeenAt": "2026-12-15T01:31:11.219Z"
     }
   ],
   "recentItems": []

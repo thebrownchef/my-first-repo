@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCQ4igMzWw0NDcFnbX037byA",
   "title": "LEGO Little Ones",
   "thumb": "https://yt3.ggpht.com/6NsEySQp9xe2xd4bmLVnaAbSHc0trw_5KC67XJdUj4ZYY3aUYu3rCzvtkezHnKTu3Pv-jwfLKg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.34,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "The LEGO Group",
       "url": "https://www.youtube.com/channel/UCpeX7ds2tTpiRMwga0jUq8g",
       "firstSeenAt": "2026-09-18T11:11:14.635Z"
+    },
+    {
+      "id": "wiki:List of Jake and the Never Land Pirates episodes",
+      "type": "wikipedia",
+      "label": "List of Jake and the Never Land Pirates episodes",
+      "url": "https://en.wikipedia.org/wiki/List_of_Jake_and_the_Never_Land_Pirates_episodes",
+      "firstSeenAt": "2026-12-15T01:31:11.220Z"
     }
   ],
   "recentItems": []

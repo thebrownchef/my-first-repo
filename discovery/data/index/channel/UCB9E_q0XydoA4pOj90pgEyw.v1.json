@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCB9E_q0XydoA4pOj90pgEyw",
   "title": "CHIKARAoffice",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mdsnBYk61Jvml7z53OHcppfJ4K5eYBdpMWt-fSattsOA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Hallowicked",
       "url": "https://en.wikipedia.org/wiki/Hallowicked",
       "firstSeenAt": "2026-12-02T02:16:54.872Z"
+    },
+    {
+      "id": "wiki:Dalton Castle (wrestler)",
+      "type": "wikipedia",
+      "label": "Dalton Castle (wrestler)",
+      "url": "https://en.wikipedia.org/wiki/Dalton_Castle_(wrestler)",
+      "firstSeenAt": "2026-12-15T01:31:11.219Z"
     }
   ],
   "recentItems": []

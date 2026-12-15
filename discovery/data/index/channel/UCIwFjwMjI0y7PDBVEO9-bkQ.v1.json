@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCIwFjwMjI0y7PDBVEO9-bkQ",
   "title": "Justin Bieber",
   "thumb": "https://yt3.ggpht.com/4Mz5el_eyeB5cBod2jHMV-CC3fYiuSmDuCT9A9tGyYh03KQyVdrP04KYYMttZItBCtn4kfef=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Justin Bieber's Believe",
       "url": "https://en.wikipedia.org/wiki/Justin_Bieber's_Believe",
       "firstSeenAt": "2026-11-03T14:08:01.517Z"
+    },
+    {
+      "id": "wiki:Justin Bieber: Never Say Never",
+      "type": "wikipedia",
+      "label": "Justin Bieber: Never Say Never",
+      "url": "https://en.wikipedia.org/wiki/Justin_Bieber%3A_Never_Say_Never",
+      "firstSeenAt": "2026-12-15T01:31:13.370Z"
     }
   ],
   "recentItems": []

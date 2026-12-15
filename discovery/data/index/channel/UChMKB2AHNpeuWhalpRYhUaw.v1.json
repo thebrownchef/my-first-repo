@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UChMKB2AHNpeuWhalpRYhUaw",
   "title": "RiseAgainstVEVO",
   "thumb": "https://yt3.ggpht.com/lqr70vzFWQqYcaBQJiL3lP45tK0xz88IRFqjLH1hjUihyKhHdCo_EqbySLZMCo5VyHy377jlVQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Satellite (Rise Against song)",
       "url": "https://en.wikipedia.org/wiki/Satellite_(Rise_Against_song)",
       "firstSeenAt": "2026-10-06T13:16:11.490Z"
+    },
+    {
+      "id": "wiki:Help Is on the Way",
+      "type": "wikipedia",
+      "label": "Help Is on the Way",
+      "url": "https://en.wikipedia.org/wiki/Help_Is_on_the_Way",
+      "firstSeenAt": "2026-12-15T01:31:13.370Z"
     }
   ],
   "recentItems": []

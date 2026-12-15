@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UC0JB7TSe49lg56u6qH8y_MQ",
   "title": "GDC Festival of Gaming",
   "thumb": "https://yt3.ggpht.com/NaDQ9gwajt-Vv8l_yI_Blqs6IwKb-xr6ou_tPNuVwgjT0rAX8Oz35mKKiB5V2qvd3JSMPfxF=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.48,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "The Legend of Zelda: The Wind Waker",
       "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_The_Wind_Waker",
       "firstSeenAt": "2026-08-31T13:44:47.156Z"
+    },
+    {
+      "id": "wiki:Guilty Gear Xrd",
+      "type": "wikipedia",
+      "label": "Guilty Gear Xrd",
+      "url": "https://en.wikipedia.org/wiki/Guilty_Gear_Xrd",
+      "firstSeenAt": "2026-12-15T01:31:09.459Z"
     }
   ],
   "recentItems": []

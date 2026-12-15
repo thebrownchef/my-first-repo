@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCVyik4cnxEmbefInU7JnWyw",
   "title": "Edmonton Journal",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nTQ2LEGj95d-IrnVvHDolKE2WMPKyl3sbIv_iNno4qMac=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 1.73,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "National Post",
       "url": "https://www.youtube.com/channel/UC5Vzc-I--guzURose4X6lKQ",
       "firstSeenAt": "2026-10-30T12:50:41.138Z"
+    },
+    {
+      "id": "wiki:Matt Alaeddine",
+      "type": "wikipedia",
+      "label": "Matt Alaeddine",
+      "url": "https://en.wikipedia.org/wiki/Matt_Alaeddine",
+      "firstSeenAt": "2026-12-15T01:31:13.371Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UC_Dm4o5UrbPr2uvM7VPUR6g",
   "title": "4Minute 포미닛(Official YouTube Channel)",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lnJ9_THPylTRRgEWoMP31aix-BRY4Dpkp6coPR0YxXOj8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -64,6 +64,20 @@
       "label": "Best of 4Minute",
       "url": "https://en.wikipedia.org/wiki/Best_of_4Minute",
       "firstSeenAt": "2026-12-06T15:36:24.336Z"
+    },
+    {
+      "id": "wiki:A+ (EP)",
+      "type": "wikipedia",
+      "label": "A+ (EP)",
+      "url": "https://en.wikipedia.org/wiki/A%2B_(EP)",
+      "firstSeenAt": "2026-12-15T01:31:13.370Z"
+    },
+    {
+      "id": "wiki:Hyuna discography",
+      "type": "wikipedia",
+      "label": "Hyuna discography",
+      "url": "https://en.wikipedia.org/wiki/Hyuna_discography",
+      "firstSeenAt": "2026-12-15T01:31:13.371Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCJ6q9Ie29ajGqKApbLqfBOg",
   "title": "Black Hat",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mwQESLMp5tK6oTmV2NHuMpu3jnw2292wfNcPJPDnijqNg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.66,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "USB flash drive security",
       "url": "https://en.wikipedia.org/wiki/USB_flash_drive_security",
       "firstSeenAt": "2026-11-19T15:41:25.824Z"
+    },
+    {
+      "id": "wiki:Juice jacking",
+      "type": "wikipedia",
+      "label": "Juice jacking",
+      "url": "https://en.wikipedia.org/wiki/Juice_jacking",
+      "firstSeenAt": "2026-12-15T01:31:13.370Z"
     }
   ],
   "recentItems": []

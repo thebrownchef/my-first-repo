@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCsooa4yRKGN_zEE8iknghZA",
   "title": "TED-Ed",
   "thumb": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 1,
   "uploadsPerDay": 0.42,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "Accuracy and precision",
       "url": "https://en.wikipedia.org/wiki/Accuracy_and_precision",
       "firstSeenAt": "2026-12-13T21:27:06.017Z"
+    },
+    {
+      "id": "wiki:Gyotaku",
+      "type": "wikipedia",
+      "label": "Gyotaku",
+      "url": "https://en.wikipedia.org/wiki/Gyotaku",
+      "firstSeenAt": "2026-12-15T01:31:11.219Z"
     }
   ],
   "recentItems": []

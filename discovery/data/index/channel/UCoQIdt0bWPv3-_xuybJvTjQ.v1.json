@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCoQIdt0bWPv3-_xuybJvTjQ",
   "title": "woolliment",
   "thumb": "https://yt3.ggpht.com/jf2nwkavgbYjogGSQeOBAApe0RX5-eTzLZHaUAhh7aqqjV0LZvcBt5C4NTNQIdrW1KIZ2RWj=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 0.17,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "27 (EP)",
       "url": "https://en.wikipedia.org/wiki/27_(EP)",
       "firstSeenAt": "2026-12-07T19:10:46.815Z"
+    },
+    {
+      "id": "wiki:Lovelyz8",
+      "type": "wikipedia",
+      "label": "Lovelyz8",
+      "url": "https://en.wikipedia.org/wiki/Lovelyz8",
+      "firstSeenAt": "2026-12-15T01:31:13.370Z"
     }
   ],
   "recentItems": []

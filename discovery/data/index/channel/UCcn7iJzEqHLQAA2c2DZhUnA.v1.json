@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCcn7iJzEqHLQAA2c2DZhUnA",
   "title": "MI Abaga",
   "thumb": "https://yt3.ggpht.com/qD-28oostNOvJrwuUUYcUYqTPmmZt4jFdV7ERVepCJiyu289fw2A7g_kHpRA_XoZXfGm8eJ4Xw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "King James (M.I song)",
       "url": "https://en.wikipedia.org/wiki/King_James_(M.I_song)",
       "firstSeenAt": "2026-11-20T15:23:46.018Z"
+    },
+    {
+      "id": "channel:UCaW8ucrPhEFn7nCAc8y66DA",
+      "type": "channel",
+      "label": "Nosa Omoregie - Music",
+      "url": "https://www.youtube.com/channel/UCaW8ucrPhEFn7nCAc8y66DA",
+      "firstSeenAt": "2026-12-15T01:31:34.308Z"
     }
   ],
   "recentItems": []

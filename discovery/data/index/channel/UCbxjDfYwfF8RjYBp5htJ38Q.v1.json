@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCbxjDfYwfF8RjYBp5htJ38Q",
   "title": "Warner Bros. UK & Ireland",
   "thumb": "https://yt3.ggpht.com/Qds12yyDCNfNqfJtFwiRSKRmsZapLj7Mpa8eEXZgruTbE9voCteZ67uoADCyGCMZaMiqg0cl=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.5,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Gareth Edwards (filmmaker)",
       "url": "https://en.wikipedia.org/wiki/Gareth_Edwards_(filmmaker)",
       "firstSeenAt": "2026-12-06T15:36:26.561Z"
+    },
+    {
+      "id": "wiki:Pan (2015 film)",
+      "type": "wikipedia",
+      "label": "Pan (2015 film)",
+      "url": "https://en.wikipedia.org/wiki/Pan_(2015_film)",
+      "firstSeenAt": "2026-12-15T01:31:11.219Z"
     }
   ],
   "recentItems": []

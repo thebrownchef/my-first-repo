@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCBrXaZ0wUw7JwdfrAvAbTUg",
   "title": "Bloodaxe Books",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nMuAW7zBbavUbwUrx2FmVRr39jx5w_y4MANOvG1W4WW7Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Basil Bunting",
       "url": "https://en.wikipedia.org/wiki/Basil_Bunting",
       "firstSeenAt": "2026-11-12T15:08:34.647Z"
+    },
+    {
+      "id": "wiki:Keith Waithe",
+      "type": "wikipedia",
+      "label": "Keith Waithe",
+      "url": "https://en.wikipedia.org/wiki/Keith_Waithe",
+      "firstSeenAt": "2026-12-15T01:31:13.370Z"
     }
   ],
   "recentItems": []

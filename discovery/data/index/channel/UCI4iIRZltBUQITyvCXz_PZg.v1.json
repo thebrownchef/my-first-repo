@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCI4iIRZltBUQITyvCXz_PZg",
   "title": "Jezebel",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_khKzRWq9nYl6DPo05PXrG19n2Bv7G2bVwrGbyD6okBsns=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.15,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "The A.V. Club",
       "url": "https://www.youtube.com/channel/UCsDdQUPa4NvPvf2f00E5zfw",
       "firstSeenAt": "2026-10-18T11:01:11.092Z"
+    },
+    {
+      "id": "wiki:III (JoJo EP)",
+      "type": "wikipedia",
+      "label": "III (JoJo EP)",
+      "url": "https://en.wikipedia.org/wiki/III_(JoJo_EP)",
+      "firstSeenAt": "2026-12-15T01:31:13.370Z"
     }
   ],
   "recentItems": []

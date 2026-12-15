@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCORLbI_fwmG7hxurck_WmIg",
   "title": "Nyhetsmorgon",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_ni_Acw6H2FrRv6PAmcrAD5XVA98kc2rBIY4YgMvZ0cuw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 6.76,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Hans Rosling",
       "url": "https://en.wikipedia.org/wiki/Hans_Rosling",
       "firstSeenAt": "2026-12-13T21:27:03.522Z"
+    },
+    {
+      "id": "channel:UCyRDvl5au7MCMmu6iFUHAPw",
+      "type": "channel",
+      "label": "TV4",
+      "url": "https://www.youtube.com/channel/UCyRDvl5au7MCMmu6iFUHAPw",
+      "firstSeenAt": "2026-12-15T01:31:27.306Z"
     }
   ],
   "recentItems": []

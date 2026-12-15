@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UC1wokY55jTvqWtAPEgJKVMw",
   "title": "Kathryn Klos",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mbKs3S8uYPCAfMuLj-xoNmtPny0ufq85MUlT73gK75NFk=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Thompson Brothers Boat Manufacturing Company",
       "url": "https://en.wikipedia.org/wiki/Thompson_Brothers_Boat_Manufacturing_Company",
       "firstSeenAt": "2026-12-13T21:27:06.016Z"
+    },
+    {
+      "id": "wiki:Old Town Canoe",
+      "type": "wikipedia",
+      "label": "Old Town Canoe",
+      "url": "https://en.wikipedia.org/wiki/Old_Town_Canoe",
+      "firstSeenAt": "2026-12-15T01:31:09.458Z"
     }
   ],
   "recentItems": []

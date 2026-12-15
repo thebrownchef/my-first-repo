@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCar90592NLHF8wMDv1F9tOg",
   "title": "macfound",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lx6ytQYPVq9WipQvSaFEbz9cYVLPelUN2kvqcvr65BUA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -43,6 +43,20 @@
       "label": "David Simon",
       "url": "https://en.wikipedia.org/wiki/David_Simon",
       "firstSeenAt": "2026-12-03T07:09:07.967Z"
+    },
+    {
+      "id": "wiki:Patrick Awuah Jr.",
+      "type": "wikipedia",
+      "label": "Patrick Awuah Jr.",
+      "url": "https://en.wikipedia.org/wiki/Patrick_Awuah_Jr.",
+      "firstSeenAt": "2026-12-15T01:31:13.370Z"
+    },
+    {
+      "id": "wiki:LaToya Ruby Frazier",
+      "type": "wikipedia",
+      "label": "LaToya Ruby Frazier",
+      "url": "https://en.wikipedia.org/wiki/LaToya_Ruby_Frazier",
+      "firstSeenAt": "2026-12-15T01:31:13.371Z"
     }
   ],
   "recentItems": []

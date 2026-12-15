@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCvQECJukTDE2i6aCoMnS-Vg",
   "title": "Big Think",
   "thumb": "https://yt3.ggpht.com/QWMOoT-7-bivHzD5AvaxHtC2aDl6tUjzAlsKsMo98EmOYfUUFpZGkKaDbA555fNqjqklJHeSjGc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 2,
   "uploadsPerDay": 1.4,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Heather Berlin",
       "url": "https://en.wikipedia.org/wiki/Heather_Berlin",
       "firstSeenAt": "2026-12-05T15:33:22.552Z"
+    },
+    {
+      "id": "wiki:Texas Tough",
+      "type": "wikipedia",
+      "label": "Texas Tough",
+      "url": "https://en.wikipedia.org/wiki/Texas_Tough",
+      "firstSeenAt": "2026-12-15T01:31:13.370Z"
     }
   ],
   "recentItems": []

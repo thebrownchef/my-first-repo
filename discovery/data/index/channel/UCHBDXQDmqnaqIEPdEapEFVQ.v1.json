@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCHBDXQDmqnaqIEPdEapEFVQ",
   "title": "New China TV",
   "thumb": "https://yt3.ggpht.com/62ds-BI4X8ze3CoKQMhEl6JJGImdxs8oLoxi_5HVp6DFg_mhecygP6LBtcLqlvGmuhiW1NDD=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 16.42,
   "sources": [
@@ -43,6 +43,20 @@
       "label": "2015 Tianjin explosions",
       "url": "https://en.wikipedia.org/wiki/2015_Tianjin_explosions",
       "firstSeenAt": "2026-12-12T22:03:59.513Z"
+    },
+    {
+      "id": "wiki:Seth Riggs",
+      "type": "wikipedia",
+      "label": "Seth Riggs",
+      "url": "https://en.wikipedia.org/wiki/Seth_Riggs",
+      "firstSeenAt": "2026-12-15T01:31:11.220Z"
+    },
+    {
+      "id": "wiki:Margareta Svensson",
+      "type": "wikipedia",
+      "label": "Margareta Svensson",
+      "url": "https://en.wikipedia.org/wiki/Margareta_Svensson",
+      "firstSeenAt": "2026-12-15T01:31:13.370Z"
     }
   ],
   "recentItems": []

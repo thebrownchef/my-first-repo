@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:28:19.795Z",
+  "generatedAt": "2026-12-15T01:33:06.765Z",
   "id": "UCCHcEUksSVKsRDH86j77Ntg",
   "title": "thelonelyisland",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mwpPZiDzeEy8MJSFFzOOREA8CjZRMp1LRBVPfkISIRR4E=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Spring Break Anthem",
       "url": "https://en.wikipedia.org/wiki/Spring_Break_Anthem",
       "firstSeenAt": "2026-11-19T15:41:25.825Z"
+    },
+    {
+      "id": "wiki:3-Way (The Golden Rule)",
+      "type": "wikipedia",
+      "label": "3-Way (The Golden Rule)",
+      "url": "https://en.wikipedia.org/wiki/3-Way_(The_Golden_Rule)",
+      "firstSeenAt": "2026-12-15T01:31:11.220Z"
     }
   ],
   "recentItems": []
