@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UC3XTzVzaHQEd30rQbuvCtTQ",
   "title": "LastWeekTonight",
   "thumb": "https://yt3.ggpht.com/QaQBhlazp19dgOWR8qsqBUmfR1HgDoonchOyWoZAlW68nT6ezDQ75nPdwKT1fjR74uYSvlgX=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 0.26,
   "sources": [
@@ -85,6 +85,20 @@
       "label": "Homelessness and mental health",
       "url": "https://en.wikipedia.org/wiki/Homelessness_and_mental_health",
       "firstSeenAt": "2026-12-16T02:16:14.457Z"
+    },
+    {
+      "id": "wiki:Tim Washer",
+      "type": "wikipedia",
+      "label": "Tim Washer",
+      "url": "https://en.wikipedia.org/wiki/Tim_Washer",
+      "firstSeenAt": "2026-12-16T17:09:54.525Z"
+    },
+    {
+      "id": "wiki:Corey Mock",
+      "type": "wikipedia",
+      "label": "Corey Mock",
+      "url": "https://en.wikipedia.org/wiki/Corey_Mock",
+      "firstSeenAt": "2026-12-16T17:09:54.525Z"
     }
   ],
   "recentItems": []

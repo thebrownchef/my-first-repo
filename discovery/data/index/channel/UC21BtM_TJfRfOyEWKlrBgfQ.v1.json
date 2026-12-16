@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UC21BtM_TJfRfOyEWKlrBgfQ",
   "title": "Formosa News (民視英語新聞)",
   "thumb": "https://yt3.ggpht.com/KuyiN_jlyFyD4Zk1KBupR9SMzQ5p2v4h_kq5J6Jn_SB_3-4wPKO5eCl9mGdyf9X3otG9McaQcQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 6,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Wanli Crab",
       "url": "https://en.wikipedia.org/wiki/Wanli_Crab",
       "firstSeenAt": "2026-11-25T17:09:36.639Z"
+    },
+    {
+      "id": "wiki:Keelung railway station",
+      "type": "wikipedia",
+      "label": "Keelung railway station",
+      "url": "https://en.wikipedia.org/wiki/Keelung_railway_station",
+      "firstSeenAt": "2026-12-16T17:09:54.525Z"
     }
   ],
   "recentItems": []

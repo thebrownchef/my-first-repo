@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCoxcjq-8xIDTYp3uz647V5A",
   "title": "Numberphile",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nmbQSAGKk1OZCBBf_sPJqLoFfYOVDWRDzALocBjGQtHeI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 25,
-  "distinctSourceCount": 25,
+  "score": 26,
+  "distinctSourceCount": 26,
   "hop": 0,
   "uploadsPerDay": 0.15,
   "sources": [
@@ -183,6 +183,13 @@
       "label": "Monad (nonstandard analysis)",
       "url": "https://en.wikipedia.org/wiki/Monad_(nonstandard_analysis)",
       "firstSeenAt": "2026-12-13T21:27:03.521Z"
+    },
+    {
+      "id": "wiki:CGP Grey",
+      "type": "wikipedia",
+      "label": "CGP Grey",
+      "url": "https://en.wikipedia.org/wiki/CGP_Grey",
+      "firstSeenAt": "2026-12-16T17:09:54.525Z"
     }
   ],
   "recentItems": [

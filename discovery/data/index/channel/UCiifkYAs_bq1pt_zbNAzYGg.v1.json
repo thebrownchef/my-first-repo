@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCiifkYAs_bq1pt_zbNAzYGg",
   "title": "DC",
   "thumb": "https://yt3.ggpht.com/GLBLiS_Dd64NNpz32lxypzrSGWoZLBhj6phKhi_zJG-cO1EsucmEBKFWvdqNGwJJDehGFxKR4A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 2,
   "uploadsPerDay": 0.76,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "James Arnold Taylor",
       "url": "https://en.wikipedia.org/wiki/James_Arnold_Taylor",
       "firstSeenAt": "2026-12-09T20:50:46.008Z"
+    },
+    {
+      "id": "wiki:Court of Owls",
+      "type": "wikipedia",
+      "label": "Court of Owls",
+      "url": "https://en.wikipedia.org/wiki/Court_of_Owls",
+      "firstSeenAt": "2026-12-16T17:09:54.525Z"
     }
   ],
   "recentItems": []

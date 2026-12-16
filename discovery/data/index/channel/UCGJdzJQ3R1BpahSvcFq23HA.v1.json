@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCGJdzJQ3R1BpahSvcFq23HA",
   "title": "TOPSIFY",
   "thumb": "https://yt3.ggpht.com/p-eV2FNSj62wpkKhLzccN9BQ7NXnT-HfMnd9G6af-Dn0IuxrhoO7XulOztUoUZL2jQrmW6NEVw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 17,
-  "distinctSourceCount": 17,
+  "score": 18,
+  "distinctSourceCount": 18,
   "hop": 1,
   "uploadsPerDay": 0.14,
   "sources": [
@@ -127,6 +127,13 @@
       "label": "Warner Music Australia",
       "url": "https://www.youtube.com/channel/UChbnhxp7qemrLa-zSYiElnw",
       "firstSeenAt": "2026-12-16T02:16:38.771Z"
+    },
+    {
+      "id": "channel:UCt27MCKTkEqDyKQxRiimL5Q",
+      "type": "channel",
+      "label": "Gerard Way",
+      "url": "https://www.youtube.com/channel/UCt27MCKTkEqDyKQxRiimL5Q",
+      "firstSeenAt": "2026-12-16T17:10:08.672Z"
     }
   ],
   "recentItems": []

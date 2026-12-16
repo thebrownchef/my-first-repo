@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UC9n1GBLWLipBJfxfMHqjitQ",
   "title": "tjue20",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kwFG2nc3CWryKcrwMfF3EinKUpRYWhhY10_1kQaKM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Music for a While (band)",
       "url": "https://en.wikipedia.org/wiki/Music_for_a_While_(band)",
       "firstSeenAt": "2026-11-26T16:50:44.832Z"
+    },
+    {
+      "id": "wiki:Trond Bersu",
+      "type": "wikipedia",
+      "label": "Trond Bersu",
+      "url": "https://en.wikipedia.org/wiki/Trond_Bersu",
+      "firstSeenAt": "2026-12-16T17:09:56.707Z"
     }
   ],
   "recentItems": []

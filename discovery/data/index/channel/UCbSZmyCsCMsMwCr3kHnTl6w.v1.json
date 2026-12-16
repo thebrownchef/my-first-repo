@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCbSZmyCsCMsMwCr3kHnTl6w",
   "title": "MIKAVEVO",
   "thumb": "https://yt3.ggpht.com/UXCJ4QGH43Z21WdhwV1inGQOlVi7raOHjXuG2t3Q3kWeUJEIJXUk50MS08pXEWuR_mEq5KtdJw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "No Place in Heaven",
       "url": "https://en.wikipedia.org/wiki/No_Place_in_Heaven",
       "firstSeenAt": "2026-12-12T22:04:03.210Z"
+    },
+    {
+      "id": "wiki:Peter Lindbergh",
+      "type": "wikipedia",
+      "label": "Peter Lindbergh",
+      "url": "https://en.wikipedia.org/wiki/Peter_Lindbergh",
+      "firstSeenAt": "2026-12-16T17:09:54.525Z"
     }
   ],
   "recentItems": []

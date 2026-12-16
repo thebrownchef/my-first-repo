@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCsVcseUYbYjldc-XgcsiEbg",
   "title": "Billboard",
   "thumb": "https://yt3.ggpht.com/1XHRrQzHhh1wqc_O1fCKOz60axnwpoLiVa3CtsHsuMVY593bkTfuLirdh7ew4AJV-fRwTSUYAQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 2.02,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Honey, I'm Good",
       "url": "https://en.wikipedia.org/wiki/Honey%2C_I'm_Good",
       "firstSeenAt": "2026-12-08T18:16:14.049Z"
+    },
+    {
+      "id": "wiki:I Am JoJo Tour",
+      "type": "wikipedia",
+      "label": "I Am JoJo Tour",
+      "url": "https://en.wikipedia.org/wiki/I_Am_JoJo_Tour",
+      "firstSeenAt": "2026-12-16T17:09:56.706Z"
     }
   ],
   "recentItems": []

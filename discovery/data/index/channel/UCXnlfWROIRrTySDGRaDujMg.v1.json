@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCXnlfWROIRrTySDGRaDujMg",
   "title": "ArtisanNewsService",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lxfyCkB6LEPlI84dXk_lE2owpZtHrqjfF9QdUlShzs6g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 1.27,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "Stuart Smalley",
       "url": "https://en.wikipedia.org/wiki/Stuart_Smalley",
       "firstSeenAt": "2026-11-21T14:36:45.629Z"
+    },
+    {
+      "id": "wiki:Soundgarden",
+      "type": "wikipedia",
+      "label": "Soundgarden",
+      "url": "https://en.wikipedia.org/wiki/Soundgarden",
+      "firstSeenAt": "2026-12-16T17:09:52.790Z"
     }
   ],
   "recentItems": []

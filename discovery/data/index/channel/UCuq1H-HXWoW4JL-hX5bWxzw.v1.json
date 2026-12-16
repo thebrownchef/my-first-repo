@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCuq1H-HXWoW4JL-hX5bWxzw",
   "title": "Death Grips",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kz_eOQU-F2w_lo3Y2GSxjJx69iCNHGY1dXda2ARByzXZw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "The Powers That B",
       "url": "https://en.wikipedia.org/wiki/The_Powers_That_B",
       "firstSeenAt": "2026-12-02T02:16:52.967Z"
+    },
+    {
+      "id": "wiki:Karen Black",
+      "type": "wikipedia",
+      "label": "Karen Black",
+      "url": "https://en.wikipedia.org/wiki/Karen_Black",
+      "firstSeenAt": "2026-12-16T17:09:54.525Z"
     }
   ],
   "recentItems": []

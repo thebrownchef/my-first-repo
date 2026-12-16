@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCoMdktPbSTixAyNGwb-UYkQ",
   "title": "Sky News",
   "thumb": "https://yt3.ggpht.com/dGnkztdrLtXRlzkdqReeL-NES2761xxmNVcJhGKqFpR0vQBoP9XaxnXF95FDpwrjyFr2iJvV8Es=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 10.42,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Endorsements in the 2015 Labour Party leadership election (UK)",
       "url": "https://en.wikipedia.org/wiki/Endorsements_in_the_2015_Labour_Party_leadership_election_(UK)",
       "firstSeenAt": "2026-12-12T22:03:59.514Z"
+    },
+    {
+      "id": "wiki:Andy Burnham 2015 Labour Party leadership campaign",
+      "type": "wikipedia",
+      "label": "Andy Burnham 2015 Labour Party leadership campaign",
+      "url": "https://en.wikipedia.org/wiki/Andy_Burnham_2015_Labour_Party_leadership_campaign",
+      "firstSeenAt": "2026-12-16T17:09:52.789Z"
     }
   ],
   "recentItems": []

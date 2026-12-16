@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCz5tb1Fd8y_zHsrFRzOSYNw",
   "title": "United States Marine Band",
   "thumb": "https://yt3.ggpht.com/JKJALAtJ9Wa5hslMd3uyi18Bt_YAhoQqG2BNjpjkkl5VUZ25EDnyCNDw_bR5uUv_Qjg3h0CLqLQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.39,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Marine Corps Women's Reserve Band",
       "url": "https://en.wikipedia.org/wiki/Marine_Corps_Women's_Reserve_Band",
       "firstSeenAt": "2026-08-29T12:40:10.330Z"
+    },
+    {
+      "id": "channel:UCItajXf7KA8_vRkmYc3PV-A",
+      "type": "channel",
+      "label": "Altissimo Recordings",
+      "url": "https://www.youtube.com/channel/UCItajXf7KA8_vRkmYc3PV-A",
+      "firstSeenAt": "2026-12-16T17:10:14.911Z"
     }
   ],
   "recentItems": []

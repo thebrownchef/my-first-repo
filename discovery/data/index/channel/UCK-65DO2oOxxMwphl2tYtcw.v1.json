@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCK-65DO2oOxxMwphl2tYtcw",
   "title": "Game Informer",
   "thumb": "https://yt3.ggpht.com/qxf5b15mN7QQkeF4cfN5KDf-F4d0GzbrCnb6MKBgCICGyW04q0honVrmnQTkwehnMpx1nSqQlQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 1.27,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Warren Spector",
       "url": "https://en.wikipedia.org/wiki/Warren_Spector",
       "firstSeenAt": "2026-12-11T23:23:05.180Z"
+    },
+    {
+      "id": "wiki:Hiveswap",
+      "type": "wikipedia",
+      "label": "Hiveswap",
+      "url": "https://en.wikipedia.org/wiki/Hiveswap",
+      "firstSeenAt": "2026-12-16T17:09:54.525Z"
     }
   ],
   "recentItems": []

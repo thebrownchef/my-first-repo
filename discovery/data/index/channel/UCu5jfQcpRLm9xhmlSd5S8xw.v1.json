@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCu5jfQcpRLm9xhmlSd5S8xw",
   "title": "Armin van Buuren",
   "thumb": "https://yt3.ggpht.com/SjBd_IeV9mnOBxyYMiuKWmjBnarSlH_GkMX7OEWCr9ZYvYSqNMFPpK5PPj9gkXV-PLQX7sCcynA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.37,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "ATB",
       "url": "https://www.youtube.com/channel/UCK-INiAxSg27L8DQ6HIoHGQ",
       "firstSeenAt": "2026-11-01T13:17:43.217Z"
+    },
+    {
+      "id": "channel:UCGZXYc32ri4D0gSLPf2pZXQ",
+      "type": "channel",
+      "label": "Armada Music TV",
+      "url": "https://www.youtube.com/channel/UCGZXYc32ri4D0gSLPf2pZXQ",
+      "firstSeenAt": "2026-12-16T17:10:06.277Z"
     }
   ],
   "recentItems": []

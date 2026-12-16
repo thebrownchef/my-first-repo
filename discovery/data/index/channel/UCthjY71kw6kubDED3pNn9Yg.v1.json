@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCthjY71kw6kubDED3pNn9Yg",
   "title": "UNSW Community",
   "thumb": "https://yt3.ggpht.com/WuROxgKrg80MIfJ9b4OfoOXA4c8IvR5mU75fHQOxmY_R26fK_SkcDgu7K9i3sJm3QwcpqXnHWA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.4,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "UNSW Business School",
       "url": "https://www.youtube.com/channel/UCYJXNW8U2mQiqFq9f_rjTWA",
       "firstSeenAt": "2026-12-16T02:16:28.545Z"
+    },
+    {
+      "id": "wiki:Katharina Gaus",
+      "type": "wikipedia",
+      "label": "Katharina Gaus",
+      "url": "https://en.wikipedia.org/wiki/Katharina_Gaus",
+      "firstSeenAt": "2026-12-16T17:09:54.525Z"
     }
   ],
   "recentItems": []

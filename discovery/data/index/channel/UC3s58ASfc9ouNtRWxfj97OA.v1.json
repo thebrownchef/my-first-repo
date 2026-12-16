@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UC3s58ASfc9ouNtRWxfj97OA",
   "title": "MarcoMengoniVEVO",
   "thumb": "https://yt3.ggpht.com/ffjd7OTPGFQxP7VZyXJ4o-XN-B6Hj3JomlbV9Pf1Ipt3Hwi-LUVngxp_Tl0s8-AFnwbxuqX7=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Guerriero (song)",
       "url": "https://en.wikipedia.org/wiki/Guerriero_(song)",
       "firstSeenAt": "2026-12-11T23:23:01.096Z"
+    },
+    {
+      "id": "wiki:Ti ho voluto bene veramente",
+      "type": "wikipedia",
+      "label": "Ti ho voluto bene veramente",
+      "url": "https://en.wikipedia.org/wiki/Ti_ho_voluto_bene_veramente",
+      "firstSeenAt": "2026-12-16T17:09:56.706Z"
     }
   ],
   "recentItems": []

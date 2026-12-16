@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCdxFg3dVeT50SsT1v3ptxTQ",
   "title": "Janelle Monáe",
   "thumb": "https://yt3.ggpht.com/efKXGxJT8IG76iq3Wjk7zzgQ6BosnWOO4rIvOQ1kQmi9RKoyd-OQRu-_h64aQxwpxk8C0-GFFQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 1,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Q.U.E.E.N.",
       "url": "https://en.wikipedia.org/wiki/Q.U.E.E.N.",
       "firstSeenAt": "2026-11-23T18:00:33.859Z"
+    },
+    {
+      "id": "channel:UCvcB8UhWuNlAdiq09b0sOIA",
+      "type": "channel",
+      "label": "Eric Roberson",
+      "url": "https://www.youtube.com/channel/UCvcB8UhWuNlAdiq09b0sOIA",
+      "firstSeenAt": "2026-12-16T17:10:18.188Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCGJy-pAE9nXtbY-DHp6j_5A",
   "title": "Razzie Channel",
   "thumb": "https://yt3.ggpht.com/NaDsStxo_1sbADwBGZhvfHGhnZ5IP0-DpO7gqjA42Ih8bdkb62eP6eHj-xJfwL9vefas7jpiLg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "35th Golden Raspberry Awards",
       "url": "https://en.wikipedia.org/wiki/35th_Golden_Raspberry_Awards",
       "firstSeenAt": "2026-11-27T16:35:52.951Z"
+    },
+    {
+      "id": "wiki:Ghost Rider: Spirit of Vengeance",
+      "type": "wikipedia",
+      "label": "Ghost Rider: Spirit of Vengeance",
+      "url": "https://en.wikipedia.org/wiki/Ghost_Rider%3A_Spirit_of_Vengeance",
+      "firstSeenAt": "2026-12-16T17:09:56.706Z"
     }
   ],
   "recentItems": []

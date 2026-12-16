@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCVrdB5oj4kvafh8lVqpOXzg",
   "title": "Mirror's Edge",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mnBtFr0rXA1n_jGySZrCQq-fRuq-sY91RnJE9_Pb9wKw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Titanfall Official",
       "url": "https://www.youtube.com/channel/UC-LDrQRCxSifhrqNwldwZ-A",
       "firstSeenAt": "2026-09-20T11:20:19.390Z"
+    },
+    {
+      "id": "wiki:Mirror's Edge Catalyst",
+      "type": "wikipedia",
+      "label": "Mirror's Edge Catalyst",
+      "url": "https://en.wikipedia.org/wiki/Mirror's_Edge_Catalyst",
+      "firstSeenAt": "2026-12-16T17:09:52.790Z"
     }
   ],
   "recentItems": []

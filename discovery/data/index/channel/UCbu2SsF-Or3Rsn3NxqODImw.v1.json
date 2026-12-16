@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCbu2SsF-Or3Rsn3NxqODImw",
   "title": "GameSpot",
   "thumb": "https://yt3.ggpht.com/2q8-YlqtAs3pWHamRcooAOvt_M88afnTwo7DYwqvHV9OSGlf2pBa5h3QJGeHrBkBidUjaL0mpA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 16,
-  "distinctSourceCount": 16,
+  "score": 18,
+  "distinctSourceCount": 18,
   "hop": 0,
   "uploadsPerDay": 5.66,
   "sources": [
@@ -120,6 +120,20 @@
       "label": "Sunset Overdrive",
       "url": "https://en.wikipedia.org/wiki/Sunset_Overdrive",
       "firstSeenAt": "2026-12-16T02:16:14.455Z"
+    },
+    {
+      "id": "wiki:Long War (video game mod)",
+      "type": "wikipedia",
+      "label": "Long War (video game mod)",
+      "url": "https://en.wikipedia.org/wiki/Long_War_(video_game_mod)",
+      "firstSeenAt": "2026-12-16T17:09:52.790Z"
+    },
+    {
+      "id": "wiki:Broken Sword: The Shadow of the Templars",
+      "type": "wikipedia",
+      "label": "Broken Sword: The Shadow of the Templars",
+      "url": "https://en.wikipedia.org/wiki/Broken_Sword%3A_The_Shadow_of_the_Templars",
+      "firstSeenAt": "2026-12-16T17:09:54.525Z"
     }
   ],
   "recentItems": []

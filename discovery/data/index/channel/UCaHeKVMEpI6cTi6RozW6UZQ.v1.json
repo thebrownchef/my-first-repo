@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCaHeKVMEpI6cTi6RozW6UZQ",
   "title": "Universal Music Sweden",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lGZ2TfBBuUFfbnRiNx0iXw-JVdmrj45qWgUyB8fej3ow=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.14,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Sergels torg (song)",
       "url": "https://en.wikipedia.org/wiki/Sergels_torg_(song)",
       "firstSeenAt": "2026-11-04T14:28:05.801Z"
+    },
+    {
+      "id": "wiki:Out of Mind (song)",
+      "type": "wikipedia",
+      "label": "Out of Mind (song)",
+      "url": "https://en.wikipedia.org/wiki/Out_of_Mind_(song)",
+      "firstSeenAt": "2026-12-16T17:09:54.525Z"
     }
   ],
   "recentItems": []

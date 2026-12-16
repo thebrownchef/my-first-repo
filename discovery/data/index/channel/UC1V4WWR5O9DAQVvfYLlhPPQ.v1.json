@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UC1V4WWR5O9DAQVvfYLlhPPQ",
   "title": "The Museum of Contemporary Art",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l-X3zQm6J2Hql-P5g26zxQMk560kpJli7GjDQMM91YzO4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 0.12,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "Cindy Bernard",
       "url": "https://en.wikipedia.org/wiki/Cindy_Bernard",
       "firstSeenAt": "2026-12-15T01:31:09.460Z"
+    },
+    {
+      "id": "wiki:Hilja Keading",
+      "type": "wikipedia",
+      "label": "Hilja Keading",
+      "url": "https://en.wikipedia.org/wiki/Hilja_Keading",
+      "firstSeenAt": "2026-12-16T17:09:54.524Z"
     }
   ],
   "recentItems": []

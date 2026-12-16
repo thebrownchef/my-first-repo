@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UC3R-xanNgtoa8b7gpVexVlA",
   "title": "Smarthistory",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lqTCOtmJX6RPYhs3cAHMztn6c2-DouI3TslncTtdyHhW0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 2,
   "uploadsPerDay": 0.23,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "The Kiss (Brâncuși sculpture)",
       "url": "https://en.wikipedia.org/wiki/The_Kiss_(Br%C3%A2ncu%C8%99i_sculpture)",
       "firstSeenAt": "2026-12-15T01:31:13.370Z"
+    },
+    {
+      "id": "wiki:Andean Baroque Route",
+      "type": "wikipedia",
+      "label": "Andean Baroque Route",
+      "url": "https://en.wikipedia.org/wiki/Andean_Baroque_Route",
+      "firstSeenAt": "2026-12-16T17:09:52.790Z"
     }
   ],
   "recentItems": []

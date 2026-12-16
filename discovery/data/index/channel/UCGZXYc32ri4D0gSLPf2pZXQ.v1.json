@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCGZXYc32ri4D0gSLPf2pZXQ",
   "title": "Armada Music TV",
-  "thumb": "https://yt3.ggpht.com/-5P3p8rEXiE5hqjsJ6KiHlf4ToVRHl7Gor15bhIFgw73aUSlA1KjMqrx3PWYcBvNg9PJYXA02A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
-  "hop": 1,
-  "uploadsPerDay": 2.17,
+  "thumb": "https://yt3.ggpht.com/1KYzLWARbPT7J2UJdLihBlUY5M7x0yYF_TZagpMXAOXdhc7PvUqzjo9G3FgFa1d6SoVwsi0ptA=s88-c-k-c0x00ffffff-no-rj",
+  "score": 8,
+  "distinctSourceCount": 8,
+  "hop": 0,
+  "uploadsPerDay": 2.16,
   "sources": [
     {
       "id": "channel:UCb3tJ5NKw7mDxyaQ73mwbRg",
@@ -57,6 +57,13 @@
       "label": "Betsie Larkin",
       "url": "https://en.wikipedia.org/wiki/Betsie_Larkin",
       "firstSeenAt": "2026-12-11T23:23:01.096Z"
+    },
+    {
+      "id": "wiki:In and Out of Love (Armin van Buuren song)",
+      "type": "wikipedia",
+      "label": "In and Out of Love (Armin van Buuren song)",
+      "url": "https://en.wikipedia.org/wiki/In_and_Out_of_Love_(Armin_van_Buuren_song)",
+      "firstSeenAt": "2026-12-16T17:09:55.319Z"
     }
   ],
   "recentItems": []

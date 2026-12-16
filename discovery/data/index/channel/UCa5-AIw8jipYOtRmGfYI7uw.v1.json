@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCa5-AIw8jipYOtRmGfYI7uw",
   "title": "Shorty Awards",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lvombZoaFqC3Jus_P1cy9Rxf6nOdHWwVI_RZLBuNUFVLs=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.29,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Hilgos Foundation",
       "url": "https://en.wikipedia.org/wiki/Hilgos_Foundation",
       "firstSeenAt": "2026-12-04T14:46:33.611Z"
+    },
+    {
+      "id": "wiki:I Remember Better When I Paint",
+      "type": "wikipedia",
+      "label": "I Remember Better When I Paint",
+      "url": "https://en.wikipedia.org/wiki/I_Remember_Better_When_I_Paint",
+      "firstSeenAt": "2026-12-16T17:09:56.707Z"
     }
   ],
   "recentItems": []

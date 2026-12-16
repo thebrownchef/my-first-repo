@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UC7SYsaZNNprwAJ_zi02rf_A",
   "title": "Empire Magazine",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_m60IJroyPU3LBsInnz2P-Qwqpr8zJuDgEEXV5GF3w9XN0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 1,
   "uploadsPerDay": 0.26,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Empire Award for Best Soundtrack",
       "url": "https://en.wikipedia.org/wiki/Empire_Award_for_Best_Soundtrack",
       "firstSeenAt": "2026-11-22T14:30:47.693Z"
+    },
+    {
+      "id": "wiki:Alien vs. Predator (film)",
+      "type": "wikipedia",
+      "label": "Alien vs. Predator (film)",
+      "url": "https://en.wikipedia.org/wiki/Alien_vs._Predator_(film)",
+      "firstSeenAt": "2026-12-16T17:09:54.525Z"
     }
   ],
   "recentItems": []

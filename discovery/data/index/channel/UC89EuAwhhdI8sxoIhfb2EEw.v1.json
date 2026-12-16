@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UC89EuAwhhdI8sxoIhfb2EEw",
   "title": "Eirchive",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_llRlsnYC9o74f2gtL5OsmDyAS6Yibr3XF5LqxCJK8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Alice Glenn",
       "url": "https://en.wikipedia.org/wiki/Alice_Glenn",
       "firstSeenAt": "2026-12-08T18:16:09.659Z"
+    },
+    {
+      "id": "wiki:Clontibret invasion",
+      "type": "wikipedia",
+      "label": "Clontibret invasion",
+      "url": "https://en.wikipedia.org/wiki/Clontibret_invasion",
+      "firstSeenAt": "2026-12-16T17:09:56.706Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCM2nSBiVH_QQkaHfOmwkdtQ",
   "title": "Chicago Humanities",
   "thumb": "https://yt3.ggpht.com/-1dmQMxa68g0iuXcyN14VYwhJiO67_QtxIJ01F6JjA4RU0njGVoKIW-crsK1iTp-Su1FfQmUog=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -43,6 +43,20 @@
       "label": "Karl Eikenberry",
       "url": "https://en.wikipedia.org/wiki/Karl_Eikenberry",
       "firstSeenAt": "2026-11-26T16:50:47.284Z"
+    },
+    {
+      "id": "wiki:Marshall Sahlins",
+      "type": "wikipedia",
+      "label": "Marshall Sahlins",
+      "url": "https://en.wikipedia.org/wiki/Marshall_Sahlins",
+      "firstSeenAt": "2026-12-16T17:09:52.790Z"
+    },
+    {
+      "id": "wiki:Memoir from Antproof Case",
+      "type": "wikipedia",
+      "label": "Memoir from Antproof Case",
+      "url": "https://en.wikipedia.org/wiki/Memoir_from_Antproof_Case",
+      "firstSeenAt": "2026-12-16T17:09:56.706Z"
     }
   ],
   "recentItems": []

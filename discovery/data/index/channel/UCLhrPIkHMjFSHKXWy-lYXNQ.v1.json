@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCLhrPIkHMjFSHKXWy-lYXNQ",
   "title": "Warner Music Poland",
   "thumb": "https://yt3.ggpht.com/s5IS9XdvPiryy12wiSOfGlyji-bQxTFBLbuqKqMVz1CVZdjvClEG3fCgGI27CXCE26ln8RBM1g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.27,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "The Dumplings",
       "url": "https://www.youtube.com/channel/UCDasSAcxan1NyGO474L6y9Q",
       "firstSeenAt": "2026-11-29T15:29:44.193Z"
+    },
+    {
+      "id": "channel:UCZDQLnPhhoZ_u2gagxPdMMg",
+      "type": "channel",
+      "label": "Jula",
+      "url": "https://www.youtube.com/channel/UCZDQLnPhhoZ_u2gagxPdMMg",
+      "firstSeenAt": "2026-12-16T17:10:17.395Z"
     }
   ],
   "recentItems": []

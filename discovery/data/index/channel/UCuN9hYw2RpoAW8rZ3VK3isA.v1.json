@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCuN9hYw2RpoAW8rZ3VK3isA",
   "title": "NASCAR",
   "thumb": "https://yt3.ggpht.com/Rt-1OC7HgPw4L6jcKdmo_zpu3vgjBPkD-t7JObwFV4EM1PIQigOIjuNEQ5agIb-WNxDFTNNs-qI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 36,
-  "distinctSourceCount": 36,
+  "score": 38,
+  "distinctSourceCount": 38,
   "hop": 0,
   "uploadsPerDay": 4.34,
   "sources": [
@@ -260,6 +260,20 @@
       "label": "2015 AAA 400",
       "url": "https://en.wikipedia.org/wiki/2015_AAA_400",
       "firstSeenAt": "2026-12-16T02:16:18.284Z"
+    },
+    {
+      "id": "wiki:2015 Bank of America 500",
+      "type": "wikipedia",
+      "label": "2015 Bank of America 500",
+      "url": "https://en.wikipedia.org/wiki/2015_Bank_of_America_500",
+      "firstSeenAt": "2026-12-16T17:09:52.790Z"
+    },
+    {
+      "id": "wiki:2015 Hollywood Casino 400",
+      "type": "wikipedia",
+      "label": "2015 Hollywood Casino 400",
+      "url": "https://en.wikipedia.org/wiki/2015_Hollywood_Casino_400",
+      "firstSeenAt": "2026-12-16T17:09:56.706Z"
     }
   ],
   "recentItems": [

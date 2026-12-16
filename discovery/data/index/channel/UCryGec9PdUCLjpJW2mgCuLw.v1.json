@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCryGec9PdUCLjpJW2mgCuLw",
   "title": "NASA Jet Propulsion Laboratory",
   "thumb": "https://yt3.ggpht.com/Qc8LKJsm3lqSGkKSb9kkJbJWW4PXBgt25eLVwWuMFZiSRl6RHptXnC2MwfmSl2kddj4Fhb3yQw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 2,
   "uploadsPerDay": 0.2,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Timeline of Mars Science Laboratory",
       "url": "https://en.wikipedia.org/wiki/Timeline_of_Mars_Science_Laboratory",
       "firstSeenAt": "2026-11-25T17:09:36.640Z"
+    },
+    {
+      "id": "wiki:2015 TB145",
+      "type": "wikipedia",
+      "label": "2015 TB145",
+      "url": "https://en.wikipedia.org/wiki/2015_TB145",
+      "firstSeenAt": "2026-12-16T17:09:56.707Z"
     }
   ],
   "recentItems": []

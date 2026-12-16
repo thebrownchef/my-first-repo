@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCXM_e6csB_0LWNLhRqrhAxg",
   "title": "Official Pop Drop",
   "thumb": "https://yt3.ggpht.com/6SpBsWmu6FDhECHTN0qDT5sQJtHmrMpX-YCJTHCazZLQ7A68OMHsfj6aRKSOArTt7No1rZw6hfQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 2,
   "uploadsPerDay": 2.51,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Tom Odell",
       "url": "https://en.wikipedia.org/wiki/Tom_Odell",
       "firstSeenAt": "2026-11-28T15:27:55.507Z"
+    },
+    {
+      "id": "wiki:Gunma Prefecture",
+      "type": "wikipedia",
+      "label": "Gunma Prefecture",
+      "url": "https://en.wikipedia.org/wiki/Gunma_Prefecture",
+      "firstSeenAt": "2026-12-16T17:09:52.790Z"
     }
   ],
   "recentItems": []

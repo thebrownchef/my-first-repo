@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCofocMiF5XUByXz-6G2lJZg",
   "title": "misho2bg",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kDSC-bTkqV08Z0nvKdiYF_V7O7rASzsgOlfM0RWyg06A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Oescus",
       "url": "https://en.wikipedia.org/wiki/Oescus",
       "firstSeenAt": "2026-12-16T02:16:16.278Z"
+    },
+    {
+      "id": "wiki:Saint Alexander Nevsky Cathedral, Sofia",
+      "type": "wikipedia",
+      "label": "Saint Alexander Nevsky Cathedral, Sofia",
+      "url": "https://en.wikipedia.org/wiki/Saint_Alexander_Nevsky_Cathedral%2C_Sofia",
+      "firstSeenAt": "2026-12-16T17:09:56.707Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCME81PohuzT1JMCsEtvsD2w",
   "title": "Onlooker UK",
   "thumb": "https://yt3.ggpht.com/h6izAoQ8XBZXujMpDE-crWiVPr9WHDu81pHQj8GK8XOLYptsNeey85D8Ky0l3wfxZYZPFpZwkg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 2,
   "uploadsPerDay": 3.92,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Demotix News",
       "url": "https://www.youtube.com/channel/UCsp7EwFKIJqt8z820G2tQRA",
       "firstSeenAt": "2026-11-26T16:51:14.144Z"
+    },
+    {
+      "id": "wiki:Við Áir",
+      "type": "wikipedia",
+      "label": "Við Áir",
+      "url": "https://en.wikipedia.org/wiki/Vi%C3%B0_%C3%81ir",
+      "firstSeenAt": "2026-12-16T17:09:52.790Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCssiXLP9dtYTE-mnsG2Islw",
   "title": "jaglavaksoldier",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k_X1pve3IfsVQYgmYcwu-kG3zIlmx_H8DdxgcKMJ6qVg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.21,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Pave Knife",
       "url": "https://en.wikipedia.org/wiki/Pave_Knife",
       "firstSeenAt": "2026-12-12T22:03:59.515Z"
+    },
+    {
+      "id": "wiki:Breguet 1150 Atlantic",
+      "type": "wikipedia",
+      "label": "Breguet 1150 Atlantic",
+      "url": "https://en.wikipedia.org/wiki/Breguet_1150_Atlantic",
+      "firstSeenAt": "2026-12-16T17:09:52.789Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCg_JwOXFtu3iEtbr4ttXm9g",
   "title": "PlayStation Europe",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k8IbowrU-zpk1MOdHegH5yHiBCeh_sifQufdqaJ56iU6I=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 2,
   "uploadsPerDay": 0.95,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "The Last of Us (video game)",
       "url": "https://en.wikipedia.org/wiki/The_Last_of_Us_(video_game)",
       "firstSeenAt": "2026-12-15T01:31:09.459Z"
+    },
+    {
+      "id": "wiki:Tekken",
+      "type": "wikipedia",
+      "label": "Tekken",
+      "url": "https://en.wikipedia.org/wiki/Tekken",
+      "firstSeenAt": "2026-12-16T17:09:56.706Z"
     }
   ],
   "recentItems": []

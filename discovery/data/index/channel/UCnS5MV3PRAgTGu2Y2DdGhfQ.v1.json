@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCnS5MV3PRAgTGu2Y2DdGhfQ",
   "title": "Eros Universe South",
   "thumb": "https://yt3.ggpht.com/c65_C8nNyHQTqRCTNbxjsPw5wAymlahxPIerKUT7XJwnuXMm2jAjD_OazLvCWyk-3ZoTedYBB1I=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.39,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Anniyan",
       "url": "https://en.wikipedia.org/wiki/Anniyan",
       "firstSeenAt": "2026-12-15T01:31:09.459Z"
+    },
+    {
+      "id": "wiki:Aaru (film)",
+      "type": "wikipedia",
+      "label": "Aaru (film)",
+      "url": "https://en.wikipedia.org/wiki/Aaru_(film)",
+      "firstSeenAt": "2026-12-16T17:09:56.706Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCGGhM6XCSJFQ6DTRffnKRIw",
   "title": "Muse",
   "thumb": "https://yt3.ggpht.com/UD0mr1fKL_mIy_BsJt7pUFFe2Ug-jm4ym17zQPnFbJeaIwaRSsfA9rD8EVDgBat-8eQPggOMhg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 1,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -106,6 +106,13 @@
       "label": "Reapers (song)",
       "url": "https://en.wikipedia.org/wiki/Reapers_(song)",
       "firstSeenAt": "2026-12-07T19:10:53.026Z"
+    },
+    {
+      "id": "wiki:Stockholm Syndrome (Muse song)",
+      "type": "wikipedia",
+      "label": "Stockholm Syndrome (Muse song)",
+      "url": "https://en.wikipedia.org/wiki/Stockholm_Syndrome_(Muse_song)",
+      "firstSeenAt": "2026-12-16T17:09:58.382Z"
     }
   ],
   "recentItems": []

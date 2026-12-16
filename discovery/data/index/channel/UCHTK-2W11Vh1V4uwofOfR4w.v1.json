@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T02:17:58.506Z",
+  "generatedAt": "2026-12-16T17:11:35.944Z",
   "id": "UCHTK-2W11Vh1V4uwofOfR4w",
   "title": "AP Archive",
   "thumb": "https://yt3.ggpht.com/utUiVrREp3A9X7rjRtb5rQoXXvu-l_hnhEkL6YanHs8TGrXqX6XXDixyGsQHdd1SYVujj3m5aw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
-  "uploadsPerDay": 162.72,
+  "uploadsPerDay": 160.48,
   "sources": [
     {
       "id": "wiki:Military parades in Hong Kong",
@@ -85,6 +85,13 @@
       "label": "Binky (polar bear)",
       "url": "https://en.wikipedia.org/wiki/Binky_(polar_bear)",
       "firstSeenAt": "2026-12-10T22:33:51.040Z"
+    },
+    {
+      "id": "wiki:1997 Albanian civil unrest",
+      "type": "wikipedia",
+      "label": "1997 Albanian civil unrest",
+      "url": "https://en.wikipedia.org/wiki/1997_Albanian_civil_unrest",
+      "firstSeenAt": "2026-12-16T17:09:54.766Z"
     }
   ],
   "recentItems": []
