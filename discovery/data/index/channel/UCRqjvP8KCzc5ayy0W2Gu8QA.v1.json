@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCRqjvP8KCzc5ayy0W2Gu8QA",
   "title": "Audible",
   "thumb": "https://yt3.ggpht.com/MaauN77nlda8kPSs91p6EbmHAZCNoccy0K1KyfXk1w-VX2ImBjrQIssJY8TouMs8bpIl0qW8Wbc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.15,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Prime Video Kids",
       "url": "https://www.youtube.com/channel/UC_eBg8MbJNcVRe37sKIWKYQ",
       "firstSeenAt": "2026-09-24T11:42:48.715Z"
+    },
+    {
+      "id": "wiki:AudioComics Company",
+      "type": "wikipedia",
+      "label": "AudioComics Company",
+      "url": "https://en.wikipedia.org/wiki/AudioComics_Company",
+      "firstSeenAt": "2026-12-16T02:16:16.279Z"
     }
   ],
   "recentItems": []

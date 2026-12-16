@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCijDos-LUTh9RQvSCMQqN6Q",
   "title": "EWTN",
   "thumb": "https://yt3.ggpht.com/aXMeNbOffojVIm0uqTNEUMzmHtA5YxiLzzuj7gAwbuVdsIcv1jx5tkUfMWEEMte4eKT1hasUbJY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 9.53,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Benedict Groeschel",
       "url": "https://en.wikipedia.org/wiki/Benedict_Groeschel",
       "firstSeenAt": "2026-12-07T19:10:53.027Z"
+    },
+    {
+      "id": "wiki:Third Extraordinary General Assembly of the Synod of Bishops",
+      "type": "wikipedia",
+      "label": "Third Extraordinary General Assembly of the Synod of Bishops",
+      "url": "https://en.wikipedia.org/wiki/Third_Extraordinary_General_Assembly_of_the_Synod_of_Bishops",
+      "firstSeenAt": "2026-12-16T02:16:18.285Z"
     }
   ],
   "recentItems": []

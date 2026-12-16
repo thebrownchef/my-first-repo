@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCsAKRVq2n1vcHBzNu1ZikgA",
   "title": "5 News",
   "thumb": "https://yt3.ggpht.com/_hhaiqsrKb5OoQMCLFWOr0gi99QsF37rcrC1WLVu_QHSsb0gxdkPO0alSs7nCF4xxaJHz0QQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 3.9,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Sarah Ockwell-Smith",
       "url": "https://en.wikipedia.org/wiki/Sarah_Ockwell-Smith",
       "firstSeenAt": "2026-11-28T15:27:53.073Z"
+    },
+    {
+      "id": "wiki:Halla Diyab",
+      "type": "wikipedia",
+      "label": "Halla Diyab",
+      "url": "https://en.wikipedia.org/wiki/Halla_Diyab",
+      "firstSeenAt": "2026-12-16T02:16:16.278Z"
     }
   ],
   "recentItems": []

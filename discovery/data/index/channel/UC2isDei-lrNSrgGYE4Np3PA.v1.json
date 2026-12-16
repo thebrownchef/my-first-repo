@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UC2isDei-lrNSrgGYE4Np3PA",
   "title": "Tate",
   "thumb": "https://yt3.ggpht.com/ANH2XNhNMf3b-ZJ6KZOL-B1FcWDXofc2j4T9JATIOk7RR4mdvy-SdcQup1afuUSJfXyNOeWg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 0.15,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "Charlie Phillips (photographer)",
       "url": "https://en.wikipedia.org/wiki/Charlie_Phillips_(photographer)",
       "firstSeenAt": "2026-12-13T21:27:01.351Z"
+    },
+    {
+      "id": "wiki:Mark Donne",
+      "type": "wikipedia",
+      "label": "Mark Donne",
+      "url": "https://en.wikipedia.org/wiki/Mark_Donne",
+      "firstSeenAt": "2026-12-16T02:16:16.278Z"
     }
   ],
   "recentItems": []

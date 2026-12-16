@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCwRQxHVCyShQyky_HzHdZEQ",
   "title": "TheLBJLibrary",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_ka-qODQMHO4Nwf1NJKrSzLjWKxzqgBoqexoCg4u1wepPU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.31,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Wesley West",
       "url": "https://en.wikipedia.org/wiki/Wesley_West",
       "firstSeenAt": "2026-11-12T15:08:34.647Z"
+    },
+    {
+      "id": "wiki:James U. Cross",
+      "type": "wikipedia",
+      "label": "James U. Cross",
+      "url": "https://en.wikipedia.org/wiki/James_U._Cross",
+      "firstSeenAt": "2026-12-16T02:16:16.279Z"
     }
   ],
   "recentItems": []

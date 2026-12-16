@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCvC4D8onUfXzvjTOM-dBfEA",
   "title": "Marvel Entertainment",
   "thumb": "https://yt3.ggpht.com/k7BhK-hm9_MbJbaKznHPhir6e4pWXbm1ppAHoseLIzRgoAPBMmH1IIhYKlXbGono25RD1OQwHQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 1.37,
   "sources": [
@@ -71,6 +71,20 @@
       "label": "The Well (Agents of S.H.I.E.L.D.)",
       "url": "https://en.wikipedia.org/wiki/The_Well_(Agents_of_S.H.I.E.L.D.)",
       "firstSeenAt": "2026-12-03T07:09:12.757Z"
+    },
+    {
+      "id": "wiki:Purpose in the Machine",
+      "type": "wikipedia",
+      "label": "Purpose in the Machine",
+      "url": "https://en.wikipedia.org/wiki/Purpose_in_the_Machine",
+      "firstSeenAt": "2026-12-16T02:16:16.278Z"
+    },
+    {
+      "id": "wiki:Agents of S.H.I.E.L.D. season 3",
+      "type": "wikipedia",
+      "label": "Agents of S.H.I.E.L.D. season 3",
+      "url": "https://en.wikipedia.org/wiki/Agents_of_S.H.I.E.L.D._season_3",
+      "firstSeenAt": "2026-12-16T02:16:18.285Z"
     }
   ],
   "recentItems": []

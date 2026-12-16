@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCVSNOxehfALut52NbkfRBaA",
   "title": "Voice of America",
   "thumb": "https://yt3.ggpht.com/oIDHKvHqCOyUFJuA8whJ_oh_kdPAcX2HxK07XpPyWZSzeswsZWpvRbytl1y6CHiMcMnP-ZpCEw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 7.54,
   "sources": [
@@ -29,6 +29,20 @@
       "label": "Karoo National Park",
       "url": "https://en.wikipedia.org/wiki/Karoo_National_Park",
       "firstSeenAt": "2026-12-06T15:36:28.726Z"
+    },
+    {
+      "id": "wiki:High-speed rail in Indonesia",
+      "type": "wikipedia",
+      "label": "High-speed rail in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/High-speed_rail_in_Indonesia",
+      "firstSeenAt": "2026-12-16T02:16:14.456Z"
+    },
+    {
+      "id": "wiki:Syrian–Turkish border clashes during the Syrian civil war",
+      "type": "wikipedia",
+      "label": "Syrian–Turkish border clashes during the Syrian civil war",
+      "url": "https://en.wikipedia.org/wiki/Syrian%E2%80%93Turkish_border_clashes_during_the_Syrian_civil_war",
+      "firstSeenAt": "2026-12-16T02:16:18.284Z"
     }
   ],
   "recentItems": []

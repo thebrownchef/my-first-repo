@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCQyD8XhASM2rRhHckUDf_Aw",
   "title": "Converse CONS",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lHcg85QXdfeffO4Kd2uzSEzCT8Q2n0ATlNWJkIwgbj9yA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Unknown Rooms: A Collection of Acoustic Songs",
       "url": "https://en.wikipedia.org/wiki/Unknown_Rooms%3A_A_Collection_of_Acoustic_Songs",
       "firstSeenAt": "2026-11-01T13:17:27.896Z"
+    },
+    {
+      "id": "wiki:Hanni El Khatib",
+      "type": "wikipedia",
+      "label": "Hanni El Khatib",
+      "url": "https://en.wikipedia.org/wiki/Hanni_El_Khatib",
+      "firstSeenAt": "2026-12-16T02:16:16.278Z"
     }
   ],
   "recentItems": []

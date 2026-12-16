@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UC3XTzVzaHQEd30rQbuvCtTQ",
   "title": "LastWeekTonight",
   "thumb": "https://yt3.ggpht.com/QaQBhlazp19dgOWR8qsqBUmfR1HgDoonchOyWoZAlW68nT6ezDQ75nPdwKT1fjR74uYSvlgX=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 0.26,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "Nick Offerman",
       "url": "https://en.wikipedia.org/wiki/Nick_Offerman",
       "firstSeenAt": "2026-12-11T23:23:05.180Z"
+    },
+    {
+      "id": "wiki:Homelessness and mental health",
+      "type": "wikipedia",
+      "label": "Homelessness and mental health",
+      "url": "https://en.wikipedia.org/wiki/Homelessness_and_mental_health",
+      "firstSeenAt": "2026-12-16T02:16:14.457Z"
     }
   ],
   "recentItems": []

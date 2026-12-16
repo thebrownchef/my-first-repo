@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCklie6BM0fhFvzWYqQVoCTA",
   "title": "SQUASHTV",
   "thumb": "https://yt3.ggpht.com/wGVd3VftBIq5c6Iyki7MIB9uQEI40rlD-YRiUSooGdekZBLIIpPy7lWuqkZ_qKt2nToqCDs9Hw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 1.87,
   "sources": [
@@ -43,6 +43,20 @@
       "label": "Netsuite Open 2015",
       "url": "https://en.wikipedia.org/wiki/Netsuite_Open_2015",
       "firstSeenAt": "2026-12-15T01:31:13.371Z"
+    },
+    {
+      "id": "wiki:Women's United States Open (squash) 2015",
+      "type": "wikipedia",
+      "label": "Women's United States Open (squash) 2015",
+      "url": "https://en.wikipedia.org/wiki/Women's_United_States_Open_(squash)_2015",
+      "firstSeenAt": "2026-12-16T02:16:18.284Z"
+    },
+    {
+      "id": "wiki:Men's United States Open (squash) 2015",
+      "type": "wikipedia",
+      "label": "Men's United States Open (squash) 2015",
+      "url": "https://en.wikipedia.org/wiki/Men's_United_States_Open_(squash)_2015",
+      "firstSeenAt": "2026-12-16T02:16:18.284Z"
     }
   ],
   "recentItems": []

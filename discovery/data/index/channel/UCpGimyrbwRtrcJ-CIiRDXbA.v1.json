@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCpGimyrbwRtrcJ-CIiRDXbA",
   "title": "NBA G League",
   "thumb": "https://yt3.ggpht.com/7OB3Qd_1amPSxDw0zA_AuTKS1LeGPSfLKlIK4cIRVUSqmF3fqGiwpiXTaKyjndD5Eh2oNihxhA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 7.19,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Jonathon Simmons",
       "url": "https://en.wikipedia.org/wiki/Jonathon_Simmons",
       "firstSeenAt": "2026-12-09T20:50:46.008Z"
+    },
+    {
+      "id": "wiki:Stockton Kings",
+      "type": "wikipedia",
+      "label": "Stockton Kings",
+      "url": "https://en.wikipedia.org/wiki/Stockton_Kings",
+      "firstSeenAt": "2026-12-16T02:16:16.279Z"
     }
   ],
   "recentItems": []

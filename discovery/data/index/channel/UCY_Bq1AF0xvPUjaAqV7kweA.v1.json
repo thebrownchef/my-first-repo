@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCY_Bq1AF0xvPUjaAqV7kweA",
   "title": "SBS Dateline",
   "thumb": "https://yt3.ggpht.com/cJFm-76MoVSLW4-PELtOaonkWQmt0Zh0-kkcxH6VyQGvYlAcAoB49vAMDFsuXVZS06lyRBHjxQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Mount Kemukus",
       "url": "https://en.wikipedia.org/wiki/Mount_Kemukus",
       "firstSeenAt": "2026-11-25T17:09:36.640Z"
+    },
+    {
+      "id": "wiki:Riad al-Asaad",
+      "type": "wikipedia",
+      "label": "Riad al-Asaad",
+      "url": "https://en.wikipedia.org/wiki/Riad_al-Asaad",
+      "firstSeenAt": "2026-12-16T02:16:18.284Z"
     }
   ],
   "recentItems": []

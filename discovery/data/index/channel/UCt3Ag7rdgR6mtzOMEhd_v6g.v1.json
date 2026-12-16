@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCt3Ag7rdgR6mtzOMEhd_v6g",
   "title": "MercerReport",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nU9o-IHA9vORJLLoalV5tEfJ8tfzbBcGq2sHSLAsWFQQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 2,
   "uploadsPerDay": 0.28,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Pat Stogran",
       "url": "https://en.wikipedia.org/wiki/Pat_Stogran",
       "firstSeenAt": "2026-12-10T22:33:53.141Z"
+    },
+    {
+      "id": "wiki:Ontario Teachers' Pension Plan",
+      "type": "wikipedia",
+      "label": "Ontario Teachers' Pension Plan",
+      "url": "https://en.wikipedia.org/wiki/Ontario_Teachers'_Pension_Plan",
+      "firstSeenAt": "2026-12-16T02:16:16.278Z"
     }
   ],
   "recentItems": []

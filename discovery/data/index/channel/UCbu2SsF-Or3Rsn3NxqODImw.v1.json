@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCbu2SsF-Or3Rsn3NxqODImw",
   "title": "GameSpot",
   "thumb": "https://yt3.ggpht.com/2q8-YlqtAs3pWHamRcooAOvt_M88afnTwo7DYwqvHV9OSGlf2pBa5h3QJGeHrBkBidUjaL0mpA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 15,
-  "distinctSourceCount": 15,
+  "score": 16,
+  "distinctSourceCount": 16,
   "hop": 0,
   "uploadsPerDay": 5.66,
   "sources": [
@@ -113,6 +113,13 @@
       "label": "Dragon Age: Origins",
       "url": "https://en.wikipedia.org/wiki/Dragon_Age%3A_Origins",
       "firstSeenAt": "2026-12-15T01:31:13.370Z"
+    },
+    {
+      "id": "wiki:Sunset Overdrive",
+      "type": "wikipedia",
+      "label": "Sunset Overdrive",
+      "url": "https://en.wikipedia.org/wiki/Sunset_Overdrive",
+      "firstSeenAt": "2026-12-16T02:16:14.455Z"
     }
   ],
   "recentItems": []

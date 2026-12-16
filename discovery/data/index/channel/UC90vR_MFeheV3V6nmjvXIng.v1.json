@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UC90vR_MFeheV3V6nmjvXIng",
   "title": "DepecheModeVEVO",
   "thumb": "https://yt3.ggpht.com/BaZBaDbMmP2f0FY0CP0ilcaO08sNmlGmoNpOvoQShSBd8u-z7t4qCGkqBJHIjnOyBs7x6qamKt0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Policy of Truth",
       "url": "https://en.wikipedia.org/wiki/Policy_of_Truth",
       "firstSeenAt": "2026-11-18T15:35:42.169Z"
+    },
+    {
+      "id": "wiki:Enjoy the Silence",
+      "type": "wikipedia",
+      "label": "Enjoy the Silence",
+      "url": "https://en.wikipedia.org/wiki/Enjoy_the_Silence",
+      "firstSeenAt": "2026-12-16T02:16:16.279Z"
     }
   ],
   "recentItems": []

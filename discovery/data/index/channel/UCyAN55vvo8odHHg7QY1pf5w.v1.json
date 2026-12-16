@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCyAN55vvo8odHHg7QY1pf5w",
   "title": "HLN",
   "thumb": "https://yt3.ggpht.com/1wmag_dMNXRdSIIMR6jKvfrU1gFZpqfQxanZX4dwlBdWRYC8VV90lj43M2JFitSIK4QMT2FgawY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 2.86,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Donna Summer",
       "url": "https://en.wikipedia.org/wiki/Donna_Summer",
       "firstSeenAt": "2026-11-02T15:44:46.934Z"
+    },
+    {
+      "id": "wiki:Maria Kang",
+      "type": "wikipedia",
+      "label": "Maria Kang",
+      "url": "https://en.wikipedia.org/wiki/Maria_Kang",
+      "firstSeenAt": "2026-12-16T02:16:14.457Z"
     }
   ],
   "recentItems": []

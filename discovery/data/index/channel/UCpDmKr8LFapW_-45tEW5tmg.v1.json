@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCpDmKr8LFapW_-45tEW5tmg",
   "title": "Շողակաթ Շեմ / Shoghakat Shem",
   "thumb": "https://yt3.ggpht.com/JUNB0S3Ac_K1yYgRvcyB5QXoRZHEXIS1ztfrbNOodtDN6Bck6NNXl6vUUw5iIrD35p3sNuAg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 4.34,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Hrach Martirosyan",
       "url": "https://en.wikipedia.org/wiki/Hrach_Martirosyan",
       "firstSeenAt": "2026-12-02T02:16:52.966Z"
+    },
+    {
+      "id": "wiki:Arkady Baghdasaryan",
+      "type": "wikipedia",
+      "label": "Arkady Baghdasaryan",
+      "url": "https://en.wikipedia.org/wiki/Arkady_Baghdasaryan",
+      "firstSeenAt": "2026-12-16T02:16:16.279Z"
     }
   ],
   "recentItems": []

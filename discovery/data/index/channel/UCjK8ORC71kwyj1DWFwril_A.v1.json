@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCjK8ORC71kwyj1DWFwril_A",
   "title": "SelenaGomezVEVO",
   "thumb": "https://yt3.ggpht.com/SdHhEkdZ78QM2SNYjgSRnJX_F-ulIdb-B001bxuTfzLX7rbfuEeO_GXaynLc2zp-LZQizNEB=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -50,6 +50,20 @@
       "label": "Good for You (Selena Gomez song)",
       "url": "https://en.wikipedia.org/wiki/Good_for_You_(Selena_Gomez_song)",
       "firstSeenAt": "2026-12-11T23:23:05.181Z"
+    },
+    {
+      "id": "wiki:Me & the Rhythm",
+      "type": "wikipedia",
+      "label": "Me & the Rhythm",
+      "url": "https://en.wikipedia.org/wiki/Me_%26_the_Rhythm",
+      "firstSeenAt": "2026-12-16T02:16:14.456Z"
+    },
+    {
+      "id": "wiki:Revival (Selena Gomez album)",
+      "type": "wikipedia",
+      "label": "Revival (Selena Gomez album)",
+      "url": "https://en.wikipedia.org/wiki/Revival_(Selena_Gomez_album)",
+      "firstSeenAt": "2026-12-16T02:16:18.284Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCsooa4yRKGN_zEE8iknghZA",
   "title": "TED-Ed",
   "thumb": "https://yt3.ggpht.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 1,
   "uploadsPerDay": 0.42,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "Gyotaku",
       "url": "https://en.wikipedia.org/wiki/Gyotaku",
       "firstSeenAt": "2026-12-15T01:31:11.219Z"
+    },
+    {
+      "id": "wiki:Orwellian",
+      "type": "wikipedia",
+      "label": "Orwellian",
+      "url": "https://en.wikipedia.org/wiki/Orwellian",
+      "firstSeenAt": "2026-12-16T02:16:14.456Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UC1mq_i_nl4G6r1YbfjcYS4Q",
   "title": "CurzonRoad",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k3JiHKyimEvG71EBRwDZHFrhkuo0e4BnTcKIH27eGUxyo=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 1,
   "uploadsPerDay": 0.16,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "A Fool There Was (1915 film)",
       "url": "https://en.wikipedia.org/wiki/A_Fool_There_Was_(1915_film)",
       "firstSeenAt": "2026-12-05T15:33:24.055Z"
+    },
+    {
+      "id": "wiki:Florence Hinkle",
+      "type": "wikipedia",
+      "label": "Florence Hinkle",
+      "url": "https://en.wikipedia.org/wiki/Florence_Hinkle",
+      "firstSeenAt": "2026-12-16T02:16:18.285Z"
     }
   ],
   "recentItems": []

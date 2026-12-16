@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCbQ07z3YBi8RUc6nBxJhg2Q",
   "title": "MLB Vault",
   "thumb": "https://yt3.ggpht.com/Rh5uya7qzHJ1tSagSv6Bk8XPleArhO_wRISnkq_20Uae_5aqWykjf02iv0mA0UiFAPlXerhOdA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Charley Pride",
       "url": "https://en.wikipedia.org/wiki/Charley_Pride",
       "firstSeenAt": "2026-12-08T18:16:14.049Z"
+    },
+    {
+      "id": "wiki:1977 World Series",
+      "type": "wikipedia",
+      "label": "1977 World Series",
+      "url": "https://en.wikipedia.org/wiki/1977_World_Series",
+      "firstSeenAt": "2026-12-16T02:16:16.279Z"
     }
   ],
   "recentItems": []

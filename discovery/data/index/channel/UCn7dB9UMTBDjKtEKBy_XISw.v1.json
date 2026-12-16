@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCn7dB9UMTBDjKtEKBy_XISw",
   "title": "MILEY",
   "thumb": "https://yt3.ggpht.com/e3awgdpX30tKUTxriE87Ax-ILuTVNJWbuEBIg-zDbVD8PGeudEQm_4XTfEstogAQlInmCNrPXA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "mileymandy",
       "url": "https://www.youtube.com/channel/UCeh7F2L-aITDyr_1mKoB33Q",
       "firstSeenAt": "2026-11-07T12:57:03.898Z"
+    },
+    {
+      "id": "wiki:Miley Cyrus & Her Dead Petz",
+      "type": "wikipedia",
+      "label": "Miley Cyrus & Her Dead Petz",
+      "url": "https://en.wikipedia.org/wiki/Miley_Cyrus_%26_Her_Dead_Petz",
+      "firstSeenAt": "2026-12-16T02:16:16.279Z"
     }
   ],
   "recentItems": []

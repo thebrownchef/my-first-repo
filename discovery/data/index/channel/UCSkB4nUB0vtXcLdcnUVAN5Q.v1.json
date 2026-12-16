@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCSkB4nUB0vtXcLdcnUVAN5Q",
   "title": "ABS-CBN Balitang America",
   "thumb": "https://yt3.ggpht.com/WBr9gGL33DdANd-lUdroS6oefzBi3Idmkz1A8_iajTIfCXDCB8zL3Z1jImfzxc6RFeLh3O2Nhg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 2.2,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "adobonationTFC",
       "url": "https://www.youtube.com/channel/UCF6BmaCwwv6BEDJbWEmIaNA",
       "firstSeenAt": "2026-11-10T14:50:12.302Z"
+    },
+    {
+      "id": "wiki:Maria Kang",
+      "type": "wikipedia",
+      "label": "Maria Kang",
+      "url": "https://en.wikipedia.org/wiki/Maria_Kang",
+      "firstSeenAt": "2026-12-16T02:16:14.457Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCvrhwpnp2DHYQ1CbXby9ypQ",
   "title": "Vijay Television",
   "thumb": "https://yt3.ggpht.com/51CujRpGuudc87gHFhhpRD-tSGPzO0oqAMaDovDZoj-nEgl5lQca5_lC7u62Pn_fTIc2pfIA6UU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 20.88,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Aadukalam",
       "url": "https://en.wikipedia.org/wiki/Aadukalam",
       "firstSeenAt": "2026-12-12T22:03:59.514Z"
+    },
+    {
+      "id": "wiki:Influence of Thiruvilaiyadal",
+      "type": "wikipedia",
+      "label": "Influence of Thiruvilaiyadal",
+      "url": "https://en.wikipedia.org/wiki/Influence_of_Thiruvilaiyadal",
+      "firstSeenAt": "2026-12-16T02:16:18.285Z"
     }
   ],
   "recentItems": []

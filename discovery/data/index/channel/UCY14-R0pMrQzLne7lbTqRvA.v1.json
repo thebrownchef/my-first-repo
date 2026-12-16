@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCY14-R0pMrQzLne7lbTqRvA",
   "title": "Vevo UK",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kxN5h7xUhZ7ZJAPZpm_1tk-0NVKX3nUbQowWu3y4eCyHg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 28,
-  "distinctSourceCount": 28,
+  "score": 29,
+  "distinctSourceCount": 29,
   "hop": 1,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -204,6 +204,13 @@
       "label": "ExampleVEVO",
       "url": "https://www.youtube.com/channel/UCnjo2MLC9YgaWXeRKEJAvYw",
       "firstSeenAt": "2026-12-10T22:34:16.879Z"
+    },
+    {
+      "id": "channel:UCUjKvsoTTZVhz-xMlKV3Z3Q",
+      "type": "channel",
+      "label": "JanetDevlinVEVO",
+      "url": "https://www.youtube.com/channel/UCUjKvsoTTZVhz-xMlKV3Z3Q",
+      "firstSeenAt": "2026-12-16T02:16:29.526Z"
     }
   ],
   "recentItems": [

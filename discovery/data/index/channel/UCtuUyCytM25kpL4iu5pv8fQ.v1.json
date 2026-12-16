@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCtuUyCytM25kpL4iu5pv8fQ",
   "title": "RajVideoVision",
   "thumb": "https://yt3.ggpht.com/nrgUyUTBEAAykJRuqfmUqKzpDBwoQjkFIoE5q5vU0xYm9tCq778tNWLg8Cdj77lknJHKZE7cTQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 3.27,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Mammootty filmography",
       "url": "https://en.wikipedia.org/wiki/Mammootty_filmography",
       "firstSeenAt": "2026-12-06T15:36:24.337Z"
+    },
+    {
+      "id": "wiki:Influence of Thiruvilaiyadal",
+      "type": "wikipedia",
+      "label": "Influence of Thiruvilaiyadal",
+      "url": "https://en.wikipedia.org/wiki/Influence_of_Thiruvilaiyadal",
+      "firstSeenAt": "2026-12-16T02:16:18.285Z"
     }
   ],
   "recentItems": []

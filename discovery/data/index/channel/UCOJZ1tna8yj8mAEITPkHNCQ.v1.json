@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCOJZ1tna8yj8mAEITPkHNCQ",
   "title": "Slipknot",
   "thumb": "https://yt3.ggpht.com/r64oDOX1WV05YLvyAJMX20MbyxUrs8hcWZi89uZ5IxzWwelIsJ55KHEQ67aJq8PKdpYN9weM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "creaseFL",
       "url": "https://www.youtube.com/channel/UCih7nCKnTgG3ptlHjMIeSFw",
       "firstSeenAt": "2026-11-04T14:28:39.164Z"
+    },
+    {
+      "id": "wiki:XIX (song)",
+      "type": "wikipedia",
+      "label": "XIX (song)",
+      "url": "https://en.wikipedia.org/wiki/XIX_(song)",
+      "firstSeenAt": "2026-12-16T02:16:14.457Z"
     }
   ],
   "recentItems": []

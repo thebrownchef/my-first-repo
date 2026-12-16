@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCO9Q5_D6tItyoilmDogexng",
   "title": "PublicResourceOrg",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lN8msoL_nLAxHUy2pwTKFRXZjHhPiX76565DKcqbvUhw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 18,
-  "distinctSourceCount": 18,
+  "score": 19,
+  "distinctSourceCount": 19,
   "hop": 0,
   "uploadsPerDay": 0.87,
   "sources": [
@@ -134,6 +134,13 @@
       "label": "Duck and cover",
       "url": "https://en.wikipedia.org/wiki/Duck_and_cover",
       "firstSeenAt": "2026-12-12T22:03:59.513Z"
+    },
+    {
+      "id": "wiki:Anatoly Kuznetsov",
+      "type": "wikipedia",
+      "label": "Anatoly Kuznetsov",
+      "url": "https://en.wikipedia.org/wiki/Anatoly_Kuznetsov",
+      "firstSeenAt": "2026-12-16T02:16:18.284Z"
     }
   ],
   "recentItems": []

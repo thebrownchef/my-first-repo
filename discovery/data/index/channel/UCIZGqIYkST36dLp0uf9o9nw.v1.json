@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCIZGqIYkST36dLp0uf9o9nw",
   "title": "The Notorious B.I.G.",
   "thumb": "https://yt3.ggpht.com/5KECHi8UzrIUi2ltkHsZDWvHLlD0DapKGBSkKfwjhzi8VFiBnnXglzV758ZpsZbTCnZrFTKukg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 1,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Mo Money Mo Problems",
       "url": "https://en.wikipedia.org/wiki/Mo_Money_Mo_Problems",
       "firstSeenAt": "2026-12-13T21:27:03.522Z"
+    },
+    {
+      "id": "channel:UCAs4QaSa5fcWT-cADL_f2-g",
+      "type": "channel",
+      "label": "BadBoyRecords",
+      "url": "https://www.youtube.com/channel/UCAs4QaSa5fcWT-cADL_f2-g",
+      "firstSeenAt": "2026-12-16T02:16:30.527Z"
     }
   ],
   "recentItems": []

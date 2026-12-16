@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCfiwzLy-8yKzIbsmZTzxDgw",
   "title": "AlJazeera Arabic  قناة الجزيرة",
   "thumb": "https://yt3.ggpht.com/oN_i26ADOuQ4PdypHo8yjVXh6QSXZ1kMeYzaRH3hNOlQE1uEUUQ-gkCh0o1rUQ2PM7Qx6QvY2g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 1,
   "uploadsPerDay": 45.5,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "Siege of Abu al-Duhur Airbase",
       "url": "https://en.wikipedia.org/wiki/Siege_of_Abu_al-Duhur_Airbase",
       "firstSeenAt": "2026-12-13T21:27:03.522Z"
+    },
+    {
+      "id": "wiki:Dhiyaa Al-Musawi",
+      "type": "wikipedia",
+      "label": "Dhiyaa Al-Musawi",
+      "url": "https://en.wikipedia.org/wiki/Dhiyaa_Al-Musawi",
+      "firstSeenAt": "2026-12-16T02:16:14.457Z"
     }
   ],
   "recentItems": []

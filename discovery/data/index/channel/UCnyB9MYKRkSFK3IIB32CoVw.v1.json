@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCnyB9MYKRkSFK3IIB32CoVw",
   "title": "DemiLovatoVEVO",
   "thumb": "https://yt3.ggpht.com/FyDHPMVphY--_6Pm9S01jaHedRn_xQ-ZSxZ8Uqd4QRbwEPWRlhyXqRqs5fNWxza64vk2Pp5NOQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Nightingale (Demi Lovato song)",
       "url": "https://en.wikipedia.org/wiki/Nightingale_(Demi_Lovato_song)",
       "firstSeenAt": "2026-12-03T07:09:09.867Z"
+    },
+    {
+      "id": "wiki:Confident (Demi Lovato song)",
+      "type": "wikipedia",
+      "label": "Confident (Demi Lovato song)",
+      "url": "https://en.wikipedia.org/wiki/Confident_(Demi_Lovato_song)",
+      "firstSeenAt": "2026-12-16T02:16:16.279Z"
     }
   ],
   "recentItems": []

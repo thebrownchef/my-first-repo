@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UC7zosc8-0T6Dfyo1bg0w7KA",
   "title": "Natural History Museum",
   "thumb": "https://yt3.ggpht.com/AR6fxVTfIecTD8U5pIggbeo7hF0xJ0WAOwQolCh_h6OyBToSHL7isZXC172TjbbhjhqubsUMAw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.22,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Dodo",
       "url": "https://en.wikipedia.org/wiki/Dodo",
       "firstSeenAt": "2026-11-27T16:35:52.950Z"
+    },
+    {
+      "id": "wiki:Baryonyx",
+      "type": "wikipedia",
+      "label": "Baryonyx",
+      "url": "https://en.wikipedia.org/wiki/Baryonyx",
+      "firstSeenAt": "2026-12-16T02:16:14.457Z"
     }
   ],
   "recentItems": []

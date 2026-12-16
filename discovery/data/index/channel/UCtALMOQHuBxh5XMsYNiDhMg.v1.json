@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCtALMOQHuBxh5XMsYNiDhMg",
   "title": "Minor Planet Center",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nOmumQN_jrbuckMJjVN0mOIAEZHRZasYkUJYAp11r5CQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Osculating orbit",
       "url": "https://en.wikipedia.org/wiki/Osculating_orbit",
       "firstSeenAt": "2026-12-15T01:31:11.220Z"
+    },
+    {
+      "id": "wiki:Observation arc",
+      "type": "wikipedia",
+      "label": "Observation arc",
+      "url": "https://en.wikipedia.org/wiki/Observation_arc",
+      "firstSeenAt": "2026-12-16T02:16:14.455Z"
     }
   ],
   "recentItems": []

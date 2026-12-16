@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UC8YY0LE8bFu4aMCXGjz027A",
   "title": "SkylarGreyVEVO",
   "thumb": "https://yt3.ggpht.com/K6t8Dx2S5fWNaoTQUI1meONjT0KUfKZUHORWU5a6hYtJdjUG_KivJvif909f_y3A1EuejDD6vjY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Skylar Grey",
       "url": "https://en.wikipedia.org/wiki/Skylar_Grey",
       "firstSeenAt": "2026-12-09T20:50:46.008Z"
+    },
+    {
+      "id": "wiki:Cannonball (Skylar Grey song)",
+      "type": "wikipedia",
+      "label": "Cannonball (Skylar Grey song)",
+      "url": "https://en.wikipedia.org/wiki/Cannonball_(Skylar_Grey_song)",
+      "firstSeenAt": "2026-12-16T02:16:14.457Z"
     }
   ],
   "recentItems": []

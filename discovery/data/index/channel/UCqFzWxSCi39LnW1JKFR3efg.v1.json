@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCqFzWxSCi39LnW1JKFR3efg",
   "title": "Saturday Night Live",
   "thumb": "https://yt3.ggpht.com/0UstnnBY3C69WcOIv8W_8blHZKMpoxluehKazofyMTt93kO2wGbJ1-ZIiHaFSNYBVGAgu3AEUEo=s88-c-k-c0x00ffffff-no-rj",
-  "score": 18,
-  "distinctSourceCount": 18,
+  "score": 19,
+  "distinctSourceCount": 19,
   "hop": 0,
   "uploadsPerDay": 2.15,
   "sources": [
@@ -134,6 +134,13 @@
       "label": "The Love Guru",
       "url": "https://en.wikipedia.org/wiki/The_Love_Guru",
       "firstSeenAt": "2026-12-04T14:46:35.562Z"
+    },
+    {
+      "id": "wiki:The Last Voyage of the Starship Enterprise",
+      "type": "wikipedia",
+      "label": "The Last Voyage of the Starship Enterprise",
+      "url": "https://en.wikipedia.org/wiki/The_Last_Voyage_of_the_Starship_Enterprise",
+      "firstSeenAt": "2026-12-16T02:16:18.285Z"
     }
   ],
   "recentItems": []

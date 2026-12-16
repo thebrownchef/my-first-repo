@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UC9E6r0GuQ7d6G6esolVc5gg",
   "title": "Sara Niemietz",
   "thumb": "https://yt3.ggpht.com/BvfK8S75sHMzug7RfbbLUQiwHd2MEi1JD4EAuKvX_Hb5LPi_-tb-A4KWTT9ZPACzmfa7JL9GNzo=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Sara Niemietz",
       "url": "https://en.wikipedia.org/wiki/Sara_Niemietz",
       "firstSeenAt": "2026-12-11T23:23:03.242Z"
+    },
+    {
+      "id": "wiki:Fountain & Vine",
+      "type": "wikipedia",
+      "label": "Fountain & Vine",
+      "url": "https://en.wikipedia.org/wiki/Fountain_%26_Vine",
+      "firstSeenAt": "2026-12-16T02:16:16.279Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCHMMStnbsv13tXigCkW_sBQ",
   "title": "AOA",
   "thumb": "https://yt3.ggpht.com/XljFn8rNiW_lkLsBiOIWHY32HfghEElq7zsBtyohtUOI5gIK4uwemwPsJvShhazNGjb9jRwe9kg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -29,6 +29,20 @@
       "label": "Like a Cat",
       "url": "https://en.wikipedia.org/wiki/Like_a_Cat",
       "firstSeenAt": "2026-12-08T18:16:12.118Z"
+    },
+    {
+      "id": "wiki:Red Motion",
+      "type": "wikipedia",
+      "label": "Red Motion",
+      "url": "https://en.wikipedia.org/wiki/Red_Motion",
+      "firstSeenAt": "2026-12-16T02:16:14.456Z"
+    },
+    {
+      "id": "wiki:Short Hair (EP)",
+      "type": "wikipedia",
+      "label": "Short Hair (EP)",
+      "url": "https://en.wikipedia.org/wiki/Short_Hair_(EP)",
+      "firstSeenAt": "2026-12-16T02:16:14.456Z"
     }
   ],
   "recentItems": []

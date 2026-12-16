@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UC4BOzQel6tvJm7OEDd3vZlw",
   "title": "Prairie Public",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kk0o-kt0V-kztQsRqfYa0esgdRQ52anBPk4JfGeQ7kOHk=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 0.32,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "North Dakota State Fair",
       "url": "https://en.wikipedia.org/wiki/North_Dakota_State_Fair",
       "firstSeenAt": "2026-12-15T01:31:13.370Z"
+    },
+    {
+      "id": "wiki:Mercury in fish",
+      "type": "wikipedia",
+      "label": "Mercury in fish",
+      "url": "https://en.wikipedia.org/wiki/Mercury_in_fish",
+      "firstSeenAt": "2026-12-16T02:16:14.457Z"
     }
   ],
   "recentItems": []

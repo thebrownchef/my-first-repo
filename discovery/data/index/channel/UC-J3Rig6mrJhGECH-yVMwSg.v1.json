@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UC-J3Rig6mrJhGECH-yVMwSg",
   "title": "SVAstronomyLectures",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kwmC-jhlnJqS5Nn94MjAso3HQVppKzmXvCKrgMwFKJ5g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Mark R. Showalter",
       "url": "https://en.wikipedia.org/wiki/Mark_R._Showalter",
       "firstSeenAt": "2026-11-30T19:05:25.290Z"
+    },
+    {
+      "id": "wiki:Geoffrey Marcy",
+      "type": "wikipedia",
+      "label": "Geoffrey Marcy",
+      "url": "https://en.wikipedia.org/wiki/Geoffrey_Marcy",
+      "firstSeenAt": "2026-12-16T02:16:18.285Z"
     }
   ],
   "recentItems": []

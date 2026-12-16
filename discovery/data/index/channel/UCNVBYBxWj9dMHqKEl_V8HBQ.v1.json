@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCNVBYBxWj9dMHqKEl_V8HBQ",
   "title": "Comedy Central Originals",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kcQhILdSkg7fK6bKVc5Y6Gq2Ye243fBN9qRpUyG6HWlaQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
-  "hop": 1,
+  "score": 7,
+  "distinctSourceCount": 7,
+  "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
     {
@@ -50,6 +50,13 @@
       "label": "racheldoesstuff",
       "url": "https://www.youtube.com/channel/UCs8sqIPEhf8lqM2C8rTVfYg",
       "firstSeenAt": "2026-10-06T13:17:06.862Z"
+    },
+    {
+      "id": "wiki:Above Average Productions",
+      "type": "wikipedia",
+      "label": "Above Average Productions",
+      "url": "https://en.wikipedia.org/wiki/Above_Average_Productions",
+      "firstSeenAt": "2026-12-16T02:16:17.191Z"
     }
   ],
   "recentItems": []

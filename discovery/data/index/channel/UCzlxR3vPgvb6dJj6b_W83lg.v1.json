@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCzlxR3vPgvb6dJj6b_W83lg",
   "title": "CultRecordsNYC",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mhQmX30DyWxBLwsK-GwJKLf6hEB7cMWvGS-jMTm-0talc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "thestrokesVEVO",
       "url": "https://www.youtube.com/channel/UC_JnlnBEy6F7CuwIQ-KSGBg",
       "firstSeenAt": "2026-10-04T12:19:04.026Z"
+    },
+    {
+      "id": "wiki:Shawn Everett",
+      "type": "wikipedia",
+      "label": "Shawn Everett",
+      "url": "https://en.wikipedia.org/wiki/Shawn_Everett",
+      "firstSeenAt": "2026-12-16T02:16:14.455Z"
     }
   ],
   "recentItems": []

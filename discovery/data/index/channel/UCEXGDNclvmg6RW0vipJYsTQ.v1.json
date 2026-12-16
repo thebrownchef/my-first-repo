@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCEXGDNclvmg6RW0vipJYsTQ",
   "title": "Channels Television",
   "thumb": "https://yt3.ggpht.com/hBmtX1OA-mMEdfPqPdLzFxVeAlXKrc_wLU2z0la9sjIuTdjH_L7ISQl89c1AG2fkRAIQlTz_Hw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 45.39,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Channels TV Politics",
       "url": "https://www.youtube.com/channel/UClHQzASHo2Xu3qxugWpH4Ag",
       "firstSeenAt": "2026-09-17T11:38:47.297Z"
+    },
+    {
+      "id": "wiki:Lunch Time Heroes",
+      "type": "wikipedia",
+      "label": "Lunch Time Heroes",
+      "url": "https://en.wikipedia.org/wiki/Lunch_Time_Heroes",
+      "firstSeenAt": "2026-12-16T02:16:16.279Z"
     }
   ],
   "recentItems": []

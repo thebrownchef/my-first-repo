@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCE9Ou-1a1nNn784pHPhKghQ",
   "title": "NITV",
   "thumb": "https://yt3.ggpht.com/s4_MLyFNyYqPgC_53UJDohGC7S0s2aFWyk7TZkoZAGtjYvz85K-ME_FgsBqySXhvAxCDaazsEVE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 1,
   "uploadsPerDay": 0.86,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Freedom Ride (Australia)",
       "url": "https://en.wikipedia.org/wiki/Freedom_Ride_(Australia)",
       "firstSeenAt": "2026-12-13T21:27:01.350Z"
+    },
+    {
+      "id": "wiki:Warren H Williams",
+      "type": "wikipedia",
+      "label": "Warren H Williams",
+      "url": "https://en.wikipedia.org/wiki/Warren_H_Williams",
+      "firstSeenAt": "2026-12-16T02:16:16.279Z"
     }
   ],
   "recentItems": []

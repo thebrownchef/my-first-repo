@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UCMi6tHz2CmTA6IRaKr3ppRQ",
   "title": "ResearchChannel",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mEQ95a_qR8BGjKR56bMvHhY0W0qjWWppM2sH7q5Uw5pg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Roald Hoffmann",
       "url": "https://en.wikipedia.org/wiki/Roald_Hoffmann",
       "firstSeenAt": "2026-12-02T02:16:56.642Z"
+    },
+    {
+      "id": "wiki:Robin Swicord",
+      "type": "wikipedia",
+      "label": "Robin Swicord",
+      "url": "https://en.wikipedia.org/wiki/Robin_Swicord",
+      "firstSeenAt": "2026-12-16T02:16:16.279Z"
     }
   ],
   "recentItems": []

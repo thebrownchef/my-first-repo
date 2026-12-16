@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:33:06.765Z",
+  "generatedAt": "2026-12-16T02:17:58.506Z",
   "id": "UC4ZNbw7zSvQh4lYYmO4JbiA",
   "title": "The Drexel InterView - Archives",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nH291Ue6HggH0VKGGlc_a7v1ajVLSDZD37XDEr9EqwpFc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Yury Gogotsi",
       "url": "https://en.wikipedia.org/wiki/Yury_Gogotsi",
       "firstSeenAt": "2026-11-26T16:50:49.970Z"
+    },
+    {
+      "id": "wiki:Nelson Shanks",
+      "type": "wikipedia",
+      "label": "Nelson Shanks",
+      "url": "https://en.wikipedia.org/wiki/Nelson_Shanks",
+      "firstSeenAt": "2026-12-16T02:16:16.279Z"
     }
   ],
   "recentItems": []
