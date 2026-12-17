@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UCtcEBK496kxrJE1rhOf4I0w",
   "title": "talkingsticktv",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mEbZRFXYoAynTe9ZIaDyFsT6De68d4NuhaLjbDezCRiQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Operation Crosstie",
       "url": "https://en.wikipedia.org/wiki/Operation_Crosstie",
       "firstSeenAt": "2026-12-12T22:04:03.211Z"
+    },
+    {
+      "id": "wiki:Johnston Atoll",
+      "type": "wikipedia",
+      "label": "Johnston Atoll",
+      "url": "https://en.wikipedia.org/wiki/Johnston_Atoll",
+      "firstSeenAt": "2026-12-17T12:57:15.163Z"
     }
   ],
   "recentItems": []

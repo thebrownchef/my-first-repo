@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UCMtFAi84ehTSYSE9XoHefig",
   "title": "The Late Show with Stephen Colbert",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_m65RzRXyEAIlIg5E84TdMr1Q-8uVzCoAjGOR4GjR9AnCQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 3.07,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Benjamin Hutto",
       "url": "https://en.wikipedia.org/wiki/Benjamin_Hutto",
       "firstSeenAt": "2026-12-13T21:27:06.016Z"
+    },
+    {
+      "id": "wiki:List of The Late Show with Stephen Colbert sketches",
+      "type": "wikipedia",
+      "label": "List of The Late Show with Stephen Colbert sketches",
+      "url": "https://en.wikipedia.org/wiki/List_of_The_Late_Show_with_Stephen_Colbert_sketches",
+      "firstSeenAt": "2026-12-17T12:57:13.802Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UCCTR5nIFvWBW9MeGEGPNG4g",
   "title": "Cat Music",
   "thumb": "https://yt3.ggpht.com/Jn9cvFxm2QKCFtETSgMRWX_1p2aI-PnvsZUshcg6_mHmoP-DB8Fh6_ZdlUppa3pQY2P3oKTf4A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.44,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Tárogató",
       "url": "https://en.wikipedia.org/wiki/T%C3%A1rogat%C3%B3",
       "firstSeenAt": "2026-12-15T01:31:13.371Z"
+    },
+    {
+      "id": "wiki:Nyanda",
+      "type": "wikipedia",
+      "label": "Nyanda",
+      "url": "https://en.wikipedia.org/wiki/Nyanda",
+      "firstSeenAt": "2026-12-17T12:57:12.131Z"
     }
   ],
   "recentItems": []

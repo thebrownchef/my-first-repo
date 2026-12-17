@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UCIxiXRZqUv9zYVM80cz6ZnA",
   "title": "CoasterForce",
   "thumb": "https://yt3.ggpht.com/o7cJsUJeJqQdF4BpBHWom4vjv0zzrZbiIBepUwarTOWZb92JHZu868JIhOFDExlmwqsVEurNYy8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.56,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Arkansas Twister",
       "url": "https://en.wikipedia.org/wiki/Arkansas_Twister",
       "firstSeenAt": "2026-11-12T15:08:34.647Z"
+    },
+    {
+      "id": "wiki:Wonder Mountain's Guardian",
+      "type": "wikipedia",
+      "label": "Wonder Mountain's Guardian",
+      "url": "https://en.wikipedia.org/wiki/Wonder_Mountain's_Guardian",
+      "firstSeenAt": "2026-12-17T12:57:12.131Z"
     }
   ],
   "recentItems": []

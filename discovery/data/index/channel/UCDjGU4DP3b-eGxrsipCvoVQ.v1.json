@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UCDjGU4DP3b-eGxrsipCvoVQ",
   "title": "SciFri",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kHbOh5q2MSm6LOsI7cGH0OYOe7fceuwBI3GWolSV-f7tk=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.13,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "NOVA's Secret Life of Scientists and Engineers",
       "url": "https://www.youtube.com/channel/UCABZAtnnnMbYHFr00-G54hA",
       "firstSeenAt": "2026-11-15T13:53:49.905Z"
+    },
+    {
+      "id": "wiki:Karl Patterson Schmidt",
+      "type": "wikipedia",
+      "label": "Karl Patterson Schmidt",
+      "url": "https://en.wikipedia.org/wiki/Karl_Patterson_Schmidt",
+      "firstSeenAt": "2026-12-17T12:57:12.131Z"
     }
   ],
   "recentItems": []

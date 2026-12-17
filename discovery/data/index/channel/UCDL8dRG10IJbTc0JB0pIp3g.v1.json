@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UCDL8dRG10IJbTc0JB0pIp3g",
   "title": "KarminVEVO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lRCSW4CZPwzoMIPt8-4Fl_jh0hpxN-cBPhdp29jRRh=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Pulses (Karmin album)",
       "url": "https://en.wikipedia.org/wiki/Pulses_(Karmin_album)",
       "firstSeenAt": "2026-12-04T14:46:30.975Z"
+    },
+    {
+      "id": "wiki:Didn't Know You",
+      "type": "wikipedia",
+      "label": "Didn't Know You",
+      "url": "https://en.wikipedia.org/wiki/Didn't_Know_You",
+      "firstSeenAt": "2026-12-17T12:57:12.132Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UCklie6BM0fhFvzWYqQVoCTA",
   "title": "SQUASHTV",
   "thumb": "https://yt3.ggpht.com/wGVd3VftBIq5c6Iyki7MIB9uQEI40rlD-YRiUSooGdekZBLIIpPy7lWuqkZ_qKt2nToqCDs9Hw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 1.87,
   "sources": [
@@ -57,6 +57,20 @@
       "label": "Men's United States Open (squash) 2015",
       "url": "https://en.wikipedia.org/wiki/Men's_United_States_Open_(squash)_2015",
       "firstSeenAt": "2026-12-16T02:16:18.284Z"
+    },
+    {
+      "id": "wiki:Men's Qatar Classic 2015",
+      "type": "wikipedia",
+      "label": "Men's Qatar Classic 2015",
+      "url": "https://en.wikipedia.org/wiki/Men's_Qatar_Classic_2015",
+      "firstSeenAt": "2026-12-17T12:57:12.131Z"
+    },
+    {
+      "id": "wiki:Women's Qatar Classic 2015",
+      "type": "wikipedia",
+      "label": "Women's Qatar Classic 2015",
+      "url": "https://en.wikipedia.org/wiki/Women's_Qatar_Classic_2015",
+      "firstSeenAt": "2026-12-17T12:57:12.131Z"
     }
   ],
   "recentItems": []

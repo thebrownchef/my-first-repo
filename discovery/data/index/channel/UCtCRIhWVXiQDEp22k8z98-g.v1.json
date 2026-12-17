@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UCtCRIhWVXiQDEp22k8z98-g",
   "title": "The X Factor USA",
   "thumb": "https://yt3.ggpht.com/MVzSzIXBWNEKb6-wRkBRjzdDcrkk7UoMOwvqv53ynM907CAauPMI-puug0egbwNTTLVc77b7x0c=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Alvin Ing",
       "url": "https://en.wikipedia.org/wiki/Alvin_Ing",
       "firstSeenAt": "2026-12-13T21:27:03.522Z"
+    },
+    {
+      "id": "wiki:Kane Brown",
+      "type": "wikipedia",
+      "label": "Kane Brown",
+      "url": "https://en.wikipedia.org/wiki/Kane_Brown",
+      "firstSeenAt": "2026-12-17T12:57:13.802Z"
     }
   ],
   "recentItems": []

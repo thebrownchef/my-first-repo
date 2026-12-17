@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UCtALMOQHuBxh5XMsYNiDhMg",
   "title": "Minor Planet Center",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nOmumQN_jrbuckMJjVN0mOIAEZHRZasYkUJYAp11r5CQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -43,6 +43,20 @@
       "label": "Observation arc",
       "url": "https://en.wikipedia.org/wiki/Observation_arc",
       "firstSeenAt": "2026-12-16T02:16:14.455Z"
+    },
+    {
+      "id": "wiki:Sentry (monitoring system)",
+      "type": "wikipedia",
+      "label": "Sentry (monitoring system)",
+      "url": "https://en.wikipedia.org/wiki/Sentry_(monitoring_system)",
+      "firstSeenAt": "2026-12-17T12:57:13.803Z"
+    },
+    {
+      "id": "wiki:1981 Midas",
+      "type": "wikipedia",
+      "label": "1981 Midas",
+      "url": "https://en.wikipedia.org/wiki/1981_Midas",
+      "firstSeenAt": "2026-12-17T12:57:13.803Z"
     }
   ],
   "recentItems": []

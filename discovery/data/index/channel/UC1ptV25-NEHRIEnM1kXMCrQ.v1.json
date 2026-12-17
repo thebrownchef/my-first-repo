@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UC1ptV25-NEHRIEnM1kXMCrQ",
   "title": "The Development Channel",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_maV43MxVhSfxWruqaAbnfDYTzPq7iQ5qgsBBNiL5vkkA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Kernel (image processing)",
       "url": "https://en.wikipedia.org/wiki/Kernel_(image_processing)",
       "firstSeenAt": "2026-12-13T21:27:06.016Z"
+    },
+    {
+      "id": "wiki:Linux on embedded systems",
+      "type": "wikipedia",
+      "label": "Linux on embedded systems",
+      "url": "https://en.wikipedia.org/wiki/Linux_on_embedded_systems",
+      "firstSeenAt": "2026-12-17T12:57:12.131Z"
     }
   ],
   "recentItems": []

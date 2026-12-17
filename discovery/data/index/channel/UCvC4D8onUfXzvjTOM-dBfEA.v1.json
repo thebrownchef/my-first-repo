@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UCvC4D8onUfXzvjTOM-dBfEA",
   "title": "Marvel Entertainment",
   "thumb": "https://yt3.ggpht.com/k7BhK-hm9_MbJbaKznHPhir6e4pWXbm1ppAHoseLIzRgoAPBMmH1IIhYKlXbGono25RD1OQwHQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 1.37,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "Agents of S.H.I.E.L.D. season 3",
       "url": "https://en.wikipedia.org/wiki/Agents_of_S.H.I.E.L.D._season_3",
       "firstSeenAt": "2026-12-16T02:16:18.285Z"
+    },
+    {
+      "id": "wiki:List of Agents of S.H.I.E.L.D. characters",
+      "type": "wikipedia",
+      "label": "List of Agents of S.H.I.E.L.D. characters",
+      "url": "https://en.wikipedia.org/wiki/List_of_Agents_of_S.H.I.E.L.D._characters",
+      "firstSeenAt": "2026-12-17T12:57:15.163Z"
     }
   ],
   "recentItems": []

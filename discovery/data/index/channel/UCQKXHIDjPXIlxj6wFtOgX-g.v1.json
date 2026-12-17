@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UCQKXHIDjPXIlxj6wFtOgX-g",
   "title": "USC Annenberg",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mm7809dwjffox9laM7nLdDD8c7N4E7GBRBzIyYialPbVM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Manu Chao",
       "url": "https://en.wikipedia.org/wiki/Manu_Chao",
       "firstSeenAt": "2026-12-16T17:09:54.525Z"
+    },
+    {
+      "id": "wiki:Daphne Brooks",
+      "type": "wikipedia",
+      "label": "Daphne Brooks",
+      "url": "https://en.wikipedia.org/wiki/Daphne_Brooks",
+      "firstSeenAt": "2026-12-17T12:57:13.802Z"
     }
   ],
   "recentItems": []

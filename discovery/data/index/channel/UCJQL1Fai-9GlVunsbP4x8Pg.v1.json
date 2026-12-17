@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UCJQL1Fai-9GlVunsbP4x8Pg",
   "title": "MyHarto",
   "thumb": "https://yt3.ggpht.com/JCGVD4sg8Iuoqm7_LCffw1GbB6Fs2N-juxQlY_UVfJWHdKSUiMWzobqMFFZlOYr-NKDwknUtMZM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.11,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "DailyYou",
       "url": "https://www.youtube.com/channel/UCIgROm26GDN1Qu4PPvGCB6Q",
       "firstSeenAt": "2026-11-04T14:28:37.125Z"
+    },
+    {
+      "id": "channel:UCG4FWfBs4y8HT6nr0-GBQ-g",
+      "type": "channel",
+      "label": "mememolly",
+      "url": "https://www.youtube.com/channel/UCG4FWfBs4y8HT6nr0-GBQ-g",
+      "firstSeenAt": "2026-12-17T12:57:44.045Z"
     }
   ],
   "recentItems": []

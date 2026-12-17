@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UC0fTbhgouDMneMzSluKaXAA",
   "title": "Deadline Hollywood",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_laqsiwRXHbbKQRHVAcQLEdD8arop-kNtfxpBe4JoY6eSpF=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 1.14,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "TVLine",
       "url": "https://www.youtube.com/channel/UCL4NqoTi6xcQT4IzUzBwsLg",
       "firstSeenAt": "2026-12-15T01:31:28.586Z"
+    },
+    {
+      "id": "wiki:The Peanuts Movie",
+      "type": "wikipedia",
+      "label": "The Peanuts Movie",
+      "url": "https://en.wikipedia.org/wiki/The_Peanuts_Movie",
+      "firstSeenAt": "2026-12-17T12:57:12.132Z"
     }
   ],
   "recentItems": []

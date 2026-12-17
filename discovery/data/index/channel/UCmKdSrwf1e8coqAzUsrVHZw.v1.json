@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UCmKdSrwf1e8coqAzUsrVHZw",
   "title": "SiaVEVO",
   "thumb": "https://yt3.ggpht.com/AI1Y-Z_HVxIvVOhxhON46eKWUcKjRrhrK7OVrnfPM-5uq3lihpxtf6CvuJr_lklsIuER65jMAQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Elastic Heart",
       "url": "https://en.wikipedia.org/wiki/Elastic_Heart",
       "firstSeenAt": "2026-12-16T02:16:18.285Z"
+    },
+    {
+      "id": "wiki:Sia discography",
+      "type": "wikipedia",
+      "label": "Sia discography",
+      "url": "https://en.wikipedia.org/wiki/Sia_discography",
+      "firstSeenAt": "2026-12-17T12:57:13.803Z"
     }
   ],
   "recentItems": []

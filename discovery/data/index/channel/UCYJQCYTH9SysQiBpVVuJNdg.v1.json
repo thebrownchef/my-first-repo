@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UCYJQCYTH9SysQiBpVVuJNdg",
   "title": "JakeBuggVEVO",
   "thumb": "https://yt3.ggpht.com/U_vOVr7Qrbd0pVfGHaqNA8fCMDrIrkzpzwPp4qiNIbaJGsRsPYK61h3f71_0xfcgXzd1TXaiLRU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Two Fingers",
       "url": "https://en.wikipedia.org/wiki/Two_Fingers",
       "firstSeenAt": "2026-11-04T14:28:05.801Z"
+    },
+    {
+      "id": "wiki:Vicky McClure",
+      "type": "wikipedia",
+      "label": "Vicky McClure",
+      "url": "https://en.wikipedia.org/wiki/Vicky_McClure",
+      "firstSeenAt": "2026-12-17T12:57:13.802Z"
     }
   ],
   "recentItems": []

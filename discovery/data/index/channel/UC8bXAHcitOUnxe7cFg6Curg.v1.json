@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UC8bXAHcitOUnxe7cFg6Curg",
   "title": "Mylène Farmer",
   "thumb": "https://yt3.ggpht.com/q4pnbSASRHRFXT3T_XLXI287_Gnx9vJG2o3-lwNFYN0eyTfAEHUFtSfphugTjJ9hV-brQMZlSg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Je te dis tout",
       "url": "https://en.wikipedia.org/wiki/Je_te_dis_tout",
       "firstSeenAt": "2026-10-19T13:08:27.521Z"
+    },
+    {
+      "id": "wiki:Mylène Farmer",
+      "type": "wikipedia",
+      "label": "Mylène Farmer",
+      "url": "https://en.wikipedia.org/wiki/Myl%C3%A8ne_Farmer",
+      "firstSeenAt": "2026-12-17T12:57:15.163Z"
     }
   ],
   "recentItems": []

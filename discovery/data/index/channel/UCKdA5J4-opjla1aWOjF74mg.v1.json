@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UCKdA5J4-opjla1aWOjF74mg",
   "title": "AFM Records",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kNG7pMnRoLEi4nXP_xFgdCz-24WA9MCTMs2LHO1fKAWmg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 2,
   "uploadsPerDay": 0.2,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Borealis (band)",
       "url": "https://en.wikipedia.org/wiki/Borealis_(band)",
       "firstSeenAt": "2026-12-05T15:33:24.055Z"
+    },
+    {
+      "id": "wiki:Destruction discography",
+      "type": "wikipedia",
+      "label": "Destruction discography",
+      "url": "https://en.wikipedia.org/wiki/Destruction_discography",
+      "firstSeenAt": "2026-12-17T12:57:13.802Z"
     }
   ],
   "recentItems": []

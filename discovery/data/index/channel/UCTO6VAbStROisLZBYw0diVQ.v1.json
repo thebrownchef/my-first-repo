@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UCTO6VAbStROisLZBYw0diVQ",
   "title": "Myanmar Celebrity",
   "thumb": "https://yt3.ggpht.com/5_QkXJhaE6n565DY4muTiaw3QMYYSRR4QM_G6MiZbCmdHb1K63nljbDiPDn56urxE-uwI34tLw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 13.67,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Myanmar Celebrity TV",
       "url": "https://www.youtube.com/channel/UCP6SiHCkQqbHBeQcUtjZhWg",
       "firstSeenAt": "2026-09-18T11:11:12.399Z"
+    },
+    {
+      "id": "wiki:Miss Asia Pacific World",
+      "type": "wikipedia",
+      "label": "Miss Asia Pacific World",
+      "url": "https://en.wikipedia.org/wiki/Miss_Asia_Pacific_World",
+      "firstSeenAt": "2026-12-17T12:57:15.163Z"
     }
   ],
   "recentItems": []

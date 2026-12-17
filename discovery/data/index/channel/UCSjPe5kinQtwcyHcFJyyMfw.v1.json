@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UCSjPe5kinQtwcyHcFJyyMfw",
   "title": "Doordarshan National",
   "thumb": "https://yt3.ggpht.com/vTanNfm4NGP8GesWbJhvw_hpBlc9qQnaITpGjlU4ODUldwoV-p-L2hOWL0aN5whB_1AIGiocLA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 8.64,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "62nd National Film Awards",
       "url": "https://en.wikipedia.org/wiki/62nd_National_Film_Awards",
       "firstSeenAt": "2026-12-09T20:50:46.008Z"
+    },
+    {
+      "id": "wiki:Crew Module Atmospheric Re-entry Experiment",
+      "type": "wikipedia",
+      "label": "Crew Module Atmospheric Re-entry Experiment",
+      "url": "https://en.wikipedia.org/wiki/Crew_Module_Atmospheric_Re-entry_Experiment",
+      "firstSeenAt": "2026-12-17T12:57:13.802Z"
     }
   ],
   "recentItems": []

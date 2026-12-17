@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UCP1b9jYyEqiNhJi4GqYdovw",
   "title": "Warner Music México",
   "thumb": "https://yt3.ggpht.com/guQjN5hri6bivs7Lnr9hxkDKMpuUPE-NiFwZAG37Bjx1qizg_hoM4yi5OIgl1TFtJrQvCqnsh5A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.58,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Segundo Romance",
       "url": "https://en.wikipedia.org/wiki/Segundo_Romance",
       "firstSeenAt": "2026-11-15T13:53:33.394Z"
+    },
+    {
+      "id": "wiki:Yuri discography",
+      "type": "wikipedia",
+      "label": "Yuri discography",
+      "url": "https://en.wikipedia.org/wiki/Yuri_discography",
+      "firstSeenAt": "2026-12-17T12:57:15.163Z"
     }
   ],
   "recentItems": []

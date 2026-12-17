@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UClh2CI968a1tE8pQ31pg_Ww",
   "title": "Rock & Roll Hall of Fame",
   "thumb": "https://yt3.ggpht.com/R8YSy_gQ-hPivB5d5p9-LbbvlUPPnpvRdaQyHmHeswlx3w6iIYCi_l5vZ9-_n6ncT3tkWMZE40I=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.38,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Bon Scott",
       "url": "https://en.wikipedia.org/wiki/Bon_Scott",
       "firstSeenAt": "2026-12-16T17:09:54.524Z"
+    },
+    {
+      "id": "wiki:Bobby Byrd",
+      "type": "wikipedia",
+      "label": "Bobby Byrd",
+      "url": "https://en.wikipedia.org/wiki/Bobby_Byrd",
+      "firstSeenAt": "2026-12-17T12:57:13.802Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UCVXpKJ4IfVYqjWu6jtIxKKA",
   "title": "egil andersen",
   "thumb": "https://yt3.ggpht.com/lVw2hqOa04xn4g-dECrdg5znQVwUflDlO4Fgf31SWSfwJl-fIGsg3aRzxj1L207MfDunEyj7mg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.44,
   "sources": [
@@ -57,6 +57,20 @@
       "label": "Natalie Sandtorv",
       "url": "https://en.wikipedia.org/wiki/Natalie_Sandtorv",
       "firstSeenAt": "2026-12-16T17:09:54.525Z"
+    },
+    {
+      "id": "wiki:Morning Has Occurred",
+      "type": "wikipedia",
+      "label": "Morning Has Occurred",
+      "url": "https://en.wikipedia.org/wiki/Morning_Has_Occurred",
+      "firstSeenAt": "2026-12-17T12:57:12.131Z"
+    },
+    {
+      "id": "wiki:Bjørnar Kaldefoss Tveite",
+      "type": "wikipedia",
+      "label": "Bjørnar Kaldefoss Tveite",
+      "url": "https://en.wikipedia.org/wiki/Bj%C3%B8rnar_Kaldefoss_Tveite",
+      "firstSeenAt": "2026-12-17T12:57:12.131Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UCYeF244yNGuFefuFKqxIAXw",
   "title": "The Royal Institution",
   "thumb": "https://yt3.ggpht.com/MLoJXco9yJtL6yyTzJND1kQzj1xQkIivfnGgmerfxFgxP-43uAgJbMLfgVFdrHkMRSISr7-E=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.31,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Jordan Ellenberg",
       "url": "https://en.wikipedia.org/wiki/Jordan_Ellenberg",
       "firstSeenAt": "2026-12-09T20:50:46.008Z"
+    },
+    {
+      "id": "wiki:Royal Institution",
+      "type": "wikipedia",
+      "label": "Royal Institution",
+      "url": "https://en.wikipedia.org/wiki/Royal_Institution",
+      "firstSeenAt": "2026-12-17T12:57:13.991Z"
     }
   ],
   "recentItems": []

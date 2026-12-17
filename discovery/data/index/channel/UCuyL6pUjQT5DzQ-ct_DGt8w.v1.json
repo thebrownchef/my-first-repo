@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UCuyL6pUjQT5DzQ-ct_DGt8w",
   "title": "Lake Street Dive",
   "thumb": "https://yt3.ggpht.com/ULh_HY7h0qsuWJ0autt_QxgGuKoV8sZ9doF1XsNS7K3PN3-OvnQby_4YdKdlyj0ucFOu-ZyVUA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Lake Street Dive",
       "url": "https://en.wikipedia.org/wiki/Lake_Street_Dive",
       "firstSeenAt": "2026-12-13T21:27:06.017Z"
+    },
+    {
+      "id": "wiki:List of Bohemian Rhapsody cover versions",
+      "type": "wikipedia",
+      "label": "List of Bohemian Rhapsody cover versions",
+      "url": "https://en.wikipedia.org/wiki/List_of_Bohemian_Rhapsody_cover_versions",
+      "firstSeenAt": "2026-12-17T12:57:12.132Z"
     }
   ],
   "recentItems": []

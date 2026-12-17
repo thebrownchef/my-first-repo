@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:11:35.944Z",
+  "generatedAt": "2026-12-17T12:58:37.499Z",
   "id": "UCAuUUnT6oDeKwE6v1NGQxug",
   "title": "TED",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_koIFcCOrvh0KThLNOiazAIDu6hcs8bjkGNwe1f6A_OYm8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 41,
-  "distinctSourceCount": 41,
+  "score": 42,
+  "distinctSourceCount": 42,
   "hop": 0,
   "uploadsPerDay": 0.81,
   "sources": [
@@ -295,6 +295,13 @@
       "label": "Hans Rosling",
       "url": "https://en.wikipedia.org/wiki/Hans_Rosling",
       "firstSeenAt": "2026-12-16T02:16:14.456Z"
+    },
+    {
+      "id": "wiki:Philip Zimbardo",
+      "type": "wikipedia",
+      "label": "Philip Zimbardo",
+      "url": "https://en.wikipedia.org/wiki/Philip_Zimbardo",
+      "firstSeenAt": "2026-12-17T12:57:13.802Z"
     }
   ],
   "recentItems": [
