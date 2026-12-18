@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCq6OAftTQOuUBRdtUDq5SUA",
   "title": "PBS Documentaries",
   "thumb": "https://yt3.ggpht.com/UglPE8DyhlC8i0lUqVauVXeBejJto7vn9e0OsjWwdBxquuGDcshrb9fP74D_l7lZHObwNieCqx8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 0.06,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "PBS Digital Studios",
       "url": "https://en.wikipedia.org/wiki/PBS_Digital_Studios",
       "firstSeenAt": "2026-11-18T15:35:37.303Z"
+    },
+    {
+      "id": "channel:UCXa2_ccT-jb5JWSQfqozWSg",
+      "type": "channel",
+      "label": "OETA",
+      "url": "https://www.youtube.com/channel/UCXa2_ccT-jb5JWSQfqozWSg",
+      "firstSeenAt": "2026-12-18T12:38:55.981Z"
     }
   ],
   "recentItems": []

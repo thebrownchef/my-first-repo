@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCD8wjZhzeodnYJPprvs6u7w",
   "title": "Science History Institute",
   "thumb": "https://yt3.ggpht.com/7JsyqSMutVervJw_N4bIVpaxejVaMNeHmN_6AZPNEGJHyYh-9JNoNp7GAhezE_0zab6FR3uGZw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Arthur Jeffrey Dempster",
       "url": "https://en.wikipedia.org/wiki/Arthur_Jeffrey_Dempster",
       "firstSeenAt": "2026-11-29T15:29:27.374Z"
+    },
+    {
+      "id": "wiki:The Chemical History of a Candle",
+      "type": "wikipedia",
+      "label": "The Chemical History of a Candle",
+      "url": "https://en.wikipedia.org/wiki/The_Chemical_History_of_a_Candle",
+      "firstSeenAt": "2026-12-18T12:38:39.436Z"
     }
   ],
   "recentItems": []

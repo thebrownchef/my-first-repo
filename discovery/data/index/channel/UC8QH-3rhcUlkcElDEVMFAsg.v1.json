@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UC8QH-3rhcUlkcElDEVMFAsg",
   "title": "MarianasTrenchVEVO",
   "thumb": "https://yt3.ggpht.com/ZMui20tCFUH76wLylm6XsSnUI6VLfN2KCunkwprMXmRwRvo-fSw5_ZKZTpe0yY4GvGfN4qL6Mg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Astoria (Marianas Trench album)",
       "url": "https://en.wikipedia.org/wiki/Astoria_(Marianas_Trench_album)",
       "firstSeenAt": "2026-12-16T02:16:14.455Z"
+    },
+    {
+      "id": "wiki:One Love (Marianas Trench song)",
+      "type": "wikipedia",
+      "label": "One Love (Marianas Trench song)",
+      "url": "https://en.wikipedia.org/wiki/One_Love_(Marianas_Trench_song)",
+      "firstSeenAt": "2026-12-18T12:38:39.436Z"
     }
   ],
   "recentItems": []

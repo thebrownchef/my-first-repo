@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCDYfiBTEPexujA5wDWvxUnA",
   "title": "FlorenceMachineVEVO",
   "thumb": "https://yt3.ggpht.com/IK7aKr50CXeYuOKhdi_HgOWkiJ-Jv6m9hE9fM_9hblQ6HOrEq7OjXEoTtGhaVkO0XYYe8uLw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Dog Days Are Over",
       "url": "https://en.wikipedia.org/wiki/Dog_Days_Are_Over",
       "firstSeenAt": "2026-12-07T19:10:53.026Z"
+    },
+    {
+      "id": "wiki:How Big, How Blue, How Beautiful",
+      "type": "wikipedia",
+      "label": "How Big, How Blue, How Beautiful",
+      "url": "https://en.wikipedia.org/wiki/How_Big%2C_How_Blue%2C_How_Beautiful",
+      "firstSeenAt": "2026-12-18T12:38:41.535Z"
     }
   ],
   "recentItems": []

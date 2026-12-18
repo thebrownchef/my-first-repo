@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UC-SJ6nODDmufqBzPBwCvYvQ",
   "title": "CBS Mornings",
   "thumb": "https://yt3.ggpht.com/BOo7m5snf6odQJgTCXT4D1C4bbzkWkkR6Qcbo2MM2A6iNMz3_KHIrUtlwXns1ZDSEuKnlQM5ug=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 10.75,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "James S. Famiglietti",
       "url": "https://en.wikipedia.org/wiki/James_S._Famiglietti",
       "firstSeenAt": "2026-12-16T02:16:18.285Z"
+    },
+    {
+      "id": "wiki:Whitney Plantation Historic District",
+      "type": "wikipedia",
+      "label": "Whitney Plantation Historic District",
+      "url": "https://en.wikipedia.org/wiki/Whitney_Plantation_Historic_District",
+      "firstSeenAt": "2026-12-18T12:38:39.436Z"
     }
   ],
   "recentItems": []

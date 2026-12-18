@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UC_wEFPo0aHFIAhkB7SC7PVw",
   "title": "VOA Africa",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nip7vFOIi-fyl7OHu06WdnKzXgyKZI81T4r-vD4HmqgKo=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 4.08,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Thérèse Kirongozi",
       "url": "https://en.wikipedia.org/wiki/Th%C3%A9r%C3%A8se_Kirongozi",
       "firstSeenAt": "2026-12-10T22:33:48.474Z"
+    },
+    {
+      "id": "wiki:China–South Africa relations",
+      "type": "wikipedia",
+      "label": "China–South Africa relations",
+      "url": "https://en.wikipedia.org/wiki/China%E2%80%93South_Africa_relations",
+      "firstSeenAt": "2026-12-18T12:38:39.437Z"
     }
   ],
   "recentItems": []

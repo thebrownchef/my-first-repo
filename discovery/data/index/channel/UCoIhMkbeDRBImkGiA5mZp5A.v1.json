@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCoIhMkbeDRBImkGiA5mZp5A",
   "title": "KOCO 5 News",
   "thumb": "https://yt3.ggpht.com/b2Afsx4lNGYoiHSSe86pu2g_DH_6ZGRt1FwakjW3yEwdRsZDzcwgT_sRtfHpdYK6fYCBsKF9=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 10.45,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Ed Birchall",
       "url": "https://en.wikipedia.org/wiki/Ed_Birchall",
       "firstSeenAt": "2026-11-12T15:08:34.647Z"
+    },
+    {
+      "id": "wiki:Mike Gundy",
+      "type": "wikipedia",
+      "label": "Mike Gundy",
+      "url": "https://en.wikipedia.org/wiki/Mike_Gundy",
+      "firstSeenAt": "2026-12-18T12:38:39.437Z"
     }
   ],
   "recentItems": []

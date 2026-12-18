@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCYFm5uWjD06406Ydyw9D3dg",
   "title": "PetrovFed",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nHlthOXvXSZvThF8tn6gzNS71zTk43zxpRdKWuoMtAGCw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 15,
-  "distinctSourceCount": 15,
+  "score": 16,
+  "distinctSourceCount": 16,
   "hop": 0,
   "uploadsPerDay": 0.13,
   "sources": [
@@ -113,6 +113,13 @@
       "label": "Let's Go (march)",
       "url": "https://en.wikipedia.org/wiki/Let's_Go_(march)",
       "firstSeenAt": "2026-11-05T14:35:34.047Z"
+    },
+    {
+      "id": "wiki:Prince Jaime, Duke of Anjou and Madrid",
+      "type": "wikipedia",
+      "label": "Prince Jaime, Duke of Anjou and Madrid",
+      "url": "https://en.wikipedia.org/wiki/Prince_Jaime%2C_Duke_of_Anjou_and_Madrid",
+      "firstSeenAt": "2026-12-18T12:38:37.528Z"
     }
   ],
   "recentItems": []

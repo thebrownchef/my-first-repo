@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCFb_9tIgnxz1OPhxzipGIbA",
   "title": "JamesBayVEVO",
   "thumb": "https://yt3.ggpht.com/y0N20qFlRrqJMJKcPimcyX63MGs5nqgN6cY81PcanRBVHgM3raf9mtkn98FyQbpS3RgFi8ykHGI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Let It Go (James Bay song)",
       "url": "https://en.wikipedia.org/wiki/Let_It_Go_(James_Bay_song)",
       "firstSeenAt": "2026-12-03T07:09:09.866Z"
+    },
+    {
+      "id": "wiki:Scars (James Bay song)",
+      "type": "wikipedia",
+      "label": "Scars (James Bay song)",
+      "url": "https://en.wikipedia.org/wiki/Scars_(James_Bay_song)",
+      "firstSeenAt": "2026-12-18T12:38:41.536Z"
     }
   ],
   "recentItems": []

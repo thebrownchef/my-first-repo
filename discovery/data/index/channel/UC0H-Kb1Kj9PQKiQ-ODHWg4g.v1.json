@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UC0H-Kb1Kj9PQKiQ-ODHWg4g",
   "title": "BillBoggsTV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l8D28eiszlvVeoC9pBtXCwHpgbbsyFEwUNvM9iSE9CfQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.13,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Military doctrine",
       "url": "https://en.wikipedia.org/wiki/Military_doctrine",
       "firstSeenAt": "2026-11-05T14:35:31.778Z"
+    },
+    {
+      "id": "wiki:Vanessa Williams and Miss America",
+      "type": "wikipedia",
+      "label": "Vanessa Williams and Miss America",
+      "url": "https://en.wikipedia.org/wiki/Vanessa_Williams_and_Miss_America",
+      "firstSeenAt": "2026-12-18T12:38:41.535Z"
     }
   ],
   "recentItems": []

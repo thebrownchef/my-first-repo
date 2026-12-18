@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UC-FQUIVQ-bZiefzBiQAa8Fw",
   "title": "BBC Radio 1",
   "thumb": "https://yt3.ggpht.com/DCFe6o9pTYMisY4K9sCR5TP4QoOfBKC2bGURwUduYe2KyYp4rTOakvv2X9PKOg1LDQBBVOa2IQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 1,
   "uploadsPerDay": 0.66,
   "sources": [
@@ -106,6 +106,13 @@
       "label": "Martin Doherty",
       "url": "https://en.wikipedia.org/wiki/Martin_Doherty",
       "firstSeenAt": "2026-12-05T15:33:22.552Z"
+    },
+    {
+      "id": "wiki:Craig David",
+      "type": "wikipedia",
+      "label": "Craig David",
+      "url": "https://en.wikipedia.org/wiki/Craig_David",
+      "firstSeenAt": "2026-12-18T12:38:37.528Z"
     }
   ],
   "recentItems": []

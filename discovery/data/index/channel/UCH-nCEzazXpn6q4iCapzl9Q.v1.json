@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCH-nCEzazXpn6q4iCapzl9Q",
   "title": "Getty Museum",
   "thumb": "https://yt3.ggpht.com/pT_6aqOZN_IN0MoiRgcdF1CrDxdLuh1YkktPezXzQgzue4ZHqWWrUyYai-7rQAhSWe2Zdu1OaSg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 2,
   "uploadsPerDay": 0.16,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Head of Christ (Correggio)",
       "url": "https://en.wikipedia.org/wiki/Head_of_Christ_(Correggio)",
       "firstSeenAt": "2026-12-03T07:09:12.757Z"
+    },
+    {
+      "id": "wiki:Eileen Cowin",
+      "type": "wikipedia",
+      "label": "Eileen Cowin",
+      "url": "https://en.wikipedia.org/wiki/Eileen_Cowin",
+      "firstSeenAt": "2026-12-18T12:38:39.436Z"
     }
   ],
   "recentItems": []

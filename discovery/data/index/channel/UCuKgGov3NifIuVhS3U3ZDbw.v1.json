@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCuKgGov3NifIuVhS3U3ZDbw",
   "title": "PBS KIDS for Parents",
   "thumb": "https://yt3.ggpht.com/KoNg0iUHWMIUyfI9VV9-q66T0KC0xs2zOom76a3G-uORf8gycBaNg4OxHgmd5jbcq0RD2DDW=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "SparkAction",
       "url": "https://www.youtube.com/channel/UCbWLVuRxF-DLCJPSuJl2c3w",
       "firstSeenAt": "2026-11-24T17:38:52.470Z"
+    },
+    {
+      "id": "channel:UCXa2_ccT-jb5JWSQfqozWSg",
+      "type": "channel",
+      "label": "OETA",
+      "url": "https://www.youtube.com/channel/UCXa2_ccT-jb5JWSQfqozWSg",
+      "firstSeenAt": "2026-12-18T12:38:55.981Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCqzclXvzy0M9HQq9gE60Iyg",
   "title": "Dancin Deepy",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lIV-13Cc5G2bvei6fQTR3CBGIpaS2lmCNQP6-owYLs0A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Dancin Deepest",
       "url": "https://www.youtube.com/channel/UCCUa5sJig0H83IrGlansyBA",
       "firstSeenAt": "2026-09-16T11:29:11.336Z"
+    },
+    {
+      "id": "wiki:Alex Neri",
+      "type": "wikipedia",
+      "label": "Alex Neri",
+      "url": "https://en.wikipedia.org/wiki/Alex_Neri",
+      "firstSeenAt": "2026-12-18T12:38:39.436Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCQGqX5Ndpm4snE0NTjyOJnA",
   "title": "Минобороны России",
   "thumb": "https://yt3.ggpht.com/VX46V7bogX2bZV5vO876Wt3z7bfgJsMG3oAHB4ivTB1R3FP8tCdHXxNMxFK1kc4ec65Ih0CR=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.97,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Victory Day parade",
       "url": "https://en.wikipedia.org/wiki/Victory_Day_parade",
       "firstSeenAt": "2026-11-08T13:19:18.307Z"
+    },
+    {
+      "id": "wiki:Kh-55",
+      "type": "wikipedia",
+      "label": "Kh-55",
+      "url": "https://en.wikipedia.org/wiki/Kh-55",
+      "firstSeenAt": "2026-12-18T12:38:41.536Z"
     }
   ],
   "recentItems": []

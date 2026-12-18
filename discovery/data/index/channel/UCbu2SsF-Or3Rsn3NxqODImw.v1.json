@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCbu2SsF-Or3Rsn3NxqODImw",
   "title": "GameSpot",
   "thumb": "https://yt3.ggpht.com/2q8-YlqtAs3pWHamRcooAOvt_M88afnTwo7DYwqvHV9OSGlf2pBa5h3QJGeHrBkBidUjaL0mpA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 18,
-  "distinctSourceCount": 18,
+  "score": 19,
+  "distinctSourceCount": 19,
   "hop": 0,
   "uploadsPerDay": 5.66,
   "sources": [
@@ -134,6 +134,13 @@
       "label": "Broken Sword: The Shadow of the Templars",
       "url": "https://en.wikipedia.org/wiki/Broken_Sword%3A_The_Shadow_of_the_Templars",
       "firstSeenAt": "2026-12-16T17:09:54.525Z"
+    },
+    {
+      "id": "wiki:Syndicate (2012 video game)",
+      "type": "wikipedia",
+      "label": "Syndicate (2012 video game)",
+      "url": "https://en.wikipedia.org/wiki/Syndicate_(2012_video_game)",
+      "firstSeenAt": "2026-12-18T12:38:37.529Z"
     }
   ],
   "recentItems": []

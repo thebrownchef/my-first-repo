@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCZaT_X_mc0BI-djXOlfhqWQ",
   "title": "VICE News",
   "thumb": "https://yt3.ggpht.com/5-T_4OQwbVFrezPHUc3VP3wCyqo8nZ-VMOpJA_nppoxnZ6IhSVx1PrJPgfFkxD4Z8c5eDuQ9XQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 26,
-  "distinctSourceCount": 26,
+  "score": 27,
+  "distinctSourceCount": 27,
   "hop": 0,
   "uploadsPerDay": 1.48,
   "sources": [
@@ -190,6 +190,13 @@
       "label": "Barrel bomb",
       "url": "https://en.wikipedia.org/wiki/Barrel_bomb",
       "firstSeenAt": "2026-12-16T02:16:16.279Z"
+    },
+    {
+      "id": "wiki:Siege of Abu al-Duhur Airbase",
+      "type": "wikipedia",
+      "label": "Siege of Abu al-Duhur Airbase",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Abu_al-Duhur_Airbase",
+      "firstSeenAt": "2026-12-18T12:38:39.436Z"
     }
   ],
   "recentItems": [

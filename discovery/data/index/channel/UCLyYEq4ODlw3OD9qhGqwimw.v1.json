@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCLyYEq4ODlw3OD9qhGqwimw",
   "title": "Rotten Tomatoes Indie",
   "thumb": "https://yt3.ggpht.com/O3hkk4VZ31o_jh43JvVJpuwz00zxMd7ZsIX5w4rBmlQBhfWbVOenSObXjfEvu6J3TIalfjJD=s88-c-k-c0x00ffffff-no-rj",
-  "score": 16,
-  "distinctSourceCount": 16,
+  "score": 17,
+  "distinctSourceCount": 17,
   "hop": 1,
   "uploadsPerDay": 1.83,
   "sources": [
@@ -120,6 +120,13 @@
       "label": "Bella Thorne",
       "url": "https://en.wikipedia.org/wiki/Bella_Thorne",
       "firstSeenAt": "2026-12-06T15:36:24.336Z"
+    },
+    {
+      "id": "wiki:Coldwater (film)",
+      "type": "wikipedia",
+      "label": "Coldwater (film)",
+      "url": "https://en.wikipedia.org/wiki/Coldwater_(film)",
+      "firstSeenAt": "2026-12-18T12:38:39.436Z"
     }
   ],
   "recentItems": []

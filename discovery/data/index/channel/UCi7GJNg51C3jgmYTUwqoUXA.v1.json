@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCi7GJNg51C3jgmYTUwqoUXA",
   "title": "Team Coco",
   "thumb": "https://yt3.ggpht.com/B3EaVhMFIewHYNbLd6NCkunUfxEYIvlbz6MUjQkFacFzpFevaRTB8cAGCFooCuBv4oyCE3ur=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 1.85,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "John C. Reilly",
       "url": "https://en.wikipedia.org/wiki/John_C._Reilly",
       "firstSeenAt": "2026-12-03T07:09:12.757Z"
+    },
+    {
+      "id": "wiki:Garni Temple",
+      "type": "wikipedia",
+      "label": "Garni Temple",
+      "url": "https://en.wikipedia.org/wiki/Garni_Temple",
+      "firstSeenAt": "2026-12-18T12:38:41.536Z"
     }
   ],
   "recentItems": []

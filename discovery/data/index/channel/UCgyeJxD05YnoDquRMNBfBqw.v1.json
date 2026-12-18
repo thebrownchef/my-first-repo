@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCgyeJxD05YnoDquRMNBfBqw",
   "title": "PBS",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lbFFUNXtl50QGZiihGQlYmXWR7JpTh3E5wUg_uq9o7Ux8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 1,
   "uploadsPerDay": 0.43,
   "sources": [
@@ -106,6 +106,13 @@
       "label": "Arizona PBS",
       "url": "https://www.youtube.com/channel/UCKA96CEncEYIkocsdwaMt-w",
       "firstSeenAt": "2026-11-20T15:24:07.037Z"
+    },
+    {
+      "id": "channel:UCXa2_ccT-jb5JWSQfqozWSg",
+      "type": "channel",
+      "label": "OETA",
+      "url": "https://www.youtube.com/channel/UCXa2_ccT-jb5JWSQfqozWSg",
+      "firstSeenAt": "2026-12-18T12:38:55.979Z"
     }
   ],
   "recentItems": []

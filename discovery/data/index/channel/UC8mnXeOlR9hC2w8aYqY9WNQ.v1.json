@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UC8mnXeOlR9hC2w8aYqY9WNQ",
   "title": "Loudwire",
   "thumb": "https://yt3.ggpht.com/0JXycQPdYxRw39oNUgmCAHS6-0of4Owg5XCzDcGqHgwuDDic6LvAjwEjA1m-ZkFxCCkjVWizLA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.74,
   "sources": [
@@ -64,6 +64,20 @@
       "label": "All That Remains (band)",
       "url": "https://en.wikipedia.org/wiki/All_That_Remains_(band)",
       "firstSeenAt": "2026-12-15T01:31:11.220Z"
+    },
+    {
+      "id": "wiki:Persistence of Time",
+      "type": "wikipedia",
+      "label": "Persistence of Time",
+      "url": "https://en.wikipedia.org/wiki/Persistence_of_Time",
+      "firstSeenAt": "2026-12-18T12:38:41.535Z"
+    },
+    {
+      "id": "wiki:Exodus (band)",
+      "type": "wikipedia",
+      "label": "Exodus (band)",
+      "url": "https://en.wikipedia.org/wiki/Exodus_(band)",
+      "firstSeenAt": "2026-12-18T12:38:41.536Z"
     }
   ],
   "recentItems": []

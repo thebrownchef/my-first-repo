@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCfAPTv1LgeEWevG8X_6PUOQ",
   "title": "GameXplain",
   "thumb": "https://yt3.ggpht.com/IjefonFm9jWI1yOc6VM0a0HxrWV_6Mq7Z5KrlMli2lGouE2x7ibBUfue2mQbMzLWmssWPckzmsU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 2.08,
   "sources": [
@@ -22,6 +22,27 @@
       "label": "Bravely Second: End Layer",
       "url": "https://en.wikipedia.org/wiki/Bravely_Second%3A_End_Layer",
       "firstSeenAt": "2026-08-30T11:52:28.533Z"
+    },
+    {
+      "id": "wiki:Tara Platt",
+      "type": "wikipedia",
+      "label": "Tara Platt",
+      "url": "https://en.wikipedia.org/wiki/Tara_Platt",
+      "firstSeenAt": "2026-12-18T12:38:39.437Z"
+    },
+    {
+      "id": "wiki:Dan Woren",
+      "type": "wikipedia",
+      "label": "Dan Woren",
+      "url": "https://en.wikipedia.org/wiki/Dan_Woren",
+      "firstSeenAt": "2026-12-18T12:38:39.437Z"
+    },
+    {
+      "id": "wiki:Keith Silverstein",
+      "type": "wikipedia",
+      "label": "Keith Silverstein",
+      "url": "https://en.wikipedia.org/wiki/Keith_Silverstein",
+      "firstSeenAt": "2026-12-18T12:38:39.437Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCyu8StPfZWapR6rfW_JgqcA",
   "title": "DC Kids",
   "thumb": "https://yt3.ggpht.com/R376-nqdEs-72U1znwcPJuzI7xBNT5bY21EkLNveviV_3GOgyJpFKvT83owKjsgkOhQyQ6M7uw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.69,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Troy Baker",
       "url": "https://en.wikipedia.org/wiki/Troy_Baker",
       "firstSeenAt": "2026-12-13T21:27:01.351Z"
+    },
+    {
+      "id": "wiki:Dave B. Mitchell",
+      "type": "wikipedia",
+      "label": "Dave B. Mitchell",
+      "url": "https://en.wikipedia.org/wiki/Dave_B._Mitchell",
+      "firstSeenAt": "2026-12-18T12:38:41.535Z"
     }
   ],
   "recentItems": []

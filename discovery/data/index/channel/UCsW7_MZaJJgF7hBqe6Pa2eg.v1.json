@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCsW7_MZaJJgF7hBqe6Pa2eg",
   "title": "jonthesYT",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nSfGmGvYzoY6hniXHJSh8bGxk41BHg3_XIeDv9yt2LtQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Viola (Twelfth Night)",
       "url": "https://en.wikipedia.org/wiki/Viola_(Twelfth_Night)",
       "firstSeenAt": "2026-12-17T12:57:12.131Z"
+    },
+    {
+      "id": "wiki:Tallulah Bankhead",
+      "type": "wikipedia",
+      "label": "Tallulah Bankhead",
+      "url": "https://en.wikipedia.org/wiki/Tallulah_Bankhead",
+      "firstSeenAt": "2026-12-18T12:38:37.528Z"
     }
   ],
   "recentItems": []

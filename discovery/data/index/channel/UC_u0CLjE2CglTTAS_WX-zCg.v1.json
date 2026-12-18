@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UC_u0CLjE2CglTTAS_WX-zCg",
   "title": "Missy Elliott",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k6rQd5pyFEyZ4VqPjewDyBqpVcfVrLgE0cidgGB64M95Y=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Work It (Missy Elliott song)",
       "url": "https://en.wikipedia.org/wiki/Work_It_(Missy_Elliott_song)",
       "firstSeenAt": "2026-11-05T14:35:30.323Z"
+    },
+    {
+      "id": "wiki:WTF (Where They From)",
+      "type": "wikipedia",
+      "label": "WTF (Where They From)",
+      "url": "https://en.wikipedia.org/wiki/WTF_(Where_They_From)",
+      "firstSeenAt": "2026-12-18T12:38:39.436Z"
     }
   ],
   "recentItems": []

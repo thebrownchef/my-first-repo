@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCy1DBk77-kelrMzdWuh5d0w",
   "title": "CourtsideTweets",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l9CExrYah22-vABnmTIy_AusfF6WXZdWoVGYKZeGm20Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.42,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Ozzie Guillén",
       "url": "https://en.wikipedia.org/wiki/Ozzie_Guill%C3%A9n",
       "firstSeenAt": "2026-12-03T07:09:09.866Z"
+    },
+    {
+      "id": "wiki:Detroit Tigers",
+      "type": "wikipedia",
+      "label": "Detroit Tigers",
+      "url": "https://en.wikipedia.org/wiki/Detroit_Tigers",
+      "firstSeenAt": "2026-12-18T12:38:41.536Z"
     }
   ],
   "recentItems": []

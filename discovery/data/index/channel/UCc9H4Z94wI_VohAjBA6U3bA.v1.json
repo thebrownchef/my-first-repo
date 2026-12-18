@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCc9H4Z94wI_VohAjBA6U3bA",
   "title": "ourhonordefend",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mE_T5_yU1HfejF0g8Xx2S-gogG4bMTQ6v1_b9FBZeL-A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Cris Carter",
       "url": "https://en.wikipedia.org/wiki/Cris_Carter",
       "firstSeenAt": "2026-11-29T15:29:27.374Z"
+    },
+    {
+      "id": "wiki:The Ten Year War",
+      "type": "wikipedia",
+      "label": "The Ten Year War",
+      "url": "https://en.wikipedia.org/wiki/The_Ten_Year_War",
+      "firstSeenAt": "2026-12-18T12:38:41.536Z"
     }
   ],
   "recentItems": []

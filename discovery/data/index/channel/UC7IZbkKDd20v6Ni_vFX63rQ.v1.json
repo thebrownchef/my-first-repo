@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UC7IZbkKDd20v6Ni_vFX63rQ",
   "title": "The Prodigy",
   "thumb": "https://yt3.ggpht.com/SqgAZCLm7_EKYznSQ1BTG13BMSgOP91KV9sJUNlXoyE6DpXpt-9s-KGmChOmW76nQBr_xaj-=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 1,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "The Day Is My Enemy",
       "url": "https://en.wikipedia.org/wiki/The_Day_Is_My_Enemy",
       "firstSeenAt": "2026-12-03T07:09:12.756Z"
+    },
+    {
+      "id": "wiki:Ibiza (The Prodigy song)",
+      "type": "wikipedia",
+      "label": "Ibiza (The Prodigy song)",
+      "url": "https://en.wikipedia.org/wiki/Ibiza_(The_Prodigy_song)",
+      "firstSeenAt": "2026-12-18T12:38:39.437Z"
     }
   ],
   "recentItems": []

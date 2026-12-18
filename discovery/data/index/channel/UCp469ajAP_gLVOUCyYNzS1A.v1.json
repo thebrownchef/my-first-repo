@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCp469ajAP_gLVOUCyYNzS1A",
   "title": "Australian Motorsport Classics",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l67uhArgAxr53kHn8o7HCX0KTZ0VChSkmwQv8kQ2po_Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.13,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Mark Skaife",
       "url": "https://en.wikipedia.org/wiki/Mark_Skaife",
       "firstSeenAt": "2026-12-15T01:31:09.459Z"
+    },
+    {
+      "id": "wiki:Simon O'Donnell",
+      "type": "wikipedia",
+      "label": "Simon O'Donnell",
+      "url": "https://en.wikipedia.org/wiki/Simon_O'Donnell",
+      "firstSeenAt": "2026-12-18T12:38:41.535Z"
     }
   ],
   "recentItems": []

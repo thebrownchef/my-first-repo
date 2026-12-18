@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCxrT8mcDpBM6z_a21fsWHRA",
   "title": "Gold Vintage",
   "thumb": "https://yt3.ggpht.com/Wj2Tanz0lQB8Iznsslg9TQhpKm1ZzGyhJblj1Z5ZdZBl0v0wN1VS73sQmgMfl902A-IyKCGlQw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 2,
   "uploadsPerDay": 2.72,
   "sources": [
@@ -36,6 +36,27 @@
       "label": "Avinash Vyas",
       "url": "https://en.wikipedia.org/wiki/Avinash_Vyas",
       "firstSeenAt": "2026-12-06T15:36:26.561Z"
+    },
+    {
+      "id": "wiki:Chandidas (film)",
+      "type": "wikipedia",
+      "label": "Chandidas (film)",
+      "url": "https://en.wikipedia.org/wiki/Chandidas_(film)",
+      "firstSeenAt": "2026-12-18T12:38:41.535Z"
+    },
+    {
+      "id": "wiki:Janmabhoomi (1936 film)",
+      "type": "wikipedia",
+      "label": "Janmabhoomi (1936 film)",
+      "url": "https://en.wikipedia.org/wiki/Janmabhoomi_(1936_film)",
+      "firstSeenAt": "2026-12-18T12:38:41.535Z"
+    },
+    {
+      "id": "wiki:Kunku",
+      "type": "wikipedia",
+      "label": "Kunku",
+      "url": "https://en.wikipedia.org/wiki/Kunku",
+      "firstSeenAt": "2026-12-18T12:38:41.535Z"
     }
   ],
   "recentItems": []

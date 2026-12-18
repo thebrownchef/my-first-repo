@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCjHz5SVHeMT0AViCYZvsGDA",
   "title": "NOVA PBS Official",
   "thumb": "https://yt3.ggpht.com/yx6flJI75s--RAq27RgNOD-BQ_u_H4UNoQZlma1j1Txb0iSPZO5RoUW4sROUvP0g2-aClkjruO8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 2,
   "uploadsPerDay": 0.21,
   "sources": [
@@ -64,6 +64,20 @@
       "label": "Arizona PBS",
       "url": "https://www.youtube.com/channel/UCKA96CEncEYIkocsdwaMt-w",
       "firstSeenAt": "2026-11-20T15:24:07.039Z"
+    },
+    {
+      "id": "wiki:Making North America",
+      "type": "wikipedia",
+      "label": "Making North America",
+      "url": "https://en.wikipedia.org/wiki/Making_North_America",
+      "firstSeenAt": "2026-12-18T12:38:41.536Z"
+    },
+    {
+      "id": "channel:UCXa2_ccT-jb5JWSQfqozWSg",
+      "type": "channel",
+      "label": "OETA",
+      "url": "https://www.youtube.com/channel/UCXa2_ccT-jb5JWSQfqozWSg",
+      "firstSeenAt": "2026-12-18T12:38:55.983Z"
     }
   ],
   "recentItems": []

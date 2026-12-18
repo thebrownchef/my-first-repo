@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCY30JRSgfhYXA6i6xX1erWg",
   "title": "Smosh",
   "thumb": "https://yt3.ggpht.com/7WiYNRhekvu81d3UeA1LUmuUmpkienqw-Kfsh7tvCEqWARB6ozpqs4XhZ5w-RdPGcaopLK7KYw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.31,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "BaratsAndBereta",
       "url": "https://www.youtube.com/channel/UCiICWeJJWMYMiITpB_mFBjQ",
       "firstSeenAt": "2026-10-19T13:08:52.177Z"
+    },
+    {
+      "id": "wiki:LeVar Burton",
+      "type": "wikipedia",
+      "label": "LeVar Burton",
+      "url": "https://en.wikipedia.org/wiki/LeVar_Burton",
+      "firstSeenAt": "2026-12-18T12:38:41.535Z"
     }
   ],
   "recentItems": []

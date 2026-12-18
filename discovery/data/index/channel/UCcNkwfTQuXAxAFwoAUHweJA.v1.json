@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "id": "UCcNkwfTQuXAxAFwoAUHweJA",
+  "title": "The Boston Globe",
+  "thumb": "https://yt3.ggpht.com/naAS-nn43_kcFsQkz5RiJFr83zj0P0LPLW2ZV6sI3cVfUJwyD5vxjPZ7bSIhRQiRBekvZivFGQ=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 0,
+  "uploadsPerDay": 1.17,
+  "sources": [
+    {
+      "id": "wiki:HP Hood",
+      "type": "wikipedia",
+      "label": "HP Hood",
+      "url": "https://en.wikipedia.org/wiki/HP_Hood",
+      "firstSeenAt": "2026-11-20T15:23:43.536Z"
+    },
+    {
+      "id": "wiki:Cathedral High School (Boston)",
+      "type": "wikipedia",
+      "label": "Cathedral High School (Boston)",
+      "url": "https://en.wikipedia.org/wiki/Cathedral_High_School_(Boston)",
+      "firstSeenAt": "2026-12-18T12:38:37.528Z"
+    }
+  ],
+  "recentItems": []
+}

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UChPzV-uAKhVMguKI7RB8uGQ",
   "title": "MumfordAndSonsVEVO",
   "thumb": "https://yt3.ggpht.com/fwq8qPdNSswJs285YJ3teC4mgfZDkXcsbIQh-_wehR3ZfPmx9IOvOYGMHv17x2yf2PBbyvHEOF8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "The Wolf (song)",
       "url": "https://en.wikipedia.org/wiki/The_Wolf_(song)",
       "firstSeenAt": "2026-12-12T22:04:03.211Z"
+    },
+    {
+      "id": "wiki:Ditmas (song)",
+      "type": "wikipedia",
+      "label": "Ditmas (song)",
+      "url": "https://en.wikipedia.org/wiki/Ditmas_(song)",
+      "firstSeenAt": "2026-12-18T12:38:41.535Z"
     }
   ],
   "recentItems": []

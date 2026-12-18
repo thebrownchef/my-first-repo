@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCS1MgGMoPaagPOzV1EHknhw",
   "title": "Warner Bros. TV",
   "thumb": "https://yt3.ggpht.com/NR4WQbYFrsr3S6fxTE17cHlOLl-eEI1amktWiwkUgA2dw4Gj9N5zR9R86S8_RtpMusF8YPI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.38,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Warner Bros. Classics",
       "url": "https://www.youtube.com/channel/UCU0rIMU3k_AsVA8d6N1B03w",
       "firstSeenAt": "2026-10-14T11:48:46.854Z"
+    },
+    {
+      "id": "wiki:Roy Harper (character)",
+      "type": "wikipedia",
+      "label": "Roy Harper (character)",
+      "url": "https://en.wikipedia.org/wiki/Roy_Harper_(character)",
+      "firstSeenAt": "2026-12-18T12:38:39.437Z"
     }
   ],
   "recentItems": []

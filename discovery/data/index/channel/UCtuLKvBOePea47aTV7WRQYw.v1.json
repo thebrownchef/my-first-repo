@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCtuLKvBOePea47aTV7WRQYw",
   "title": "mtainfo",
   "thumb": "https://yt3.ggpht.com/OIrvbZVNUPgv_59vX-dzypfJoMLaCm37bxeJKCHuABWsCQa5TftPrEk7OEVOTAUyT6gXCk9x=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.22,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "34th Street–Hudson Yards station",
       "url": "https://en.wikipedia.org/wiki/34th_Street%E2%80%93Hudson_Yards_station",
       "firstSeenAt": "2026-12-13T21:27:06.016Z"
+    },
+    {
+      "id": "wiki:MTA Bus Time",
+      "type": "wikipedia",
+      "label": "MTA Bus Time",
+      "url": "https://en.wikipedia.org/wiki/MTA_Bus_Time",
+      "firstSeenAt": "2026-12-18T12:38:37.528Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCM2c_RoIof0mSP3U7utBJVA",
   "title": "Yiddish Book Center",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nWP1Ik0g1ugeqBE93Y10199uEW8qjdH6xx2WzG2Pln7dk=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.8,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Priestly Blessing",
       "url": "https://en.wikipedia.org/wiki/Priestly_Blessing",
       "firstSeenAt": "2026-12-08T18:16:09.660Z"
+    },
+    {
+      "id": "wiki:Leonard Nimoy",
+      "type": "wikipedia",
+      "label": "Leonard Nimoy",
+      "url": "https://en.wikipedia.org/wiki/Leonard_Nimoy",
+      "firstSeenAt": "2026-12-18T12:38:37.528Z"
     }
   ],
   "recentItems": []

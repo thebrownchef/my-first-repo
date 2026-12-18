@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UC-fa-iMcnWU8ta7yDnZXs3g",
   "title": "VintageTelevision",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nOimvoxm3ThRyhRLS4blMyJ1694oakR_cyARWzgwi39Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Kovacs Corner",
       "url": "https://www.youtube.com/channel/UCjyhi3QWZF_gwfLPtdjZzwg",
       "firstSeenAt": "2026-11-29T15:29:47.703Z"
+    },
+    {
+      "id": "wiki:Good Day! (TV program)",
+      "type": "wikipedia",
+      "label": "Good Day! (TV program)",
+      "url": "https://en.wikipedia.org/wiki/Good_Day!_(TV_program)",
+      "firstSeenAt": "2026-12-18T12:38:37.529Z"
     }
   ],
   "recentItems": []

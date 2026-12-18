@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UC2a9zmrdjvLsrRgi4G4blWw",
   "title": "MGKVEVO",
   "thumb": "https://yt3.ggpht.com/ZRx4DM8SPOjKFH5Q5sWNVohh9FpHGYFCwhEG7rzunrrwIGEVy6g2eA6yCnikYLF9kE0JliM6mQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "BadBoyRecords",
       "url": "https://www.youtube.com/channel/UCAs4QaSa5fcWT-cADL_f2-g",
       "firstSeenAt": "2026-12-16T02:16:30.529Z"
+    },
+    {
+      "id": "wiki:Hold On (Shut Up)",
+      "type": "wikipedia",
+      "label": "Hold On (Shut Up)",
+      "url": "https://en.wikipedia.org/wiki/Hold_On_(Shut_Up)",
+      "firstSeenAt": "2026-12-18T12:38:41.535Z"
     }
   ],
   "recentItems": []

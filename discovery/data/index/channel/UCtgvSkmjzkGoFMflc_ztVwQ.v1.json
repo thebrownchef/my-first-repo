@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCtgvSkmjzkGoFMflc_ztVwQ",
   "title": "Te Karere TVNZ",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lUAJ2mJ52s0SoEYsmJOyfQDv0mMmzDF1Or6g2Funyhb2c=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 4.51,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Te Whakaruruhau o Ngā Reo Irirangi Māori",
       "url": "https://en.wikipedia.org/wiki/Te_Whakaruruhau_o_Ng%C4%81_Reo_Irirangi_M%C4%81ori",
       "firstSeenAt": "2026-12-04T14:46:33.610Z"
+    },
+    {
+      "id": "wiki:Matagarup Refugee Camp",
+      "type": "wikipedia",
+      "label": "Matagarup Refugee Camp",
+      "url": "https://en.wikipedia.org/wiki/Matagarup_Refugee_Camp",
+      "firstSeenAt": "2026-12-18T12:38:37.528Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCEl9BNpEYebYFYbdkt6lbzQ",
   "title": "INA Chansons",
   "thumb": "https://yt3.ggpht.com/A3CaBmXbKNsj1PKfW1QYm6pXU_QzGKx661DyCo1KPnIYQwvKWxfdM3xnTCvQlN-xkSckxKeItg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.67,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Ina Sport",
       "url": "https://www.youtube.com/channel/UC0ZAGkKyKCYjr6Zl2bbR1VQ",
       "firstSeenAt": "2026-10-24T10:55:01.352Z"
+    },
+    {
+      "id": "wiki:Ex fan des sixties",
+      "type": "wikipedia",
+      "label": "Ex fan des sixties",
+      "url": "https://en.wikipedia.org/wiki/Ex_fan_des_sixties",
+      "firstSeenAt": "2026-12-18T12:38:41.535Z"
     }
   ],
   "recentItems": []

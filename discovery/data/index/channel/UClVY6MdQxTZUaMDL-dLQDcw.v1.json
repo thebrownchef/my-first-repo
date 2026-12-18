@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UClVY6MdQxTZUaMDL-dLQDcw",
   "title": "Ty Dolla $ign",
   "thumb": "https://yt3.ggpht.com/fHqlfPfIo0ziCHgLtoXcGZlBxiPpTodTjQVwCUuni7a_CVglKlYpUgWWkxYJRVGYAGbsdTKwwF4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 1,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Blasé (song)",
       "url": "https://en.wikipedia.org/wiki/Blas%C3%A9_(song)",
       "firstSeenAt": "2026-12-16T02:16:16.278Z"
+    },
+    {
+      "id": "wiki:Saved (Ty Dolla Sign song)",
+      "type": "wikipedia",
+      "label": "Saved (Ty Dolla Sign song)",
+      "url": "https://en.wikipedia.org/wiki/Saved_(Ty_Dolla_Sign_song)",
+      "firstSeenAt": "2026-12-18T12:38:41.536Z"
     }
   ],
   "recentItems": []

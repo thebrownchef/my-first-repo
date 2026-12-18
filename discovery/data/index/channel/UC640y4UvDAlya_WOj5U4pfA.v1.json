@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UC640y4UvDAlya_WOj5U4pfA",
   "title": "nptelhrd",
   "thumb": "https://yt3.ggpht.com/iFMQ9SN_23uYwtkBvu18KMCBK6hb8u0ioqETSVrufKsHMZQDLLOsc_7my3w-8TvQmZXNxJDWOQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 3.07,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Input–output model",
       "url": "https://en.wikipedia.org/wiki/Input%E2%80%93output_model",
       "firstSeenAt": "2026-10-29T12:56:17.992Z"
+    },
+    {
+      "id": "wiki:Constraint satisfaction",
+      "type": "wikipedia",
+      "label": "Constraint satisfaction",
+      "url": "https://en.wikipedia.org/wiki/Constraint_satisfaction",
+      "firstSeenAt": "2026-12-18T12:38:39.437Z"
     }
   ],
   "recentItems": []

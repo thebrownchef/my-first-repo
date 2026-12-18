@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:58:37.499Z",
+  "generatedAt": "2026-12-18T12:40:00.319Z",
   "id": "UCd4mTFLK9Ct4bgLlKAbhbcw",
   "title": "Red Bull Music Academy",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mzln1kOslqMlyCW4vZMzS4Gxj0w9mQ2PGeqs_0gPUNbEs=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.14,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Dubspot",
       "url": "https://www.youtube.com/channel/UCY9gOpnb8_h0VSI6vjSLucg",
       "firstSeenAt": "2026-11-01T13:17:46.882Z"
+    },
+    {
+      "id": "wiki:Derrick May (musician)",
+      "type": "wikipedia",
+      "label": "Derrick May (musician)",
+      "url": "https://en.wikipedia.org/wiki/Derrick_May_(musician)",
+      "firstSeenAt": "2026-12-18T12:38:41.536Z"
     }
   ],
   "recentItems": []
