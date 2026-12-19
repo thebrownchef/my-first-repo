@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UC_pwIXKXNm5KGhdEVzmY60A",
   "title": "STONE MUSIC",
   "thumb": "https://yt3.ggpht.com/zSffq8rm458GQ4M59e82ORKqtLaYSgJJO3srCDJkkY7y3QCR8U_F2dszJpY-VQlA9-CXDsgzaA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 2.62,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "The Barberettes",
       "url": "https://en.wikipedia.org/wiki/The_Barberettes",
       "firstSeenAt": "2026-12-03T07:09:09.866Z"
+    },
+    {
+      "id": "wiki:The Great Dipper (album)",
+      "type": "wikipedia",
+      "label": "The Great Dipper (album)",
+      "url": "https://en.wikipedia.org/wiki/The_Great_Dipper_(album)",
+      "firstSeenAt": "2026-12-19T11:58:27.919Z"
     }
   ],
   "recentItems": []

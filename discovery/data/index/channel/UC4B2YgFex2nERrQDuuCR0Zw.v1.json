@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UC4B2YgFex2nERrQDuuCR0Zw",
   "title": "LetsRun",
   "thumb": "https://yt3.ggpht.com/m-Qj4W9ZEm0l3BGTweLVyngF4xCP57jsB5rkcCDKVI-tLy-sXExW6rd3SZn_QHmoN79VKDgwCw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 1.48,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Dominique Scott",
       "url": "https://en.wikipedia.org/wiki/Dominique_Scott",
       "firstSeenAt": "2026-12-17T12:57:13.802Z"
+    },
+    {
+      "id": "wiki:Fiona Benson (athlete)",
+      "type": "wikipedia",
+      "label": "Fiona Benson (athlete)",
+      "url": "https://en.wikipedia.org/wiki/Fiona_Benson_(athlete)",
+      "firstSeenAt": "2026-12-19T11:58:27.919Z"
     }
   ],
   "recentItems": []

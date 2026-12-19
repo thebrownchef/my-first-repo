@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCwppdrjsBPAZg5_cUwQjfMQ",
   "title": "Charlie Puth",
   "thumb": "https://yt3.ggpht.com/e2JmK7jFHAAm-11PF157N2nIy9pmnOiC0p14goxtAZiG7yHSENIcxvk54Oq2i1L-snCF_DhMlA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Marvin Gaye (song)",
       "url": "https://en.wikipedia.org/wiki/Marvin_Gaye_(song)",
       "firstSeenAt": "2026-12-04T14:46:30.977Z"
+    },
+    {
+      "id": "wiki:One Call Away (Charlie Puth song)",
+      "type": "wikipedia",
+      "label": "One Call Away (Charlie Puth song)",
+      "url": "https://en.wikipedia.org/wiki/One_Call_Away_(Charlie_Puth_song)",
+      "firstSeenAt": "2026-12-19T11:58:23.147Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCrTNhL_yO3tPTdQ5XgmmWjA",
   "title": "RedLetterMedia",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_n98yLJDWtiZyJmgHBIRSYsA7qgDMJJdAHs4Zs-tgMI8iQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.13,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Harry Partridge",
       "url": "https://www.youtube.com/channel/UCir4goG7LBQCh5rc3frkHuA",
       "firstSeenAt": "2026-09-24T11:42:58.682Z"
+    },
+    {
+      "id": "wiki:American Ultra",
+      "type": "wikipedia",
+      "label": "American Ultra",
+      "url": "https://en.wikipedia.org/wiki/American_Ultra",
+      "firstSeenAt": "2026-12-19T11:58:25.809Z"
     }
   ],
   "recentItems": []

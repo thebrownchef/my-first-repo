@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UC327M9im1ba32Pv32LR118w",
   "title": "The University of British Columbia",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nbS3C8bmIrexXT8pj6nA6bT0hx_DGdIZKBmo6Bmik9_9s=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Michael Gurstein",
       "url": "https://en.wikipedia.org/wiki/Michael_Gurstein",
       "firstSeenAt": "2026-11-19T15:41:22.286Z"
+    },
+    {
+      "id": "wiki:University of British Columbia",
+      "type": "wikipedia",
+      "label": "University of British Columbia",
+      "url": "https://en.wikipedia.org/wiki/University_of_British_Columbia",
+      "firstSeenAt": "2026-12-19T11:58:25.808Z"
     }
   ],
   "recentItems": []

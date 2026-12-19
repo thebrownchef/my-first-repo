@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCNDAbwbXmmgosddFdUyRWwg",
   "title": "welovephoenix",
   "thumb": "https://yt3.ggpht.com/CaT3TsvKuJ9mLrR7_l_DlNo-iOY0agm5txjtUnePfW0nUWmngnmgbIaY0VS6iUR577UZ-jWHsg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Amber Valletta",
       "url": "https://en.wikipedia.org/wiki/Amber_Valletta",
       "firstSeenAt": "2026-11-29T15:29:24.630Z"
+    },
+    {
+      "id": "wiki:Alone on Christmas Day",
+      "type": "wikipedia",
+      "label": "Alone on Christmas Day",
+      "url": "https://en.wikipedia.org/wiki/Alone_on_Christmas_Day",
+      "firstSeenAt": "2026-12-19T11:58:27.920Z"
     }
   ],
   "recentItems": []

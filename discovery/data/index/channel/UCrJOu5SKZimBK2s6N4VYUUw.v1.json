@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCrJOu5SKZimBK2s6N4VYUUw",
   "title": "sp1873",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lddsI3tvOuMBj7fpufTnJqhvfwe-VktIq6GZ2cg3rL1cbz=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 2.69,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Peter Lönn",
       "url": "https://en.wikipedia.org/wiki/Peter_L%C3%B6nn",
       "firstSeenAt": "2026-12-18T12:38:37.528Z"
+    },
+    {
+      "id": "wiki:Des Walker",
+      "type": "wikipedia",
+      "label": "Des Walker",
+      "url": "https://en.wikipedia.org/wiki/Des_Walker",
+      "firstSeenAt": "2026-12-19T11:58:23.146Z"
     }
   ],
   "recentItems": []

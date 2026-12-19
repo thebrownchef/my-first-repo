@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCV1G6JkQtB2nobFm3MGNsBQ",
   "title": "THE BIG LEZ SHOW OFFICIAL",
   "thumb": "https://yt3.ggpht.com/uWDA9z4B_tMIi24iC-3FN7kyj-X-KefoPs9jaMjA6E04MRrPcXEryvwifKpFGcj3FFjRaOSq=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Bigfoot in popular culture",
       "url": "https://en.wikipedia.org/wiki/Bigfoot_in_popular_culture",
       "firstSeenAt": "2026-11-07T12:56:34.711Z"
+    },
+    {
+      "id": "wiki:White Ox",
+      "type": "wikipedia",
+      "label": "White Ox",
+      "url": "https://en.wikipedia.org/wiki/White_Ox",
+      "firstSeenAt": "2026-12-19T11:58:25.809Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCnYlMfpbCIg54cEyUiE42vw",
   "title": "NET25 News and Information",
   "thumb": "https://yt3.ggpht.com/yID1cMtsT-aSNS5b9YvE-pBbrSsV9cNaSiTUEW6AW8WJwbMLR2Y7Rv20MKyHrrfm3r8BbyLC=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 15.24,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Net 25",
       "url": "https://en.wikipedia.org/wiki/Net_25",
       "firstSeenAt": "2026-09-02T11:15:12.105Z"
+    },
+    {
+      "id": "wiki:Jejomar Binay",
+      "type": "wikipedia",
+      "label": "Jejomar Binay",
+      "url": "https://en.wikipedia.org/wiki/Jejomar_Binay",
+      "firstSeenAt": "2026-12-19T11:58:25.808Z"
     }
   ],
   "recentItems": []

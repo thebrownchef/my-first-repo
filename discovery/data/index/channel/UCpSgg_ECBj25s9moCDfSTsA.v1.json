@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCpSgg_ECBj25s9moCDfSTsA",
   "title": "Jamie Oliver",
   "thumb": "https://yt3.ggpht.com/IuSK5Kbv2c6duyWbtH413CRL9F0J3K-owptbpUbDPXGHrZXz8PKr7mim3nsj5EQYlpOoJbT16uk=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.39,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "The Happy Foodie",
       "url": "https://www.youtube.com/channel/UCYqleO64PBNL9HzwV-g5S4w",
       "firstSeenAt": "2026-10-18T11:01:13.833Z"
+    },
+    {
+      "id": "wiki:Stuffing",
+      "type": "wikipedia",
+      "label": "Stuffing",
+      "url": "https://en.wikipedia.org/wiki/Stuffing",
+      "firstSeenAt": "2026-12-19T11:58:25.809Z"
     }
   ],
   "recentItems": []

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UC-4KnPMmZzwAzW7SbVATUZQ",
   "title": "AJ+ كبريت",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kkTWbv9dhD9ou6ii8dpBFM4zzI7V6ZTH0GAxF_ikbMUcc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
-  "hop": 1,
-  "uploadsPerDay": 1.08,
+  "score": 6,
+  "distinctSourceCount": 6,
+  "hop": 0,
+  "uploadsPerDay": 1.14,
   "sources": [
     {
       "id": "channel:UCNye-wNBqNL5ZzHSJj3l8Bg",
@@ -43,6 +43,13 @@
       "label": "AJ+ عربي",
       "url": "https://www.youtube.com/channel/UCnVGseMUtv2yFNC-dQ2JdSw",
       "firstSeenAt": "2026-09-20T11:20:20.872Z"
+    },
+    {
+      "id": "wiki:AJ+",
+      "type": "wikipedia",
+      "label": "AJ+",
+      "url": "https://en.wikipedia.org/wiki/AJ%2B",
+      "firstSeenAt": "2026-12-19T11:58:23.399Z"
     }
   ],
   "recentItems": []

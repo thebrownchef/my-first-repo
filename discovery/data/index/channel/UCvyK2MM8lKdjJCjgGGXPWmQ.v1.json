@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCvyK2MM8lKdjJCjgGGXPWmQ",
   "title": "TheBoofyDog",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nuuZpVKnqsxasXJhG7Ti1Ida-KYO7APmbvtGFMv9o=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "The Memphis Tour",
       "url": "https://en.wikipedia.org/wiki/The_Memphis_Tour",
       "firstSeenAt": "2026-11-28T15:27:50.316Z"
+    },
+    {
+      "id": "wiki:The Oprah Winfrey Show",
+      "type": "wikipedia",
+      "label": "The Oprah Winfrey Show",
+      "url": "https://en.wikipedia.org/wiki/The_Oprah_Winfrey_Show",
+      "firstSeenAt": "2026-12-19T11:58:23.146Z"
     }
   ],
   "recentItems": []

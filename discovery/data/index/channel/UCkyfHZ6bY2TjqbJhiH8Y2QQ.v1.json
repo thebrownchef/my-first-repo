@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCkyfHZ6bY2TjqbJhiH8Y2QQ",
   "title": "thebrainscoop",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mFIQuAdRC1XELIf_H_v5Yv5fI1un_1Nhz-IHb3cLtgCEQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "mememolly",
       "url": "https://www.youtube.com/channel/UCG4FWfBs4y8HT6nr0-GBQ-g",
       "firstSeenAt": "2026-12-17T12:57:44.049Z"
+    },
+    {
+      "id": "wiki:Hero shrew",
+      "type": "wikipedia",
+      "label": "Hero shrew",
+      "url": "https://en.wikipedia.org/wiki/Hero_shrew",
+      "firstSeenAt": "2026-12-19T11:58:27.920Z"
     }
   ],
   "recentItems": []

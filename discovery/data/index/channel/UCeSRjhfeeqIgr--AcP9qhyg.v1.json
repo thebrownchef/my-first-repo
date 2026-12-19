@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCeSRjhfeeqIgr--AcP9qhyg",
   "title": "Guinness World Records",
   "thumb": "https://yt3.ggpht.com/T_qvwnvSa0cxuoJK1_oDmwG5kaD0sjmB5kZmGzy98E4Jpmg3NrxgtuvSX9SSGM3axOY12Cm9YhU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.46,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Leilani Franco",
       "url": "https://en.wikipedia.org/wiki/Leilani_Franco",
       "firstSeenAt": "2026-10-30T12:50:07.350Z"
+    },
+    {
+      "id": "wiki:Byeong Sam Jeon",
+      "type": "wikipedia",
+      "label": "Byeong Sam Jeon",
+      "url": "https://en.wikipedia.org/wiki/Byeong_Sam_Jeon",
+      "firstSeenAt": "2026-12-19T11:58:23.146Z"
     }
   ],
   "recentItems": []

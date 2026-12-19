@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCmv5DbNpxH8X2eQxJBqEjKQ",
   "title": "CCTV Video News Agency",
   "thumb": "https://yt3.ggpht.com/VHjNqNMHnKBWYB6JO2oBuDXPnMekAq4ZykO5l4a5cimhm9t-vqwHArqFsKHZ30Y_OLcGsh6bIA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 10.58,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "2015 Moscow Victory Day Parade",
       "url": "https://en.wikipedia.org/wiki/2015_Moscow_Victory_Day_Parade",
       "firstSeenAt": "2026-12-05T15:33:22.552Z"
+    },
+    {
+      "id": "wiki:Wang Ju-hsuan",
+      "type": "wikipedia",
+      "label": "Wang Ju-hsuan",
+      "url": "https://en.wikipedia.org/wiki/Wang_Ju-hsuan",
+      "firstSeenAt": "2026-12-19T11:58:23.146Z"
     }
   ],
   "recentItems": []

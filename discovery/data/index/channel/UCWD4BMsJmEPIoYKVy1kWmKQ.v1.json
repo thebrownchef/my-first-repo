@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCWD4BMsJmEPIoYKVy1kWmKQ",
   "title": "Mark Thoma",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_m24YkYkypexl7aZTw4hmed6FxmTLGo8bOo7uyOtDK1qxnT=s88-c-k-c0x00ffffff-no-rj",
-  "score": 15,
-  "distinctSourceCount": 15,
+  "score": 17,
+  "distinctSourceCount": 17,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -113,6 +113,20 @@
       "label": "Parameter identification problem",
       "url": "https://en.wikipedia.org/wiki/Parameter_identification_problem",
       "firstSeenAt": "2026-12-06T15:36:24.336Z"
+    },
+    {
+      "id": "wiki:Cochrane–Orcutt estimation",
+      "type": "wikipedia",
+      "label": "Cochrane–Orcutt estimation",
+      "url": "https://en.wikipedia.org/wiki/Cochrane%E2%80%93Orcutt_estimation",
+      "firstSeenAt": "2026-12-19T11:58:25.808Z"
+    },
+    {
+      "id": "wiki:Errors-in-variables model",
+      "type": "wikipedia",
+      "label": "Errors-in-variables model",
+      "url": "https://en.wikipedia.org/wiki/Errors-in-variables_model",
+      "firstSeenAt": "2026-12-19T11:58:25.808Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCH7_HaDnP3k1YiPSMvJ3cHw",
   "title": "Trebor Rendrag",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mIplFYEv_egOSVqQgkGPwIJ-igFExmdLh-m2YpgsI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Larino Cathedral",
       "url": "https://en.wikipedia.org/wiki/Larino_Cathedral",
       "firstSeenAt": "2026-12-15T01:31:11.220Z"
+    },
+    {
+      "id": "wiki:Diocese of Termoli-Larino",
+      "type": "wikipedia",
+      "label": "Diocese of Termoli-Larino",
+      "url": "https://en.wikipedia.org/wiki/Diocese_of_Termoli-Larino",
+      "firstSeenAt": "2026-12-19T11:58:23.146Z"
     }
   ],
   "recentItems": []

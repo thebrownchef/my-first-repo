@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UChPE75Fvvl1HmdAsO7Nzb8w",
   "title": "What's My Line?",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k74HINakk7qcURdIhAkKEvzEV9wqTWEfZpPJTNZPMnCA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 30,
-  "distinctSourceCount": 30,
+  "score": 33,
+  "distinctSourceCount": 33,
   "hop": 0,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -218,6 +218,27 @@
       "label": "James Van Fleet",
       "url": "https://en.wikipedia.org/wiki/James_Van_Fleet",
       "firstSeenAt": "2026-12-16T17:09:56.707Z"
+    },
+    {
+      "id": "wiki:The Fred Allen Show",
+      "type": "wikipedia",
+      "label": "The Fred Allen Show",
+      "url": "https://en.wikipedia.org/wiki/The_Fred_Allen_Show",
+      "firstSeenAt": "2026-12-19T11:58:23.146Z"
+    },
+    {
+      "id": "wiki:Luis Miguel Dominguín",
+      "type": "wikipedia",
+      "label": "Luis Miguel Dominguín",
+      "url": "https://en.wikipedia.org/wiki/Luis_Miguel_Domingu%C3%ADn",
+      "firstSeenAt": "2026-12-19T11:58:27.920Z"
+    },
+    {
+      "id": "wiki:Jed Johnson Jr.",
+      "type": "wikipedia",
+      "label": "Jed Johnson Jr.",
+      "url": "https://en.wikipedia.org/wiki/Jed_Johnson_Jr.",
+      "firstSeenAt": "2026-12-19T11:58:27.920Z"
     }
   ],
   "recentItems": [

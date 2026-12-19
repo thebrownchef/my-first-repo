@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "id": "UC2nbSmxsIyOITXMtBnRIhpQ",
+  "title": "Enterprisenews",
+  "thumb": "https://yt3.ggpht.com/ytc/AIdro_kKfD68GlZLmKsmTe5ZmbfDrrDdgrtczO_bQLK_NwulYA=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 0,
+  "uploadsPerDay": 0.45,
+  "sources": [
+    {
+      "id": "wiki:Jason Schappert",
+      "type": "wikipedia",
+      "label": "Jason Schappert",
+      "url": "https://en.wikipedia.org/wiki/Jason_Schappert",
+      "firstSeenAt": "2026-12-19T11:58:27.920Z"
+    },
+    {
+      "id": "wiki:West Port High School",
+      "type": "wikipedia",
+      "label": "West Port High School",
+      "url": "https://en.wikipedia.org/wiki/West_Port_High_School",
+      "firstSeenAt": "2026-12-19T11:58:27.920Z"
+    }
+  ],
+  "recentItems": []
+}

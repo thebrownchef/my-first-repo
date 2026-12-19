@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCHTK-2W11Vh1V4uwofOfR4w",
   "title": "AP Archive",
   "thumb": "https://yt3.ggpht.com/utUiVrREp3A9X7rjRtb5rQoXXvu-l_hnhEkL6YanHs8TGrXqX6XXDixyGsQHdd1SYVujj3m5aw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
-  "uploadsPerDay": 160.48,
+  "uploadsPerDay": 160.38,
   "sources": [
     {
       "id": "wiki:Military parades in Hong Kong",
@@ -92,6 +92,13 @@
       "label": "1997 Albanian civil unrest",
       "url": "https://en.wikipedia.org/wiki/1997_Albanian_civil_unrest",
       "firstSeenAt": "2026-12-16T17:09:54.766Z"
+    },
+    {
+      "id": "wiki:Kosovo War",
+      "type": "wikipedia",
+      "label": "Kosovo War",
+      "url": "https://en.wikipedia.org/wiki/Kosovo_War",
+      "firstSeenAt": "2026-12-19T11:58:23.399Z"
     }
   ],
   "recentItems": []

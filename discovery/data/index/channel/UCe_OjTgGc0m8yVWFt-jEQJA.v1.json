@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCe_OjTgGc0m8yVWFt-jEQJA",
   "title": "Jean-Michel Boileau",
   "thumb": "https://yt3.ggpht.com/u_VusZO4ZXh18OmbxFpLoRjptZCQ5RPPAExiHhHaiUJCq0bsQA55Jf2wwHb391JHp2z22615tg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.78,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Bev Turner",
       "url": "https://en.wikipedia.org/wiki/Bev_Turner",
       "firstSeenAt": "2026-09-02T11:15:15.308Z"
+    },
+    {
+      "id": "wiki:Rover 25",
+      "type": "wikipedia",
+      "label": "Rover 25",
+      "url": "https://en.wikipedia.org/wiki/Rover_25",
+      "firstSeenAt": "2026-12-19T11:58:36.318Z"
     }
   ],
   "recentItems": []

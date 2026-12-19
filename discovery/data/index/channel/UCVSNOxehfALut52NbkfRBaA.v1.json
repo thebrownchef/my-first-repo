@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCVSNOxehfALut52NbkfRBaA",
   "title": "Voice of America",
   "thumb": "https://yt3.ggpht.com/oIDHKvHqCOyUFJuA8whJ_oh_kdPAcX2HxK07XpPyWZSzeswsZWpvRbytl1y6CHiMcMnP-ZpCEw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 7.54,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Syrian–Turkish border clashes during the Syrian civil war",
       "url": "https://en.wikipedia.org/wiki/Syrian%E2%80%93Turkish_border_clashes_during_the_Syrian_civil_war",
       "firstSeenAt": "2026-12-16T02:16:18.284Z"
+    },
+    {
+      "id": "wiki:Kimchi",
+      "type": "wikipedia",
+      "label": "Kimchi",
+      "url": "https://en.wikipedia.org/wiki/Kimchi",
+      "firstSeenAt": "2026-12-19T11:58:27.920Z"
     }
   ],
   "recentItems": []

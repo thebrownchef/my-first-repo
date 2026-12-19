@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCAut9txFApsaY_uFiphefwQ",
   "title": "TV Land",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_no15RmnAWeoysUHxtzxJDCpO0KEeV5g5ZiRrOL55dPQBA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.27,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "VH1",
       "url": "https://www.youtube.com/channel/UCvn-HVrAGYEKsVx6gW3MeNQ",
       "firstSeenAt": "2026-09-21T12:44:49.366Z"
+    },
+    {
+      "id": "wiki:Cleveland Browns",
+      "type": "wikipedia",
+      "label": "Cleveland Browns",
+      "url": "https://en.wikipedia.org/wiki/Cleveland_Browns",
+      "firstSeenAt": "2026-12-19T11:58:27.920Z"
     }
   ],
   "recentItems": []

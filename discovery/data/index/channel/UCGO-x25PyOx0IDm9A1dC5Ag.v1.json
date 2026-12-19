@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCGO-x25PyOx0IDm9A1dC5Ag",
   "title": "Toronto Transit Commission",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nmPKqdvon9vW0aWNkGI2rhkV3cDDNhlHdIkp62lhXMG_o=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.06,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "T2P Films",
       "url": "https://www.youtube.com/channel/UCzPCwLs0ICsxoVX4nTvMaaQ",
       "firstSeenAt": "2026-12-04T14:46:57.646Z"
+    },
+    {
+      "id": "wiki:Leslie Barns",
+      "type": "wikipedia",
+      "label": "Leslie Barns",
+      "url": "https://en.wikipedia.org/wiki/Leslie_Barns",
+      "firstSeenAt": "2026-12-19T11:58:23.146Z"
     }
   ],
   "recentItems": []

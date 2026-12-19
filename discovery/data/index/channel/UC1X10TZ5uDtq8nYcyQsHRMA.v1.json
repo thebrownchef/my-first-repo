@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UC1X10TZ5uDtq8nYcyQsHRMA",
   "title": "Newfields",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mGH3PtfC2XoCpNTyKjD9DfBulNUhcbVqHd_pB8h-Ux1Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Elizabeth A. T. Smith",
       "url": "https://en.wikipedia.org/wiki/Elizabeth_A._T._Smith",
       "firstSeenAt": "2026-12-10T22:33:51.039Z"
+    },
+    {
+      "id": "wiki:Love (Indianapolis)",
+      "type": "wikipedia",
+      "label": "Love (Indianapolis)",
+      "url": "https://en.wikipedia.org/wiki/Love_(Indianapolis)",
+      "firstSeenAt": "2026-12-19T11:58:23.146Z"
     }
   ],
   "recentItems": []

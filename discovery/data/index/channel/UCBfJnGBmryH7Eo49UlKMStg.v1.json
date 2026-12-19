@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCBfJnGBmryH7Eo49UlKMStg",
   "title": "Aksys Games Official",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l90lPMy4Y7Y-Zwe3_DmeQDztS4pWQzjCF-FVuk5t5WQXU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Zero Escape: Virtue's Last Reward",
       "url": "https://en.wikipedia.org/wiki/Zero_Escape%3A_Virtue's_Last_Reward",
       "firstSeenAt": "2026-12-12T22:04:03.210Z"
+    },
+    {
+      "id": "wiki:Zero Time Dilemma",
+      "type": "wikipedia",
+      "label": "Zero Time Dilemma",
+      "url": "https://en.wikipedia.org/wiki/Zero_Time_Dilemma",
+      "firstSeenAt": "2026-12-19T11:58:25.809Z"
     }
   ],
   "recentItems": []

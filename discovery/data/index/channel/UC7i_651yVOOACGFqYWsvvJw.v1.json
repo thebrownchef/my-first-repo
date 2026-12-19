@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UC7i_651yVOOACGFqYWsvvJw",
   "title": "Indian Summer in Levoca",
   "thumb": "https://yt3.ggpht.com/td8mYvgGMJuZSJugfFhWz5HxvpFike-MJX6XfnE1i4-h-oDdmm-RgGbEDisawSTLyb5MzPoTJA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Josef Suk (composer)",
       "url": "https://en.wikipedia.org/wiki/Josef_Suk_(composer)",
       "firstSeenAt": "2026-12-09T20:50:41.503Z"
+    },
+    {
+      "id": "wiki:Vladimír Godár",
+      "type": "wikipedia",
+      "label": "Vladimír Godár",
+      "url": "https://en.wikipedia.org/wiki/Vladim%C3%ADr_God%C3%A1r",
+      "firstSeenAt": "2026-12-19T11:58:23.147Z"
     }
   ],
   "recentItems": []

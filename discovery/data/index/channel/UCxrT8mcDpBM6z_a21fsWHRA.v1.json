@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCxrT8mcDpBM6z_a21fsWHRA",
   "title": "Gold Vintage",
   "thumb": "https://yt3.ggpht.com/Wj2Tanz0lQB8Iznsslg9TQhpKm1ZzGyhJblj1Z5ZdZBl0v0wN1VS73sQmgMfl902A-IyKCGlQw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 2,
   "uploadsPerDay": 2.72,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Kunku",
       "url": "https://en.wikipedia.org/wiki/Kunku",
       "firstSeenAt": "2026-12-18T12:38:41.535Z"
+    },
+    {
+      "id": "wiki:Shikast",
+      "type": "wikipedia",
+      "label": "Shikast",
+      "url": "https://en.wikipedia.org/wiki/Shikast",
+      "firstSeenAt": "2026-12-19T11:58:23.146Z"
     }
   ],
   "recentItems": []

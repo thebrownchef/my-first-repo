@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCNCY2HGNRiXPqWejJDaWY8w",
   "title": "USA Gymnastics",
   "thumb": "https://yt3.ggpht.com/CXbV_BvNzC3FnaZmRgiQgU-DGmRQKtKXwfuCBgtJ6-e7YJnoT5YRISYUjIqeIFGRULUzYoDdbiQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 1,
   "uploadsPerDay": 6.92,
   "sources": [
@@ -78,6 +78,20 @@
       "label": "Michelle Campi",
       "url": "https://en.wikipedia.org/wiki/Michelle_Campi",
       "firstSeenAt": "2026-12-04T14:46:35.562Z"
+    },
+    {
+      "id": "wiki:2016 AT&T American Cup",
+      "type": "wikipedia",
+      "label": "2016 AT&T American Cup",
+      "url": "https://en.wikipedia.org/wiki/2016_AT%26T_American_Cup",
+      "firstSeenAt": "2026-12-19T11:58:25.808Z"
+    },
+    {
+      "id": "wiki:2016 United States women's national gymnastics team season",
+      "type": "wikipedia",
+      "label": "2016 United States women's national gymnastics team season",
+      "url": "https://en.wikipedia.org/wiki/2016_United_States_women's_national_gymnastics_team_season",
+      "firstSeenAt": "2026-12-19T11:58:27.920Z"
     }
   ],
   "recentItems": []

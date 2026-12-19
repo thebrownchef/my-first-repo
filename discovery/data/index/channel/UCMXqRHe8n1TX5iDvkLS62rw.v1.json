@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCMXqRHe8n1TX5iDvkLS62rw",
   "title": "Right Wing Watch",
   "thumb": "https://yt3.ggpht.com/aY9VGch6zgtJNYsOtnoUgiFJT9bQp0z_V05dmoD6IR1-o2CmJ5Q016Y30LEN6SDQuaptsFfbP0U=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 1.41,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Bryan Fischer",
       "url": "https://en.wikipedia.org/wiki/Bryan_Fischer",
       "firstSeenAt": "2026-12-09T20:50:41.503Z"
+    },
+    {
+      "id": "wiki:Tim Pawlenty",
+      "type": "wikipedia",
+      "label": "Tim Pawlenty",
+      "url": "https://en.wikipedia.org/wiki/Tim_Pawlenty",
+      "firstSeenAt": "2026-12-19T11:58:23.146Z"
     }
   ],
   "recentItems": []

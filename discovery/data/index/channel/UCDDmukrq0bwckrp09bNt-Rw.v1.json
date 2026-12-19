@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCDDmukrq0bwckrp09bNt-Rw",
   "title": "EvanescenceVEVO",
   "thumb": "https://yt3.ggpht.com/soXNjPRMJ0ZsdZzvKPJnlTGkqkaG9EFyjyFG9y_26zhsO8aSY3I3Two_AuKCwMo11AxWSNWwSg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Everybody's Fool",
       "url": "https://en.wikipedia.org/wiki/Everybody's_Fool",
       "firstSeenAt": "2026-11-14T13:28:02.868Z"
+    },
+    {
+      "id": "wiki:Going Under (Evanescence song)",
+      "type": "wikipedia",
+      "label": "Going Under (Evanescence song)",
+      "url": "https://en.wikipedia.org/wiki/Going_Under_(Evanescence_song)",
+      "firstSeenAt": "2026-12-19T11:58:25.809Z"
     }
   ],
   "recentItems": []

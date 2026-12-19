@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UC-H3l7r1p_y11ExyHzquaQA",
   "title": "Clinton Global Initiative",
   "thumb": "https://yt3.ggpht.com/ez9sCcVkoMGTo6JsH9sn6GPc2ZCJhNuXPVSUMlVdrYby4OTOFBRtMpXWW-aRl55860E-wNmcLA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.3,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Parker Liautaud",
       "url": "https://en.wikipedia.org/wiki/Parker_Liautaud",
       "firstSeenAt": "2026-12-09T20:50:41.504Z"
+    },
+    {
+      "id": "wiki:She's the First",
+      "type": "wikipedia",
+      "label": "She's the First",
+      "url": "https://en.wikipedia.org/wiki/She's_the_First",
+      "firstSeenAt": "2026-12-19T11:58:27.920Z"
     }
   ],
   "recentItems": []

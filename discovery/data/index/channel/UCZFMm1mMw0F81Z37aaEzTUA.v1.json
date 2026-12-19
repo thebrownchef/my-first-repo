@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCZFMm1mMw0F81Z37aaEzTUA",
   "title": "NDTV",
   "thumb": "https://yt3.ggpht.com/mOb3OXPZO0-7LmZ0Y4o_wz2imPJ7aFa_isYXg0awkLyL1ehglmsiQD4rWxwrUrfXLK9jlh35=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 1,
   "uploadsPerDay": 39.85,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Stéphanie Gibaud",
       "url": "https://en.wikipedia.org/wiki/St%C3%A9phanie_Gibaud",
       "firstSeenAt": "2026-12-12T22:03:59.514Z"
+    },
+    {
+      "id": "wiki:Murder of Sandeep Kothari",
+      "type": "wikipedia",
+      "label": "Murder of Sandeep Kothari",
+      "url": "https://en.wikipedia.org/wiki/Murder_of_Sandeep_Kothari",
+      "firstSeenAt": "2026-12-19T11:58:25.808Z"
     }
   ],
   "recentItems": []

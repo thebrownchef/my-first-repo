@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCeVz-C6s9Z4ADyoeKDD-y3Q",
   "title": "Nightmare's MEGALOUD channel",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mtqSai9Ov491XFSWEIYOGtRMYqGsCYLm6-XOSpYSPyr0k=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
-  "hop": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
+  "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
     {
@@ -22,6 +22,13 @@
       "label": "Urban Breed",
       "url": "https://en.wikipedia.org/wiki/Urban_Breed",
       "firstSeenAt": "2026-11-17T15:56:43.258Z"
+    },
+    {
+      "id": "wiki:Ilium (band)",
+      "type": "wikipedia",
+      "label": "Ilium (band)",
+      "url": "https://en.wikipedia.org/wiki/Ilium_(band)",
+      "firstSeenAt": "2026-12-19T11:58:21.799Z"
     }
   ],
   "recentItems": []

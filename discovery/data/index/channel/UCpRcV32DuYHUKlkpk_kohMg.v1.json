@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCpRcV32DuYHUKlkpk_kohMg",
   "title": "Gramola KlassikhausWien",
   "thumb": "https://yt3.ggpht.com/oPbbfYF4Ur2gFAizAcoIIUbRcdybijX2xVhFjN1hWjymm9TiT9-jgH2D6lyYDnBJ-6LUwqSV=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Um Mitternacht, WAB 90",
       "url": "https://en.wikipedia.org/wiki/Um_Mitternacht%2C_WAB_90",
       "firstSeenAt": "2026-12-08T18:16:09.660Z"
+    },
+    {
+      "id": "wiki:Festgesang, WAB 15",
+      "type": "wikipedia",
+      "label": "Festgesang, WAB 15",
+      "url": "https://en.wikipedia.org/wiki/Festgesang%2C_WAB_15",
+      "firstSeenAt": "2026-12-19T11:58:27.920Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCvQECJukTDE2i6aCoMnS-Vg",
   "title": "Big Think",
   "thumb": "https://yt3.ggpht.com/QWMOoT-7-bivHzD5AvaxHtC2aDl6tUjzAlsKsMo98EmOYfUUFpZGkKaDbA555fNqjqklJHeSjGc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 2,
   "uploadsPerDay": 1.4,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Texas Tough",
       "url": "https://en.wikipedia.org/wiki/Texas_Tough",
       "firstSeenAt": "2026-12-15T01:31:13.370Z"
+    },
+    {
+      "id": "wiki:Intelligent design",
+      "type": "wikipedia",
+      "label": "Intelligent design",
+      "url": "https://en.wikipedia.org/wiki/Intelligent_design",
+      "firstSeenAt": "2026-12-19T11:58:25.808Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCHq777_waKMJw6SZdABmyaA",
   "title": "British Movietone",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_niuR7N4BLMMzZ1rA1tQZL_GU7gaxDG2DWnnjcAC29JVw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 15,
-  "distinctSourceCount": 15,
+  "score": 16,
+  "distinctSourceCount": 16,
   "hop": 0,
   "uploadsPerDay": 12.38,
   "sources": [
@@ -113,6 +113,13 @@
       "label": "Coronation of George VI and Elizabeth",
       "url": "https://en.wikipedia.org/wiki/Coronation_of_George_VI_and_Elizabeth",
       "firstSeenAt": "2026-12-16T02:16:18.285Z"
+    },
+    {
+      "id": "wiki:Resistance in the German-occupied Channel Islands",
+      "type": "wikipedia",
+      "label": "Resistance in the German-occupied Channel Islands",
+      "url": "https://en.wikipedia.org/wiki/Resistance_in_the_German-occupied_Channel_Islands",
+      "firstSeenAt": "2026-12-19T11:58:27.920Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UC4BCUrNe2X5UJkvzeRG12gQ",
   "title": "Ministry of Defence Singapore",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mxmzKkEffMmqVE-ig41l1QqvSgU-wrhmFFHoDbHVVFSA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.26,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Archer-class submarine",
       "url": "https://en.wikipedia.org/wiki/Archer-class_submarine",
       "firstSeenAt": "2026-10-05T14:32:46.433Z"
+    },
+    {
+      "id": "wiki:CBRN defense",
+      "type": "wikipedia",
+      "label": "CBRN defense",
+      "url": "https://en.wikipedia.org/wiki/CBRN_defense",
+      "firstSeenAt": "2026-12-19T11:58:25.808Z"
     }
   ],
   "recentItems": []

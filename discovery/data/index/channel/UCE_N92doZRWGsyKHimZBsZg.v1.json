@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCE_N92doZRWGsyKHimZBsZg",
   "title": "Americans at War",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kmvg-fWlyV-b5lncTuT3ao0UPOWz8WhHvUFU87lD-agQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Jim Webb",
       "url": "https://en.wikipedia.org/wiki/Jim_Webb",
       "firstSeenAt": "2026-11-20T15:23:43.535Z"
+    },
+    {
+      "id": "wiki:Bob Kerrey",
+      "type": "wikipedia",
+      "label": "Bob Kerrey",
+      "url": "https://en.wikipedia.org/wiki/Bob_Kerrey",
+      "firstSeenAt": "2026-12-19T11:58:23.146Z"
     }
   ],
   "recentItems": []

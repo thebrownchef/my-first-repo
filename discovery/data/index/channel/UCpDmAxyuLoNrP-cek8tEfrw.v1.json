@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCpDmAxyuLoNrP-cek8tEfrw",
   "title": "celldweller",
   "thumb": "https://yt3.ggpht.com/2ZnP0zxQsvXRgGWT4-hrRxc2KI4Wm3WcWuSvjKfXwgbSdz-mJWQgk4LMFrsubwkiyzaDGrWAgA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.13,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Switchback (Celldweller song)",
       "url": "https://en.wikipedia.org/wiki/Switchback_(Celldweller_song)",
       "firstSeenAt": "2026-12-13T21:27:01.350Z"
+    },
+    {
+      "id": "wiki:Circle of Dust",
+      "type": "wikipedia",
+      "label": "Circle of Dust",
+      "url": "https://en.wikipedia.org/wiki/Circle_of_Dust",
+      "firstSeenAt": "2026-12-19T11:58:23.146Z"
     }
   ],
   "recentItems": []

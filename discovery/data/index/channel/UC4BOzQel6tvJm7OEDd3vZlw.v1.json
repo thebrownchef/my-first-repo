@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UC4BOzQel6tvJm7OEDd3vZlw",
   "title": "Prairie Public",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kk0o-kt0V-kztQsRqfYa0esgdRQ52anBPk4JfGeQ7kOHk=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 0,
   "uploadsPerDay": 0.32,
   "sources": [
@@ -99,6 +99,13 @@
       "label": "Mercury in fish",
       "url": "https://en.wikipedia.org/wiki/Mercury_in_fish",
       "firstSeenAt": "2026-12-16T02:16:14.457Z"
+    },
+    {
+      "id": "wiki:Bank of North Dakota",
+      "type": "wikipedia",
+      "label": "Bank of North Dakota",
+      "url": "https://en.wikipedia.org/wiki/Bank_of_North_Dakota",
+      "firstSeenAt": "2026-12-19T11:58:23.146Z"
     }
   ],
   "recentItems": []

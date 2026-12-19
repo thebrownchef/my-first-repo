@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UC_aP7p621ATY_yAa8jMqUVA",
   "title": "NASA Video",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mAavC7uPluTw_kro_ji26VOxzjsQ6FFnAdtaFi6mmJu8A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 2,
   "uploadsPerDay": 2.17,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Perchlorate",
       "url": "https://en.wikipedia.org/wiki/Perchlorate",
       "firstSeenAt": "2026-12-15T01:31:13.371Z"
+    },
+    {
+      "id": "wiki:SpaceX CRS-4",
+      "type": "wikipedia",
+      "label": "SpaceX CRS-4",
+      "url": "https://en.wikipedia.org/wiki/SpaceX_CRS-4",
+      "firstSeenAt": "2026-12-19T11:58:25.808Z"
     }
   ],
   "recentItems": []

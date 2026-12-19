@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCjZKApAFkRV149mU03N5pkw",
   "title": "SmartMonkeyTV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lQ1Pno6pHKd0AjNNmFXHce3vS9PzBGU26qgKUPxF6crg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.16,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "BRIXMIS",
       "url": "https://en.wikipedia.org/wiki/BRIXMIS",
       "firstSeenAt": "2026-11-10T14:49:46.639Z"
+    },
+    {
+      "id": "wiki:Jinna Mutune",
+      "type": "wikipedia",
+      "label": "Jinna Mutune",
+      "url": "https://en.wikipedia.org/wiki/Jinna_Mutune",
+      "firstSeenAt": "2026-12-19T11:58:25.808Z"
     }
   ],
   "recentItems": []

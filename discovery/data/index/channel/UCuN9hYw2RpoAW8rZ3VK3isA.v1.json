@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCuN9hYw2RpoAW8rZ3VK3isA",
   "title": "NASCAR",
   "thumb": "https://yt3.ggpht.com/Rt-1OC7HgPw4L6jcKdmo_zpu3vgjBPkD-t7JObwFV4EM1PIQigOIjuNEQ5agIb-WNxDFTNNs-qI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 40,
-  "distinctSourceCount": 40,
+  "score": 42,
+  "distinctSourceCount": 42,
   "hop": 0,
   "uploadsPerDay": 4.34,
   "sources": [
@@ -288,6 +288,20 @@
       "label": "2015 AAA Texas 500",
       "url": "https://en.wikipedia.org/wiki/2015_AAA_Texas_500",
       "firstSeenAt": "2026-12-18T12:38:41.535Z"
+    },
+    {
+      "id": "wiki:2015 Quicken Loans Race for Heroes 500",
+      "type": "wikipedia",
+      "label": "2015 Quicken Loans Race for Heroes 500",
+      "url": "https://en.wikipedia.org/wiki/2015_Quicken_Loans_Race_for_Heroes_500",
+      "firstSeenAt": "2026-12-19T11:58:23.147Z"
+    },
+    {
+      "id": "wiki:2015 Ford EcoBoost 400",
+      "type": "wikipedia",
+      "label": "2015 Ford EcoBoost 400",
+      "url": "https://en.wikipedia.org/wiki/2015_Ford_EcoBoost_400",
+      "firstSeenAt": "2026-12-19T11:58:27.919Z"
     }
   ],
   "recentItems": [

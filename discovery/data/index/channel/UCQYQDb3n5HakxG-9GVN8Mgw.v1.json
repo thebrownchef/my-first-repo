@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCQYQDb3n5HakxG-9GVN8Mgw",
   "title": "MARTA",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k35TRErRk33_9i-yJVpWvo92-4FOkvfSPzrG_bFy8Ugg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Buckhead station",
       "url": "https://en.wikipedia.org/wiki/Buckhead_station",
       "firstSeenAt": "2026-12-10T22:33:51.040Z"
+    },
+    {
+      "id": "wiki:Gold Line (MARTA)",
+      "type": "wikipedia",
+      "label": "Gold Line (MARTA)",
+      "url": "https://en.wikipedia.org/wiki/Gold_Line_(MARTA)",
+      "firstSeenAt": "2026-12-19T11:58:27.920Z"
     }
   ],
   "recentItems": []

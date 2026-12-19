@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCcL3DHbEoICxqto0i8YevxA",
   "title": "Pasti Bisa NET",
   "thumb": "https://yt3.ggpht.com/6w_ZaSeO4H1PkUkiJvnC_gcGxM8AhENKQw5RaLhgqlwA3MS3KftxAt0q3udDYe_EUnZw7N1nqg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.26,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "TonightShowNet",
       "url": "https://www.youtube.com/channel/UCLojthXNTLMGp6XSp4wgPRw",
       "firstSeenAt": "2026-09-16T11:29:05.339Z"
+    },
+    {
+      "id": "wiki:Mind Your Language",
+      "type": "wikipedia",
+      "label": "Mind Your Language",
+      "url": "https://en.wikipedia.org/wiki/Mind_Your_Language",
+      "firstSeenAt": "2026-12-19T11:58:25.809Z"
     }
   ],
   "recentItems": []

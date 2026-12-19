@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCFbRdRGijPR4oBjQ0fVCSmw",
   "title": "björk",
   "thumb": "https://yt3.ggpht.com/GT4pxCa37SYltb62p8qkArvc6Em2rLNyWLa8lIfD8DRH3ZfwrsDDDNFZQoWM-c2RoEcigmnNfi0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Hunter (Björk song)",
       "url": "https://en.wikipedia.org/wiki/Hunter_(Bj%C3%B6rk_song)",
       "firstSeenAt": "2026-11-24T17:38:35.591Z"
+    },
+    {
+      "id": "wiki:Vulnicura",
+      "type": "wikipedia",
+      "label": "Vulnicura",
+      "url": "https://en.wikipedia.org/wiki/Vulnicura",
+      "firstSeenAt": "2026-12-19T11:58:27.920Z"
     }
   ],
   "recentItems": []

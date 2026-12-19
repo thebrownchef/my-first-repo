@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UC9Ntx-EF3LzKY1nQ5rTUP2g",
   "title": "cyriak",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lVAaCa_E0osS-CNErUJDUaSptvkDA4CQmZPu4P32V6F-M=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "KIKOchannel",
       "url": "https://www.youtube.com/channel/UC0g5Gih1vwMLDn02lcbtO6w",
       "firstSeenAt": "2026-11-18T15:36:04.963Z"
+    },
+    {
+      "id": "channel:UC-x1GOcS4Jr8oqJHMJsJqAA",
+      "type": "channel",
+      "label": "Underdog21",
+      "url": "https://www.youtube.com/channel/UC-x1GOcS4Jr8oqJHMJsJqAA",
+      "firstSeenAt": "2026-12-19T11:58:50.129Z"
     }
   ],
   "recentItems": []

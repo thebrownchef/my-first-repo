@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
   "title": "PBS NewsHour",
   "thumb": "https://yt3.ggpht.com/3qIMp79Z-ynhtXTYyNcdybHwvtILVk_jNMKTLbasP8F1UYCdtU-FFjTJPNGQCp5KZuNUQ62n9Gk=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 10.25,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "OETA",
       "url": "https://www.youtube.com/channel/UCXa2_ccT-jb5JWSQfqozWSg",
       "firstSeenAt": "2026-12-18T12:38:55.982Z"
+    },
+    {
+      "id": "wiki:Jorge Rodriguez-Gerada",
+      "type": "wikipedia",
+      "label": "Jorge Rodriguez-Gerada",
+      "url": "https://en.wikipedia.org/wiki/Jorge_Rodriguez-Gerada",
+      "firstSeenAt": "2026-12-19T11:58:25.808Z"
     }
   ],
   "recentItems": []

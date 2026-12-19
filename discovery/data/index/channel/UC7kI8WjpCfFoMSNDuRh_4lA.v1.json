@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UC7kI8WjpCfFoMSNDuRh_4lA",
   "title": "Pitchfork",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mkvaS3IB3M03HsGC2kQBx0BxA_vg2X0s86udkvv83DHgk=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 1,
   "uploadsPerDay": 0.46,
   "sources": [
@@ -64,6 +64,20 @@
       "label": "Inspector Norse",
       "url": "https://en.wikipedia.org/wiki/Inspector_Norse",
       "firstSeenAt": "2026-12-09T20:50:43.843Z"
+    },
+    {
+      "id": "wiki:Bradford Cox",
+      "type": "wikipedia",
+      "label": "Bradford Cox",
+      "url": "https://en.wikipedia.org/wiki/Bradford_Cox",
+      "firstSeenAt": "2026-12-19T11:58:25.809Z"
+    },
+    {
+      "id": "wiki:Curse ov Dialect",
+      "type": "wikipedia",
+      "label": "Curse ov Dialect",
+      "url": "https://en.wikipedia.org/wiki/Curse_ov_Dialect",
+      "firstSeenAt": "2026-12-19T11:58:27.920Z"
     }
   ],
   "recentItems": []

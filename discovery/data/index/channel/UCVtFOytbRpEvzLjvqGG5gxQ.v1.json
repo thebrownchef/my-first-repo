@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:40:00.319Z",
+  "generatedAt": "2026-12-19T11:59:46.166Z",
   "id": "UCVtFOytbRpEvzLjvqGG5gxQ",
   "title": "KSI Music",
   "thumb": "https://yt3.ggpht.com/AWJwtk1q1fPYQC53SGs2KyPdFITyY7JpMj39aPh0XcUKfNnlqxjriBc6qQacwFhRj8V2t6Kj_w=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 0.2,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Lamborghini (song)",
       "url": "https://en.wikipedia.org/wiki/Lamborghini_(song)",
       "firstSeenAt": "2026-12-03T07:09:07.966Z"
+    },
+    {
+      "id": "wiki:Keep Up (KSI song)",
+      "type": "wikipedia",
+      "label": "Keep Up (KSI song)",
+      "url": "https://en.wikipedia.org/wiki/Keep_Up_(KSI_song)",
+      "firstSeenAt": "2026-12-19T11:58:23.147Z"
     }
   ],
   "recentItems": []
