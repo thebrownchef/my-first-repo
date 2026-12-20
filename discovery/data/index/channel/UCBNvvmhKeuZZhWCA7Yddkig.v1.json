@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCBNvvmhKeuZZhWCA7Yddkig",
   "title": "American Chemical Society",
   "thumb": "https://yt3.ggpht.com/9J3wvtfqmNqzUM9lgEsSjoU_co9idcA-_mtdyJSTN4Yz_EA9sHfqXTsgPmGp7DFgyDNvis6otg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.2,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "George M. Whitesides",
       "url": "https://en.wikipedia.org/wiki/George_M._Whitesides",
       "firstSeenAt": "2026-11-23T18:00:33.858Z"
+    },
+    {
+      "id": "wiki:Diane Grob Schmidt",
+      "type": "wikipedia",
+      "label": "Diane Grob Schmidt",
+      "url": "https://en.wikipedia.org/wiki/Diane_Grob_Schmidt",
+      "firstSeenAt": "2026-12-20T12:07:28.786Z"
     }
   ],
   "recentItems": []

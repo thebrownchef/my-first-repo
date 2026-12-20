@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UC5rBpVgv83gYPZ593XwQUsA",
   "title": "The Drive",
   "thumb": "https://yt3.ggpht.com/4EowPQN58fNkpmdGuMI7uysVvFVXvmZ8hWqta5vBxbsLqbv_8vklRKDDhRAv-WeIvmT8EQHNpQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Camshaft",
       "url": "https://en.wikipedia.org/wiki/Camshaft",
       "firstSeenAt": "2026-11-13T14:31:16.364Z"
+    },
+    {
+      "id": "wiki:Chris Harris (journalist)",
+      "type": "wikipedia",
+      "label": "Chris Harris (journalist)",
+      "url": "https://en.wikipedia.org/wiki/Chris_Harris_(journalist)",
+      "firstSeenAt": "2026-12-20T12:07:26.782Z"
     }
   ],
   "recentItems": []

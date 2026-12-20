@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UC6Ud1qTyoNaU4LhTLg-TGRw",
   "title": "BloodhoundGangVEVO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mnv616DO4lFboEmE9cg4TRxEV9so4jsHYwcd-p1mlQHJ8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "The Ballad of Chasey Lain",
       "url": "https://en.wikipedia.org/wiki/The_Ballad_of_Chasey_Lain",
       "firstSeenAt": "2026-10-07T13:18:51.083Z"
+    },
+    {
+      "id": "wiki:Uhn Tiss Uhn Tiss Uhn Tiss",
+      "type": "wikipedia",
+      "label": "Uhn Tiss Uhn Tiss Uhn Tiss",
+      "url": "https://en.wikipedia.org/wiki/Uhn_Tiss_Uhn_Tiss_Uhn_Tiss",
+      "firstSeenAt": "2026-12-20T12:07:28.786Z"
     }
   ],
   "recentItems": []

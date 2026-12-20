@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCGZXYc32ri4D0gSLPf2pZXQ",
   "title": "Armada Music TV",
   "thumb": "https://yt3.ggpht.com/1KYzLWARbPT7J2UJdLihBlUY5M7x0yYF_TZagpMXAOXdhc7PvUqzjo9G3FgFa1d6SoVwsi0ptA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 2.16,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "In and Out of Love (Armin van Buuren song)",
       "url": "https://en.wikipedia.org/wiki/In_and_Out_of_Love_(Armin_van_Buuren_song)",
       "firstSeenAt": "2026-12-16T17:09:55.319Z"
+    },
+    {
+      "id": "wiki:Reality (Lost Frequencies song)",
+      "type": "wikipedia",
+      "label": "Reality (Lost Frequencies song)",
+      "url": "https://en.wikipedia.org/wiki/Reality_(Lost_Frequencies_song)",
+      "firstSeenAt": "2026-12-20T12:07:26.029Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCyFTtat1sU29873mm4IwIiw",
   "title": "Persian Dutch Network",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kWaaJxqRJtZWakLaD_SoGHH03Lf55bULq-sZuQy5wM7A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Drammen Spiral",
       "url": "https://en.wikipedia.org/wiki/Drammen_Spiral",
       "firstSeenAt": "2026-11-25T17:09:41.470Z"
+    },
+    {
+      "id": "wiki:Abdolkarim Soroush",
+      "type": "wikipedia",
+      "label": "Abdolkarim Soroush",
+      "url": "https://en.wikipedia.org/wiki/Abdolkarim_Soroush",
+      "firstSeenAt": "2026-12-20T12:07:26.028Z"
     }
   ],
   "recentItems": []

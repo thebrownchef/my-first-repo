@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UClSz-xF13xHrNxTWZdxhnuQ",
   "title": "alpinekat",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kX4sej2LbKOdjwUNEugrM-zF0o9cnEVL6ELevRV3I=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Large Hadron Collider",
       "url": "https://en.wikipedia.org/wiki/Large_Hadron_Collider",
       "firstSeenAt": "2026-12-18T12:38:39.436Z"
+    },
+    {
+      "id": "wiki:CERN",
+      "type": "wikipedia",
+      "label": "CERN",
+      "url": "https://en.wikipedia.org/wiki/CERN",
+      "firstSeenAt": "2026-12-20T12:07:28.787Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCshnCkfV7U6DqR4IHbQbI7Q",
   "title": "alyankovicVEVO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k3BmL4rKMAc80Rr2CQeRgxIqiqXWwKCS2aHxFiNWJZ9Kw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Fat (song)",
       "url": "https://en.wikipedia.org/wiki/Fat_(song)",
       "firstSeenAt": "2026-11-28T15:27:50.315Z"
+    },
+    {
+      "id": "wiki:Amish Paradise",
+      "type": "wikipedia",
+      "label": "Amish Paradise",
+      "url": "https://en.wikipedia.org/wiki/Amish_Paradise",
+      "firstSeenAt": "2026-12-20T12:07:26.028Z"
     }
   ],
   "recentItems": []

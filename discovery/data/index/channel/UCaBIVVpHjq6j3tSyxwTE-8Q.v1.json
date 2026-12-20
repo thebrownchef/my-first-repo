@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCaBIVVpHjq6j3tSyxwTE-8Q",
   "title": "WTA",
   "thumb": "https://yt3.ggpht.com/VBcYylKO80o8Ozvy7tG_QOFxXyEJE_Hji9O9wv4hDn7V2eOkmUMqMXkDp5XjERCJKXBmcApj9Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 2.36,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "WTA Fan Favorite Awards",
       "url": "https://en.wikipedia.org/wiki/WTA_Fan_Favorite_Awards",
       "firstSeenAt": "2026-12-19T11:58:27.920Z"
+    },
+    {
+      "id": "wiki:2015 WTA Awards",
+      "type": "wikipedia",
+      "label": "2015 WTA Awards",
+      "url": "https://en.wikipedia.org/wiki/2015_WTA_Awards",
+      "firstSeenAt": "2026-12-20T12:07:28.786Z"
     }
   ],
   "recentItems": []

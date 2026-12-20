@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UC5BMQOsAB8hKUyHu9KI6yig",
   "title": "KBS WORLD TV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kWAyYX8IuruW0YuQuEK6Jn-cfqZZ8oFZCcpy7HnzB3C_FA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 17,
-  "distinctSourceCount": 17,
+  "score": 18,
+  "distinctSourceCount": 18,
   "hop": 0,
   "uploadsPerDay": 12.23,
   "sources": [
@@ -127,6 +127,13 @@
       "label": "Kim Jun-ho (comedian)",
       "url": "https://en.wikipedia.org/wiki/Kim_Jun-ho_(comedian)",
       "firstSeenAt": "2026-12-12T22:03:59.513Z"
+    },
+    {
+      "id": "wiki:The Great Dipper (album)",
+      "type": "wikipedia",
+      "label": "The Great Dipper (album)",
+      "url": "https://en.wikipedia.org/wiki/The_Great_Dipper_(album)",
+      "firstSeenAt": "2026-12-20T12:07:30.447Z"
     }
   ],
   "recentItems": []

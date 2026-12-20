@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCVp3nfGRxmMadNDuVbJSk8A",
   "title": "Wiz Khalifa",
   "thumb": "https://yt3.ggpht.com/LZwX8hX3grUXHDAbNxoMmsCqHUUAmfhKRbAJQbIcuHxdZ6SHVa7rKxZe9nDTVGCl8vxzj5zWkw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 0.14,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "You and Your Friends",
       "url": "https://en.wikipedia.org/wiki/You_and_Your_Friends",
       "firstSeenAt": "2026-12-07T19:10:53.025Z"
+    },
+    {
+      "id": "wiki:KK (song)",
+      "type": "wikipedia",
+      "label": "KK (song)",
+      "url": "https://en.wikipedia.org/wiki/KK_(song)",
+      "firstSeenAt": "2026-12-20T12:07:26.028Z"
     }
   ],
   "recentItems": []

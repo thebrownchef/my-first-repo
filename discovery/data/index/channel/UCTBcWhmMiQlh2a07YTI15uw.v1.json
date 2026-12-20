@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCTBcWhmMiQlh2a07YTI15uw",
   "title": "Hollyoaks",
   "thumb": "https://yt3.ggpht.com/M7STAKSxR4KnVxahe4Vkvl84932P_G73DFZlSi7vnH1J0JWUij5C-cV_GWLjeE0Dq3ZqZTpQ8kQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 0.92,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Patrick Blake (Hollyoaks)",
       "url": "https://en.wikipedia.org/wiki/Patrick_Blake_(Hollyoaks)",
       "firstSeenAt": "2026-12-13T21:27:06.016Z"
+    },
+    {
+      "id": "wiki:Robbie Roscoe",
+      "type": "wikipedia",
+      "label": "Robbie Roscoe",
+      "url": "https://en.wikipedia.org/wiki/Robbie_Roscoe",
+      "firstSeenAt": "2026-12-20T12:07:28.786Z"
     }
   ],
   "recentItems": []

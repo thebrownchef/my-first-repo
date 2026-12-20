@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCjHz5SVHeMT0AViCYZvsGDA",
   "title": "NOVA PBS Official",
   "thumb": "https://yt3.ggpht.com/yx6flJI75s--RAq27RgNOD-BQ_u_H4UNoQZlma1j1Txb0iSPZO5RoUW4sROUvP0g2-aClkjruO8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 2,
   "uploadsPerDay": 0.21,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "OETA",
       "url": "https://www.youtube.com/channel/UCXa2_ccT-jb5JWSQfqozWSg",
       "firstSeenAt": "2026-12-18T12:38:55.983Z"
+    },
+    {
+      "id": "wiki:Joe Davis (artist)",
+      "type": "wikipedia",
+      "label": "Joe Davis (artist)",
+      "url": "https://en.wikipedia.org/wiki/Joe_Davis_(artist)",
+      "firstSeenAt": "2026-12-20T12:07:26.028Z"
     }
   ],
   "recentItems": []

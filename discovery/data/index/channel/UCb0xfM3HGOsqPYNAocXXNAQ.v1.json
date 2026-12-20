@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCb0xfM3HGOsqPYNAocXXNAQ",
   "title": "truTV",
   "thumb": "https://yt3.ggpht.com/aZpNbjxkd2w1iQMtEc-OWuAEwgfmw7Zfzytml3fwXsXZJQ7kvwdeT7DFRe_xqTCMCoqiMmnZ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.85,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Hack My Life",
       "url": "https://en.wikipedia.org/wiki/Hack_My_Life",
       "firstSeenAt": "2026-11-27T16:35:52.950Z"
+    },
+    {
+      "id": "wiki:Almost Genius",
+      "type": "wikipedia",
+      "label": "Almost Genius",
+      "url": "https://en.wikipedia.org/wiki/Almost_Genius",
+      "firstSeenAt": "2026-12-20T12:07:30.446Z"
     }
   ],
   "recentItems": []

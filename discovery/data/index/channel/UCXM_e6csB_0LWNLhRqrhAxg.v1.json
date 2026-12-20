@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCXM_e6csB_0LWNLhRqrhAxg",
   "title": "Official Pop Drop",
   "thumb": "https://yt3.ggpht.com/6SpBsWmu6FDhECHTN0qDT5sQJtHmrMpX-YCJTHCazZLQ7A68OMHsfj6aRKSOArTt7No1rZw6hfQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 2,
   "uploadsPerDay": 2.51,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Gunma Prefecture",
       "url": "https://en.wikipedia.org/wiki/Gunma_Prefecture",
       "firstSeenAt": "2026-12-16T17:09:52.790Z"
+    },
+    {
+      "id": "wiki:Katy B",
+      "type": "wikipedia",
+      "label": "Katy B",
+      "url": "https://en.wikipedia.org/wiki/Katy_B",
+      "firstSeenAt": "2026-12-20T12:07:26.029Z"
     }
   ],
   "recentItems": []

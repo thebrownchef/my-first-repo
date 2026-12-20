@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UC0VOyT2OCBKdQhF3BAbZ-1g",
   "title": "ArianaGrandeVevo",
   "thumb": "https://yt3.ggpht.com/hK5f1t-mCu2WrNg3WPSrS5rySMl-wT0z3wNZuIWvC3gPtM4glWNszP0LthUxBcZVxgWVs6rq=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -57,6 +57,20 @@
       "label": "Zedd discography",
       "url": "https://en.wikipedia.org/wiki/Zedd_discography",
       "firstSeenAt": "2026-12-12T22:04:01.377Z"
+    },
+    {
+      "id": "wiki:Right There (Ariana Grande song)",
+      "type": "wikipedia",
+      "label": "Right There (Ariana Grande song)",
+      "url": "https://en.wikipedia.org/wiki/Right_There_(Ariana_Grande_song)",
+      "firstSeenAt": "2026-12-20T12:07:26.028Z"
+    },
+    {
+      "id": "wiki:Baby I",
+      "type": "wikipedia",
+      "label": "Baby I",
+      "url": "https://en.wikipedia.org/wiki/Baby_I",
+      "firstSeenAt": "2026-12-20T12:07:26.028Z"
     }
   ],
   "recentItems": []

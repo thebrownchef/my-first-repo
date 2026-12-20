@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UC7FDfTA6Yh5XA4aQymrmS5Q",
   "title": "Alan Eichler",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_n201N4weKIvABrKZRZxh4BvbV-KrEMD_Sel6K-eUo=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.34,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Nellie Lutcher",
       "url": "https://en.wikipedia.org/wiki/Nellie_Lutcher",
       "firstSeenAt": "2026-12-11T23:23:03.242Z"
+    },
+    {
+      "id": "wiki:Morton and Mayo",
+      "type": "wikipedia",
+      "label": "Morton and Mayo",
+      "url": "https://en.wikipedia.org/wiki/Morton_and_Mayo",
+      "firstSeenAt": "2026-12-20T12:07:28.786Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCK-65DO2oOxxMwphl2tYtcw",
   "title": "Game Informer",
   "thumb": "https://yt3.ggpht.com/qxf5b15mN7QQkeF4cfN5KDf-F4d0GzbrCnb6MKBgCICGyW04q0honVrmnQTkwehnMpx1nSqQlQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 1.27,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Hiveswap",
       "url": "https://en.wikipedia.org/wiki/Hiveswap",
       "firstSeenAt": "2026-12-16T17:09:54.525Z"
+    },
+    {
+      "id": "wiki:Music of Homestuck",
+      "type": "wikipedia",
+      "label": "Music of Homestuck",
+      "url": "https://en.wikipedia.org/wiki/Music_of_Homestuck",
+      "firstSeenAt": "2026-12-20T12:07:26.029Z"
     }
   ],
   "recentItems": []

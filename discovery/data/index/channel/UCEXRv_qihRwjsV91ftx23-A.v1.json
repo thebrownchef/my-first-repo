@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCEXRv_qihRwjsV91ftx23-A",
   "title": "Ninja Tune",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nTOxjG4wl8EYmjfaNq6flKu-__I1H5SYfl8Bf1dyWkyQ8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Amoeba",
       "url": "https://www.youtube.com/channel/UC9DkCKm4_VDztRRyge4mCJQ",
       "firstSeenAt": "2026-11-01T13:17:48.155Z"
+    },
+    {
+      "id": "channel:UCISvDTAojq2HWRAXAG_GmyQ",
+      "type": "channel",
+      "label": "Big Dada",
+      "url": "https://www.youtube.com/channel/UCISvDTAojq2HWRAXAG_GmyQ",
+      "firstSeenAt": "2026-12-20T12:07:38.818Z"
     }
   ],
   "recentItems": []

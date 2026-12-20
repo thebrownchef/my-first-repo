@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCoEqHpK5VNVEBRvwL0EW8Gw",
   "title": "ITV",
   "thumb": "https://yt3.ggpht.com/Po0AejKZ0dGPAggCR4C0zoXXaCzAfpbbCAgZTOwxMPjavxeLVCja74yYZ_tVlbYalqQ5g9cFHqU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 0.56,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Exposure (British TV series)",
       "url": "https://en.wikipedia.org/wiki/Exposure_(British_TV_series)",
       "firstSeenAt": "2026-11-18T15:35:39.404Z"
+    },
+    {
+      "id": "wiki:Vera (TV series)",
+      "type": "wikipedia",
+      "label": "Vera (TV series)",
+      "url": "https://en.wikipedia.org/wiki/Vera_(TV_series)",
+      "firstSeenAt": "2026-12-20T12:07:30.447Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCGnlgHCdAsCNeAdNRTbS4hg",
   "title": "RTÉ - IRELAND’S NATIONAL PUBLIC SERVICE MEDIA",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kzCs6Jo_vk0x1Usndx_fmWQppooWChAV_6fb9B8JZm5tI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 1,
   "uploadsPerDay": 1.41,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "The Blades (band)",
       "url": "https://en.wikipedia.org/wiki/The_Blades_(band)",
       "firstSeenAt": "2026-11-24T17:38:37.541Z"
+    },
+    {
+      "id": "wiki:Christian Louboutin",
+      "type": "wikipedia",
+      "label": "Christian Louboutin",
+      "url": "https://en.wikipedia.org/wiki/Christian_Louboutin",
+      "firstSeenAt": "2026-12-20T12:07:30.447Z"
     }
   ],
   "recentItems": []

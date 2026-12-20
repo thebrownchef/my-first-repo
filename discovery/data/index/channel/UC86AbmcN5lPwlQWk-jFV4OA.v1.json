@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UC86AbmcN5lPwlQWk-jFV4OA",
   "title": "verycoolsound",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nlPZjSpGBQH6TFf_RaLW1fmS8SLi7G8R65eEk_2-c9bQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.35,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Away We a Go-Go",
       "url": "https://en.wikipedia.org/wiki/Away_We_a_Go-Go",
       "firstSeenAt": "2026-11-28T15:27:50.315Z"
+    },
+    {
+      "id": "wiki:List of songs about Oklahoma",
+      "type": "wikipedia",
+      "label": "List of songs about Oklahoma",
+      "url": "https://en.wikipedia.org/wiki/List_of_songs_about_Oklahoma",
+      "firstSeenAt": "2026-12-20T12:07:30.446Z"
     }
   ],
   "recentItems": []

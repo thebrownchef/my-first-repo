@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCOyrlvrZ1x0_hByV9nRCrzQ",
   "title": "Dr KK Aggarwal",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mdVtZ0_RYxW0xBsRQ-UPkNVej8i6pMlDpuUR33p15uXOw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 1.93,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "S. C. Manchanda",
       "url": "https://en.wikipedia.org/wiki/S._C._Manchanda",
       "firstSeenAt": "2026-12-18T12:38:39.437Z"
+    },
+    {
+      "id": "wiki:Upendra Kaul",
+      "type": "wikipedia",
+      "label": "Upendra Kaul",
+      "url": "https://en.wikipedia.org/wiki/Upendra_Kaul",
+      "firstSeenAt": "2026-12-20T12:07:30.446Z"
     }
   ],
   "recentItems": []

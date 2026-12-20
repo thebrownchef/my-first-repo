@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCFKPhKi6d62xo8dScmfl_jg",
   "title": "Alexandra Stan",
   "thumb": "https://yt3.ggpht.com/Qp6-Hk-Or_Egywo2JiDu_6kk-HK2PiexNpuCueL_CT8_LNluubJ-p2kh4ge9zMbAqj9JjVql=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Give Me Your Everything",
       "url": "https://en.wikipedia.org/wiki/Give_Me_Your_Everything",
       "firstSeenAt": "2026-12-16T02:16:16.279Z"
+    },
+    {
+      "id": "wiki:I Did It, Mama!",
+      "type": "wikipedia",
+      "label": "I Did It, Mama!",
+      "url": "https://en.wikipedia.org/wiki/I_Did_It%2C_Mama!",
+      "firstSeenAt": "2026-12-20T12:07:28.787Z"
     }
   ],
   "recentItems": []

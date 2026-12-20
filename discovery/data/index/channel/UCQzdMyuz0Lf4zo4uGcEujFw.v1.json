@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCQzdMyuz0Lf4zo4uGcEujFw",
   "title": "GameofThrones",
   "thumb": "https://yt3.ggpht.com/S9i55Y7xfQMqt9v4gNCRHyFyYBMcw-vFKU3mz4nBzTPt2G1H3FaDjQiqJNxCxgzVtC0JVQSL_9s=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -29,6 +29,20 @@
       "label": "Warner Bros. France",
       "url": "https://www.youtube.com/channel/UCZ0o1IeuSSceEixZbSATWtw",
       "firstSeenAt": "2026-10-15T11:25:24.013Z"
+    },
+    {
+      "id": "wiki:Game of Thrones season 5",
+      "type": "wikipedia",
+      "label": "Game of Thrones season 5",
+      "url": "https://en.wikipedia.org/wiki/Game_of_Thrones_season_5",
+      "firstSeenAt": "2026-12-20T12:07:26.029Z"
+    },
+    {
+      "id": "wiki:The Dance of Dragons",
+      "type": "wikipedia",
+      "label": "The Dance of Dragons",
+      "url": "https://en.wikipedia.org/wiki/The_Dance_of_Dragons",
+      "firstSeenAt": "2026-12-20T12:07:30.447Z"
     }
   ],
   "recentItems": []

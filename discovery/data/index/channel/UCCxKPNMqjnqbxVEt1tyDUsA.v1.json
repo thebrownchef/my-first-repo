@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCCxKPNMqjnqbxVEt1tyDUsA",
   "title": "kermodeandmayo",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_ks6dEmEkAImF_CZKA2ou92K3XWGrURDSlU25bAH3QGsg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 0,
   "uploadsPerDay": 0.63,
   "sources": [
@@ -99,6 +99,13 @@
       "label": "Belle (2013 film)",
       "url": "https://en.wikipedia.org/wiki/Belle_(2013_film)",
       "firstSeenAt": "2026-12-18T12:38:39.437Z"
+    },
+    {
+      "id": "wiki:Jackie Brown",
+      "type": "wikipedia",
+      "label": "Jackie Brown",
+      "url": "https://en.wikipedia.org/wiki/Jackie_Brown",
+      "firstSeenAt": "2026-12-20T12:07:30.446Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
   "title": "PBS NewsHour",
   "thumb": "https://yt3.ggpht.com/3qIMp79Z-ynhtXTYyNcdybHwvtILVk_jNMKTLbasP8F1UYCdtU-FFjTJPNGQCp5KZuNUQ62n9Gk=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 10.25,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "Jorge Rodriguez-Gerada",
       "url": "https://en.wikipedia.org/wiki/Jorge_Rodriguez-Gerada",
       "firstSeenAt": "2026-12-19T11:58:25.808Z"
+    },
+    {
+      "id": "channel:UCfTn-dA3Y4IY367U06_ANFw",
+      "type": "channel",
+      "label": "Sound Tracks Quick Hits",
+      "url": "https://www.youtube.com/channel/UCfTn-dA3Y4IY367U06_ANFw",
+      "firstSeenAt": "2026-12-20T12:07:45.717Z"
     }
   ],
   "recentItems": []

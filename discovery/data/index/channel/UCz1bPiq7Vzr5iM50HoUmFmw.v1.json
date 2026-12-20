@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCz1bPiq7Vzr5iM50HoUmFmw",
   "title": "SnoopLionVEVO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k6PWW7EXW2PdUnGdVoo1KeHwMtJO6b7bAU5AAKUz-RJ_c=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Torn Apart (Snoop Lion song)",
       "url": "https://en.wikipedia.org/wiki/Torn_Apart_(Snoop_Lion_song)",
       "firstSeenAt": "2026-12-04T14:46:33.611Z"
+    },
+    {
+      "id": "wiki:Ashtrays and Heartbreaks",
+      "type": "wikipedia",
+      "label": "Ashtrays and Heartbreaks",
+      "url": "https://en.wikipedia.org/wiki/Ashtrays_and_Heartbreaks",
+      "firstSeenAt": "2026-12-20T12:07:26.028Z"
     }
   ],
   "recentItems": []

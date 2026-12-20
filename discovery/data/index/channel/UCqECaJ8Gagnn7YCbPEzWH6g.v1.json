@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCqECaJ8Gagnn7YCbPEzWH6g",
   "title": "Taylor Swift",
   "thumb": "https://yt3.ggpht.com/jzrwZgK5o0Ng2GT7oA7Na-hay4abtEl13lByjSQm6FW-K-dBu_ruvVk6vVF2vM6igC2GTRLO=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 16,
+  "distinctSourceCount": 16,
   "hop": 0,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -106,6 +106,20 @@
       "label": "Haunted House (Scream Queens)",
       "url": "https://en.wikipedia.org/wiki/Haunted_House_(Scream_Queens)",
       "firstSeenAt": "2026-12-19T11:58:25.809Z"
+    },
+    {
+      "id": "wiki:Begin Again (Taylor Swift song)",
+      "type": "wikipedia",
+      "label": "Begin Again (Taylor Swift song)",
+      "url": "https://en.wikipedia.org/wiki/Begin_Again_(Taylor_Swift_song)",
+      "firstSeenAt": "2026-12-20T12:07:26.028Z"
+    },
+    {
+      "id": "wiki:Eyes Open (song)",
+      "type": "wikipedia",
+      "label": "Eyes Open (song)",
+      "url": "https://en.wikipedia.org/wiki/Eyes_Open_(song)",
+      "firstSeenAt": "2026-12-20T12:07:26.028Z"
     }
   ],
   "recentItems": []

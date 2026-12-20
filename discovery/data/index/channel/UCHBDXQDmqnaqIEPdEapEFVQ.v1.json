@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCHBDXQDmqnaqIEPdEapEFVQ",
   "title": "New China TV",
   "thumb": "https://yt3.ggpht.com/62ds-BI4X8ze3CoKQMhEl6JJGImdxs8oLoxi_5HVp6DFg_mhecygP6LBtcLqlvGmuhiW1NDD=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 16.42,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Margareta Svensson",
       "url": "https://en.wikipedia.org/wiki/Margareta_Svensson",
       "firstSeenAt": "2026-12-15T01:31:13.370Z"
+    },
+    {
+      "id": "wiki:China National Traditional Orchestra",
+      "type": "wikipedia",
+      "label": "China National Traditional Orchestra",
+      "url": "https://en.wikipedia.org/wiki/China_National_Traditional_Orchestra",
+      "firstSeenAt": "2026-12-20T12:07:30.446Z"
     }
   ],
   "recentItems": []

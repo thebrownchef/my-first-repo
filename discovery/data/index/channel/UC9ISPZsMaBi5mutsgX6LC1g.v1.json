@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UC9ISPZsMaBi5mutsgX6LC1g",
   "title": "i-D",
   "thumb": "https://yt3.ggpht.com/JPZGxY9gyRoXk7fCWnr3FOeI3z5i7uVRJ3vOJGL0MxumS2ryhgjZoH3SrhRnPWGaR9cH7Nphe-0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 1,
   "uploadsPerDay": 0.11,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "MØ",
       "url": "https://en.wikipedia.org/wiki/M%C3%98",
       "firstSeenAt": "2026-11-17T15:56:40.699Z"
+    },
+    {
+      "id": "wiki:Bigger Man Sound",
+      "type": "wikipedia",
+      "label": "Bigger Man Sound",
+      "url": "https://en.wikipedia.org/wiki/Bigger_Man_Sound",
+      "firstSeenAt": "2026-12-20T12:07:30.447Z"
     }
   ],
   "recentItems": []

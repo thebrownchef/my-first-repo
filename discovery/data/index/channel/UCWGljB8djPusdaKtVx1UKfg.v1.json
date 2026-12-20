@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCWGljB8djPusdaKtVx1UKfg",
   "title": "UPROXX",
   "thumb": "https://yt3.ggpht.com/LdZaBU4jjpAen3PEckYicOML--si51DeO1HPqhTcaArB16JST-50ypJiRuBXjyadZKMZrC4b=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.31,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Just a Friend",
       "url": "https://en.wikipedia.org/wiki/Just_a_Friend",
       "firstSeenAt": "2026-12-02T02:16:56.643Z"
+    },
+    {
+      "id": "wiki:Rocket Queen",
+      "type": "wikipedia",
+      "label": "Rocket Queen",
+      "url": "https://en.wikipedia.org/wiki/Rocket_Queen",
+      "firstSeenAt": "2026-12-20T12:07:26.029Z"
     }
   ],
   "recentItems": []

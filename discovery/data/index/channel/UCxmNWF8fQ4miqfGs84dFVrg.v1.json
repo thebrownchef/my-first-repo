@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCxmNWF8fQ4miqfGs84dFVrg",
   "title": "Dimitri Vegas & Like Mike",
   "thumb": "https://yt3.ggpht.com/I8PRUyHdUal4MNRRYLX5OjI6aTWshHXO3ZdBvAE5vhc3rVRKwpxMW09Xbn9JgRCWPLhauVoJkg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Blanco y Negro Music",
       "url": "https://www.youtube.com/channel/UC_MsAEyTYUBfxp9j1XwMhMw",
       "firstSeenAt": "2026-10-07T13:19:19.925Z"
+    },
+    {
+      "id": "wiki:Jean-Claude Van Damme",
+      "type": "wikipedia",
+      "label": "Jean-Claude Van Damme",
+      "url": "https://en.wikipedia.org/wiki/Jean-Claude_Van_Damme",
+      "firstSeenAt": "2026-12-20T12:07:26.028Z"
     }
   ],
   "recentItems": []

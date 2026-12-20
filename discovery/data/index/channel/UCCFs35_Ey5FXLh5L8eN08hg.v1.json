@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCCFs35_Ey5FXLh5L8eN08hg",
   "title": "TheGameVEVO",
   "thumb": "https://yt3.ggpht.com/fd2xQjQdvM3TgmV3qqh2cfeOjCjfYbp2FtzYuKac1q7hx-ADImWhdaf1SGrP4SLFsciZhgU4Fss=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -99,6 +99,20 @@
       "label": "Or Nah (The Game song)",
       "url": "https://en.wikipedia.org/wiki/Or_Nah_(The_Game_song)",
       "firstSeenAt": "2026-12-10T22:33:53.142Z"
+    },
+    {
+      "id": "wiki:Ryda (song)",
+      "type": "wikipedia",
+      "label": "Ryda (song)",
+      "url": "https://en.wikipedia.org/wiki/Ryda_(song)",
+      "firstSeenAt": "2026-12-20T12:07:26.028Z"
+    },
+    {
+      "id": "wiki:Red Nation",
+      "type": "wikipedia",
+      "label": "Red Nation",
+      "url": "https://en.wikipedia.org/wiki/Red_Nation",
+      "firstSeenAt": "2026-12-20T12:07:26.029Z"
     }
   ],
   "recentItems": []

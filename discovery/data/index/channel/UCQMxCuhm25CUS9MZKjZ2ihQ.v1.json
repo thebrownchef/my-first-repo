@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCQMxCuhm25CUS9MZKjZ2ihQ",
   "title": "Double Fine",
   "thumb": "https://yt3.ggpht.com/wR9CVy9Q0vzxCYrm7jHws_4I6QIZbAiTv0Ap_HCuoKJTvKvA8jLgPP-SrUKOjHAm2RiIq-j8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.14,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "2 Player Productions",
       "url": "https://en.wikipedia.org/wiki/2_Player_Productions",
       "firstSeenAt": "2026-12-16T02:16:16.278Z"
+    },
+    {
+      "id": "wiki:Daikatana",
+      "type": "wikipedia",
+      "label": "Daikatana",
+      "url": "https://en.wikipedia.org/wiki/Daikatana",
+      "firstSeenAt": "2026-12-20T12:07:30.447Z"
     }
   ],
   "recentItems": []

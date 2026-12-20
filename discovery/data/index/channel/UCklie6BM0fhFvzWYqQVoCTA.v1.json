@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCklie6BM0fhFvzWYqQVoCTA",
   "title": "SQUASHTV",
   "thumb": "https://yt3.ggpht.com/wGVd3VftBIq5c6Iyki7MIB9uQEI40rlD-YRiUSooGdekZBLIIpPy7lWuqkZ_qKt2nToqCDs9Hw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 1.87,
   "sources": [
@@ -71,6 +71,27 @@
       "label": "Women's Qatar Classic 2015",
       "url": "https://en.wikipedia.org/wiki/Women's_Qatar_Classic_2015",
       "firstSeenAt": "2026-12-17T12:57:12.131Z"
+    },
+    {
+      "id": "wiki:2015 Men's World Open Squash Championship",
+      "type": "wikipedia",
+      "label": "2015 Men's World Open Squash Championship",
+      "url": "https://en.wikipedia.org/wiki/2015_Men's_World_Open_Squash_Championship",
+      "firstSeenAt": "2026-12-20T12:07:26.028Z"
+    },
+    {
+      "id": "wiki:Women's Hong Kong squash Open 2015",
+      "type": "wikipedia",
+      "label": "Women's Hong Kong squash Open 2015",
+      "url": "https://en.wikipedia.org/wiki/Women's_Hong_Kong_squash_Open_2015",
+      "firstSeenAt": "2026-12-20T12:07:26.029Z"
+    },
+    {
+      "id": "wiki:Men's Hong Kong squash Open 2015",
+      "type": "wikipedia",
+      "label": "Men's Hong Kong squash Open 2015",
+      "url": "https://en.wikipedia.org/wiki/Men's_Hong_Kong_squash_Open_2015",
+      "firstSeenAt": "2026-12-20T12:07:26.029Z"
     }
   ],
   "recentItems": []

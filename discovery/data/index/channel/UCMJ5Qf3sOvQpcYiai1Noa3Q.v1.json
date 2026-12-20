@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UCMJ5Qf3sOvQpcYiai1Noa3Q",
   "title": "Major Lazer Official",
   "thumb": "https://yt3.ggpht.com/Pchf8UmsXzHQx67Tj5lYLDfVj0I9lbbToQsQ-pEhXbZOtTyIHHELLMoXKU9FZsBP9RNs8bgzupo=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Mad Decent",
       "url": "https://www.youtube.com/channel/UCywgIB7Wd2woy5se8ReOpmw",
       "firstSeenAt": "2026-12-17T12:57:36.172Z"
+    },
+    {
+      "id": "wiki:Lost (Frank Ocean song)",
+      "type": "wikipedia",
+      "label": "Lost (Frank Ocean song)",
+      "url": "https://en.wikipedia.org/wiki/Lost_(Frank_Ocean_song)",
+      "firstSeenAt": "2026-12-20T12:07:26.028Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:59:46.166Z",
+  "generatedAt": "2026-12-20T12:08:30.469Z",
   "id": "UC-jxgzqs-_ypQqO6c4uZf-w",
   "title": "Six Degrees Records",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l2dpc0ezEGtC_eDCIMD1ZT7jkQ_9MR4FpkhV_Nr8hbcFw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Anna Shternshis",
       "url": "https://en.wikipedia.org/wiki/Anna_Shternshis",
       "firstSeenAt": "2026-08-28T18:39:19.394Z"
+    },
+    {
+      "id": "wiki:Zomba Prison Project",
+      "type": "wikipedia",
+      "label": "Zomba Prison Project",
+      "url": "https://en.wikipedia.org/wiki/Zomba_Prison_Project",
+      "firstSeenAt": "2026-12-20T12:07:28.787Z"
     }
   ],
   "recentItems": []
