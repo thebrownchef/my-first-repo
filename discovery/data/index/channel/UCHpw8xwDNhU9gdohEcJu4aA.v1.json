@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCHpw8xwDNhU9gdohEcJu4aA",
   "title": "The Guardian",
   "thumb": "https://yt3.ggpht.com/nic8lu6MJQg0LQ093PiOfzrCd4e6BefWdO92sbOgTO_dCkZfWfVbH4_shpUDRe-tuPYeeeav6Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 1.01,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "guardianwitness",
       "url": "https://www.youtube.com/channel/UCuS1v2lkuAIT4co7JLvTg7Q",
       "firstSeenAt": "2026-12-20T12:07:46.753Z"
+    },
+    {
+      "id": "wiki:This Changes Everything (2015 film)",
+      "type": "wikipedia",
+      "label": "This Changes Everything (2015 film)",
+      "url": "https://en.wikipedia.org/wiki/This_Changes_Everything_(2015_film)",
+      "firstSeenAt": "2026-12-21T15:07:16.926Z"
     }
   ],
   "recentItems": []

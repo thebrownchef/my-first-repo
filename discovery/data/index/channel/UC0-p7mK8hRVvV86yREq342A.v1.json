@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-21T15:08:36.671Z",
+  "id": "UC0-p7mK8hRVvV86yREq342A",
+  "title": "BBC Strictly Come Dancing",
+  "thumb": "https://yt3.ggpht.com/KkIcX7MIwqPMUgcahfdpmfQ05NfkDh2IhECyHVUFhJK9P0pOAM_xHu22Ogq0iC7UqfBs8gfi=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 0,
+  "uploadsPerDay": 0.88,
+  "sources": [
+    {
+      "id": "wiki:The Strictly",
+      "type": "wikipedia",
+      "label": "The Strictly",
+      "url": "https://en.wikipedia.org/wiki/The_Strictly",
+      "firstSeenAt": "2026-12-16T17:09:54.525Z"
+    },
+    {
+      "id": "wiki:Giovanni Pernice",
+      "type": "wikipedia",
+      "label": "Giovanni Pernice",
+      "url": "https://en.wikipedia.org/wiki/Giovanni_Pernice",
+      "firstSeenAt": "2026-12-21T15:07:16.924Z"
+    }
+  ],
+  "recentItems": []
+}

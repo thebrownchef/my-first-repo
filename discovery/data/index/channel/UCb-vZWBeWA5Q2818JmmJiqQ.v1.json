@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCb-vZWBeWA5Q2818JmmJiqQ",
   "title": "Oscars",
   "thumb": "https://yt3.ggpht.com/NpO5ACfL4GyjGF4jE6OZwHNatbPnVXIzwzl9gp3bU-avVqygYJXiLzjrLz_hLmbOr2AHV4qyO3o=s88-c-k-c0x00ffffff-no-rj",
-  "score": 43,
-  "distinctSourceCount": 43,
+  "score": 44,
+  "distinctSourceCount": 44,
   "hop": 0,
   "uploadsPerDay": 0.79,
   "sources": [
@@ -309,6 +309,13 @@
       "label": "Jeffrey Vance",
       "url": "https://en.wikipedia.org/wiki/Jeffrey_Vance",
       "firstSeenAt": "2026-12-17T12:57:13.802Z"
+    },
+    {
+      "id": "wiki:Marcia Lucas",
+      "type": "wikipedia",
+      "label": "Marcia Lucas",
+      "url": "https://en.wikipedia.org/wiki/Marcia_Lucas",
+      "firstSeenAt": "2026-12-21T15:07:18.986Z"
     }
   ],
   "recentItems": [

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UC0BEdffpLEGzPtPD3O8-XgQ",
   "title": "UN Watch",
   "thumb": "https://yt3.ggpht.com/o7utmPTueReaHAeUxE1BEmIiyoX9IYzYELnjarhwbXQaKGFHYRL4RNZLscIjBEPzHYYcKjMsHr0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.31,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Diana Buttu",
       "url": "https://en.wikipedia.org/wiki/Diana_Buttu",
       "firstSeenAt": "2026-12-04T14:46:35.561Z"
+    },
+    {
+      "id": "wiki:Parvez Sharma",
+      "type": "wikipedia",
+      "label": "Parvez Sharma",
+      "url": "https://en.wikipedia.org/wiki/Parvez_Sharma",
+      "firstSeenAt": "2026-12-21T15:07:14.790Z"
     }
   ],
   "recentItems": []

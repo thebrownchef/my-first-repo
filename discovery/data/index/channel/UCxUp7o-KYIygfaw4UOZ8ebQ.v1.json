@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCxUp7o-KYIygfaw4UOZ8ebQ",
   "title": "kimbramusic",
   "thumb": "https://yt3.ggpht.com/O7P3KDzo-rtaPJL7zV6uMkDKbCAEW40EKfaHXFN364nQE3O9Ws41Jl9o0VzuGj4NYe_AZ689=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "90s Music",
       "url": "https://en.wikipedia.org/wiki/90s_Music",
       "firstSeenAt": "2026-12-07T19:10:50.934Z"
+    },
+    {
+      "id": "wiki:Goldmine (Kimbra song)",
+      "type": "wikipedia",
+      "label": "Goldmine (Kimbra song)",
+      "url": "https://en.wikipedia.org/wiki/Goldmine_(Kimbra_song)",
+      "firstSeenAt": "2026-12-21T15:07:16.925Z"
     }
   ],
   "recentItems": []

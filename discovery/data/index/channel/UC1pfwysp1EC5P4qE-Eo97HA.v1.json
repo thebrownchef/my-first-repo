@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UC1pfwysp1EC5P4qE-Eo97HA",
   "title": "Warner Classics",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kTzbRlaArBd1prXn0qtpfGp568Pvt3nKCOVZNIbBKekvE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.27,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Emmanuel Pahud",
       "url": "https://www.youtube.com/channel/UCZgytlqI-KQuF2xekPb8YGw",
       "firstSeenAt": "2026-09-22T11:35:05.463Z"
+    },
+    {
+      "id": "wiki:Swan Lake",
+      "type": "wikipedia",
+      "label": "Swan Lake",
+      "url": "https://en.wikipedia.org/wiki/Swan_Lake",
+      "firstSeenAt": "2026-12-21T15:07:18.986Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCzBQv4E25jcUgO8cWkLsNAw",
   "title": "SBTV: Music",
   "thumb": "https://yt3.ggpht.com/5t5fHno3gffXLYNgub2sjkUW-zSsOWtWV_MlRlXq1P_icN2QlnQRJRWLMnRvIO2oVgMNIQxN-A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 0.65,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "Someday (Place in the Sun)",
       "url": "https://en.wikipedia.org/wiki/Someday_(Place_in_the_Sun)",
       "firstSeenAt": "2026-12-12T22:04:03.210Z"
+    },
+    {
+      "id": "wiki:Michelle Branch",
+      "type": "wikipedia",
+      "label": "Michelle Branch",
+      "url": "https://en.wikipedia.org/wiki/Michelle_Branch",
+      "firstSeenAt": "2026-12-21T15:07:14.790Z"
     }
   ],
   "recentItems": []

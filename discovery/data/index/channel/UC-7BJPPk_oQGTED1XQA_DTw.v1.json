@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UC-7BJPPk_oQGTED1XQA_DTw",
   "title": "VevoDSCVR",
   "thumb": "https://yt3.ggpht.com/QptM65ixZFKTd-FtDVK-4MTnOcoOGNxDWGlw33kK9WOxy-adaJk1WFDCVX8ibNd1bf_QcI3D-I4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 16,
-  "distinctSourceCount": 16,
+  "score": 17,
+  "distinctSourceCount": 17,
   "hop": 1,
   "uploadsPerDay": 0.3,
   "sources": [
@@ -120,6 +120,13 @@
       "label": "KieszaVEVO",
       "url": "https://www.youtube.com/channel/UCnxAmegMJmD6Ahguy7Lz8WA",
       "firstSeenAt": "2026-12-20T12:07:36.256Z"
+    },
+    {
+      "id": "wiki:Rachel Platten",
+      "type": "wikipedia",
+      "label": "Rachel Platten",
+      "url": "https://en.wikipedia.org/wiki/Rachel_Platten",
+      "firstSeenAt": "2026-12-21T15:07:14.790Z"
     }
   ],
   "recentItems": []

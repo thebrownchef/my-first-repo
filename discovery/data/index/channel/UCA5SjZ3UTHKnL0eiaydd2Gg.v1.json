@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCA5SjZ3UTHKnL0eiaydd2Gg",
   "title": "paparizikos",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mBY7Ouwq8Tf5AJO5ewqnQfuZ575a9A5BQEuy_0iVU-UA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Conchita Wurst",
       "url": "https://en.wikipedia.org/wiki/Conchita_Wurst",
       "firstSeenAt": "2026-12-08T18:16:14.049Z"
+    },
+    {
+      "id": "wiki:Helena Paparizou",
+      "type": "wikipedia",
+      "label": "Helena Paparizou",
+      "url": "https://en.wikipedia.org/wiki/Helena_Paparizou",
+      "firstSeenAt": "2026-12-21T15:07:16.926Z"
     }
   ],
   "recentItems": []

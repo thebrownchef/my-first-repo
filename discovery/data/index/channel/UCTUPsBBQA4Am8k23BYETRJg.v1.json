@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCTUPsBBQA4Am8k23BYETRJg",
   "title": "Songkick",
   "thumb": "https://yt3.ggpht.com/ki_41gtUzLSbqVo-p4V1VGqNnC-axcO8MKnjC4E9cN3AcgrUrOv7qJbZWoleI_yiBEvdJWAxSA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 17,
-  "distinctSourceCount": 17,
+  "score": 18,
+  "distinctSourceCount": 18,
   "hop": 1,
   "uploadsPerDay": 0.22,
   "sources": [
@@ -127,6 +127,13 @@
       "label": "Lego House",
       "url": "https://en.wikipedia.org/wiki/Lego_House",
       "firstSeenAt": "2026-12-19T11:58:25.809Z"
+    },
+    {
+      "id": "channel:UCNDAbwbXmmgosddFdUyRWwg",
+      "type": "channel",
+      "label": "welovephoenix",
+      "url": "https://www.youtube.com/channel/UCNDAbwbXmmgosddFdUyRWwg",
+      "firstSeenAt": "2026-12-21T15:07:35.879Z"
     }
   ],
   "recentItems": []

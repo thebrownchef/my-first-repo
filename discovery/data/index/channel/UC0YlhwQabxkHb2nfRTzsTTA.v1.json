@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UC0YlhwQabxkHb2nfRTzsTTA",
   "title": "Galantis",
   "thumb": "https://yt3.ggpht.com/4OfGqb9mpG3GK2ubpCh8DEziVeMfDzyfVx7xaFtoYaZg0J-Ee1atVOwSNEKRgioCKEhfgjoXwA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Peanut Butter Jelly (song)",
       "url": "https://en.wikipedia.org/wiki/Peanut_Butter_Jelly_(song)",
       "firstSeenAt": "2026-12-16T17:09:54.525Z"
+    },
+    {
+      "id": "wiki:Runaway (U & I)",
+      "type": "wikipedia",
+      "label": "Runaway (U & I)",
+      "url": "https://en.wikipedia.org/wiki/Runaway_(U_%26_I)",
+      "firstSeenAt": "2026-12-21T15:07:18.986Z"
     }
   ],
   "recentItems": []

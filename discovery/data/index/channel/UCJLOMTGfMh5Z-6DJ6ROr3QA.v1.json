@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCJLOMTGfMh5Z-6DJ6ROr3QA",
   "title": "DaytonaIntlSpeedway",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kLoTLAL9I_PFMiQ5kgnW-8QVHDAODq0SfYI40-7AX9Dg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.06,
   "sources": [
@@ -22,6 +22,41 @@
       "label": "2016 Daytona 500",
       "url": "https://en.wikipedia.org/wiki/2016_Daytona_500",
       "firstSeenAt": "2026-12-19T11:58:25.808Z"
+    },
+    {
+      "id": "wiki:1971 Daytona 500",
+      "type": "wikipedia",
+      "label": "1971 Daytona 500",
+      "url": "https://en.wikipedia.org/wiki/1971_Daytona_500",
+      "firstSeenAt": "2026-12-21T15:07:18.986Z"
+    },
+    {
+      "id": "wiki:1959 Daytona 500",
+      "type": "wikipedia",
+      "label": "1959 Daytona 500",
+      "url": "https://en.wikipedia.org/wiki/1959_Daytona_500",
+      "firstSeenAt": "2026-12-21T15:07:18.986Z"
+    },
+    {
+      "id": "wiki:1973 Daytona 500",
+      "type": "wikipedia",
+      "label": "1973 Daytona 500",
+      "url": "https://en.wikipedia.org/wiki/1973_Daytona_500",
+      "firstSeenAt": "2026-12-21T15:07:18.986Z"
+    },
+    {
+      "id": "wiki:1998 Daytona 500",
+      "type": "wikipedia",
+      "label": "1998 Daytona 500",
+      "url": "https://en.wikipedia.org/wiki/1998_Daytona_500",
+      "firstSeenAt": "2026-12-21T15:07:18.986Z"
+    },
+    {
+      "id": "wiki:1996 Daytona 500",
+      "type": "wikipedia",
+      "label": "1996 Daytona 500",
+      "url": "https://en.wikipedia.org/wiki/1996_Daytona_500",
+      "firstSeenAt": "2026-12-21T15:07:18.986Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UC3XTzVzaHQEd30rQbuvCtTQ",
   "title": "LastWeekTonight",
   "thumb": "https://yt3.ggpht.com/QaQBhlazp19dgOWR8qsqBUmfR1HgDoonchOyWoZAlW68nT6ezDQ75nPdwKT1fjR74uYSvlgX=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 0,
   "uploadsPerDay": 0.26,
   "sources": [
@@ -99,6 +99,20 @@
       "label": "Corey Mock",
       "url": "https://en.wikipedia.org/wiki/Corey_Mock",
       "firstSeenAt": "2026-12-16T17:09:54.525Z"
+    },
+    {
+      "id": "wiki:Our Lady of Perpetual Exemption",
+      "type": "wikipedia",
+      "label": "Our Lady of Perpetual Exemption",
+      "url": "https://en.wikipedia.org/wiki/Our_Lady_of_Perpetual_Exemption",
+      "firstSeenAt": "2026-12-21T15:07:14.790Z"
+    },
+    {
+      "id": "wiki:Leonie Haimson",
+      "type": "wikipedia",
+      "label": "Leonie Haimson",
+      "url": "https://en.wikipedia.org/wiki/Leonie_Haimson",
+      "firstSeenAt": "2026-12-21T15:07:18.986Z"
     }
   ],
   "recentItems": []

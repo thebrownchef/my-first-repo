@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCuwUfM8E79h2sqp34Fut6kw",
   "title": "MTV UK",
   "thumb": "https://yt3.ggpht.com/N9I7FiVrrWdZA6qFDVEcs83gzbzsRHWwRMpdjHZKA77g9lk_9pxdoMK4Sqr4ldix5MjfJWx23Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 1.39,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Paramount+ Global",
       "url": "https://www.youtube.com/channel/UCs1eMvIJbUfcknGziUrB3Cg",
       "firstSeenAt": "2026-10-13T14:08:14.935Z"
+    },
+    {
+      "id": "wiki:The Danish Girl (film)",
+      "type": "wikipedia",
+      "label": "The Danish Girl (film)",
+      "url": "https://en.wikipedia.org/wiki/The_Danish_Girl_(film)",
+      "firstSeenAt": "2026-12-21T15:07:18.986Z"
     }
   ],
   "recentItems": []

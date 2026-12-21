@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UC3I2GFN_F8WudD_2jUZbojA",
   "title": "KEXP",
   "thumb": "https://yt3.ggpht.com/cl8yKGTNMIspmtTvc0UJIiFzn3b0jH-eOlSBwd4ODVbXNkxUEZ-7JVlCZi2DRPw8qtIDv-jN2Gg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 1,
   "uploadsPerDay": 2.93,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Ibeyi",
       "url": "https://en.wikipedia.org/wiki/Ibeyi",
       "firstSeenAt": "2026-12-07T19:10:50.934Z"
+    },
+    {
+      "id": "wiki:These United States",
+      "type": "wikipedia",
+      "label": "These United States",
+      "url": "https://en.wikipedia.org/wiki/These_United_States",
+      "firstSeenAt": "2026-12-21T15:07:16.925Z"
     }
   ],
   "recentItems": []

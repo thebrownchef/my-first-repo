@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCn8dC4EdRfJo5sH9A7zu2yw",
   "title": "IET - Institution of Engineering and Technology",
   "thumb": "https://yt3.ggpht.com/MCEGw96e2KtJze7Ls-F5jObu6rwGEQgnepzONTHlNTjxMyo6XN8LVJNghggaVmkPuBF28SmxxgE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Turing Talk",
       "url": "https://en.wikipedia.org/wiki/Turing_Talk",
       "firstSeenAt": "2026-12-18T12:38:41.536Z"
+    },
+    {
+      "id": "wiki:Robert Pepper",
+      "type": "wikipedia",
+      "label": "Robert Pepper",
+      "url": "https://en.wikipedia.org/wiki/Robert_Pepper",
+      "firstSeenAt": "2026-12-21T15:07:16.924Z"
     }
   ],
   "recentItems": []

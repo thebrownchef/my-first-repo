@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCJYtYkiGldqX6Ne938j-k2g",
   "title": "The Voice Global",
   "thumb": "https://yt3.ggpht.com/MJx2xU01suTnNM1i9IrWH7j_Kueh6zzx48vBHb-rP5QY_LBBiLuJN_SbJrz0oB2HJN2jLMtaPA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.46,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "The Voice ישראל",
       "url": "https://www.youtube.com/channel/UCFd5jX2gx5wEYZMVCxPi1ug",
       "firstSeenAt": "2026-11-21T14:36:58.102Z"
+    },
+    {
+      "id": "channel:UCXBIIbGe37lKXFHdM050f2w",
+      "type": "channel",
+      "label": "The Voice Kids Russia/Голос Дети",
+      "url": "https://www.youtube.com/channel/UCXBIIbGe37lKXFHdM050f2w",
+      "firstSeenAt": "2026-12-21T15:07:29.365Z"
     }
   ],
   "recentItems": []

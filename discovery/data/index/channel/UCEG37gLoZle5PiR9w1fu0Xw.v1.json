@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCEG37gLoZle5PiR9w1fu0Xw",
   "title": "Lena Katina",
   "thumb": "https://yt3.ggpht.com/1eePUBb08IAc1iZ-h8TeoWIjAOGr80DpnJ6jC3xGaUCJxjPYNcJyvDVKEKkhtM5657rwT4yj=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "t.A.T.u. Music",
       "url": "https://www.youtube.com/channel/UC9HwsUvkwZlnTo7O_c5JAWw",
       "firstSeenAt": "2026-12-13T21:27:22.597Z"
+    },
+    {
+      "id": "wiki:Lift Me Up (Lena Katina song)",
+      "type": "wikipedia",
+      "label": "Lift Me Up (Lena Katina song)",
+      "url": "https://en.wikipedia.org/wiki/Lift_Me_Up_(Lena_Katina_song)",
+      "firstSeenAt": "2026-12-21T15:07:16.926Z"
     }
   ],
   "recentItems": []

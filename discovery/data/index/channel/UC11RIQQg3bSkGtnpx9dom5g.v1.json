@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UC11RIQQg3bSkGtnpx9dom5g",
   "title": "ChemicalBrothersVEVO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lrhKPIqg2M4Sn7DWTC_39p62k1rOOLXxyacg6rngus3Oo=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Go (The Chemical Brothers song)",
       "url": "https://en.wikipedia.org/wiki/Go_(The_Chemical_Brothers_song)",
       "firstSeenAt": "2026-12-05T15:33:22.552Z"
+    },
+    {
+      "id": "wiki:Under Neon Lights",
+      "type": "wikipedia",
+      "label": "Under Neon Lights",
+      "url": "https://en.wikipedia.org/wiki/Under_Neon_Lights",
+      "firstSeenAt": "2026-12-21T15:07:14.790Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UC8YgWcDKi1rLbQ1OtrOHeDw",
   "title": "David Bowie",
   "thumb": "https://yt3.ggpht.com/S8HBQAekRCOxvMmZ6a0Kd0bis1HIdmbkmec1b_t-X6fa3ZUJBtF1n_rK274bamaY_i8if1uuy-8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.06,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Richard Fairbrass",
       "url": "https://en.wikipedia.org/wiki/Richard_Fairbrass",
       "firstSeenAt": "2026-11-23T18:00:31.752Z"
+    },
+    {
+      "id": "wiki:Valentine's Day (song)",
+      "type": "wikipedia",
+      "label": "Valentine's Day (song)",
+      "url": "https://en.wikipedia.org/wiki/Valentine's_Day_(song)",
+      "firstSeenAt": "2026-12-21T15:07:18.986Z"
     }
   ],
   "recentItems": []

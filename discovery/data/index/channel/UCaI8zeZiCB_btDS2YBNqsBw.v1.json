@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCaI8zeZiCB_btDS2YBNqsBw",
   "title": "University of Dayton",
   "thumb": "https://yt3.ggpht.com/h_4hKt6WS0c4mK4Sio0M1qf0tGfYygWuvKlXjr6rjSDOAXbJukkHLIcQ6vuXepxYW0hTFODI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.14,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "University of Dayton",
       "url": "https://en.wikipedia.org/wiki/University_of_Dayton",
       "firstSeenAt": "2026-12-19T11:58:23.146Z"
+    },
+    {
+      "id": "wiki:Great Dayton Flood",
+      "type": "wikipedia",
+      "label": "Great Dayton Flood",
+      "url": "https://en.wikipedia.org/wiki/Great_Dayton_Flood",
+      "firstSeenAt": "2026-12-21T15:07:14.790Z"
     }
   ],
   "recentItems": []

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-21T15:08:36.671Z",
+  "id": "UCv0aU2eKry3kdSTnFa8QAWA",
+  "title": "Science Magazine",
+  "thumb": "https://yt3.ggpht.com/ytc/AIdro_mcQHHdmKIHWJu7JnLHhm62pk-s2cihgP8O8EWm1f_SNQQ=s88-c-k-c0x00ffffff-no-rj",
+  "score": 3,
+  "distinctSourceCount": 3,
+  "hop": 0,
+  "uploadsPerDay": 0.16,
+  "sources": [
+    {
+      "id": "wiki:Bert Hölldobler",
+      "type": "wikipedia",
+      "label": "Bert Hölldobler",
+      "url": "https://en.wikipedia.org/wiki/Bert_H%C3%B6lldobler",
+      "firstSeenAt": "2026-11-17T15:56:40.699Z"
+    },
+    {
+      "id": "wiki:Gettysburg Address",
+      "type": "wikipedia",
+      "label": "Gettysburg Address",
+      "url": "https://en.wikipedia.org/wiki/Gettysburg_Address",
+      "firstSeenAt": "2026-12-21T15:07:16.926Z"
+    },
+    {
+      "id": "wiki:National Academy of Sciences",
+      "type": "wikipedia",
+      "label": "National Academy of Sciences",
+      "url": "https://en.wikipedia.org/wiki/National_Academy_of_Sciences",
+      "firstSeenAt": "2026-12-21T15:07:16.926Z"
+    }
+  ],
+  "recentItems": []
+}

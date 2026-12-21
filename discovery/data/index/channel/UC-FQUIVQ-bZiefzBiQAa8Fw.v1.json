@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UC-FQUIVQ-bZiefzBiQAa8Fw",
   "title": "BBC Radio 1",
   "thumb": "https://yt3.ggpht.com/DCFe6o9pTYMisY4K9sCR5TP4QoOfBKC2bGURwUduYe2KyYp4rTOakvv2X9PKOg1LDQBBVOa2IQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 15,
-  "distinctSourceCount": 15,
+  "score": 16,
+  "distinctSourceCount": 16,
   "hop": 1,
   "uploadsPerDay": 0.66,
   "sources": [
@@ -113,6 +113,13 @@
       "label": "Craig David",
       "url": "https://en.wikipedia.org/wiki/Craig_David",
       "firstSeenAt": "2026-12-18T12:38:37.528Z"
+    },
+    {
+      "id": "wiki:Summertime Sadness",
+      "type": "wikipedia",
+      "label": "Summertime Sadness",
+      "url": "https://en.wikipedia.org/wiki/Summertime_Sadness",
+      "firstSeenAt": "2026-12-21T15:07:16.925Z"
     }
   ],
   "recentItems": []

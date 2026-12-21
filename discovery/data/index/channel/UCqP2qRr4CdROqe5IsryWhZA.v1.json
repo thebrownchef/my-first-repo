@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCqP2qRr4CdROqe5IsryWhZA",
   "title": "Actress(es)- A Web Series",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_llUlQBsaAELzJaD6MZOSSsehbwaZXo3lobw2nWHDccpX4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Dream (American group)",
       "url": "https://en.wikipedia.org/wiki/Dream_(American_group)",
       "firstSeenAt": "2026-12-07T19:10:50.933Z"
+    },
+    {
+      "id": "wiki:Melissa Schuman",
+      "type": "wikipedia",
+      "label": "Melissa Schuman",
+      "url": "https://en.wikipedia.org/wiki/Melissa_Schuman",
+      "firstSeenAt": "2026-12-21T15:07:16.924Z"
     }
   ],
   "recentItems": []

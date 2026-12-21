@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCnqfxSbW2-I4Qn_3QW6hxPw",
   "title": "United Records",
   "thumb": "https://yt3.ggpht.com/U0RCU8XQCfO00guF2bocsmQl7T10XGw4Ee4PU7CQbmN219qcGNK6uYhkqMSiKjNM2cfJlSrY8O8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "BHS Broadcast",
       "url": "https://www.youtube.com/channel/UC-c-hM6FcN7LhjbsP3PyQkQ",
       "firstSeenAt": "2026-11-08T13:19:22.790Z"
+    },
+    {
+      "id": "wiki:Phoenix (Carpark North album)",
+      "type": "wikipedia",
+      "label": "Phoenix (Carpark North album)",
+      "url": "https://en.wikipedia.org/wiki/Phoenix_(Carpark_North_album)",
+      "firstSeenAt": "2026-12-21T15:07:14.790Z"
     }
   ],
   "recentItems": []

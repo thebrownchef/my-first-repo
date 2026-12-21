@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UC8-Th83bH_thdKZDJCrn88g",
   "title": "The Tonight Show Starring Jimmy Fallon",
   "thumb": "https://yt3.ggpht.com/dMLBgfSb5pbD24Euw893rUr6aB8fZQWFUBrMUNTwuc-JDGY43yh-whGj0r-Um0UcBo_e8LPAUg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 1.96,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "Can't Deny My Love",
       "url": "https://en.wikipedia.org/wiki/Can't_Deny_My_Love",
       "firstSeenAt": "2026-12-02T02:16:56.643Z"
+    },
+    {
+      "id": "wiki:Barbra Streisand",
+      "type": "wikipedia",
+      "label": "Barbra Streisand",
+      "url": "https://en.wikipedia.org/wiki/Barbra_Streisand",
+      "firstSeenAt": "2026-12-21T15:07:16.925Z"
     }
   ],
   "recentItems": []

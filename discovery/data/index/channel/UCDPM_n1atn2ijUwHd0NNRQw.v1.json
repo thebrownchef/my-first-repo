@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCDPM_n1atn2ijUwHd0NNRQw",
   "title": "Coldplay",
   "thumb": "https://yt3.ggpht.com/vWWn3HO1emNl2iGb08UuY4q_OtqXwUUWJMjMDr6bBPpuCBoWg-dE_Gu-yoMQNrBqb2gMzA3wLQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 22,
-  "distinctSourceCount": 22,
+  "score": 23,
+  "distinctSourceCount": 23,
   "hop": 2,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -162,6 +162,13 @@
       "label": "Adventure of a Lifetime",
       "url": "https://en.wikipedia.org/wiki/Adventure_of_a_Lifetime",
       "firstSeenAt": "2026-12-19T11:58:25.809Z"
+    },
+    {
+      "id": "wiki:A Head Full of Dreams",
+      "type": "wikipedia",
+      "label": "A Head Full of Dreams",
+      "url": "https://en.wikipedia.org/wiki/A_Head_Full_of_Dreams",
+      "firstSeenAt": "2026-12-21T15:07:16.925Z"
     }
   ],
   "recentItems": [

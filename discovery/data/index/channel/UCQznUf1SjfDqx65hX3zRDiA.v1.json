@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCQznUf1SjfDqx65hX3zRDiA",
   "title": "DrakeVEVO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lCPp6jFXJWIVHM0fIK5HofL3nyLOsmhu1Ek2OwyppYlOM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "The Motto (Drake song)",
       "url": "https://en.wikipedia.org/wiki/The_Motto_(Drake_song)",
       "firstSeenAt": "2026-10-20T11:32:08.128Z"
+    },
+    {
+      "id": "wiki:Forever (Drake, Kanye West, Lil Wayne, and Eminem song)",
+      "type": "wikipedia",
+      "label": "Forever (Drake, Kanye West, Lil Wayne, and Eminem song)",
+      "url": "https://en.wikipedia.org/wiki/Forever_(Drake%2C_Kanye_West%2C_Lil_Wayne%2C_and_Eminem_song)",
+      "firstSeenAt": "2026-12-21T15:07:16.926Z"
     }
   ],
   "recentItems": []

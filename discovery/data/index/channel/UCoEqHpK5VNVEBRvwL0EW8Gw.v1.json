@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCoEqHpK5VNVEBRvwL0EW8Gw",
   "title": "ITV",
   "thumb": "https://yt3.ggpht.com/Po0AejKZ0dGPAggCR4C0zoXXaCzAfpbbCAgZTOwxMPjavxeLVCja74yYZ_tVlbYalqQ5g9cFHqU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 1,
   "uploadsPerDay": 0.56,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Vera (TV series)",
       "url": "https://en.wikipedia.org/wiki/Vera_(TV_series)",
       "firstSeenAt": "2026-12-20T12:07:30.447Z"
+    },
+    {
+      "id": "wiki:George Clooney filmography",
+      "type": "wikipedia",
+      "label": "George Clooney filmography",
+      "url": "https://en.wikipedia.org/wiki/George_Clooney_filmography",
+      "firstSeenAt": "2026-12-21T15:07:18.985Z"
     }
   ],
   "recentItems": []

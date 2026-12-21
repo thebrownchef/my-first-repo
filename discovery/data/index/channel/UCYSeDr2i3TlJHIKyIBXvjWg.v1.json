@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCYSeDr2i3TlJHIKyIBXvjWg",
   "title": "cdbpdx",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mZQtOk_3TJF9SrXbNrDRcbjIBF9tTIdYSumZWM28LZtg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 1.09,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Abdul Abulbul Amir",
       "url": "https://en.wikipedia.org/wiki/Abdul_Abulbul_Amir",
       "firstSeenAt": "2026-12-20T12:07:26.028Z"
+    },
+    {
+      "id": "wiki:List of songs about Oklahoma",
+      "type": "wikipedia",
+      "label": "List of songs about Oklahoma",
+      "url": "https://en.wikipedia.org/wiki/List_of_songs_about_Oklahoma",
+      "firstSeenAt": "2026-12-21T15:07:18.986Z"
     }
   ],
   "recentItems": []

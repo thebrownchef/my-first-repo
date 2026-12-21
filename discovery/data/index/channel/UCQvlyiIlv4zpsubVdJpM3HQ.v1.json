@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCQvlyiIlv4zpsubVdJpM3HQ",
   "title": "Karl Wolf",
   "thumb": "https://yt3.ggpht.com/zaft_XoH5osspNfzIg81vJD2p_JrvJq3wyxPaWOxMKcDsNhQWZTopQJV4xvFanybZXYOuw5k1hs=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Culture (musician)",
       "url": "https://en.wikipedia.org/wiki/Culture_(musician)",
       "firstSeenAt": "2026-10-25T11:22:08.238Z"
+    },
+    {
+      "id": "wiki:Karl Wolf",
+      "type": "wikipedia",
+      "label": "Karl Wolf",
+      "url": "https://en.wikipedia.org/wiki/Karl_Wolf",
+      "firstSeenAt": "2026-12-21T15:07:16.926Z"
     }
   ],
   "recentItems": []

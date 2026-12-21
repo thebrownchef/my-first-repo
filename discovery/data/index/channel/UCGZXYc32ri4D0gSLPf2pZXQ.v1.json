@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCGZXYc32ri4D0gSLPf2pZXQ",
   "title": "Armada Music TV",
   "thumb": "https://yt3.ggpht.com/1KYzLWARbPT7J2UJdLihBlUY5M7x0yYF_TZagpMXAOXdhc7PvUqzjo9G3FgFa1d6SoVwsi0ptA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 2.16,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Reality (Lost Frequencies song)",
       "url": "https://en.wikipedia.org/wiki/Reality_(Lost_Frequencies_song)",
       "firstSeenAt": "2026-12-20T12:07:26.029Z"
+    },
+    {
+      "id": "wiki:Alex M.O.R.P.H.",
+      "type": "wikipedia",
+      "label": "Alex M.O.R.P.H.",
+      "url": "https://en.wikipedia.org/wiki/Alex_M.O.R.P.H.",
+      "firstSeenAt": "2026-12-21T15:07:14.789Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCgB7A457ULlgm5c3948vr-w",
   "title": "BTOB 비투비 (Official YouTube Channel)",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lRZlsGii0S7kA-gUquyU_I_K3OXKpVwfXwdF0vAivz6-U=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 1,
   "uploadsPerDay": 0.2,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Move (EP)",
       "url": "https://en.wikipedia.org/wiki/Move_(EP)",
       "firstSeenAt": "2026-12-17T12:57:13.803Z"
+    },
+    {
+      "id": "wiki:I Mean",
+      "type": "wikipedia",
+      "label": "I Mean",
+      "url": "https://en.wikipedia.org/wiki/I_Mean",
+      "firstSeenAt": "2026-12-21T15:07:18.986Z"
     }
   ],
   "recentItems": []

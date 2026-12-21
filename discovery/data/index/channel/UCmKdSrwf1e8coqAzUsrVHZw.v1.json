@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCmKdSrwf1e8coqAzUsrVHZw",
   "title": "SiaVEVO",
   "thumb": "https://yt3.ggpht.com/AI1Y-Z_HVxIvVOhxhON46eKWUcKjRrhrK7OVrnfPM-5uq3lihpxtf6CvuJr_lklsIuER65jMAQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Sia discography",
       "url": "https://en.wikipedia.org/wiki/Sia_discography",
       "firstSeenAt": "2026-12-17T12:57:13.803Z"
+    },
+    {
+      "id": "wiki:Bird Set Free",
+      "type": "wikipedia",
+      "label": "Bird Set Free",
+      "url": "https://en.wikipedia.org/wiki/Bird_Set_Free",
+      "firstSeenAt": "2026-12-21T15:07:16.926Z"
     }
   ],
   "recentItems": []

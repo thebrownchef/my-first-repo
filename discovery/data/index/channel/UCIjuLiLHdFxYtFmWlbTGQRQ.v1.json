@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCIjuLiLHdFxYtFmWlbTGQRQ",
   "title": "Peter Schiff",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lEKh5khPLaW0g_RQZ048zK1GtVckaQQAkqRmHd8vHg7eo=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.44,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Peter Schiff",
       "url": "https://en.wikipedia.org/wiki/Peter_Schiff",
       "firstSeenAt": "2026-12-16T17:09:53.160Z"
+    },
+    {
+      "id": "wiki:Rand Paul 2016 presidential campaign",
+      "type": "wikipedia",
+      "label": "Rand Paul 2016 presidential campaign",
+      "url": "https://en.wikipedia.org/wiki/Rand_Paul_2016_presidential_campaign",
+      "firstSeenAt": "2026-12-21T15:07:18.986Z"
     }
   ],
   "recentItems": []

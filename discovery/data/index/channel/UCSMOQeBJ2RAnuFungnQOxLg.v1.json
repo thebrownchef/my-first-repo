@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCSMOQeBJ2RAnuFungnQOxLg",
   "title": "Blender",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nqhez5E1j4YzrCvzTAAB6z_KDFFZznqWv0x-vfY2gsXdY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.24,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Cosmos Laundromat",
       "url": "https://en.wikipedia.org/wiki/Cosmos_Laundromat",
       "firstSeenAt": "2026-12-13T21:27:01.351Z"
+    },
+    {
+      "id": "wiki:Blender Foundation",
+      "type": "wikipedia",
+      "label": "Blender Foundation",
+      "url": "https://en.wikipedia.org/wiki/Blender_Foundation",
+      "firstSeenAt": "2026-12-21T15:07:18.986Z"
     }
   ],
   "recentItems": []

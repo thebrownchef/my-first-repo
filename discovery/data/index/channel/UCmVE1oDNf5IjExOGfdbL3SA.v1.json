@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCmVE1oDNf5IjExOGfdbL3SA",
   "title": "NettwerkMusic",
   "thumb": "https://yt3.ggpht.com/WgRK3nOpCTWbXVzs9B_n1GgN9sn-Bf5u6AA0HrX7jyDKVTQdddEcMd1iIt1RYyuw8VLsiMwLrps=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 0,
   "uploadsPerDay": 0.23,
   "sources": [
@@ -99,6 +99,13 @@
       "label": "Wagon Wheel (song)",
       "url": "https://en.wikipedia.org/wiki/Wagon_Wheel_(song)",
       "firstSeenAt": "2026-12-08T18:16:14.049Z"
+    },
+    {
+      "id": "wiki:Seventeen (Ladytron song)",
+      "type": "wikipedia",
+      "label": "Seventeen (Ladytron song)",
+      "url": "https://en.wikipedia.org/wiki/Seventeen_(Ladytron_song)",
+      "firstSeenAt": "2026-12-21T15:07:16.925Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCe3yZzUwpmy2eKKmF9svX0Q",
   "title": "Jason Derulo",
   "thumb": "https://yt3.ggpht.com/IghFAuWuRuClXClC4624ESpJEftVbSVga1tRPAw07xH2gXwXCazs922F0b57qSJg24iE5NuEag=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 1,
   "uploadsPerDay": 0.95,
   "sources": [
@@ -78,6 +78,20 @@
       "label": "Cheyenne (Jason Derulo song)",
       "url": "https://en.wikipedia.org/wiki/Cheyenne_(Jason_Derulo_song)",
       "firstSeenAt": "2026-12-10T22:33:51.040Z"
+    },
+    {
+      "id": "wiki:Bubblegum (Jason Derulo song)",
+      "type": "wikipedia",
+      "label": "Bubblegum (Jason Derulo song)",
+      "url": "https://en.wikipedia.org/wiki/Bubblegum_(Jason_Derulo_song)",
+      "firstSeenAt": "2026-12-21T15:07:14.789Z"
+    },
+    {
+      "id": "wiki:Stupid Love (Jason Derulo song)",
+      "type": "wikipedia",
+      "label": "Stupid Love (Jason Derulo song)",
+      "url": "https://en.wikipedia.org/wiki/Stupid_Love_(Jason_Derulo_song)",
+      "firstSeenAt": "2026-12-21T15:07:18.986Z"
     }
   ],
   "recentItems": []

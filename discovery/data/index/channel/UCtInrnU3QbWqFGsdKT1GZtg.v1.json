@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCtInrnU3QbWqFGsdKT1GZtg",
   "title": "FIBA Basketball",
   "thumb": "https://yt3.ggpht.com/J09pwEf655991JjUDUvEqBb24t5oYoLeihQ0FL9AP06KEo-w58J8v8AgxiCVIky_I5J4Ly19=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 6.53,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Lithuania men's national basketball team",
       "url": "https://en.wikipedia.org/wiki/Lithuania_men's_national_basketball_team",
       "firstSeenAt": "2026-12-15T01:31:09.459Z"
+    },
+    {
+      "id": "wiki:2019 FIBA Basketball World Cup",
+      "type": "wikipedia",
+      "label": "2019 FIBA Basketball World Cup",
+      "url": "https://en.wikipedia.org/wiki/2019_FIBA_Basketball_World_Cup",
+      "firstSeenAt": "2026-12-21T15:07:18.986Z"
     }
   ],
   "recentItems": []

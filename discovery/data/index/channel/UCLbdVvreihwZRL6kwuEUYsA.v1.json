@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCLbdVvreihwZRL6kwuEUYsA",
   "title": "Think Music India",
   "thumb": "https://yt3.ggpht.com/p4TyMutaPSAFZNzFWSGHM0rbT59hPYuAhvMFfpi6uyNJyRLeUG5og5x91rtE6vnb5Vq1TcWT=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 1.15,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Idharkuthane Aasaipattai Balakumara",
       "url": "https://en.wikipedia.org/wiki/Idharkuthane_Aasaipattai_Balakumara",
       "firstSeenAt": "2026-12-16T17:09:56.707Z"
+    },
+    {
+      "id": "wiki:Tharai Thappattai",
+      "type": "wikipedia",
+      "label": "Tharai Thappattai",
+      "url": "https://en.wikipedia.org/wiki/Tharai_Thappattai",
+      "firstSeenAt": "2026-12-21T15:07:18.986Z"
     }
   ],
   "recentItems": []

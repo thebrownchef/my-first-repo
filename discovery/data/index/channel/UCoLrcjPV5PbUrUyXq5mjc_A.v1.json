@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCoLrcjPV5PbUrUyXq5mjc_A",
   "title": "MLB",
   "thumb": "https://yt3.ggpht.com/658nhCATwPt-TNMhFEaP0GY-jvLKK0ASvQuC7X8uSdodwus8NxTJWVFUsobIg5sf34sP3MWBbVg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 41.54,
   "sources": [
@@ -78,6 +78,27 @@
       "label": "Chris Stewart (baseball)",
       "url": "https://en.wikipedia.org/wiki/Chris_Stewart_(baseball)",
       "firstSeenAt": "2026-12-13T21:27:06.016Z"
+    },
+    {
+      "id": "wiki:Kenny Albert",
+      "type": "wikipedia",
+      "label": "Kenny Albert",
+      "url": "https://en.wikipedia.org/wiki/Kenny_Albert",
+      "firstSeenAt": "2026-12-21T15:07:14.790Z"
+    },
+    {
+      "id": "wiki:Hansel Robles",
+      "type": "wikipedia",
+      "label": "Hansel Robles",
+      "url": "https://en.wikipedia.org/wiki/Hansel_Robles",
+      "firstSeenAt": "2026-12-21T15:07:18.986Z"
+    },
+    {
+      "id": "wiki:Travis d'Arnaud",
+      "type": "wikipedia",
+      "label": "Travis d'Arnaud",
+      "url": "https://en.wikipedia.org/wiki/Travis_d'Arnaud",
+      "firstSeenAt": "2026-12-21T15:07:18.986Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCWQyuqx6MKDOfnx46E-g07Q",
   "title": "vintage video clips",
   "thumb": "https://yt3.ggpht.com/SSFr_hIE-6l9eHQ3-lscUJlwi_ROAk0GNar8hYt7-wYunIKH1gxAyh_SKv5JVClFRmxbRxMkmg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Carlos Montoya",
       "url": "https://en.wikipedia.org/wiki/Carlos_Montoya",
       "firstSeenAt": "2026-12-16T02:16:14.456Z"
+    },
+    {
+      "id": "wiki:Kay Thompson",
+      "type": "wikipedia",
+      "label": "Kay Thompson",
+      "url": "https://en.wikipedia.org/wiki/Kay_Thompson",
+      "firstSeenAt": "2026-12-21T15:07:14.790Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UCsN32BtMd0IoByjJRNF12cw",
   "title": "60 Minutes",
   "thumb": "https://yt3.ggpht.com/TqABNUxcOZskunKayOizy6ge4RekSFL7cCNxGO9Ct-J8sYOthNd5Lc6m4hrfzeHQikTFCFi3pQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 0.71,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "David Stein (art forger)",
       "url": "https://en.wikipedia.org/wiki/David_Stein_(art_forger)",
       "firstSeenAt": "2026-11-29T15:29:27.374Z"
+    },
+    {
+      "id": "channel:UCLxiE7fhCQn--kKe-_BKVVw",
+      "type": "channel",
+      "label": "Captain Chesley Sullenberger",
+      "url": "https://www.youtube.com/channel/UCLxiE7fhCQn--kKe-_BKVVw",
+      "firstSeenAt": "2026-12-21T15:07:33.879Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:08:30.469Z",
+  "generatedAt": "2026-12-21T15:08:36.671Z",
   "id": "UC0C-w0YjGpqDXGB8IHb662A",
   "title": "Ed Sheeran",
   "thumb": "https://yt3.ggpht.com/pZQ5JMD4EOI8TcNYAPTzMexe_fC0CKnb_hYlV4rPfIzmDidF239fH1XKmzkeT30XSg7fxNwc_w=s88-c-k-c0x00ffffff-no-rj",
-  "score": 18,
-  "distinctSourceCount": 18,
+  "score": 19,
+  "distinctSourceCount": 19,
   "hop": 1,
   "uploadsPerDay": 0.11,
   "sources": [
@@ -134,6 +134,13 @@
       "label": "Lego House",
       "url": "https://en.wikipedia.org/wiki/Lego_House",
       "firstSeenAt": "2026-12-19T11:58:25.809Z"
+    },
+    {
+      "id": "wiki:Photograph (Ed Sheeran song)",
+      "type": "wikipedia",
+      "label": "Photograph (Ed Sheeran song)",
+      "url": "https://en.wikipedia.org/wiki/Photograph_(Ed_Sheeran_song)",
+      "firstSeenAt": "2026-12-21T15:07:18.986Z"
     }
   ],
   "recentItems": []
