@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:08:36.671Z",
+  "generatedAt": "2026-12-22T13:56:48.301Z",
   "id": "UCS09CkK8fjPJ_nHD6fcGMSw",
   "title": "Viva Records",
   "thumb": "https://yt3.ggpht.com/ajX17wAm1dDFRg-jJKHXzjEZvxKZiUfz0YQHsW3vscDOm6TLJmr4t0byll5AQCE0uiWP4WPn6Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.89,
   "sources": [
@@ -22,6 +22,20 @@
       "label": "Nina Girado",
       "url": "https://en.wikipedia.org/wiki/Nina_Girado",
       "firstSeenAt": "2026-11-17T15:56:43.258Z"
+    },
+    {
+      "id": "wiki:The Great Unknown (Sarah Geronimo album)",
+      "type": "wikipedia",
+      "label": "The Great Unknown (Sarah Geronimo album)",
+      "url": "https://en.wikipedia.org/wiki/The_Great_Unknown_(Sarah_Geronimo_album)",
+      "firstSeenAt": "2026-12-22T13:55:43.276Z"
+    },
+    {
+      "id": "wiki:Perfectly Imperfect (Sarah Geronimo album)",
+      "type": "wikipedia",
+      "label": "Perfectly Imperfect (Sarah Geronimo album)",
+      "url": "https://en.wikipedia.org/wiki/Perfectly_Imperfect_(Sarah_Geronimo_album)",
+      "firstSeenAt": "2026-12-22T13:55:45.147Z"
     }
   ],
   "recentItems": []

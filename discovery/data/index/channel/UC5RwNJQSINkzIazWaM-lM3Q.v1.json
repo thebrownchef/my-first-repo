@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:08:36.671Z",
+  "generatedAt": "2026-12-22T13:56:48.301Z",
   "id": "UC5RwNJQSINkzIazWaM-lM3Q",
   "title": "HOT 97",
   "thumb": "https://yt3.ggpht.com/hnYjS6dIa74r3SO8x74AF1n5esAI45PByob_JhqxC5b5spXjAqebxxql-7u5AVn3eg-Z23Sg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 1.82,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Robin Thicke",
       "url": "https://en.wikipedia.org/wiki/Robin_Thicke",
       "firstSeenAt": "2026-12-18T12:38:41.536Z"
+    },
+    {
+      "id": "wiki:The Marshall Mathers LP 2",
+      "type": "wikipedia",
+      "label": "The Marshall Mathers LP 2",
+      "url": "https://en.wikipedia.org/wiki/The_Marshall_Mathers_LP_2",
+      "firstSeenAt": "2026-12-22T13:55:45.148Z"
     }
   ],
   "recentItems": []

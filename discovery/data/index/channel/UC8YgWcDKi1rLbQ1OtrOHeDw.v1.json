@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:08:36.671Z",
+  "generatedAt": "2026-12-22T13:56:48.301Z",
   "id": "UC8YgWcDKi1rLbQ1OtrOHeDw",
   "title": "David Bowie",
   "thumb": "https://yt3.ggpht.com/S8HBQAekRCOxvMmZ6a0Kd0bis1HIdmbkmec1b_t-X6fa3ZUJBtF1n_rK274bamaY_i8if1uuy-8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.06,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Valentine's Day (song)",
       "url": "https://en.wikipedia.org/wiki/Valentine's_Day_(song)",
       "firstSeenAt": "2026-12-21T15:07:18.986Z"
+    },
+    {
+      "id": "wiki:Lazarus (David Bowie song)",
+      "type": "wikipedia",
+      "label": "Lazarus (David Bowie song)",
+      "url": "https://en.wikipedia.org/wiki/Lazarus_(David_Bowie_song)",
+      "firstSeenAt": "2026-12-22T13:55:45.148Z"
     }
   ],
   "recentItems": []

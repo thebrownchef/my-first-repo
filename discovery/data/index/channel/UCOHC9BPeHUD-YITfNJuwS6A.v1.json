@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:08:36.671Z",
+  "generatedAt": "2026-12-22T13:56:48.301Z",
   "id": "UCOHC9BPeHUD-YITfNJuwS6A",
   "title": "Susan Gerbic",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lt4x5OjAkEr5UEBW_AGwT6q5LdZNDaW6uGp4OX3Ohqlf7F=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.2,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Barry Beyerstein",
       "url": "https://en.wikipedia.org/wiki/Barry_Beyerstein",
       "firstSeenAt": "2026-12-17T12:57:13.802Z"
+    },
+    {
+      "id": "wiki:Psychic Blues",
+      "type": "wikipedia",
+      "label": "Psychic Blues",
+      "url": "https://en.wikipedia.org/wiki/Psychic_Blues",
+      "firstSeenAt": "2026-12-22T13:55:45.148Z"
     }
   ],
   "recentItems": []

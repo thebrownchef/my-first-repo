@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:08:36.671Z",
+  "generatedAt": "2026-12-22T13:56:48.301Z",
   "id": "UCNEjjFoX8M3aIz416Ep90XA",
   "title": "RealVIXX",
   "thumb": "https://yt3.ggpht.com/LFb9ASGazGZ8hIJE7r3GvFT_5EE2cD8N6tza3VNdPrbsxHEWMwhf50fCM1TQn9sP5EjYoC-Xjv8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 0,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -99,6 +99,13 @@
       "label": "Chained Up",
       "url": "https://en.wikipedia.org/wiki/Chained_Up",
       "firstSeenAt": "2026-12-19T11:58:25.809Z"
+    },
+    {
+      "id": "wiki:Darkest Angels",
+      "type": "wikipedia",
+      "label": "Darkest Angels",
+      "url": "https://en.wikipedia.org/wiki/Darkest_Angels",
+      "firstSeenAt": "2026-12-22T13:55:43.277Z"
     }
   ],
   "recentItems": []

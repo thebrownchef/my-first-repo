@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:08:36.671Z",
+  "generatedAt": "2026-12-22T13:56:48.301Z",
   "id": "UCisgqJFEjW68P8GdxZNP5aA",
   "title": "Jessie Ware",
   "thumb": "https://yt3.ggpht.com/DCBegL_6Z9p_fW1PwNVdVH6MZ3W_VzfJKxrrNn9etDnFVmTANUqXkrmrd6AoEn2KgYl5AjwLzw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Tough Love (Jessie Ware album)",
       "url": "https://en.wikipedia.org/wiki/Tough_Love_(Jessie_Ware_album)",
       "firstSeenAt": "2026-12-20T12:07:26.028Z"
+    },
+    {
+      "id": "wiki:If You're Never Gonna Move",
+      "type": "wikipedia",
+      "label": "If You're Never Gonna Move",
+      "url": "https://en.wikipedia.org/wiki/If_You're_Never_Gonna_Move",
+      "firstSeenAt": "2026-12-22T13:55:41.593Z"
     }
   ],
   "recentItems": []

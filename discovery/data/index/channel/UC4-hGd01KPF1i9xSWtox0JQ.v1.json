@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:08:36.671Z",
+  "generatedAt": "2026-12-22T13:56:48.301Z",
   "id": "UC4-hGd01KPF1i9xSWtox0JQ",
   "title": "The Paley Center for Media",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nGLwJFJt3er3yd0CenAZMnUvq-9NZ0A0XwdTtzaszJZn0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.44,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "College of the Canyons",
       "url": "https://en.wikipedia.org/wiki/College_of_the_Canyons",
       "firstSeenAt": "2026-11-26T16:50:44.832Z"
+    },
+    {
+      "id": "channel:UC-LE7UowYotavwgFWKfN-nQ",
+      "type": "channel",
+      "label": "Reserve Channel",
+      "url": "https://www.youtube.com/channel/UC-LE7UowYotavwgFWKfN-nQ",
+      "firstSeenAt": "2026-12-22T13:56:00.581Z"
     }
   ],
   "recentItems": []

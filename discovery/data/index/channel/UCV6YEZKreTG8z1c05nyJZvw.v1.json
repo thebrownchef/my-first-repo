@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:08:36.671Z",
+  "generatedAt": "2026-12-22T13:56:48.301Z",
   "id": "UCV6YEZKreTG8z1c05nyJZvw",
   "title": "Classic Clips",
   "thumb": "https://yt3.ggpht.com/91HTjOVeRpvW0fRihzSgTrRf8le8yPEehqs9HUOHOCWs7n8mVvR7YGgN9z1-ZpE6t90ebFESqg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.79,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Lewis Marnell",
       "url": "https://en.wikipedia.org/wiki/Lewis_Marnell",
       "firstSeenAt": "2026-12-08T18:16:09.659Z"
+    },
+    {
+      "id": "wiki:Taboo (rapper)",
+      "type": "wikipedia",
+      "label": "Taboo (rapper)",
+      "url": "https://en.wikipedia.org/wiki/Taboo_(rapper)",
+      "firstSeenAt": "2026-12-22T13:55:41.593Z"
     }
   ],
   "recentItems": []

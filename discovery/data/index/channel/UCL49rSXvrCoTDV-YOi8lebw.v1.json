@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:08:36.671Z",
+  "generatedAt": "2026-12-22T13:56:48.301Z",
   "id": "UCL49rSXvrCoTDV-YOi8lebw",
   "title": "Mike Gardner",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_n04xikLH-RJ213dnr9qkh3iPSF97oCKdiLEsrRWNhi7w=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Coretta Scott King",
       "url": "https://en.wikipedia.org/wiki/Coretta_Scott_King",
       "firstSeenAt": "2026-12-08T18:16:09.660Z"
+    },
+    {
+      "id": "wiki:The Puzzle Palace",
+      "type": "wikipedia",
+      "label": "The Puzzle Palace",
+      "url": "https://en.wikipedia.org/wiki/The_Puzzle_Palace",
+      "firstSeenAt": "2026-12-22T13:55:41.593Z"
     }
   ],
   "recentItems": []

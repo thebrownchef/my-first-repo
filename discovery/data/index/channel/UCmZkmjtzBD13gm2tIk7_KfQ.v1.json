@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:08:36.671Z",
+  "generatedAt": "2026-12-22T13:56:48.301Z",
   "id": "UCmZkmjtzBD13gm2tIk7_KfQ",
   "title": "Rusif Huseynov",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lNjsqdDyWDjblzZdUeca4zBGjtWWCN2QYqioY5Lm4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Via Condotti",
       "url": "https://en.wikipedia.org/wiki/Via_Condotti",
       "firstSeenAt": "2026-11-24T17:38:37.540Z"
+    },
+    {
+      "id": "wiki:Pungi",
+      "type": "wikipedia",
+      "label": "Pungi",
+      "url": "https://en.wikipedia.org/wiki/Pungi",
+      "firstSeenAt": "2026-12-22T13:55:45.148Z"
     }
   ],
   "recentItems": []

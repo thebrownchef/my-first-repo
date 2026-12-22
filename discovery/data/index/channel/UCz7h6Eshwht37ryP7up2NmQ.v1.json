@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:08:36.671Z",
+  "generatedAt": "2026-12-22T13:56:48.301Z",
   "id": "UCz7h6Eshwht37ryP7up2NmQ",
   "title": "Link Up TV",
   "thumb": "https://yt3.ggpht.com/AYGrredRAdhQmlpS0ok6KwnEYgYcHE-43_gy7E9o2dWZ8PinB4aMj3TglsCFo1-h1z55htp73YA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 2.09,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Collecting Sunlight",
       "url": "https://en.wikipedia.org/wiki/Collecting_Sunlight",
       "firstSeenAt": "2026-11-01T13:17:24.371Z"
+    },
+    {
+      "id": "wiki:Young Fire, Old Flame",
+      "type": "wikipedia",
+      "label": "Young Fire, Old Flame",
+      "url": "https://en.wikipedia.org/wiki/Young_Fire%2C_Old_Flame",
+      "firstSeenAt": "2026-12-22T13:55:43.276Z"
     }
   ],
   "recentItems": []

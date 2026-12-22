@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:08:36.671Z",
+  "generatedAt": "2026-12-22T13:56:48.301Z",
   "id": "UCE98xefVUXmbvQfe-wNS8oA",
   "title": "Matt Barton",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_luuk3NxiulAEfxWXE5qpCPhH5Yf_CnbDFnPh8YxGa-T7A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Majokko Daisakusen: Little Witching Mischiefs",
       "url": "https://en.wikipedia.org/wiki/Majokko_Daisakusen%3A_Little_Witching_Mischiefs",
       "firstSeenAt": "2026-12-19T11:58:23.146Z"
+    },
+    {
+      "id": "wiki:GURPS",
+      "type": "wikipedia",
+      "label": "GURPS",
+      "url": "https://en.wikipedia.org/wiki/GURPS",
+      "firstSeenAt": "2026-12-22T13:55:43.277Z"
     }
   ],
   "recentItems": []

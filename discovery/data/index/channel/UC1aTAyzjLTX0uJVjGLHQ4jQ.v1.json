@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:08:36.671Z",
+  "generatedAt": "2026-12-22T13:56:48.301Z",
   "id": "UC1aTAyzjLTX0uJVjGLHQ4jQ",
   "title": "bigmanio",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mkEmCSw-yhfWnxStqzyCK5XTjmCyY99Ny-myHccJ7L0w=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Dark Eyes (Russian song)",
       "url": "https://en.wikipedia.org/wiki/Dark_Eyes_(Russian_song)",
       "firstSeenAt": "2026-12-19T11:58:25.808Z"
+    },
+    {
+      "id": "wiki:Al Bowlly",
+      "type": "wikipedia",
+      "label": "Al Bowlly",
+      "url": "https://en.wikipedia.org/wiki/Al_Bowlly",
+      "firstSeenAt": "2026-12-22T13:55:43.277Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:08:36.671Z",
+  "generatedAt": "2026-12-22T13:56:48.301Z",
   "id": "UC8T81Q-rEobLa-YuQKj8L1A",
   "title": "Ministry of Sound",
   "thumb": "https://yt3.ggpht.com/cskYl8jAZXw3UEGPIhLqHsboTPNZybVpvV4canNFCqs9vsaVSq3Xb7ueQV0fFYlZ0BEuZlfE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 2,
   "uploadsPerDay": 0.4,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "Mysterious Times",
       "url": "https://en.wikipedia.org/wiki/Mysterious_Times",
       "firstSeenAt": "2026-12-04T14:46:30.975Z"
+    },
+    {
+      "id": "wiki:Kylie Minogue",
+      "type": "wikipedia",
+      "label": "Kylie Minogue",
+      "url": "https://en.wikipedia.org/wiki/Kylie_Minogue",
+      "firstSeenAt": "2026-12-22T13:55:45.147Z"
     }
   ],
   "recentItems": []

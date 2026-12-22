@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:08:36.671Z",
+  "generatedAt": "2026-12-22T13:56:48.301Z",
   "id": "UCnsa7fw1hZHP5qvf8zVGnvA",
   "title": "TroyeSivanVEVO",
   "thumb": "https://yt3.ggpht.com/4NVzks3n48wrYGwbChyFYSsJZj2qAnVXEsEbJWBERNw1q6vPEVvz06ZmEfraaE6g0FYfj6SV=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Talk Me Down",
       "url": "https://en.wikipedia.org/wiki/Talk_Me_Down",
       "firstSeenAt": "2026-12-21T15:07:18.986Z"
+    },
+    {
+      "id": "wiki:Youth (Troye Sivan song)",
+      "type": "wikipedia",
+      "label": "Youth (Troye Sivan song)",
+      "url": "https://en.wikipedia.org/wiki/Youth_(Troye_Sivan_song)",
+      "firstSeenAt": "2026-12-22T13:55:41.594Z"
     }
   ],
   "recentItems": []

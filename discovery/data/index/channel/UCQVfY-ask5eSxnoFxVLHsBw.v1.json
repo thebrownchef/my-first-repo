@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:08:36.671Z",
+  "generatedAt": "2026-12-22T13:56:48.301Z",
   "id": "UCQVfY-ask5eSxnoFxVLHsBw",
   "title": "WebsEdgeScience",
   "thumb": "https://yt3.ggpht.com/3wxSenPR3E5NRUQmX6swPIaRAtqFxCxQqzELzw3iTRBLUYN4ThyG667nHunaJ099hLHCTL1UoA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.79,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Yury Gogotsi",
       "url": "https://en.wikipedia.org/wiki/Yury_Gogotsi",
       "firstSeenAt": "2026-11-26T16:50:49.970Z"
+    },
+    {
+      "id": "wiki:Klaus Schulten",
+      "type": "wikipedia",
+      "label": "Klaus Schulten",
+      "url": "https://en.wikipedia.org/wiki/Klaus_Schulten",
+      "firstSeenAt": "2026-12-22T13:55:43.276Z"
     }
   ],
   "recentItems": []

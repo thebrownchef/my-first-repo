@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:08:36.671Z",
+  "generatedAt": "2026-12-22T13:56:48.301Z",
   "id": "UCa_UEW3RWsMs8cJMaxFMZhA",
   "title": "SpaceScienceInst",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_muvJy4BSxex3qF3F137fpdA1mBQkuhs5oiSq-T9K0d=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -57,6 +57,27 @@
       "label": "3873 Roddy",
       "url": "https://en.wikipedia.org/wiki/3873_Roddy",
       "firstSeenAt": "2026-12-21T15:07:18.986Z"
+    },
+    {
+      "id": "wiki:1329 Eliane",
+      "type": "wikipedia",
+      "label": "1329 Eliane",
+      "url": "https://en.wikipedia.org/wiki/1329_Eliane",
+      "firstSeenAt": "2026-12-22T13:55:43.277Z"
+    },
+    {
+      "id": "wiki:6250 Saekohayashi",
+      "type": "wikipedia",
+      "label": "6250 Saekohayashi",
+      "url": "https://en.wikipedia.org/wiki/6250_Saekohayashi",
+      "firstSeenAt": "2026-12-22T13:55:43.277Z"
+    },
+    {
+      "id": "wiki:3043 San Diego",
+      "type": "wikipedia",
+      "label": "3043 San Diego",
+      "url": "https://en.wikipedia.org/wiki/3043_San_Diego",
+      "firstSeenAt": "2026-12-22T13:55:43.277Z"
     }
   ],
   "recentItems": []

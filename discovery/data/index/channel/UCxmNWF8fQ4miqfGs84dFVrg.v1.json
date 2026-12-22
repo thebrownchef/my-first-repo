@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:08:36.671Z",
+  "generatedAt": "2026-12-22T13:56:48.301Z",
   "id": "UCxmNWF8fQ4miqfGs84dFVrg",
   "title": "Dimitri Vegas & Like Mike",
   "thumb": "https://yt3.ggpht.com/I8PRUyHdUal4MNRRYLX5OjI6aTWshHXO3ZdBvAE5vhc3rVRKwpxMW09Xbn9JgRCWPLhauVoJkg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Jean-Claude Van Damme",
       "url": "https://en.wikipedia.org/wiki/Jean-Claude_Van_Damme",
       "firstSeenAt": "2026-12-20T12:07:26.028Z"
+    },
+    {
+      "id": "wiki:Higher Place",
+      "type": "wikipedia",
+      "label": "Higher Place",
+      "url": "https://en.wikipedia.org/wiki/Higher_Place",
+      "firstSeenAt": "2026-12-22T13:55:43.277Z"
     }
   ],
   "recentItems": []

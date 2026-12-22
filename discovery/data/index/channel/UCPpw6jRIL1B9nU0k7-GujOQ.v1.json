@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:08:36.671Z",
+  "generatedAt": "2026-12-22T13:56:48.301Z",
   "id": "UCPpw6jRIL1B9nU0k7-GujOQ",
   "title": "UCLA",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lN4gu9K-Llwlb09pGNVeTYkoiH5wFUaxB1uvPWtsgatw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 1,
   "uploadsPerDay": 0.52,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Severyn Ashkenazy",
       "url": "https://en.wikipedia.org/wiki/Severyn_Ashkenazy",
       "firstSeenAt": "2026-12-20T12:07:28.787Z"
+    },
+    {
+      "id": "wiki:Leonard Kleinrock",
+      "type": "wikipedia",
+      "label": "Leonard Kleinrock",
+      "url": "https://en.wikipedia.org/wiki/Leonard_Kleinrock",
+      "firstSeenAt": "2026-12-22T13:55:45.148Z"
     }
   ],
   "recentItems": []

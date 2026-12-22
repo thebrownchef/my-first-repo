@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:08:36.671Z",
+  "generatedAt": "2026-12-22T13:56:48.301Z",
   "id": "UCvqRdlKsE5Q8mf8YXbdIJLw",
   "title": "LoL Esports",
   "thumb": "https://yt3.ggpht.com/_tN8W9XE1yCF5mKyUitB-zmpCds-bVldssf1Hs_i7QfXA3LDcZWE_wKB7p4278q0yuq_2o132w=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 2,
   "uploadsPerDay": 2.56,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Hai (gamer)",
       "url": "https://en.wikipedia.org/wiki/Hai_(gamer)",
       "firstSeenAt": "2026-12-15T01:31:09.460Z"
+    },
+    {
+      "id": "wiki:Team Curse",
+      "type": "wikipedia",
+      "label": "Team Curse",
+      "url": "https://en.wikipedia.org/wiki/Team_Curse",
+      "firstSeenAt": "2026-12-22T13:55:41.594Z"
     }
   ],
   "recentItems": []
