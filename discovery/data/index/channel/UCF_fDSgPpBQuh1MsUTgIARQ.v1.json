@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UCF_fDSgPpBQuh1MsUTgIARQ",
   "title": "TheWeekndVEVO",
   "thumb": "https://yt3.ggpht.com/WHvw1ak1FcJaHeEiTmG2iN0dqEjjPxAtT_tA8ruJ3MlNr9I-RHsAur1iAenYeQN_d6LNPH2Z8Ic=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Live For",
       "url": "https://en.wikipedia.org/wiki/Live_For",
       "firstSeenAt": "2026-10-27T12:06:49.119Z"
+    },
+    {
+      "id": "wiki:Often",
+      "type": "wikipedia",
+      "label": "Often",
+      "url": "https://en.wikipedia.org/wiki/Often",
+      "firstSeenAt": "2026-12-23T13:42:17.547Z"
     }
   ],
   "recentItems": []

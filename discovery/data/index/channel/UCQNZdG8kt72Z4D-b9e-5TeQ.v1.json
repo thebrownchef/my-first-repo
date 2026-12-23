@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UCQNZdG8kt72Z4D-b9e-5TeQ",
   "title": "Weirdo Video",
   "thumb": "https://yt3.ggpht.com/k4pF_kelKJ6MCo_YvwUKP6dsNIE7zyHFiD2-3ecy4LqpaMdSdqwvd4AURZKoCzFQgnSZ2Vh7Ff4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Ted Weems",
       "url": "https://en.wikipedia.org/wiki/Ted_Weems",
       "firstSeenAt": "2026-11-11T14:16:18.276Z"
+    },
+    {
+      "id": "wiki:The Hut-Sut Song",
+      "type": "wikipedia",
+      "label": "The Hut-Sut Song",
+      "url": "https://en.wikipedia.org/wiki/The_Hut-Sut_Song",
+      "firstSeenAt": "2026-12-23T13:42:17.549Z"
     }
   ],
   "recentItems": []

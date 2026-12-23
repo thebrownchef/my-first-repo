@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UC33_tIj4m1_XaqfFcomShvw",
   "title": "BABYMETAL",
   "thumb": "https://yt3.ggpht.com/MMA9n48WFsi5kgHIjY3njgTq5FORyGqLHXFSqg9JLQqO7533uXnwWlYi46bUYd7aPUPD6lD3Rxg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Road of Resistance",
       "url": "https://en.wikipedia.org/wiki/Road_of_Resistance",
       "firstSeenAt": "2026-12-21T15:07:16.925Z"
+    },
+    {
+      "id": "wiki:Gimme Chocolate!!",
+      "type": "wikipedia",
+      "label": "Gimme Chocolate!!",
+      "url": "https://en.wikipedia.org/wiki/Gimme_Chocolate!!",
+      "firstSeenAt": "2026-12-23T13:42:19.417Z"
     }
   ],
   "recentItems": []

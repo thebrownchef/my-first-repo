@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UChopCaqzUPDYkhX-7I1aM3Q",
   "title": "Linux.conf.au 2012 -- Ballarat, Australia",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nnq2D27nVGQVrgtazMWRPONTWtlZvGA9BO-dKwJKXMxw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "UEFI",
       "url": "https://en.wikipedia.org/wiki/UEFI",
       "firstSeenAt": "2026-12-05T15:33:24.055Z"
+    },
+    {
+      "id": "wiki:File Allocation Table",
+      "type": "wikipedia",
+      "label": "File Allocation Table",
+      "url": "https://en.wikipedia.org/wiki/File_Allocation_Table",
+      "firstSeenAt": "2026-12-23T13:42:21.106Z"
     }
   ],
   "recentItems": []

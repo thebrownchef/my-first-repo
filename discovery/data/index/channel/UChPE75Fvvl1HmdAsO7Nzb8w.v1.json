@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UChPE75Fvvl1HmdAsO7Nzb8w",
   "title": "What's My Line?",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k74HINakk7qcURdIhAkKEvzEV9wqTWEfZpPJTNZPMnCA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 34,
-  "distinctSourceCount": 34,
+  "score": 35,
+  "distinctSourceCount": 35,
   "hop": 0,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -246,6 +246,13 @@
       "label": "Dale Messick",
       "url": "https://en.wikipedia.org/wiki/Dale_Messick",
       "firstSeenAt": "2026-12-22T13:55:43.277Z"
+    },
+    {
+      "id": "wiki:Maurice Edelman",
+      "type": "wikipedia",
+      "label": "Maurice Edelman",
+      "url": "https://en.wikipedia.org/wiki/Maurice_Edelman",
+      "firstSeenAt": "2026-12-23T13:42:19.418Z"
     }
   ],
   "recentItems": [

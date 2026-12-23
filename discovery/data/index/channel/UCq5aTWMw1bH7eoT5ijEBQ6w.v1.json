@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UCq5aTWMw1bH7eoT5ijEBQ6w",
   "title": "PlanetSaxon",
   "thumb": "https://yt3.ggpht.com/IzUsbVSYkEiwflBrk9sMAwegVCzVpMyb1TnPjQvMdgz-qV5YVzd1FcFUCOjh9-ebEGyajngtQg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Call to Arms (Saxon album)",
       "url": "https://en.wikipedia.org/wiki/Call_to_Arms_(Saxon_album)",
       "firstSeenAt": "2026-11-01T13:17:27.896Z"
+    },
+    {
+      "id": "channel:UCtxMp7xDZx2laL5HR3N0gAg",
+      "type": "channel",
+      "label": "Silver Lining Music",
+      "url": "https://www.youtube.com/channel/UCtxMp7xDZx2laL5HR3N0gAg",
+      "firstSeenAt": "2026-12-23T13:42:31.195Z"
     }
   ],
   "recentItems": []

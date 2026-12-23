@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UCXM_e6csB_0LWNLhRqrhAxg",
   "title": "Official Pop Drop",
   "thumb": "https://yt3.ggpht.com/6SpBsWmu6FDhECHTN0qDT5sQJtHmrMpX-YCJTHCazZLQ7A68OMHsfj6aRKSOArTt7No1rZw6hfQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 2,
   "uploadsPerDay": 2.51,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Katy B",
       "url": "https://en.wikipedia.org/wiki/Katy_B",
       "firstSeenAt": "2026-12-20T12:07:26.029Z"
+    },
+    {
+      "id": "wiki:David Suchet",
+      "type": "wikipedia",
+      "label": "David Suchet",
+      "url": "https://en.wikipedia.org/wiki/David_Suchet",
+      "firstSeenAt": "2026-12-23T13:42:17.548Z"
     }
   ],
   "recentItems": []

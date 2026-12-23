@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UCzPBIyFM_VyXgG9At-1Il4Q",
   "title": "MISIA",
   "thumb": "https://yt3.ggpht.com/JEEMOeYLa9_S1lVHiqZRyAt3oxL7D6O4CruuqHP0fIbiw9kGn3J7Lqcf11RSNNyAbC-VNwGU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Kioku (Misia song)",
       "url": "https://en.wikipedia.org/wiki/Kioku_(Misia_song)",
       "firstSeenAt": "2026-11-04T14:28:09.026Z"
+    },
+    {
+      "id": "wiki:Orphans no Namida",
+      "type": "wikipedia",
+      "label": "Orphans no Namida",
+      "url": "https://en.wikipedia.org/wiki/Orphans_no_Namida",
+      "firstSeenAt": "2026-12-23T13:42:21.106Z"
     }
   ],
   "recentItems": []

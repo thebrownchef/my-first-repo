@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UCbYVhy5CmHa5coUlkcSJh4Q",
   "title": "Wigan Rugby League Old Matches",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kQPEL7QCpxh3RDnA7AMaU7nZTI_Pea3nxfKoGhOeY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Alex Murphy (rugby league)",
       "url": "https://en.wikipedia.org/wiki/Alex_Murphy_(rugby_league)",
       "firstSeenAt": "2026-12-21T15:07:14.790Z"
+    },
+    {
+      "id": "wiki:Australia national rugby league team",
+      "type": "wikipedia",
+      "label": "Australia national rugby league team",
+      "url": "https://en.wikipedia.org/wiki/Australia_national_rugby_league_team",
+      "firstSeenAt": "2026-12-23T13:42:19.418Z"
     }
   ],
   "recentItems": []

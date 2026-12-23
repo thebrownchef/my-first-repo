@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UCvu362oukLMN1miydXcLxGg",
   "title": "EllieGouldingVEVO",
   "thumb": "https://yt3.ggpht.com/-5vxMoklRmWZ9fxDUqDX5hc2dOAflJcnHcmHxko1SVfLgw5Emdrza5xRKG6pRcmuBrsqSpr1=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Something in the Way You Move",
       "url": "https://en.wikipedia.org/wiki/Something_in_the_Way_You_Move",
       "firstSeenAt": "2026-12-22T13:55:43.276Z"
+    },
+    {
+      "id": "wiki:Army (Ellie Goulding song)",
+      "type": "wikipedia",
+      "label": "Army (Ellie Goulding song)",
+      "url": "https://en.wikipedia.org/wiki/Army_(Ellie_Goulding_song)",
+      "firstSeenAt": "2026-12-23T13:42:21.106Z"
     }
   ],
   "recentItems": []

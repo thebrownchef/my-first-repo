@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UCansLl8T6imFHqOhfXoAHmg",
   "title": "Ace of Base",
   "thumb": "https://yt3.ggpht.com/CCGHInfVb89jH0R5geJ_7DDsAc0WyfcsCNm-9V03kO7240qdn-THmc9uea3BpAgyXxjmt55BXuM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 1,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -36,6 +36,20 @@
       "label": "Linn Berggren",
       "url": "https://en.wikipedia.org/wiki/Linn_Berggren",
       "firstSeenAt": "2026-12-16T17:09:56.707Z"
+    },
+    {
+      "id": "wiki:Wheel of Fortune (Ace of Base song)",
+      "type": "wikipedia",
+      "label": "Wheel of Fortune (Ace of Base song)",
+      "url": "https://en.wikipedia.org/wiki/Wheel_of_Fortune_(Ace_of_Base_song)",
+      "firstSeenAt": "2026-12-23T13:42:19.418Z"
+    },
+    {
+      "id": "wiki:Happy Nation (song)",
+      "type": "wikipedia",
+      "label": "Happy Nation (song)",
+      "url": "https://en.wikipedia.org/wiki/Happy_Nation_(song)",
+      "firstSeenAt": "2026-12-23T13:42:19.418Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UCAxbSZv6UqIFdaf_3R-7F7A",
   "title": "Nine PBS",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kfIxA3lf5zefPlZOofaKqaXX6VNTMkZ6tOZw5AA2BNw-M=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.83,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Beth Bombara",
       "url": "https://en.wikipedia.org/wiki/Beth_Bombara",
       "firstSeenAt": "2026-11-16T15:40:08.293Z"
+    },
+    {
+      "id": "wiki:Fox Theatre (St. Louis)",
+      "type": "wikipedia",
+      "label": "Fox Theatre (St. Louis)",
+      "url": "https://en.wikipedia.org/wiki/Fox_Theatre_(St._Louis)",
+      "firstSeenAt": "2026-12-23T13:42:19.418Z"
     }
   ],
   "recentItems": []

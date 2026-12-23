@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UCsjrSi7xMkKPk4gcLSjFKbA",
   "title": "asapfergVEVO",
   "thumb": "https://yt3.ggpht.com/SaMGk5yG1dUbbq2ML2SsFBM6jQbuAjrBpZUQYpRR358Ii8XPFSNmRjOfTcY6V3W7q9RmJVMa=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Shabba Ranks",
       "url": "https://en.wikipedia.org/wiki/Shabba_Ranks",
       "firstSeenAt": "2026-11-03T14:08:01.516Z"
+    },
+    {
+      "id": "wiki:New Level",
+      "type": "wikipedia",
+      "label": "New Level",
+      "url": "https://en.wikipedia.org/wiki/New_Level",
+      "firstSeenAt": "2026-12-23T13:42:17.548Z"
     }
   ],
   "recentItems": []

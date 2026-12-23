@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UCDsO-0Yo5zpJk575nKXgMVA",
   "title": "RocketJump",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mFUj3y9JNtF4CORA6ZoVOp8ztmh-miQt_axQkl4NXALLc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Video Game High School",
       "url": "https://en.wikipedia.org/wiki/Video_Game_High_School",
       "firstSeenAt": "2026-12-12T22:04:01.378Z"
+    },
+    {
+      "id": "wiki:Act II: The Father of Death",
+      "type": "wikipedia",
+      "label": "Act II: The Father of Death",
+      "url": "https://en.wikipedia.org/wiki/Act_II%3A_The_Father_of_Death",
+      "firstSeenAt": "2026-12-23T13:42:17.548Z"
     }
   ],
   "recentItems": []

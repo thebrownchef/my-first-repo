@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UCA8xMhX1DfxA8UKsfjn9vQg",
   "title": "Domino Recording Co.",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mGqDjNELH3SGFOAKWGSOK6JgyTEwJttA2zcxmA-DrA-w=s88-c-k-c0x00ffffff-no-rj",
-  "score": 15,
-  "distinctSourceCount": 15,
+  "score": 16,
+  "distinctSourceCount": 16,
   "hop": 0,
   "uploadsPerDay": 0.12,
   "sources": [
@@ -113,6 +113,13 @@
       "label": "Franz Ferdinand (band)",
       "url": "https://en.wikipedia.org/wiki/Franz_Ferdinand_(band)",
       "firstSeenAt": "2026-12-21T15:07:18.987Z"
+    },
+    {
+      "id": "wiki:Anna Calvi",
+      "type": "wikipedia",
+      "label": "Anna Calvi",
+      "url": "https://en.wikipedia.org/wiki/Anna_Calvi",
+      "firstSeenAt": "2026-12-23T13:42:17.547Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UCklie6BM0fhFvzWYqQVoCTA",
   "title": "SQUASHTV",
   "thumb": "https://yt3.ggpht.com/wGVd3VftBIq5c6Iyki7MIB9uQEI40rlD-YRiUSooGdekZBLIIpPy7lWuqkZ_qKt2nToqCDs9Hw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 0,
   "uploadsPerDay": 1.87,
   "sources": [
@@ -92,6 +92,20 @@
       "label": "Men's Hong Kong squash Open 2015",
       "url": "https://en.wikipedia.org/wiki/Men's_Hong_Kong_squash_Open_2015",
       "firstSeenAt": "2026-12-20T12:07:26.029Z"
+    },
+    {
+      "id": "wiki:Men's Tournament of Champions 2016",
+      "type": "wikipedia",
+      "label": "Men's Tournament of Champions 2016",
+      "url": "https://en.wikipedia.org/wiki/Men's_Tournament_of_Champions_2016",
+      "firstSeenAt": "2026-12-23T13:42:21.106Z"
+    },
+    {
+      "id": "wiki:Women's Tournament of Champions 2016",
+      "type": "wikipedia",
+      "label": "Women's Tournament of Champions 2016",
+      "url": "https://en.wikipedia.org/wiki/Women's_Tournament_of_Champions_2016",
+      "firstSeenAt": "2026-12-23T13:42:21.106Z"
     }
   ],
   "recentItems": []

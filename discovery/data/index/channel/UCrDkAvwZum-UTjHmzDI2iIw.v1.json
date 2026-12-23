@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UCrDkAvwZum-UTjHmzDI2iIw",
   "title": "officialpsy",
   "thumb": "https://yt3.ggpht.com/kJ8zwS_VhJ0TE-XDumnshGQ86hazfhHjjU4xn80Dc8xmSghA_2xw4OJTHaGreyeoro6q_vcT=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Hangover (Psy song)",
       "url": "https://en.wikipedia.org/wiki/Hangover_(Psy_song)",
       "firstSeenAt": "2026-11-12T15:08:37.042Z"
+    },
+    {
+      "id": "wiki:Daddy (Psy song)",
+      "type": "wikipedia",
+      "label": "Daddy (Psy song)",
+      "url": "https://en.wikipedia.org/wiki/Daddy_(Psy_song)",
+      "firstSeenAt": "2026-12-23T13:42:17.549Z"
     }
   ],
   "recentItems": []

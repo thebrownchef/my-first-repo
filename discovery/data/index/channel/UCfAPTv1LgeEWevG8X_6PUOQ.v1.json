@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UCfAPTv1LgeEWevG8X_6PUOQ",
   "title": "GameXplain",
   "thumb": "https://yt3.ggpht.com/IjefonFm9jWI1yOc6VM0a0HxrWV_6Mq7Z5KrlMli2lGouE2x7ibBUfue2mQbMzLWmssWPckzmsU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 2.08,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Mary Elizabeth McGlynn",
       "url": "https://en.wikipedia.org/wiki/Mary_Elizabeth_McGlynn",
       "firstSeenAt": "2026-12-22T13:55:45.148Z"
+    },
+    {
+      "id": "wiki:Kate Higgins",
+      "type": "wikipedia",
+      "label": "Kate Higgins",
+      "url": "https://en.wikipedia.org/wiki/Kate_Higgins",
+      "firstSeenAt": "2026-12-23T13:42:17.548Z"
     }
   ],
   "recentItems": []

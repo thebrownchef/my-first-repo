@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UC8YgWcDKi1rLbQ1OtrOHeDw",
   "title": "David Bowie",
   "thumb": "https://yt3.ggpht.com/S8HBQAekRCOxvMmZ6a0Kd0bis1HIdmbkmec1b_t-X6fa3ZUJBtF1n_rK274bamaY_i8if1uuy-8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 0.06,
   "sources": [
@@ -43,6 +43,48 @@
       "label": "Lazarus (David Bowie song)",
       "url": "https://en.wikipedia.org/wiki/Lazarus_(David_Bowie_song)",
       "firstSeenAt": "2026-12-22T13:55:45.148Z"
+    },
+    {
+      "id": "wiki:Blackstar (song)",
+      "type": "wikipedia",
+      "label": "Blackstar (song)",
+      "url": "https://en.wikipedia.org/wiki/Blackstar_(song)",
+      "firstSeenAt": "2026-12-23T13:42:17.549Z"
+    },
+    {
+      "id": "wiki:Sue (Or in a Season of Crime)",
+      "type": "wikipedia",
+      "label": "Sue (Or in a Season of Crime)",
+      "url": "https://en.wikipedia.org/wiki/Sue_(Or_in_a_Season_of_Crime)",
+      "firstSeenAt": "2026-12-23T13:42:17.549Z"
+    },
+    {
+      "id": "wiki:Jazzin' for Blue Jean",
+      "type": "wikipedia",
+      "label": "Jazzin' for Blue Jean",
+      "url": "https://en.wikipedia.org/wiki/Jazzin'_for_Blue_Jean",
+      "firstSeenAt": "2026-12-23T13:42:17.549Z"
+    },
+    {
+      "id": "wiki:Where Are We Now?",
+      "type": "wikipedia",
+      "label": "Where Are We Now?",
+      "url": "https://en.wikipedia.org/wiki/Where_Are_We_Now%3F",
+      "firstSeenAt": "2026-12-23T13:42:17.549Z"
+    },
+    {
+      "id": "wiki:Love Is Lost",
+      "type": "wikipedia",
+      "label": "Love Is Lost",
+      "url": "https://en.wikipedia.org/wiki/Love_Is_Lost",
+      "firstSeenAt": "2026-12-23T13:42:17.549Z"
+    },
+    {
+      "id": "wiki:New Killer Star",
+      "type": "wikipedia",
+      "label": "New Killer Star",
+      "url": "https://en.wikipedia.org/wiki/New_Killer_Star",
+      "firstSeenAt": "2026-12-23T13:42:17.549Z"
     }
   ],
   "recentItems": []

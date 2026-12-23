@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UClGTZDyz3CSl92TgDqIr0nw",
   "title": "caltech",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nrc78JSxQwK6kpYzDdmqtFf4OJR-n-9PISGopDSTlH-ME=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.27,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Nanophotonic coherent imager",
       "url": "https://en.wikipedia.org/wiki/Nanophotonic_coherent_imager",
       "firstSeenAt": "2026-12-03T07:09:12.756Z"
+    },
+    {
+      "id": "wiki:Michael E. Brown",
+      "type": "wikipedia",
+      "label": "Michael E. Brown",
+      "url": "https://en.wikipedia.org/wiki/Michael_E._Brown",
+      "firstSeenAt": "2026-12-23T13:42:21.106Z"
     }
   ],
   "recentItems": []

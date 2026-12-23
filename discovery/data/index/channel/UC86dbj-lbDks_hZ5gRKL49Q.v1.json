@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UC86dbj-lbDks_hZ5gRKL49Q",
   "title": "AFP News Agency",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kUhmA2lfpvTaae-mHvsBOGez1u0ZoH-7GIH2tCCfiHAm_e=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 14.53,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "Alexander McCall Smith",
       "url": "https://en.wikipedia.org/wiki/Alexander_McCall_Smith",
       "firstSeenAt": "2026-11-19T15:41:25.824Z"
+    },
+    {
+      "id": "wiki:Malouma",
+      "type": "wikipedia",
+      "label": "Malouma",
+      "url": "https://en.wikipedia.org/wiki/Malouma",
+      "firstSeenAt": "2026-12-23T13:42:19.418Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UCsQ7JTik--ip31NH83Fug2A",
   "title": "Tom Spurlock",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kHtXR_nfE4jf7YAPUCyV63raLeP-0EOk3Tcbaogl1_tXkP=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Doheny State Beach",
       "url": "https://en.wikipedia.org/wiki/Doheny_State_Beach",
       "firstSeenAt": "2026-12-22T13:55:41.592Z"
+    },
+    {
+      "id": "wiki:San Onofre State Beach",
+      "type": "wikipedia",
+      "label": "San Onofre State Beach",
+      "url": "https://en.wikipedia.org/wiki/San_Onofre_State_Beach",
+      "firstSeenAt": "2026-12-23T13:42:21.106Z"
     }
   ],
   "recentItems": []

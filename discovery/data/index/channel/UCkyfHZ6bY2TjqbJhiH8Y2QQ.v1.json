@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UCkyfHZ6bY2TjqbJhiH8Y2QQ",
   "title": "thebrainscoop",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mFIQuAdRC1XELIf_H_v5Yv5fI1un_1Nhz-IHb3cLtgCEQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Hero shrew",
       "url": "https://en.wikipedia.org/wiki/Hero_shrew",
       "firstSeenAt": "2026-12-19T11:58:27.920Z"
+    },
+    {
+      "id": "channel:UChkSPFAHPvHrphVLIqXhxWA",
+      "type": "channel",
+      "label": "TechLaboratories",
+      "url": "https://www.youtube.com/channel/UChkSPFAHPvHrphVLIqXhxWA",
+      "firstSeenAt": "2026-12-23T13:42:38.614Z"
     }
   ],
   "recentItems": []

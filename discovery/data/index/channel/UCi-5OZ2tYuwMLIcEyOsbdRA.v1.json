@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UCi-5OZ2tYuwMLIcEyOsbdRA",
   "title": "Annoying Orange",
   "thumb": "https://yt3.ggpht.com/c4whm_W9iw16OX2UjEsWnAt5k3fhlaZ4LJvUmhYwi7gZNC2ksm3vMr_QFhoWZMExRigm7nDQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 1,
   "uploadsPerDay": 0.41,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Parodies of Harry Potter",
       "url": "https://en.wikipedia.org/wiki/Parodies_of_Harry_Potter",
       "firstSeenAt": "2026-12-04T14:46:33.611Z"
+    },
+    {
+      "id": "channel:UCVJK2AT3ea5RTXNRjX_kz8A",
+      "type": "channel",
+      "label": "Tobuscus",
+      "url": "https://www.youtube.com/channel/UCVJK2AT3ea5RTXNRjX_kz8A",
+      "firstSeenAt": "2026-12-23T13:42:31.001Z"
     }
   ],
   "recentItems": []

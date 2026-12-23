@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UCLCUbvRrQnApZldY6CTquTA",
   "title": "Studio 10",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l63-IusEJyHN18Q2MIAnl5Bn-025fvvbAObs97_4PMAT4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 1.88,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Iggy Azalea videography",
       "url": "https://en.wikipedia.org/wiki/Iggy_Azalea_videography",
       "firstSeenAt": "2026-12-19T11:58:23.145Z"
+    },
+    {
+      "id": "wiki:David Suchet",
+      "type": "wikipedia",
+      "label": "David Suchet",
+      "url": "https://en.wikipedia.org/wiki/David_Suchet",
+      "firstSeenAt": "2026-12-23T13:42:17.548Z"
     }
   ],
   "recentItems": []

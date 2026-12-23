@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UC6DP6pqWODROdEU7c2y0efQ",
   "title": "pianopera",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_n9PLANSDhpFbmr84KAdQZx8Ri2fYUAnfry1wddV6XWGRs=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 1,
   "uploadsPerDay": 0.2,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "incontrario motu",
       "url": "https://www.youtube.com/channel/UCJ-YjzpJxteFS5-TUoBIWYQ",
       "firstSeenAt": "2026-12-08T18:16:30.108Z"
+    },
+    {
+      "id": "wiki:Bartlett and Robertson",
+      "type": "wikipedia",
+      "label": "Bartlett and Robertson",
+      "url": "https://en.wikipedia.org/wiki/Bartlett_and_Robertson",
+      "firstSeenAt": "2026-12-23T13:42:21.105Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UCQXHTFnQYFTqN0MqmNh9EIA",
   "title": "BBC World Service",
   "thumb": "https://yt3.ggpht.com/Afb4PbWI_vJV8XegqKWd6a98foRDeuUXkJDKXOAD3xELpEjtcCg9uNI9Wety63B5cUaF4GfCAxA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 1.21,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "BBC Ideas",
       "url": "https://www.youtube.com/channel/UCDYT9mM3L_ByrPYMyl0MGGg",
       "firstSeenAt": "2026-09-25T11:48:19.369Z"
+    },
+    {
+      "id": "channel:UC6o-wWU-v2ClFMwougmK7dA",
+      "type": "channel",
+      "label": "BBC Politics",
+      "url": "https://www.youtube.com/channel/UC6o-wWU-v2ClFMwougmK7dA",
+      "firstSeenAt": "2026-12-23T13:42:30.046Z"
     }
   ],
   "recentItems": []

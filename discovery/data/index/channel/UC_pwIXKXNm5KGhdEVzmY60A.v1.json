@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UC_pwIXKXNm5KGhdEVzmY60A",
   "title": "STONE MUSIC",
   "thumb": "https://yt3.ggpht.com/zSffq8rm458GQ4M59e82ORKqtLaYSgJJO3srCDJkkY7y3QCR8U_F2dszJpY-VQlA9-CXDsgzaA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 2.62,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "Roy Kim discography",
       "url": "https://en.wikipedia.org/wiki/Roy_Kim_discography",
       "firstSeenAt": "2026-12-20T12:07:28.787Z"
+    },
+    {
+      "id": "wiki:Sung Hoon (actor)",
+      "type": "wikipedia",
+      "label": "Sung Hoon (actor)",
+      "url": "https://en.wikipedia.org/wiki/Sung_Hoon_(actor)",
+      "firstSeenAt": "2026-12-23T13:42:21.106Z"
     }
   ],
   "recentItems": []

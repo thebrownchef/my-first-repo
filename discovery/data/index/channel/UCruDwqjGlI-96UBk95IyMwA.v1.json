@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UCruDwqjGlI-96UBk95IyMwA",
   "title": "University of Minnesota",
   "thumb": "https://yt3.ggpht.com/WENBy9y3KtLqLAlLGDcDBzHbr_KxhgVatQ6OeOrJ3l-QOfqnPdC9NBKIfcewwtXecwu4SbS-tw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.15,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Network Science Based Basketball Analytics",
       "url": "https://en.wikipedia.org/wiki/Network_Science_Based_Basketball_Analytics",
       "firstSeenAt": "2026-11-10T14:49:46.638Z"
+    },
+    {
+      "id": "wiki:Science & Entertainment Exchange",
+      "type": "wikipedia",
+      "label": "Science & Entertainment Exchange",
+      "url": "https://en.wikipedia.org/wiki/Science_%26_Entertainment_Exchange",
+      "firstSeenAt": "2026-12-23T13:42:19.418Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:56:48.301Z",
+  "generatedAt": "2026-12-23T13:43:26.604Z",
   "id": "UC_LfW1R3B0of9qOw1uI-QNQ",
   "title": "The 1975",
   "thumb": "https://yt3.ggpht.com/BCXXwF_qrPJvCzNhUzD18Afc2xAZT5alxhvnyg0pvO8JY1xyd3FdGL31quPbWGMt37TrjKTosw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "The City (song)",
       "url": "https://en.wikipedia.org/wiki/The_City_(song)",
       "firstSeenAt": "2026-10-23T11:34:38.868Z"
+    },
+    {
+      "id": "wiki:The 1975 discography",
+      "type": "wikipedia",
+      "label": "The 1975 discography",
+      "url": "https://en.wikipedia.org/wiki/The_1975_discography",
+      "firstSeenAt": "2026-12-23T13:42:21.106Z"
     }
   ],
   "recentItems": []
