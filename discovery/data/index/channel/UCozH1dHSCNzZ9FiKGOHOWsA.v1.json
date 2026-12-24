@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCozH1dHSCNzZ9FiKGOHOWsA",
   "title": "Kappa TV",
   "thumb": "https://yt3.ggpht.com/LiypNGD1uy_APDj0WCjcyffOzE03tbzsOzEz0F72beFS_3CFkobG8JS4iU7FO30tdJoVE_1t=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 2.7,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Rahul Raj",
       "url": "https://en.wikipedia.org/wiki/Rahul_Raj",
       "firstSeenAt": "2026-12-04T14:46:30.975Z"
+    },
+    {
+      "id": "wiki:John P. Varkey",
+      "type": "wikipedia",
+      "label": "John P. Varkey",
+      "url": "https://en.wikipedia.org/wiki/John_P._Varkey",
+      "firstSeenAt": "2026-12-24T13:46:56.917Z"
     }
   ],
   "recentItems": []

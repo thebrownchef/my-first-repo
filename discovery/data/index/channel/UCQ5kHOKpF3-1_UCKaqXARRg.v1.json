@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCQ5kHOKpF3-1_UCKaqXARRg",
   "title": "OneRepublicVEVO",
   "thumb": "https://yt3.ggpht.com/WreNpfmfoL90x5CpxIppz6bG-O4-71yTWdAW_lFAjTRFIoqWek_sfMZ14i0JAY2sStjhCKvtcA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Something I Need",
       "url": "https://en.wikipedia.org/wiki/Something_I_Need",
       "firstSeenAt": "2026-11-27T16:35:52.950Z"
+    },
+    {
+      "id": "wiki:Counting Stars",
+      "type": "wikipedia",
+      "label": "Counting Stars",
+      "url": "https://en.wikipedia.org/wiki/Counting_Stars",
+      "firstSeenAt": "2026-12-24T13:47:00.192Z"
     }
   ],
   "recentItems": []

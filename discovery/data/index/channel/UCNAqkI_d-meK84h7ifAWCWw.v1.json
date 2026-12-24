@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCNAqkI_d-meK84h7ifAWCWw",
   "title": "zellco321",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_m8o8d50b7F5GgSxAtEnZKEEOCkagJ_K3zZHvjSvq6Q3A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.21,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Brewster H. Shaw",
       "url": "https://en.wikipedia.org/wiki/Brewster_H._Shaw",
       "firstSeenAt": "2026-11-19T15:41:29.093Z"
+    },
+    {
+      "id": "wiki:List of attacks related to secondary schools (before 2000)",
+      "type": "wikipedia",
+      "label": "List of attacks related to secondary schools (before 2000)",
+      "url": "https://en.wikipedia.org/wiki/List_of_attacks_related_to_secondary_schools_(before_2000)",
+      "firstSeenAt": "2026-12-24T13:46:58.573Z"
     }
   ],
   "recentItems": []

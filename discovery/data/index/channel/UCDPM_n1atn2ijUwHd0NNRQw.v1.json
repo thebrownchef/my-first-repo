@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCDPM_n1atn2ijUwHd0NNRQw",
   "title": "Coldplay",
   "thumb": "https://yt3.ggpht.com/vWWn3HO1emNl2iGb08UuY4q_OtqXwUUWJMjMDr6bBPpuCBoWg-dE_Gu-yoMQNrBqb2gMzA3wLQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 23,
-  "distinctSourceCount": 23,
+  "score": 25,
+  "distinctSourceCount": 25,
   "hop": 2,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -169,6 +169,20 @@
       "label": "A Head Full of Dreams",
       "url": "https://en.wikipedia.org/wiki/A_Head_Full_of_Dreams",
       "firstSeenAt": "2026-12-21T15:07:16.925Z"
+    },
+    {
+      "id": "wiki:Viva la Vida",
+      "type": "wikipedia",
+      "label": "Viva la Vida",
+      "url": "https://en.wikipedia.org/wiki/Viva_la_Vida",
+      "firstSeenAt": "2026-12-24T13:46:58.573Z"
+    },
+    {
+      "id": "wiki:Hymn for the Weekend",
+      "type": "wikipedia",
+      "label": "Hymn for the Weekend",
+      "url": "https://en.wikipedia.org/wiki/Hymn_for_the_Weekend",
+      "firstSeenAt": "2026-12-24T13:46:58.575Z"
     }
   ],
   "recentItems": [

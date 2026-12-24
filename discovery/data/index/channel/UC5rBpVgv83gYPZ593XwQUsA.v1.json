@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UC5rBpVgv83gYPZ593XwQUsA",
   "title": "The Drive",
   "thumb": "https://yt3.ggpht.com/4EowPQN58fNkpmdGuMI7uysVvFVXvmZ8hWqta5vBxbsLqbv_8vklRKDDhRAv-WeIvmT8EQHNpQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Chris Harris (journalist)",
       "url": "https://en.wikipedia.org/wiki/Chris_Harris_(journalist)",
       "firstSeenAt": "2026-12-20T12:07:26.782Z"
+    },
+    {
+      "id": "wiki:Talladega Nights: The Ballad of Ricky Bobby",
+      "type": "wikipedia",
+      "label": "Talladega Nights: The Ballad of Ricky Bobby",
+      "url": "https://en.wikipedia.org/wiki/Talladega_Nights%3A_The_Ballad_of_Ricky_Bobby",
+      "firstSeenAt": "2026-12-24T13:46:56.918Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCn6UMS98Ox-B3jkSWlweJ2w",
   "title": "SBS Sport ",
   "thumb": "https://yt3.ggpht.com/HvUbYK8HIwQCRcKCmNpWFPUyDPy5hAHvSk0NtLCqGvcP3Q-nKNpWx6jB7aotn3p7HH8JKDXeiA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 2,
   "uploadsPerDay": 0.73,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "SBS News",
       "url": "https://www.youtube.com/channel/UCuuTCooIMbBFHNbPcSS70uw",
       "firstSeenAt": "2026-09-21T12:44:45.319Z"
+    },
+    {
+      "id": "wiki:Laura Dundovic",
+      "type": "wikipedia",
+      "label": "Laura Dundovic",
+      "url": "https://en.wikipedia.org/wiki/Laura_Dundovic",
+      "firstSeenAt": "2026-12-24T13:46:58.574Z"
     }
   ],
   "recentItems": []

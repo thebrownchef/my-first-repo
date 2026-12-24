@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCTxUwcJJWYy63YgJbJXRF7g",
   "title": "Juicy J",
   "thumb": "https://yt3.ggpht.com/I9FcShgkaTQQa-djea_kxoENzfR4QiAtyhhWHkR6wz2ZFeRx1wBGOM5SUsAaNq_udHZ8BZsSeg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Coke Boys (mixtape)",
       "url": "https://en.wikipedia.org/wiki/Coke_Boys_(mixtape)",
       "firstSeenAt": "2026-12-22T13:55:41.593Z"
+    },
+    {
+      "id": "wiki:Cocaine Mafia",
+      "type": "wikipedia",
+      "label": "Cocaine Mafia",
+      "url": "https://en.wikipedia.org/wiki/Cocaine_Mafia",
+      "firstSeenAt": "2026-12-24T13:46:56.918Z"
     }
   ],
   "recentItems": []

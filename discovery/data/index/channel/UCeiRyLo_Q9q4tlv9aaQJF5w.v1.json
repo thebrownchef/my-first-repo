@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCeiRyLo_Q9q4tlv9aaQJF5w",
   "title": "The National",
   "thumb": "https://yt3.ggpht.com/Hp6ttOMVzwkcH9lmOl11RZRJXPr88qqgjm9HAHUkfzYnXBSMkzpM8HzyjG-hvX-mtx9BXEQt=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 1,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "The National (band)",
       "url": "https://en.wikipedia.org/wiki/The_National_(band)",
       "firstSeenAt": "2026-12-02T02:16:56.642Z"
+    },
+    {
+      "id": "channel:UCxHXsPbhkjQHc6ECDlYsuVg",
+      "type": "channel",
+      "label": "Frightened Rabbit",
+      "url": "https://www.youtube.com/channel/UCxHXsPbhkjQHc6ECDlYsuVg",
+      "firstSeenAt": "2026-12-24T13:47:15.715Z"
     }
   ],
   "recentItems": []

@@ -2,18 +2,15 @@
   "schemaVersion": 1,
   "cursors": {
     "youtube.com": {
-      "eucontinue": "175473492",
+      "eucontinue": "177354441",
       "continue": "-||"
     },
     "youtu.be": null,
     "www.youtube.com": {
-      "eucontinue": "180926396",
+      "eucontinue": "182953517",
       "continue": "-||"
     },
-    "m.youtube.com": {
-      "eucontinue": "1148171805",
-      "continue": "-||"
-    }
+    "m.youtube.com": null
   },
   "_comment": "Per-query MediaWiki exturlusage continuation state, keyed by query string (e.g. 'youtube.com'). Populated automatically by the ingestion job. When a query's corpus is exhausted, its cursor is cleared so the next run starts that query over from the beginning."
 }

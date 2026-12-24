@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCSrZ3UV4jOidv8ppoVuvW9Q",
   "title": "euronews",
   "thumb": "https://yt3.ggpht.com/8MyE7rxMBfLZOpYkJVJFm1C8I9jxbceBbOJS9OhrepZMVGxGV-OEJU-UdLOew_qR_l-knETWeu4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 16.26,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Defence Force of Haiti",
       "url": "https://en.wikipedia.org/wiki/Defence_Force_of_Haiti",
       "firstSeenAt": "2026-12-13T21:27:03.522Z"
+    },
+    {
+      "id": "wiki:2013 Oznobishino bus crash",
+      "type": "wikipedia",
+      "label": "2013 Oznobishino bus crash",
+      "url": "https://en.wikipedia.org/wiki/2013_Oznobishino_bus_crash",
+      "firstSeenAt": "2026-12-24T13:46:56.919Z"
     }
   ],
   "recentItems": []

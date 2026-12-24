@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCA5SLTAVA6unn1M-6lbo1NA",
   "title": "Square Enix",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lTky3pKTXEygNmeF-ftLihUXTMtpDt4tUmMweRlvN1qvE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.32,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "SQEXPresents",
       "url": "https://www.youtube.com/channel/UCjaudkQ1noQT4eaWlYbeO8Q",
       "firstSeenAt": "2026-09-20T11:20:17.721Z"
+    },
+    {
+      "id": "wiki:Ayumi Ito",
+      "type": "wikipedia",
+      "label": "Ayumi Ito",
+      "url": "https://en.wikipedia.org/wiki/Ayumi_Ito",
+      "firstSeenAt": "2026-12-24T13:47:05.075Z"
     }
   ],
   "recentItems": []

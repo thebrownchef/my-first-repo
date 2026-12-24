@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCHLuN_JL66bD8fdJWmQ-gNw",
   "title": "tinyBuildGAMES",
   "thumb": "https://yt3.ggpht.com/86uEwl_mwz7IWr1W0zhGfHOTbC5Pz4dRYFyb8D_uYl3W-cPkFkmflTUmVaVDZOiPfJ9jOUEl1A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.27,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Hello Neighbor",
       "url": "https://en.wikipedia.org/wiki/Hello_Neighbor",
       "firstSeenAt": "2026-09-06T10:53:22.168Z"
+    },
+    {
+      "id": "wiki:Hello Neighbor (franchise)",
+      "type": "wikipedia",
+      "label": "Hello Neighbor (franchise)",
+      "url": "https://en.wikipedia.org/wiki/Hello_Neighbor_(franchise)",
+      "firstSeenAt": "2026-12-24T13:47:05.075Z"
     }
   ],
   "recentItems": []

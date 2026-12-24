@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UC_TVqp_SyG6j5hG-xVRy95A",
   "title": "Skrillex",
   "thumb": "https://yt3.ggpht.com/oFk7ugmFloQvjIEREi2vsuRuTF30L4Z28t4X7kfAXJFjQsgeRnzJVfQlBmgcWVPB4WJPXiNRtw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Recess (song)",
       "url": "https://en.wikipedia.org/wiki/Recess_(song)",
       "firstSeenAt": "2026-11-15T13:53:33.394Z"
+    },
+    {
+      "id": "wiki:Skrillex discography",
+      "type": "wikipedia",
+      "label": "Skrillex discography",
+      "url": "https://en.wikipedia.org/wiki/Skrillex_discography",
+      "firstSeenAt": "2026-12-24T13:46:58.574Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCe-4xQosMQGkIA8mT4sR98Q",
   "title": "CNN Business",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lbAr11-PkQeAeCCtvxOu-IutugrkdHAMS2X8uoSGuheF2B=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 1.68,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "John J. Mack",
       "url": "https://en.wikipedia.org/wiki/John_J._Mack",
       "firstSeenAt": "2026-12-18T12:38:39.436Z"
+    },
+    {
+      "id": "wiki:Toroidion",
+      "type": "wikipedia",
+      "label": "Toroidion",
+      "url": "https://en.wikipedia.org/wiki/Toroidion",
+      "firstSeenAt": "2026-12-24T13:46:58.575Z"
     }
   ],
   "recentItems": []

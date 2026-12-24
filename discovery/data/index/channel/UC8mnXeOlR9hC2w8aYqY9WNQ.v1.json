@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UC8mnXeOlR9hC2w8aYqY9WNQ",
   "title": "Loudwire",
   "thumb": "https://yt3.ggpht.com/0JXycQPdYxRw39oNUgmCAHS6-0of4Owg5XCzDcGqHgwuDDic6LvAjwEjA1m-ZkFxCCkjVWizLA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 0.74,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "Dizzy Reed",
       "url": "https://en.wikipedia.org/wiki/Dizzy_Reed",
       "firstSeenAt": "2026-12-23T13:42:17.548Z"
+    },
+    {
+      "id": "wiki:Cristina Scabbia",
+      "type": "wikipedia",
+      "label": "Cristina Scabbia",
+      "url": "https://en.wikipedia.org/wiki/Cristina_Scabbia",
+      "firstSeenAt": "2026-12-24T13:46:58.574Z"
     }
   ],
   "recentItems": []

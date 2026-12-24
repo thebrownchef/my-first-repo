@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCK5X3f0fxO4YnVKVZP8p6hg",
   "title": "Alicia Keys",
   "thumb": "https://yt3.ggpht.com/hBij2VnyqjzTh-C1bd_i0HeRluNYJdfnV8T6ZqpBxm6FwAPAg8lhSKkWY_eb8UNjkCBWXxJcJQc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "We Gotta Pray",
       "url": "https://en.wikipedia.org/wiki/We_Gotta_Pray",
       "firstSeenAt": "2026-11-26T16:50:47.285Z"
+    },
+    {
+      "id": "wiki:If I Ain't Got You",
+      "type": "wikipedia",
+      "label": "If I Ain't Got You",
+      "url": "https://en.wikipedia.org/wiki/If_I_Ain't_Got_You",
+      "firstSeenAt": "2026-12-24T13:47:05.075Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCawNWlihdgaycQpO3zi-jYg",
   "title": "Israel Defense Forces",
   "thumb": "https://yt3.ggpht.com/N213Qz0nmgEBNNWzbFNUp8BFC7C-N4Tc1TGgODnKr35Vq8hbePwMU7uxHRft3Guhzm8ABVv5JA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 0.39,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "IsraeliPM",
       "url": "https://www.youtube.com/channel/UC4XJnRPZjXhgvVMhXKNSJvQ",
       "firstSeenAt": "2026-12-16T02:16:41.356Z"
+    },
+    {
+      "id": "wiki:Israeli Combat Engineering Corps",
+      "type": "wikipedia",
+      "label": "Israeli Combat Engineering Corps",
+      "url": "https://en.wikipedia.org/wiki/Israeli_Combat_Engineering_Corps",
+      "firstSeenAt": "2026-12-24T13:46:56.918Z"
     }
   ],
   "recentItems": []

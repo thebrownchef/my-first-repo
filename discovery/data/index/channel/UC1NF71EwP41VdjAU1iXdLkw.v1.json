@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UC1NF71EwP41VdjAU1iXdLkw",
   "title": "Narendra Modi",
   "thumb": "https://yt3.ggpht.com/UkHAndHfP8kM_G0-rYjIi882mFD-337fI2tDpN1uFasFjFKllur19MGtkCbnRZ-YNE8F_LKjeg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 5.15,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "National Assembly (Afghanistan)",
       "url": "https://en.wikipedia.org/wiki/National_Assembly_(Afghanistan)",
       "firstSeenAt": "2026-12-22T13:55:43.276Z"
+    },
+    {
+      "id": "wiki:Cho Ramaswamy",
+      "type": "wikipedia",
+      "label": "Cho Ramaswamy",
+      "url": "https://en.wikipedia.org/wiki/Cho_Ramaswamy",
+      "firstSeenAt": "2026-12-24T13:46:56.918Z"
     }
   ],
   "recentItems": []

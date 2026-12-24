@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCPTZWC3WPdtBbKk1_qlXcUw",
   "title": "Emory University",
   "thumb": "https://yt3.ggpht.com/J-COMCZI0AzYjckjUkhophlmilN5J99bg1BGZpJ_xDITaCEwwOWuQD7DMIobpd6db9YaZkZcPA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.21,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Emory University",
       "url": "https://en.wikipedia.org/wiki/Emory_University",
       "firstSeenAt": "2026-12-13T21:27:03.522Z"
+    },
+    {
+      "id": "wiki:Rita Dove",
+      "type": "wikipedia",
+      "label": "Rita Dove",
+      "url": "https://en.wikipedia.org/wiki/Rita_Dove",
+      "firstSeenAt": "2026-12-24T13:47:00.192Z"
     }
   ],
   "recentItems": []

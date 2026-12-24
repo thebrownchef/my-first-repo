@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UC83jt4dlz1Gjl58fzQrrKZg",
   "title": "CNA",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_n00DzE39o-4IFJ07IP3gG__TMqKxXXbwYaARinwTXTDFM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 7.77,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Glory of Love (Peter Cetera song)",
       "url": "https://en.wikipedia.org/wiki/Glory_of_Love_(Peter_Cetera_song)",
       "firstSeenAt": "2026-12-07T19:10:53.026Z"
+    },
+    {
+      "id": "wiki:Peter Cetera",
+      "type": "wikipedia",
+      "label": "Peter Cetera",
+      "url": "https://en.wikipedia.org/wiki/Peter_Cetera",
+      "firstSeenAt": "2026-12-24T13:46:58.574Z"
     }
   ],
   "recentItems": []

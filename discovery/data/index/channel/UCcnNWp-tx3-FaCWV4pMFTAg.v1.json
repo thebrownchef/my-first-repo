@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCcnNWp-tx3-FaCWV4pMFTAg",
   "title": "The Zero Hour with RJ Eskow",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kcqCtVVECHiDagjrvTb6hp8E7tdPkIjED98Dn-ehY-IA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.86,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "The Point with Ana Kasparian",
       "url": "https://www.youtube.com/channel/UCvb-DqrtgHRX-hPypnjfkdw",
       "firstSeenAt": "2026-12-06T15:36:49.470Z"
+    },
+    {
+      "id": "wiki:Joe Romm",
+      "type": "wikipedia",
+      "label": "Joe Romm",
+      "url": "https://en.wikipedia.org/wiki/Joe_Romm",
+      "firstSeenAt": "2026-12-24T13:46:58.574Z"
     }
   ],
   "recentItems": []

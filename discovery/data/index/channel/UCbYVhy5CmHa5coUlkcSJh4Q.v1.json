@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCbYVhy5CmHa5coUlkcSJh4Q",
   "title": "Wigan Rugby League Old Matches",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kQPEL7QCpxh3RDnA7AMaU7nZTI_Pea3nxfKoGhOeY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Australia national rugby league team",
       "url": "https://en.wikipedia.org/wiki/Australia_national_rugby_league_team",
       "firstSeenAt": "2026-12-23T13:42:19.418Z"
+    },
+    {
+      "id": "wiki:1972 Rugby League World Cup final",
+      "type": "wikipedia",
+      "label": "1972 Rugby League World Cup final",
+      "url": "https://en.wikipedia.org/wiki/1972_Rugby_League_World_Cup_final",
+      "firstSeenAt": "2026-12-24T13:46:58.574Z"
     }
   ],
   "recentItems": []

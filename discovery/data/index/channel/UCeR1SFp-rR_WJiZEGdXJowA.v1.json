@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCeR1SFp-rR_WJiZEGdXJowA",
   "title": "indiavideodotorg",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mLrjIFUJmPXi8QOyo8klpVRRQW-_7nJzMmiPQcWBztEw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
-  "uploadsPerDay": 1.11,
+  "uploadsPerDay": 1.1,
   "sources": [
     {
       "id": "wiki:Kalamandalam Sivan Namboodiri",
@@ -22,6 +22,13 @@
       "label": "Gadul Singh Lama",
       "url": "https://en.wikipedia.org/wiki/Gadul_Singh_Lama",
       "firstSeenAt": "2026-12-19T11:58:27.920Z"
+    },
+    {
+      "id": "wiki:Invis",
+      "type": "wikipedia",
+      "label": "Invis",
+      "url": "https://en.wikipedia.org/wiki/Invis",
+      "firstSeenAt": "2026-12-24T13:46:55.356Z"
     }
   ],
   "recentItems": []

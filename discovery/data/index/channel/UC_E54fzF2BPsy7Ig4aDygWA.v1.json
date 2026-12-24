@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UC_E54fzF2BPsy7Ig4aDygWA",
   "title": "RelapseRecords",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lGU6agOWqpcieZw-aokIyvlSBSkSaMT3i_4ByEwZFj17Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.29,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Angband",
       "url": "https://www.youtube.com/channel/UCXlESqAt8ZLXkq88nA6o75A",
       "firstSeenAt": "2026-11-10T14:50:00.110Z"
+    },
+    {
+      "id": "wiki:Gensho (album)",
+      "type": "wikipedia",
+      "label": "Gensho (album)",
+      "url": "https://en.wikipedia.org/wiki/Gensho_(album)",
+      "firstSeenAt": "2026-12-24T13:46:58.574Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCsVcseUYbYjldc-XgcsiEbg",
   "title": "Billboard",
   "thumb": "https://yt3.ggpht.com/1XHRrQzHhh1wqc_O1fCKOz60axnwpoLiVa3CtsHsuMVY593bkTfuLirdh7ew4AJV-fRwTSUYAQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 2.02,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "I Am JoJo Tour",
       "url": "https://en.wikipedia.org/wiki/I_Am_JoJo_Tour",
       "firstSeenAt": "2026-12-16T17:09:56.706Z"
+    },
+    {
+      "id": "wiki:The A Team (Ed Sheeran song)",
+      "type": "wikipedia",
+      "label": "The A Team (Ed Sheeran song)",
+      "url": "https://en.wikipedia.org/wiki/The_A_Team_(Ed_Sheeran_song)",
+      "firstSeenAt": "2026-12-24T13:46:56.917Z"
     }
   ],
   "recentItems": []

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCdGkmb5zEDXnPSmQlV43t0Q",
   "title": "JamesRandiFoundation",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nFDIKS_qt0LLkfBF5TQxDUdDkyHFN8pbYPv3H6d-ddXg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
-  "hop": 1,
+  "score": 7,
+  "distinctSourceCount": 7,
+  "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
     {
@@ -50,6 +50,13 @@
       "label": "Scott Lilienfeld",
       "url": "https://en.wikipedia.org/wiki/Scott_Lilienfeld",
       "firstSeenAt": "2026-12-11T23:23:01.096Z"
+    },
+    {
+      "id": "wiki:James Randi Educational Foundation",
+      "type": "wikipedia",
+      "label": "James Randi Educational Foundation",
+      "url": "https://en.wikipedia.org/wiki/James_Randi_Educational_Foundation",
+      "firstSeenAt": "2026-12-24T13:46:57.276Z"
     }
   ],
   "recentItems": []

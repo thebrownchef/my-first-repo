@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCmaflrfppKNfq8uuZVZZxQg",
   "title": "Victoria and Albert Museum",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nisXnAYr3LknNzbWUkmKGrL0CL3_LlB5fSX5sENy8yLIY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.12,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Karen Burns (academic)",
       "url": "https://en.wikipedia.org/wiki/Karen_Burns_(academic)",
       "firstSeenAt": "2026-12-16T02:16:16.279Z"
+    },
+    {
+      "id": "wiki:Meissen Fountain",
+      "type": "wikipedia",
+      "label": "Meissen Fountain",
+      "url": "https://en.wikipedia.org/wiki/Meissen_Fountain",
+      "firstSeenAt": "2026-12-24T13:46:58.574Z"
     }
   ],
   "recentItems": []

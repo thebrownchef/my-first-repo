@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCKxRARSpahF1Mt-2vbPug-g",
   "title": "The Signal Path",
   "thumb": "https://yt3.ggpht.com/Px_Rr3vOJwRW_HPSBs0TImCE-muTKw-POdC1n4nbr1NcM-GVCbQN157WYCmPwcdz-vZVVXBHzz0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.06,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "EEVblog",
       "url": "https://www.youtube.com/channel/UC2DjFE7Xf11URZqWBigcVOQ",
       "firstSeenAt": "2026-11-10T14:50:05.199Z"
+    },
+    {
+      "id": "wiki:Source measure unit",
+      "type": "wikipedia",
+      "label": "Source measure unit",
+      "url": "https://en.wikipedia.org/wiki/Source_measure_unit",
+      "firstSeenAt": "2026-12-24T13:47:00.192Z"
     }
   ],
   "recentItems": []

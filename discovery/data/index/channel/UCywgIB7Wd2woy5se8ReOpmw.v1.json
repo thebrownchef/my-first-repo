@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCywgIB7Wd2woy5se8ReOpmw",
   "title": "Mad Decent",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lsAcvlaXcUvtDpS7eAOOFWhkNBk51RJkesjJoA8Nzs2aQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.21,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Doctor Pepper (song)",
       "url": "https://en.wikipedia.org/wiki/Doctor_Pepper_(song)",
       "firstSeenAt": "2026-12-08T18:16:14.050Z"
+    },
+    {
+      "id": "wiki:Be Right There",
+      "type": "wikipedia",
+      "label": "Be Right There",
+      "url": "https://en.wikipedia.org/wiki/Be_Right_There",
+      "firstSeenAt": "2026-12-24T13:46:58.574Z"
     }
   ],
   "recentItems": []

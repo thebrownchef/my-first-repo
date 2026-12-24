@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCoxcjq-8xIDTYp3uz647V5A",
   "title": "Numberphile",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nmbQSAGKk1OZCBBf_sPJqLoFfYOVDWRDzALocBjGQtHeI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 28,
-  "distinctSourceCount": 28,
+  "score": 29,
+  "distinctSourceCount": 29,
   "hop": 0,
   "uploadsPerDay": 0.15,
   "sources": [
@@ -204,6 +204,13 @@
       "label": "TechLaboratories",
       "url": "https://www.youtube.com/channel/UChkSPFAHPvHrphVLIqXhxWA",
       "firstSeenAt": "2026-12-23T13:42:38.614Z"
+    },
+    {
+      "id": "wiki:Euler line",
+      "type": "wikipedia",
+      "label": "Euler line",
+      "url": "https://en.wikipedia.org/wiki/Euler_line",
+      "firstSeenAt": "2026-12-24T13:47:00.192Z"
     }
   ],
   "recentItems": [

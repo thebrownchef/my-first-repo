@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCkp0Tc7ll67bChomTyB1ezQ",
   "title": "Om TV",
   "thumb": "https://yt3.ggpht.com/96YAMq4aSvaYr8nUsOmyOoTRSOmrfkbbdESFW17YeiHHluV-NnNgN392uI3kaySf8K5vYm-M8z0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 3.92,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "aspellaris",
       "url": "https://www.youtube.com/channel/UCANbyTtNKIeZX2peB3_Rtng",
       "firstSeenAt": "2026-09-23T11:32:26.939Z"
+    },
+    {
+      "id": "wiki:Filip Konowal",
+      "type": "wikipedia",
+      "label": "Filip Konowal",
+      "url": "https://en.wikipedia.org/wiki/Filip_Konowal",
+      "firstSeenAt": "2026-12-24T13:47:00.192Z"
     }
   ],
   "recentItems": []

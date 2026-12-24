@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UC-KTRBl9_6AX10-Y7IKwKdw",
   "title": "Official Arctic Monkeys",
   "thumb": "https://yt3.ggpht.com/LwqWjGUFrrBLB45N0FdHOuOqY0i223YqVds0tkQkk8dSJccj0L2uWJjbx1kxOJY47eUqP0Gx=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 1,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -43,6 +43,20 @@
       "label": "R U Mine?",
       "url": "https://en.wikipedia.org/wiki/R_U_Mine%3F",
       "firstSeenAt": "2026-11-04T14:28:05.801Z"
+    },
+    {
+      "id": "wiki:Do I Wanna Know?",
+      "type": "wikipedia",
+      "label": "Do I Wanna Know?",
+      "url": "https://en.wikipedia.org/wiki/Do_I_Wanna_Know%3F",
+      "firstSeenAt": "2026-12-24T13:46:58.575Z"
+    },
+    {
+      "id": "channel:UClHUXqMkQj5omWjFfjapNVg",
+      "type": "channel",
+      "label": "doublesixrecords",
+      "url": "https://www.youtube.com/channel/UClHUXqMkQj5omWjFfjapNVg",
+      "firstSeenAt": "2026-12-24T13:47:15.899Z"
     }
   ],
   "recentItems": []

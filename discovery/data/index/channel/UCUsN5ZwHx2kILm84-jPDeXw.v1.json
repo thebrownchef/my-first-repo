@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCUsN5ZwHx2kILm84-jPDeXw",
   "title": "Comedy Central",
   "thumb": "https://yt3.ggpht.com/kENjxM3Q5B0rgBE2kTPlzRYpbT8xc7gMYuhQRz7NVz6B-O9pTndDZt8UhOneZAOBjFInk-XbAw4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 20,
-  "distinctSourceCount": 20,
+  "score": 21,
+  "distinctSourceCount": 21,
   "hop": 0,
   "uploadsPerDay": 0.9,
   "sources": [
@@ -148,9 +148,34 @@
       "label": "The Oh, Hello Show",
       "url": "https://en.wikipedia.org/wiki/The_Oh%2C_Hello_Show",
       "firstSeenAt": "2026-12-06T15:36:26.561Z"
+    },
+    {
+      "id": "wiki:Nic Case",
+      "type": "wikipedia",
+      "label": "Nic Case",
+      "url": "https://en.wikipedia.org/wiki/Nic_Case",
+      "firstSeenAt": "2026-12-24T13:46:58.574Z"
     }
   ],
   "recentItems": [
+    {
+      "id": "ppuXncM0xMQ",
+      "title": "It's family dinner szn. #Detroiters",
+      "publishedAt": "2026-12-23T20:00:25Z",
+      "durationSec": 61,
+      "thumb": "https://i.ytimg.com/vi/ppuXncM0xMQ/mqdefault.jpg",
+      "description": "",
+      "chapters": []
+    },
+    {
+      "id": "BSz3DeEf5IA",
+      "title": "#AngryBirds3 is in theaters today!",
+      "publishedAt": "2026-12-23T15:34:13Z",
+      "durationSec": 142,
+      "thumb": "https://i.ytimg.com/vi/BSz3DeEf5IA/mqdefault.jpg",
+      "description": "Ranking birds with Sam Richardson, Rachel Bloom, Adam Waheed, Anthony Padilla and Ian Hecox.",
+      "chapters": []
+    },
     {
       "id": "fl7-am7YAaA",
       "title": "Just trying to get some nachos. #BeavisandButtHead",
@@ -167,15 +192,6 @@
       "durationSec": 118,
       "thumb": "https://i.ytimg.com/vi/4HnEi748gs8/mqdefault.jpg",
       "description": "",
-      "chapters": []
-    },
-    {
-      "id": "WWLgugMOdp4",
-      "title": "Ranking birds with Sam Richardson, Rachel Bloom, Adam Waheed, Anthony Padilla and Ian Hecox.",
-      "publishedAt": "2026-12-21T17:00:29Z",
-      "durationSec": 142,
-      "thumb": "https://i.ytimg.com/vi/WWLgugMOdp4/mqdefault.jpg",
-      "description": "#AngryBirds2 is in theaters today!",
       "chapters": []
     },
     {

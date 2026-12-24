@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCZFMm1mMw0F81Z37aaEzTUA",
   "title": "NDTV",
   "thumb": "https://yt3.ggpht.com/mOb3OXPZO0-7LmZ0Y4o_wz2imPJ7aFa_isYXg0awkLyL1ehglmsiQD4rWxwrUrfXLK9jlh35=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 1,
   "uploadsPerDay": 39.85,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "Murder of Sandeep Kothari",
       "url": "https://en.wikipedia.org/wiki/Murder_of_Sandeep_Kothari",
       "firstSeenAt": "2026-12-19T11:58:25.808Z"
+    },
+    {
+      "id": "wiki:Kaleem Ullah Khan (horticulturist)",
+      "type": "wikipedia",
+      "label": "Kaleem Ullah Khan (horticulturist)",
+      "url": "https://en.wikipedia.org/wiki/Kaleem_Ullah_Khan_(horticulturist)",
+      "firstSeenAt": "2026-12-24T13:47:00.192Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:43:26.604Z",
+  "generatedAt": "2026-12-24T13:47:49.524Z",
   "id": "UCi7GJNg51C3jgmYTUwqoUXA",
   "title": "Team Coco",
   "thumb": "https://yt3.ggpht.com/B3EaVhMFIewHYNbLd6NCkunUfxEYIvlbz6MUjQkFacFzpFevaRTB8cAGCFooCuBv4oyCE3ur=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 1.85,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Garni Temple",
       "url": "https://en.wikipedia.org/wiki/Garni_Temple",
       "firstSeenAt": "2026-12-18T12:38:41.536Z"
+    },
+    {
+      "id": "wiki:List of Conan sketches",
+      "type": "wikipedia",
+      "label": "List of Conan sketches",
+      "url": "https://en.wikipedia.org/wiki/List_of_Conan_sketches",
+      "firstSeenAt": "2026-12-24T13:47:00.192Z"
     }
   ],
   "recentItems": []
