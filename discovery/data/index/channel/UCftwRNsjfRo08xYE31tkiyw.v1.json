@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCftwRNsjfRo08xYE31tkiyw",
   "title": "WIRED",
   "thumb": "https://yt3.ggpht.com/3xLaRljIs8OZjbxyGnMlpHXtzrxY-keMiy9foklNwa9G5wzB2stC4ND56rZfZAuyLKmRLMm2cik=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.55,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Codefellas",
       "url": "https://en.wikipedia.org/wiki/Codefellas",
       "firstSeenAt": "2026-12-23T13:42:17.548Z"
+    },
+    {
+      "id": "wiki:SolarReserve",
+      "type": "wikipedia",
+      "label": "SolarReserve",
+      "url": "https://en.wikipedia.org/wiki/SolarReserve",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
     }
   ],
   "recentItems": []

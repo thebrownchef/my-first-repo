@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCXnlfWROIRrTySDGRaDujMg",
   "title": "ArtisanNewsService",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lxfyCkB6LEPlI84dXk_lE2owpZtHrqjfF9QdUlShzs6g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 16,
+  "distinctSourceCount": 16,
   "hop": 0,
   "uploadsPerDay": 1.27,
   "sources": [
@@ -106,6 +106,20 @@
       "label": "Rob Zombie",
       "url": "https://en.wikipedia.org/wiki/Rob_Zombie",
       "firstSeenAt": "2026-12-23T13:42:17.548Z"
+    },
+    {
+      "id": "wiki:Wolfmother",
+      "type": "wikipedia",
+      "label": "Wolfmother",
+      "url": "https://en.wikipedia.org/wiki/Wolfmother",
+      "firstSeenAt": "2026-12-25T13:40:50.574Z"
+    },
+    {
+      "id": "wiki:The Astonishing",
+      "type": "wikipedia",
+      "label": "The Astonishing",
+      "url": "https://en.wikipedia.org/wiki/The_Astonishing",
+      "firstSeenAt": "2026-12-25T13:40:50.574Z"
     }
   ],
   "recentItems": []

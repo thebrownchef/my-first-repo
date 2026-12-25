@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "id": "UC4UQFLK99sYuG1b8oRd5BvQ",
+  "title": "Trivium",
+  "thumb": "https://yt3.ggpht.com/900SGhVbfyqJrBTEmKWpC3F6_urr_ZWNm-a3fIEveBap5cKV-j4RX-ZynK4-wJajkTNLr-C46A=s88-c-k-c0x00ffffff-no-rj",
+  "score": 3,
+  "distinctSourceCount": 3,
+  "hop": 1,
+  "uploadsPerDay": 0.05,
+  "sources": [
+    {
+      "id": "channel:UCeB8d73jg7xk5Mb1YNrxsnQ",
+      "type": "channel",
+      "label": "Stone Sour",
+      "url": "https://www.youtube.com/channel/UCeB8d73jg7xk5Mb1YNrxsnQ",
+      "firstSeenAt": "2026-10-21T11:45:04.187Z"
+    },
+    {
+      "id": "wiki:Matt Heafy",
+      "type": "wikipedia",
+      "label": "Matt Heafy",
+      "url": "https://en.wikipedia.org/wiki/Matt_Heafy",
+      "firstSeenAt": "2026-12-25T13:40:47.144Z"
+    },
+    {
+      "id": "wiki:Nick Augusto",
+      "type": "wikipedia",
+      "label": "Nick Augusto",
+      "url": "https://en.wikipedia.org/wiki/Nick_Augusto",
+      "firstSeenAt": "2026-12-25T13:40:47.144Z"
+    }
+  ],
+  "recentItems": []
+}

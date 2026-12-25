@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCaBf1a-dpIsw8OxqH4ki2Kg",
   "title": "Geek & Sundry",
   "thumb": "https://yt3.ggpht.com/zi7GbYQvBWcaaIZSBtY7ns4KHXz-Twukt8q9kMkFWGJJAcbSiG0f6LuWKFnSFPF3IJHO_oES=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 0.42,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "Dread (role-playing game)",
       "url": "https://en.wikipedia.org/wiki/Dread_(role-playing_game)",
       "firstSeenAt": "2026-12-06T15:36:28.726Z"
+    },
+    {
+      "id": "wiki:Chris Pramas",
+      "type": "wikipedia",
+      "label": "Chris Pramas",
+      "url": "https://en.wikipedia.org/wiki/Chris_Pramas",
+      "firstSeenAt": "2026-12-25T13:40:47.146Z"
     }
   ],
   "recentItems": []

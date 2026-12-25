@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCEl9BNpEYebYFYbdkt6lbzQ",
   "title": "INA Chansons",
   "thumb": "https://yt3.ggpht.com/A3CaBmXbKNsj1PKfW1QYm6pXU_QzGKx661DyCo1KPnIYQwvKWxfdM3xnTCvQlN-xkSckxKeItg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.67,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Ex fan des sixties",
       "url": "https://en.wikipedia.org/wiki/Ex_fan_des_sixties",
       "firstSeenAt": "2026-12-18T12:38:41.535Z"
+    },
+    {
+      "id": "wiki:Et si tu n'existais pas",
+      "type": "wikipedia",
+      "label": "Et si tu n'existais pas",
+      "url": "https://en.wikipedia.org/wiki/Et_si_tu_n'existais_pas",
+      "firstSeenAt": "2026-12-25T13:40:48.742Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCtu8MkufmVgxS8_Ocl7mMig",
   "title": "Food and Agriculture Organization of the United Nations",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nG2wYeOyezXo9e2U8Vyi-I2OGPl5hbSBgIlBijrynY247T=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 1,
   "uploadsPerDay": 2.53,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Savaiʻi",
       "url": "https://en.wikipedia.org/wiki/Savai%CA%BBi",
       "firstSeenAt": "2026-12-22T13:55:43.276Z"
+    },
+    {
+      "id": "wiki:Gaua",
+      "type": "wikipedia",
+      "label": "Gaua",
+      "url": "https://en.wikipedia.org/wiki/Gaua",
+      "firstSeenAt": "2026-12-25T13:40:52.138Z"
     }
   ],
   "recentItems": []

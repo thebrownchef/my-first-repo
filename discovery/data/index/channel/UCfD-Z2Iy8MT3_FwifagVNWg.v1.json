@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCfD-Z2Iy8MT3_FwifagVNWg",
   "title": "ToriKellyVEVO",
   "thumb": "https://yt3.ggpht.com/mV0tNZQYr2iZ7Fq2_s0r8XIFlJxHSMUcWu-jTSgNq0D8YaE4j7dUUPA3zTmX-Hf_yzg_HSuvlw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Hollow (Tori Kelly song)",
       "url": "https://en.wikipedia.org/wiki/Hollow_(Tori_Kelly_song)",
       "firstSeenAt": "2026-12-20T12:07:28.786Z"
+    },
+    {
+      "id": "wiki:Ian Eastwood",
+      "type": "wikipedia",
+      "label": "Ian Eastwood",
+      "url": "https://en.wikipedia.org/wiki/Ian_Eastwood",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
     }
   ],
   "recentItems": []

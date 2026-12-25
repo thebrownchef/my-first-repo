@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UClGTZDyz3CSl92TgDqIr0nw",
   "title": "caltech",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nrc78JSxQwK6kpYzDdmqtFf4OJR-n-9PISGopDSTlH-ME=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.27,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Michael E. Brown",
       "url": "https://en.wikipedia.org/wiki/Michael_E._Brown",
       "firstSeenAt": "2026-12-23T13:42:21.106Z"
+    },
+    {
+      "id": "wiki:Beckman Institute at Caltech",
+      "type": "wikipedia",
+      "label": "Beckman Institute at Caltech",
+      "url": "https://en.wikipedia.org/wiki/Beckman_Institute_at_Caltech",
+      "firstSeenAt": "2026-12-25T13:40:48.743Z"
     }
   ],
   "recentItems": []

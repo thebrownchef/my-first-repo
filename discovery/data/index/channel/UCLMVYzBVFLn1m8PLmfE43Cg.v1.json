@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCLMVYzBVFLn1m8PLmfE43Cg",
   "title": "VernissageTV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l6fk9w7m7L6nD161E_uzvEX9ppBMTvInm7R-bW6dybVg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.64,
   "sources": [
@@ -57,6 +57,20 @@
       "label": "Pharrell Williams",
       "url": "https://en.wikipedia.org/wiki/Pharrell_Williams",
       "firstSeenAt": "2026-12-22T13:55:45.147Z"
+    },
+    {
+      "id": "wiki:Anthony McCall",
+      "type": "wikipedia",
+      "label": "Anthony McCall",
+      "url": "https://en.wikipedia.org/wiki/Anthony_McCall",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
+    },
+    {
+      "id": "wiki:André Vida",
+      "type": "wikipedia",
+      "label": "André Vida",
+      "url": "https://en.wikipedia.org/wiki/Andr%C3%A9_Vida",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
     }
   ],
   "recentItems": []

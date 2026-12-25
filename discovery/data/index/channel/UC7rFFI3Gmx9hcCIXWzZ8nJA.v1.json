@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UC7rFFI3Gmx9hcCIXWzZ8nJA",
   "title": "IDFA",
   "thumb": "https://yt3.ggpht.com/Pt6zryIN3eMjm_olZsbfhy2Sg0ryVFq25qYS1VyhuvwLg8fdU5z2gcIZym5cCwR9EYnT0oxxYA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.38,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Every Good Marriage Begins with Tears",
       "url": "https://en.wikipedia.org/wiki/Every_Good_Marriage_Begins_with_Tears",
       "firstSeenAt": "2026-12-11T23:23:01.096Z"
+    },
+    {
+      "id": "channel:UC-nCwvnxrrWtSQBXmuG-TYQ",
+      "type": "channel",
+      "label": "Dochouse London",
+      "url": "https://www.youtube.com/channel/UC-nCwvnxrrWtSQBXmuG-TYQ",
+      "firstSeenAt": "2026-12-25T13:41:09.030Z"
     }
   ],
   "recentItems": []

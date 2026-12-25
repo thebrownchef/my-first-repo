@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UC3I2GFN_F8WudD_2jUZbojA",
   "title": "KEXP",
   "thumb": "https://yt3.ggpht.com/cl8yKGTNMIspmtTvc0UJIiFzn3b0jH-eOlSBwd4ODVbXNkxUEZ-7JVlCZi2DRPw8qtIDv-jN2Gg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 2.93,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "These United States",
       "url": "https://en.wikipedia.org/wiki/These_United_States",
       "firstSeenAt": "2026-12-21T15:07:16.925Z"
+    },
+    {
+      "id": "wiki:II (Metz album)",
+      "type": "wikipedia",
+      "label": "II (Metz album)",
+      "url": "https://en.wikipedia.org/wiki/II_(Metz_album)",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
     }
   ],
   "recentItems": []

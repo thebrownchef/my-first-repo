@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCfinHjS88WlaWJSLiXU-aWQ",
   "title": "Imagination Strikes",
   "thumb": "https://yt3.ggpht.com/iNieiOGhu_17ecDa1EbLoTR3bTr2CvBV4pG2oiafWCrkuh_jHv3vXVLQuKYZsryPzdKaMB8G=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "1940 Brocklesby mid-air collision",
       "url": "https://en.wikipedia.org/wiki/1940_Brocklesby_mid-air_collision",
       "firstSeenAt": "2026-12-15T01:31:13.370Z"
+    },
+    {
+      "id": "wiki:List of aircraft (G–Gn)",
+      "type": "wikipedia",
+      "label": "List of aircraft (G–Gn)",
+      "url": "https://en.wikipedia.org/wiki/List_of_aircraft_(G%E2%80%93Gn)",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
     }
   ],
   "recentItems": []

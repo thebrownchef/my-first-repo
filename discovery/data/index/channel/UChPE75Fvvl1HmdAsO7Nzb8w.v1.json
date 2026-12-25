@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UChPE75Fvvl1HmdAsO7Nzb8w",
   "title": "What's My Line?",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k74HINakk7qcURdIhAkKEvzEV9wqTWEfZpPJTNZPMnCA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 36,
-  "distinctSourceCount": 36,
+  "score": 39,
+  "distinctSourceCount": 39,
   "hop": 0,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -260,6 +260,27 @@
       "label": "John Payne (actor)",
       "url": "https://en.wikipedia.org/wiki/John_Payne_(actor)",
       "firstSeenAt": "2026-12-24T13:46:56.919Z"
+    },
+    {
+      "id": "wiki:Charlotte Whitton",
+      "type": "wikipedia",
+      "label": "Charlotte Whitton",
+      "url": "https://en.wikipedia.org/wiki/Charlotte_Whitton",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
+    },
+    {
+      "id": "wiki:Florence Chadwick",
+      "type": "wikipedia",
+      "label": "Florence Chadwick",
+      "url": "https://en.wikipedia.org/wiki/Florence_Chadwick",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
+    },
+    {
+      "id": "wiki:John Charles Daly",
+      "type": "wikipedia",
+      "label": "John Charles Daly",
+      "url": "https://en.wikipedia.org/wiki/John_Charles_Daly",
+      "firstSeenAt": "2026-12-25T13:40:48.742Z"
     }
   ],
   "recentItems": [

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCJsw3H1-Hvb2ZwJMjZ3GhQA",
   "title": "Hugh Del Villar",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l-Dcw7DG2jOo_WsTMIVKo8PRBl6bmqYYTsOP_YdpM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "1988 NCAA Division I men's lacrosse tournament",
       "url": "https://en.wikipedia.org/wiki/1988_NCAA_Division_I_men's_lacrosse_tournament",
       "firstSeenAt": "2026-11-26T16:50:49.970Z"
+    },
+    {
+      "id": "wiki:1982 NCAA Division I men's lacrosse tournament",
+      "type": "wikipedia",
+      "label": "1982 NCAA Division I men's lacrosse tournament",
+      "url": "https://en.wikipedia.org/wiki/1982_NCAA_Division_I_men's_lacrosse_tournament",
+      "firstSeenAt": "2026-12-25T13:40:50.574Z"
     }
   ],
   "recentItems": []

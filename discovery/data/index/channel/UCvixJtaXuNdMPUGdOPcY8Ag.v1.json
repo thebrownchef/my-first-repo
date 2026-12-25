@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCvixJtaXuNdMPUGdOPcY8Ag",
   "title": "David Pakman Show",
   "thumb": "https://yt3.ggpht.com/_xWdOURL5HW44ej6SJQdoCXkyjivvxNFS0ynnPIl9RPee16QnZ4AVwQSUQtx7JusCRWy46FwBcU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 7.16,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Mark Rathbun",
       "url": "https://en.wikipedia.org/wiki/Mark_Rathbun",
       "firstSeenAt": "2026-11-23T18:00:33.859Z"
+    },
+    {
+      "id": "wiki:Reza Aslan",
+      "type": "wikipedia",
+      "label": "Reza Aslan",
+      "url": "https://en.wikipedia.org/wiki/Reza_Aslan",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCt3Ag7rdgR6mtzOMEhd_v6g",
   "title": "MercerReport",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nU9o-IHA9vORJLLoalV5tEfJ8tfzbBcGq2sHSLAsWFQQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 2,
   "uploadsPerDay": 0.28,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Pierre Berton",
       "url": "https://en.wikipedia.org/wiki/Pierre_Berton",
       "firstSeenAt": "2026-12-18T12:38:41.535Z"
+    },
+    {
+      "id": "wiki:Reduced-gravity aircraft",
+      "type": "wikipedia",
+      "label": "Reduced-gravity aircraft",
+      "url": "https://en.wikipedia.org/wiki/Reduced-gravity_aircraft",
+      "firstSeenAt": "2026-12-25T13:40:50.573Z"
     }
   ],
   "recentItems": []

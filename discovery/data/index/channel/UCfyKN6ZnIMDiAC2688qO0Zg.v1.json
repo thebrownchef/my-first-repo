@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCfyKN6ZnIMDiAC2688qO0Zg",
   "title": "NewsboysVEVO",
   "thumb": "https://yt3.ggpht.com/IRDqx3p8IW13H7m8ifIFU9r7er_v9iGwDr5rVLoAW4FSssZQongV1JAcl3wLOEO1o9p0JOpfIw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "God's Not Dead (Like a Lion)",
       "url": "https://en.wikipedia.org/wiki/God's_Not_Dead_(Like_a_Lion)",
       "firstSeenAt": "2026-12-20T12:07:28.787Z"
+    },
+    {
+      "id": "channel:UCoekvhQ75xFPxLHF1spu9oA",
+      "type": "channel",
+      "label": "Newsboys",
+      "url": "https://www.youtube.com/channel/UCoekvhQ75xFPxLHF1spu9oA",
+      "firstSeenAt": "2026-12-25T13:41:11.773Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UC3R-xanNgtoa8b7gpVexVlA",
   "title": "Smarthistory",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lqTCOtmJX6RPYhs3cAHMztn6c2-DouI3TslncTtdyHhW0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 2,
   "uploadsPerDay": 0.23,
   "sources": [
@@ -92,6 +92,20 @@
       "label": "Andean Baroque Route",
       "url": "https://en.wikipedia.org/wiki/Andean_Baroque_Route",
       "firstSeenAt": "2026-12-16T17:09:52.790Z"
+    },
+    {
+      "id": "wiki:Rosie the Riveter",
+      "type": "wikipedia",
+      "label": "Rosie the Riveter",
+      "url": "https://en.wikipedia.org/wiki/Rosie_the_Riveter",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
+    },
+    {
+      "id": "wiki:Kilwa Kisiwani",
+      "type": "wikipedia",
+      "label": "Kilwa Kisiwani",
+      "url": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
     }
   ],
   "recentItems": []

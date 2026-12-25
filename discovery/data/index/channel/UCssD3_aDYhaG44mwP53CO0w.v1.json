@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCssD3_aDYhaG44mwP53CO0w",
   "title": "littlemixVEVO",
   "thumb": "https://yt3.ggpht.com/UsMdmLpOXNm76CKXxna0a41Iw2OnUVTb6UYW1T7XuxW64WT0XzLl50mLEz4ldP-ofwXmKFB-=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Salute (song)",
       "url": "https://en.wikipedia.org/wiki/Salute_(song)",
       "firstSeenAt": "2026-11-09T16:12:22.802Z"
+    },
+    {
+      "id": "wiki:Wings (Little Mix song)",
+      "type": "wikipedia",
+      "label": "Wings (Little Mix song)",
+      "url": "https://en.wikipedia.org/wiki/Wings_(Little_Mix_song)",
+      "firstSeenAt": "2026-12-25T13:40:50.574Z"
     }
   ],
   "recentItems": []

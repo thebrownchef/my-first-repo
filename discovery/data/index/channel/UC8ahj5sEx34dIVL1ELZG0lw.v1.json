@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UC8ahj5sEx34dIVL1ELZG0lw",
   "title": "Red Carpet Report on Mingle Media TV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_m4xysbizy3MeHWrr5DImX5WITNcnR5W_nfqry9XvTKue8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 2.07,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Roxane Hayward",
       "url": "https://en.wikipedia.org/wiki/Roxane_Hayward",
       "firstSeenAt": "2026-12-18T12:38:41.536Z"
+    },
+    {
+      "id": "wiki:Dan Gerson",
+      "type": "wikipedia",
+      "label": "Dan Gerson",
+      "url": "https://en.wikipedia.org/wiki/Dan_Gerson",
+      "firstSeenAt": "2026-12-25T13:40:48.742Z"
     }
   ],
   "recentItems": []

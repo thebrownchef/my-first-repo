@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCoLrcjPV5PbUrUyXq5mjc_A",
   "title": "MLB",
   "thumb": "https://yt3.ggpht.com/658nhCATwPt-TNMhFEaP0GY-jvLKK0ASvQuC7X8uSdodwus8NxTJWVFUsobIg5sf34sP3MWBbVg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 0,
   "uploadsPerDay": 41.54,
   "sources": [
@@ -99,6 +99,13 @@
       "label": "Travis d'Arnaud",
       "url": "https://en.wikipedia.org/wiki/Travis_d'Arnaud",
       "firstSeenAt": "2026-12-21T15:07:18.986Z"
+    },
+    {
+      "id": "wiki:Wilmer Flores",
+      "type": "wikipedia",
+      "label": "Wilmer Flores",
+      "url": "https://en.wikipedia.org/wiki/Wilmer_Flores",
+      "firstSeenAt": "2026-12-25T13:40:50.574Z"
     }
   ],
   "recentItems": []

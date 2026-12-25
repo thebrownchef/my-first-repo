@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCORIeT1hk6tYBuntEXsguLg",
   "title": "PostmodernJukebox",
   "thumb": "https://yt3.ggpht.com/ASvUusrr45REEEsJ3qUOHjmSv_wYlS5Res6jQsjte3-FttJZBYsWw2F4AipepoXSuF142NtFzg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "We Can't Stop",
       "url": "https://en.wikipedia.org/wiki/We_Can't_Stop",
       "firstSeenAt": "2026-12-05T15:33:22.552Z"
+    },
+    {
+      "id": "wiki:Sara Niemietz",
+      "type": "wikipedia",
+      "label": "Sara Niemietz",
+      "url": "https://en.wikipedia.org/wiki/Sara_Niemietz",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
     }
   ],
   "recentItems": []

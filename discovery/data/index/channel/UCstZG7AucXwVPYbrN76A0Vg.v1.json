@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCstZG7AucXwVPYbrN76A0Vg",
   "title": "Mystic Production TV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nuBsU4kbkxtr61YTmHmXYjs7-Kmosrk3ESj6XtoCxfQaQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.17,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Akurat",
       "url": "https://en.wikipedia.org/wiki/Akurat",
       "firstSeenAt": "2026-11-22T14:30:52.629Z"
+    },
+    {
+      "id": "wiki:Julia Marcell",
+      "type": "wikipedia",
+      "label": "Julia Marcell",
+      "url": "https://en.wikipedia.org/wiki/Julia_Marcell",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
     }
   ],
   "recentItems": []

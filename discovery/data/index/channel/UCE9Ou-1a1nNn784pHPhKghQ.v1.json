@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCE9Ou-1a1nNn784pHPhKghQ",
   "title": "NITV",
   "thumb": "https://yt3.ggpht.com/s4_MLyFNyYqPgC_53UJDohGC7S0s2aFWyk7TZkoZAGtjYvz85K-ME_FgsBqySXhvAxCDaazsEVE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 0.86,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Warren H Williams",
       "url": "https://en.wikipedia.org/wiki/Warren_H_Williams",
       "firstSeenAt": "2026-12-16T02:16:16.279Z"
+    },
+    {
+      "id": "wiki:Kaurareg",
+      "type": "wikipedia",
+      "label": "Kaurareg",
+      "url": "https://en.wikipedia.org/wiki/Kaurareg",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UClvCYrXBy7ft_5zKD7-cxKQ",
   "title": "Mushroom",
   "thumb": "https://yt3.ggpht.com/a2et0s8zntQEq3EM1aPj6av4pHIwx_8683Pmj3fS6-NGTeswJIhOA_honCITrCMsXTM8AmeglRM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Holy Grail (Hunters & Collectors song)",
       "url": "https://en.wikipedia.org/wiki/Holy_Grail_(Hunters_%26_Collectors_song)",
       "firstSeenAt": "2026-11-08T13:19:06.562Z"
+    },
+    {
+      "id": "wiki:Alex Lloyd",
+      "type": "wikipedia",
+      "label": "Alex Lloyd",
+      "url": "https://en.wikipedia.org/wiki/Alex_Lloyd",
+      "firstSeenAt": "2026-12-25T13:40:50.574Z"
     }
   ],
   "recentItems": []

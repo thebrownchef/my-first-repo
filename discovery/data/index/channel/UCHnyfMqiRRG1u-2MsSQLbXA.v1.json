@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCHnyfMqiRRG1u-2MsSQLbXA",
   "title": "Veritasium",
   "thumb": "https://yt3.ggpht.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 1,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "TechLaboratories",
       "url": "https://www.youtube.com/channel/UChkSPFAHPvHrphVLIqXhxWA",
       "firstSeenAt": "2026-12-23T13:42:38.612Z"
+    },
+    {
+      "id": "wiki:Rubens tube",
+      "type": "wikipedia",
+      "label": "Rubens tube",
+      "url": "https://en.wikipedia.org/wiki/Rubens_tube",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
     }
   ],
   "recentItems": []

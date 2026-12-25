@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCHugE6eRhqB9_AZQh4DDbIw",
   "title": "Jupiter Broadcasting",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kF1Pgg3Nfi4gV5NY5bREwDmp0OCY9z1pvOJkoWb80-tpw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.69,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Epoll",
       "url": "https://en.wikipedia.org/wiki/Epoll",
       "firstSeenAt": "2026-12-12T22:04:03.210Z"
+    },
+    {
+      "id": "wiki:Free software movement",
+      "type": "wikipedia",
+      "label": "Free software movement",
+      "url": "https://en.wikipedia.org/wiki/Free_software_movement",
+      "firstSeenAt": "2026-12-25T13:40:48.743Z"
     }
   ],
   "recentItems": []

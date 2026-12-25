@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCylNk4kjE88i0eh-bhelytQ",
   "title": "Matthew Travis",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nSLaRUv6iRLrEb9FIQnlrQmtRb_cCvK4w8U-q886RbaKy7=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.39,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "RS-25",
       "url": "https://en.wikipedia.org/wiki/RS-25",
       "firstSeenAt": "2026-12-07T19:10:50.934Z"
+    },
+    {
+      "id": "wiki:Space Shuttle Atlantis",
+      "type": "wikipedia",
+      "label": "Space Shuttle Atlantis",
+      "url": "https://en.wikipedia.org/wiki/Space_Shuttle_Atlantis",
+      "firstSeenAt": "2026-12-25T13:40:48.742Z"
     }
   ],
   "recentItems": []

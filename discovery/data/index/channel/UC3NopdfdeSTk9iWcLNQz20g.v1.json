@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UC3NopdfdeSTk9iWcLNQz20g",
   "title": "klavieresque",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l4DVZhqMKHKLM_1kRSu7K4EWPEJDZk-DoOmJ33dHYNwA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Memphis Jazz Box",
       "url": "https://en.wikipedia.org/wiki/Memphis_Jazz_Box",
       "firstSeenAt": "2026-11-26T16:50:47.284Z"
+    },
+    {
+      "id": "wiki:Local Color (University of Northern Iowa Jazz Band One album)",
+      "type": "wikipedia",
+      "label": "Local Color (University of Northern Iowa Jazz Band One album)",
+      "url": "https://en.wikipedia.org/wiki/Local_Color_(University_of_Northern_Iowa_Jazz_Band_One_album)",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
     }
   ],
   "recentItems": []

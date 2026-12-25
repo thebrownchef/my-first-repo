@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UC4KnMZaxcv1KZDAJsgHXcOA",
   "title": "Lietuvos nacionalinis radijas ir televizija",
   "thumb": "https://yt3.ggpht.com/Rq8lhGYoIiOUExHXQkjoGxBsZ07Dn83Jf04GsoiLCNdu_qZLBnp55peRTT3BRPCKTKBDWlXOqQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 9.57,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Lithuania in the Eurovision Song Contest 2015",
       "url": "https://en.wikipedia.org/wiki/Lithuania_in_the_Eurovision_Song_Contest_2015",
       "firstSeenAt": "2026-12-21T15:07:18.987Z"
+    },
+    {
+      "id": "wiki:Døvydas",
+      "type": "wikipedia",
+      "label": "Døvydas",
+      "url": "https://en.wikipedia.org/wiki/D%C3%B8vydas",
+      "firstSeenAt": "2026-12-25T13:40:47.144Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UC2TdeJmXTI34g5U13mxMsLA",
   "title": "Vevo Italia",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mK0J_m1eUtgAGDkp3Shk4L0XebraYhR__RoxOp9vGqOmA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 1,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "ChiaraGaliazzoVEVO",
       "url": "https://www.youtube.com/channel/UC2eDbFuBtStDl21x8AdotzQ",
       "firstSeenAt": "2026-10-26T12:56:55.714Z"
+    },
+    {
+      "id": "channel:UC-LKjEoK57BhcncCBo3stEw",
+      "type": "channel",
+      "label": "sistercristinaVEVO",
+      "url": "https://www.youtube.com/channel/UC-LKjEoK57BhcncCBo3stEw",
+      "firstSeenAt": "2026-12-25T13:41:07.164Z"
     }
   ],
   "recentItems": []

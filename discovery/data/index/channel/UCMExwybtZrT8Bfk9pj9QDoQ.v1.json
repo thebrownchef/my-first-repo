@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCMExwybtZrT8Bfk9pj9QDoQ",
   "title": "ACC84 Metro & Trains",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nY05L_njhR6TWD0scZGT5N0bUkSh0M7AEaGvrvnAqtjfc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 0.59,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "Molí Nou-Ciutat Cooperativa station",
       "url": "https://en.wikipedia.org/wiki/Mol%C3%AD_Nou-Ciutat_Cooperativa_station",
       "firstSeenAt": "2026-12-10T22:33:53.142Z"
+    },
+    {
+      "id": "wiki:El Prat de Llobregat railway station",
+      "type": "wikipedia",
+      "label": "El Prat de Llobregat railway station",
+      "url": "https://en.wikipedia.org/wiki/El_Prat_de_Llobregat_railway_station",
+      "firstSeenAt": "2026-12-25T13:40:50.574Z"
     }
   ],
   "recentItems": []

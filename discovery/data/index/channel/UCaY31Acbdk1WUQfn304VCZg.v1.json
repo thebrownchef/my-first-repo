@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCaY31Acbdk1WUQfn304VCZg",
   "title": "日本外国特派員協会 オフィシャルサイトFCCJchannel",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_m6eQDdlMux2F8qYU_Zw9oALKmHetcIlfmrHBWHonDJS3k=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.29,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Jeffrey Wasserstrom",
       "url": "https://en.wikipedia.org/wiki/Jeffrey_Wasserstrom",
       "firstSeenAt": "2026-12-03T07:09:09.866Z"
+    },
+    {
+      "id": "wiki:Toshi (musician)",
+      "type": "wikipedia",
+      "label": "Toshi (musician)",
+      "url": "https://en.wikipedia.org/wiki/Toshi_(musician)",
+      "firstSeenAt": "2026-12-25T13:40:47.146Z"
     }
   ],
   "recentItems": []

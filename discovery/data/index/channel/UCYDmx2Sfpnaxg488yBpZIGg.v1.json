@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCYDmx2Sfpnaxg488yBpZIGg",
   "title": "STARSHIP",
   "thumb": "https://yt3.ggpht.com/k6p06Jx1N1ItWTjYjdDhDPadzWvIRFPdbqqtM-81QuHF9bzqCj4yy_ZVc40AaFsRvtjwd7ex=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 0.4,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "Witch (Boyfriend EP)",
       "url": "https://en.wikipedia.org/wiki/Witch_(Boyfriend_EP)",
       "firstSeenAt": "2026-11-28T15:27:55.507Z"
+    },
+    {
+      "id": "wiki:Jooyoung",
+      "type": "wikipedia",
+      "label": "Jooyoung",
+      "url": "https://en.wikipedia.org/wiki/Jooyoung",
+      "firstSeenAt": "2026-12-25T13:40:47.144Z"
     }
   ],
   "recentItems": []

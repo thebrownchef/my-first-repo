@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UC3EmxrWVl7K8xBH_UVIWY4Q",
   "title": "The Mirror",
   "thumb": "https://yt3.ggpht.com/11YLTtRztznyniIztWg48DSuMl2ZZCIc84WcNAELv-7v5MdaNX6lBrgT9c6QPDN5iWArbwfSJAA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 1.86,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Jim Marshall (businessman)",
       "url": "https://en.wikipedia.org/wiki/Jim_Marshall_(businessman)",
       "firstSeenAt": "2026-11-05T14:35:31.778Z"
+    },
+    {
+      "id": "wiki:Jewel House",
+      "type": "wikipedia",
+      "label": "Jewel House",
+      "url": "https://en.wikipedia.org/wiki/Jewel_House",
+      "firstSeenAt": "2026-12-25T13:40:48.742Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCpcTrCXblq78GZrTUTLWeBw",
   "title": "FIFA",
   "thumb": "https://yt3.ggpht.com/9UB1blxIJIz-OQmtHTsGEvYnMSYU3i77CRrYyD4EIA34kxseG0z5BYebP_P7KkWniL1W-7ZN=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 2.18,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Wendell Lira",
       "url": "https://en.wikipedia.org/wiki/Wendell_Lira",
       "firstSeenAt": "2026-12-24T13:46:56.917Z"
+    },
+    {
+      "id": "wiki:Rising Sun Flag",
+      "type": "wikipedia",
+      "label": "Rising Sun Flag",
+      "url": "https://en.wikipedia.org/wiki/Rising_Sun_Flag",
+      "firstSeenAt": "2026-12-25T13:40:50.574Z"
     }
   ],
   "recentItems": []

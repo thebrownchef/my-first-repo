@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UC8iTv1y1GqrGZ-0-6LvFWDQ",
   "title": "danieljbmitchell",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kMSzYMij4CYaxDCbHCN_3kbsy8YWaRUU9bciovcm65jA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.15,
   "sources": [
@@ -22,6 +22,20 @@
       "label": "Anthony Cornero",
       "url": "https://en.wikipedia.org/wiki/Anthony_Cornero",
       "firstSeenAt": "2026-11-10T14:49:42.358Z"
+    },
+    {
+      "id": "wiki:Eugene McCarthy",
+      "type": "wikipedia",
+      "label": "Eugene McCarthy",
+      "url": "https://en.wikipedia.org/wiki/Eugene_McCarthy",
+      "firstSeenAt": "2026-12-25T13:40:48.743Z"
+    },
+    {
+      "id": "wiki:Peter, Paul and Mary",
+      "type": "wikipedia",
+      "label": "Peter, Paul and Mary",
+      "url": "https://en.wikipedia.org/wiki/Peter%2C_Paul_and_Mary",
+      "firstSeenAt": "2026-12-25T13:40:48.743Z"
     }
   ],
   "recentItems": []

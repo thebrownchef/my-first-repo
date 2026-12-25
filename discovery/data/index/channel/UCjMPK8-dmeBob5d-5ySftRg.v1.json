@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCjMPK8-dmeBob5d-5ySftRg",
   "title": "Awards Show Network",
   "thumb": "https://yt3.ggpht.com/xdXy9waE24DJRhnUTvTgUk_QlymQSMOK7HIzAg7qn5Dhl3PywLYQmKayfQvhWHxW5_mKHish=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.98,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Dale Turner (trumpeter)",
       "url": "https://en.wikipedia.org/wiki/Dale_Turner_(trumpeter)",
       "firstSeenAt": "2026-12-24T13:47:00.192Z"
+    },
+    {
+      "id": "wiki:Bruce Davison",
+      "type": "wikipedia",
+      "label": "Bruce Davison",
+      "url": "https://en.wikipedia.org/wiki/Bruce_Davison",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
     }
   ],
   "recentItems": []

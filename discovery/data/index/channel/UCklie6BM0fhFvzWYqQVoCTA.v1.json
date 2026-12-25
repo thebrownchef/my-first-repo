@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCklie6BM0fhFvzWYqQVoCTA",
   "title": "SQUASHTV",
   "thumb": "https://yt3.ggpht.com/wGVd3VftBIq5c6Iyki7MIB9uQEI40rlD-YRiUSooGdekZBLIIpPy7lWuqkZ_qKt2nToqCDs9Hw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 0,
   "uploadsPerDay": 1.87,
   "sources": [
@@ -106,6 +106,13 @@
       "label": "Women's Tournament of Champions 2016",
       "url": "https://en.wikipedia.org/wiki/Women's_Tournament_of_Champions_2016",
       "firstSeenAt": "2026-12-23T13:42:21.106Z"
+    },
+    {
+      "id": "wiki:Swedish Squash Open 2016",
+      "type": "wikipedia",
+      "label": "Swedish Squash Open 2016",
+      "url": "https://en.wikipedia.org/wiki/Swedish_Squash_Open_2016",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
     }
   ],
   "recentItems": []

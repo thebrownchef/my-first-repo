@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCCnBmV3H9xRQvhlGQfcXbTg",
   "title": "La Semaine de la Critique",
   "thumb": "https://yt3.ggpht.com/aSOzHvRcJbF71Hx0lEI4aaIGLLyyzoM3fjRIxVZ1diofELmDqJ9qzGQEuGQ8D47ybrlQHYhSlg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.24,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Learn by Heart",
       "url": "https://en.wikipedia.org/wiki/Learn_by_Heart",
       "firstSeenAt": "2026-12-04T14:46:33.611Z"
+    },
+    {
+      "id": "wiki:Ken Loach",
+      "type": "wikipedia",
+      "label": "Ken Loach",
+      "url": "https://en.wikipedia.org/wiki/Ken_Loach",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
     }
   ],
   "recentItems": []

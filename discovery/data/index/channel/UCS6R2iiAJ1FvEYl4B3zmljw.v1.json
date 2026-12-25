@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCS6R2iiAJ1FvEYl4B3zmljw",
   "title": "THUMP",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mQnvBW6ZiwlXCquVdTbX1fWzVJdXsW6HBbak2z3p3zyak=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 2,
   "uploadsPerDay": 0.15,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Recognise (album)",
       "url": "https://en.wikipedia.org/wiki/Recognise_(album)",
       "firstSeenAt": "2026-11-13T14:31:13.887Z"
+    },
+    {
+      "id": "wiki:Ghost (Mystery Skulls song)",
+      "type": "wikipedia",
+      "label": "Ghost (Mystery Skulls song)",
+      "url": "https://en.wikipedia.org/wiki/Ghost_(Mystery_Skulls_song)",
+      "firstSeenAt": "2026-12-25T13:40:50.574Z"
     }
   ],
   "recentItems": []

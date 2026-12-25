@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCYrsQFfYdzYVNsKS0gpH1mg",
   "title": "SAG-AFTRA Foundation",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kvneFo1BN2-MtE3KdDKUxg2XRUgFX8ayoMTGh9djKgxoc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.83,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Christopher Abbott",
       "url": "https://en.wikipedia.org/wiki/Christopher_Abbott",
       "firstSeenAt": "2026-12-16T17:09:54.525Z"
+    },
+    {
+      "id": "wiki:Song to Song",
+      "type": "wikipedia",
+      "label": "Song to Song",
+      "url": "https://en.wikipedia.org/wiki/Song_to_Song",
+      "firstSeenAt": "2026-12-25T13:40:48.743Z"
     }
   ],
   "recentItems": []

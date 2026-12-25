@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCxAICW_LdkfFYwTqTHHE0vg",
   "title": "MTV",
   "thumb": "https://yt3.ggpht.com/IddRuVuOf3ElbyV6BC0R4bXh9r30uDTCbZsENR6V4xF9Uj7yFxRw3cLcnssfPAHLlWqNdeO9EA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 26,
-  "distinctSourceCount": 26,
+  "score": 27,
+  "distinctSourceCount": 27,
   "hop": 1,
   "uploadsPerDay": 0.7,
   "sources": [
@@ -190,6 +190,13 @@
       "label": "III (JoJo EP)",
       "url": "https://en.wikipedia.org/wiki/III_(JoJo_EP)",
       "firstSeenAt": "2026-12-15T01:31:13.370Z"
+    },
+    {
+      "id": "wiki:The Shannara Chronicles",
+      "type": "wikipedia",
+      "label": "The Shannara Chronicles",
+      "url": "https://en.wikipedia.org/wiki/The_Shannara_Chronicles",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
     }
   ],
   "recentItems": [

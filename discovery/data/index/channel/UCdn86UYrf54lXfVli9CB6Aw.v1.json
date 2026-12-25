@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCdn86UYrf54lXfVli9CB6Aw",
   "title": "Barack Obama",
   "thumb": "https://yt3.ggpht.com/Nk08bfKqYHzaOG4nmgFTQLHCyMgdNLjuLPeT1tAvXYKj6C6U_yzRD9kTcgWayyg2pNFHMnvY-Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 0.41,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "Dave Matthews",
       "url": "https://en.wikipedia.org/wiki/Dave_Matthews",
       "firstSeenAt": "2026-12-19T11:58:25.808Z"
+    },
+    {
+      "id": "channel:UCSXSxi4qcYSKCaWErauXomg",
+      "type": "channel",
+      "label": "LACDP",
+      "url": "https://www.youtube.com/channel/UCSXSxi4qcYSKCaWErauXomg",
+      "firstSeenAt": "2026-12-25T13:41:12.403Z"
     }
   ],
   "recentItems": []

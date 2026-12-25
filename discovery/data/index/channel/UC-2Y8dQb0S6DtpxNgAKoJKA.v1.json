@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
   "title": "PlayStation",
   "thumb": "https://yt3.ggpht.com/uiQh9JC7wAmCl63jhNilJvAcqNbwnMmUf5FUCQBecipe6yGmUWpPvAMVixALEt6xpPOVbsouzw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 1,
   "uploadsPerDay": 3.72,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "The Last of Us: Left Behind",
       "url": "https://en.wikipedia.org/wiki/The_Last_of_Us%3A_Left_Behind",
       "firstSeenAt": "2026-12-04T14:46:33.610Z"
+    },
+    {
+      "id": "wiki:Destiny post-release content",
+      "type": "wikipedia",
+      "label": "Destiny post-release content",
+      "url": "https://en.wikipedia.org/wiki/Destiny_post-release_content",
+      "firstSeenAt": "2026-12-25T13:40:48.742Z"
     }
   ],
   "recentItems": []

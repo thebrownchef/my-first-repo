@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCGpAMVStIfaQ32K-vhwNIxw",
   "title": "Peppers TV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lRqWi7GK5UoOeKQs1hPj38bMyqPBwEo35pwDVGaw3Qbqs=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 4.42,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Vikram Dharma",
       "url": "https://en.wikipedia.org/wiki/Vikram_Dharma",
       "firstSeenAt": "2026-12-20T12:07:30.447Z"
+    },
+    {
+      "id": "wiki:John Peter (composer)",
+      "type": "wikipedia",
+      "label": "John Peter (composer)",
+      "url": "https://en.wikipedia.org/wiki/John_Peter_(composer)",
+      "firstSeenAt": "2026-12-25T13:40:48.742Z"
     }
   ],
   "recentItems": []

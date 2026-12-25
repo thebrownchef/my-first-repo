@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UC_pwIXKXNm5KGhdEVzmY60A",
   "title": "STONE MUSIC",
   "thumb": "https://yt3.ggpht.com/zSffq8rm458GQ4M59e82ORKqtLaYSgJJO3srCDJkkY7y3QCR8U_F2dszJpY-VQlA9-CXDsgzaA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 2.62,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "Park Bo-ram",
       "url": "https://en.wikipedia.org/wiki/Park_Bo-ram",
       "firstSeenAt": "2026-12-24T13:47:00.193Z"
+    },
+    {
+      "id": "wiki:Jooyoung",
+      "type": "wikipedia",
+      "label": "Jooyoung",
+      "url": "https://en.wikipedia.org/wiki/Jooyoung",
+      "firstSeenAt": "2026-12-25T13:40:47.144Z"
     }
   ],
   "recentItems": []

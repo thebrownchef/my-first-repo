@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCZPCS8AzMPxwj2d38TH8jrA",
   "title": "Outerloop Group",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nBZqGHb3XTF5akhu-J3R97Ukriucwu_WFNFCNVdTLVQ-M=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Every Trick in the Book",
       "url": "https://en.wikipedia.org/wiki/Every_Trick_in_the_Book",
       "firstSeenAt": "2026-12-16T17:09:54.525Z"
+    },
+    {
+      "id": "wiki:Ice Nine Kills",
+      "type": "wikipedia",
+      "label": "Ice Nine Kills",
+      "url": "https://en.wikipedia.org/wiki/Ice_Nine_Kills",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
     }
   ],
   "recentItems": []

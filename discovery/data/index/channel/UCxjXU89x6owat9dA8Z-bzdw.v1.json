@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCxjXU89x6owat9dA8Z-bzdw",
   "title": "AKB48",
   "thumb": "https://yt3.ggpht.com/gz2f-QKFrNBl4IYKCmMb5Z97cfQOzj_Y4My5lNYIYu8VVff88MKNzj-m5O7WEQNrvtkt-oIMoOQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 0.15,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Green Flash (song)",
       "url": "https://en.wikipedia.org/wiki/Green_Flash_(song)",
       "firstSeenAt": "2026-11-29T15:29:27.374Z"
+    },
+    {
+      "id": "wiki:Labrador Retriever (song)",
+      "type": "wikipedia",
+      "label": "Labrador Retriever (song)",
+      "url": "https://en.wikipedia.org/wiki/Labrador_Retriever_(song)",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
     }
   ],
   "recentItems": []

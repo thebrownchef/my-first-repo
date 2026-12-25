@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UC-CVBl3-ryi3GtZBXtc2_IA",
   "title": "CNBLUE (씨엔블루)",
   "thumb": "https://yt3.ggpht.com/LNdbDAdCNGlbDLMSbbRMQvs1Pz6mIGRpGTvMVmsT_bi7XnGPOGvH1OkN9JYcTMyqD2n4da9K3Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "One Fine Day (Jung Yong-hwa album)",
       "url": "https://en.wikipedia.org/wiki/One_Fine_Day_(Jung_Yong-hwa_album)",
       "firstSeenAt": "2026-12-23T13:42:19.418Z"
+    },
+    {
+      "id": "wiki:Empathy (singles)",
+      "type": "wikipedia",
+      "label": "Empathy (singles)",
+      "url": "https://en.wikipedia.org/wiki/Empathy_(singles)",
+      "firstSeenAt": "2026-12-25T13:40:50.574Z"
     }
   ],
   "recentItems": []

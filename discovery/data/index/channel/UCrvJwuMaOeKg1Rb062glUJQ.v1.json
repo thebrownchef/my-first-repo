@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCrvJwuMaOeKg1Rb062glUJQ",
   "title": "Franz Ferdinand",
   "thumb": "https://yt3.ggpht.com/eWOpbIGXw9x4ugj1qmF9_Qq2_ADBNAKnsaAhqsTUs-nsdwyvCCdX7lbRYt-w7wB-nQld-wAG-Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 1,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -36,6 +36,27 @@
       "label": "doublesixrecords",
       "url": "https://www.youtube.com/channel/UClHUXqMkQj5omWjFfjapNVg",
       "firstSeenAt": "2026-12-24T13:47:15.898Z"
+    },
+    {
+      "id": "wiki:Love Illumination",
+      "type": "wikipedia",
+      "label": "Love Illumination",
+      "url": "https://en.wikipedia.org/wiki/Love_Illumination",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
+    },
+    {
+      "id": "wiki:Evil Eye (Franz Ferdinand song)",
+      "type": "wikipedia",
+      "label": "Evil Eye (Franz Ferdinand song)",
+      "url": "https://en.wikipedia.org/wiki/Evil_Eye_(Franz_Ferdinand_song)",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
+    },
+    {
+      "id": "wiki:Stand on the Horizon",
+      "type": "wikipedia",
+      "label": "Stand on the Horizon",
+      "url": "https://en.wikipedia.org/wiki/Stand_on_the_Horizon",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
     }
   ],
   "recentItems": []

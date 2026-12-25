@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCgkUhlBkLfJaPAqYt3cAB9A",
   "title": "Documentary Educational Resources",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lNNTOSAyqipfLOdrAceZgQMhGjdtQ_xlM8DNNbub_bLg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.12,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Vasily Peskov",
       "url": "https://en.wikipedia.org/wiki/Vasily_Peskov",
       "firstSeenAt": "2026-12-24T13:46:58.574Z"
+    },
+    {
+      "id": "wiki:John Garcia Gensel",
+      "type": "wikipedia",
+      "label": "John Garcia Gensel",
+      "url": "https://en.wikipedia.org/wiki/John_Garcia_Gensel",
+      "firstSeenAt": "2026-12-25T13:40:48.742Z"
     }
   ],
   "recentItems": []

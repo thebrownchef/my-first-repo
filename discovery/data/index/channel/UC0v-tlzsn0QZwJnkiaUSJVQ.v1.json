@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UC0v-tlzsn0QZwJnkiaUSJVQ",
   "title": "REACT",
   "thumb": "https://yt3.ggpht.com/gArfrWy0dYo1JMgBhA8HofkvOImzx6DpdTfA5BMNC9n9rOsfCif-aTM6vtD3B-Q-4sm-_FD1ybw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
-  "hop": 1,
+  "score": 8,
+  "distinctSourceCount": 8,
+  "hop": 0,
   "uploadsPerDay": 0.79,
   "sources": [
     {
@@ -57,6 +57,13 @@
       "label": "Robo 3D",
       "url": "https://en.wikipedia.org/wiki/Robo_3D",
       "firstSeenAt": "2026-12-18T12:38:39.437Z"
+    },
+    {
+      "id": "wiki:React Media",
+      "type": "wikipedia",
+      "label": "React Media",
+      "url": "https://en.wikipedia.org/wiki/React_Media",
+      "firstSeenAt": "2026-12-25T13:40:47.490Z"
     }
   ],
   "recentItems": []

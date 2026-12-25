@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCF0ks14oQua-hf2cEK4XU8Q",
   "title": "Stooshe",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nhwcLaNAlXB_lbIYndwu3qkIgu2kIwhQZGsVREqthrX4k=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "My Man Music",
       "url": "https://en.wikipedia.org/wiki/My_Man_Music",
       "firstSeenAt": "2026-10-25T11:22:05.903Z"
+    },
+    {
+      "id": "wiki:Lock Down (song)",
+      "type": "wikipedia",
+      "label": "Lock Down (song)",
+      "url": "https://en.wikipedia.org/wiki/Lock_Down_(song)",
+      "firstSeenAt": "2026-12-25T13:40:47.145Z"
     }
   ],
   "recentItems": []

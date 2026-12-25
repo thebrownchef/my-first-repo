@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCZWyyo154jH3Cbvh-5V7B9A",
   "title": "3AW Melbourne",
   "thumb": "https://yt3.ggpht.com/JmeUR9qXbbxn6MNfSjTcttImossbIO5e-Xlh7Xb96pK6xxPvUCk7s_vfLKDww8bXrLgIhqP9rw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.68,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "I Supermodel",
       "url": "https://en.wikipedia.org/wiki/I_Supermodel",
       "firstSeenAt": "2026-12-13T21:27:03.522Z"
+    },
+    {
+      "id": "wiki:Rumour File",
+      "type": "wikipedia",
+      "label": "Rumour File",
+      "url": "https://en.wikipedia.org/wiki/Rumour_File",
+      "firstSeenAt": "2026-12-25T13:40:50.574Z"
     }
   ],
   "recentItems": []

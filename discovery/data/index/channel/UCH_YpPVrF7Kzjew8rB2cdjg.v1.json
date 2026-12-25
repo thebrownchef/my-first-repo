@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:49.524Z",
+  "generatedAt": "2026-12-25T13:42:21.325Z",
   "id": "UCH_YpPVrF7Kzjew8rB2cdjg",
   "title": "The1975VEVO",
   "thumb": "https://yt3.ggpht.com/BCXXwF_qrPJvCzNhUzD18Afc2xAZT5alxhvnyg0pvO8JY1xyd3FdGL31quPbWGMt37TrjKTosw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Settle Down (The 1975 song)",
       "url": "https://en.wikipedia.org/wiki/Settle_Down_(The_1975_song)",
       "firstSeenAt": "2026-11-19T15:41:29.093Z"
+    },
+    {
+      "id": "wiki:Love Me (The 1975 song)",
+      "type": "wikipedia",
+      "label": "Love Me (The 1975 song)",
+      "url": "https://en.wikipedia.org/wiki/Love_Me_(The_1975_song)",
+      "firstSeenAt": "2026-12-25T13:40:48.742Z"
     }
   ],
   "recentItems": []
