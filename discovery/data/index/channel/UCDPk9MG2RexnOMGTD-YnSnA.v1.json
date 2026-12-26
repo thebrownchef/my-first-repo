@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCDPk9MG2RexnOMGTD-YnSnA",
   "title": "Nat Geo Animals",
   "thumb": "https://yt3.ggpht.com/5mg7UqgDqCz6lKvMtVMRkAsv5krHFZvp9AM2_xN_07PtLPPuWgvff5x6tYXxL_wWQdtusf26Ag=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.63,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "LibertyInOurTime",
       "url": "https://www.youtube.com/channel/UC03JkcIx6jNK5IviHK6dT2A",
       "firstSeenAt": "2026-10-26T12:57:00.803Z"
+    },
+    {
+      "id": "wiki:Leucochloridium variae",
+      "type": "wikipedia",
+      "label": "Leucochloridium variae",
+      "url": "https://en.wikipedia.org/wiki/Leucochloridium_variae",
+      "firstSeenAt": "2026-12-26T12:56:59.404Z"
     }
   ],
   "recentItems": []

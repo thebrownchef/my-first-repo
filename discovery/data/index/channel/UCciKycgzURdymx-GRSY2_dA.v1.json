@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCciKycgzURdymx-GRSY2_dA",
   "title": "Eurogamer",
   "thumb": "https://yt3.ggpht.com/Qzh3XDDNS9zFKmGCMGYfjmJPkLEmxaZNOiVlNeZkLme8UBV-pL4qiqPs7c7QXcL3Y_2v4tNPFfI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.89,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "XCOM: Enemy Within",
       "url": "https://en.wikipedia.org/wiki/XCOM%3A_Enemy_Within",
       "firstSeenAt": "2026-12-16T17:09:52.790Z"
+    },
+    {
+      "id": "wiki:Far Cry Primal",
+      "type": "wikipedia",
+      "label": "Far Cry Primal",
+      "url": "https://en.wikipedia.org/wiki/Far_Cry_Primal",
+      "firstSeenAt": "2026-12-26T12:56:57.342Z"
     }
   ],
   "recentItems": []

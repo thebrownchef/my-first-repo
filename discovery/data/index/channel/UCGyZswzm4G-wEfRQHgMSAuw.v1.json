@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCGyZswzm4G-wEfRQHgMSAuw",
   "title": "News7 Tamil",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mBbli8A0yvLlMmketEE-Mftk1c05S4Zhh_urW83cQcz7M=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 41.93,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "New Jerusalem Church, Tranquebar",
       "url": "https://en.wikipedia.org/wiki/New_Jerusalem_Church%2C_Tranquebar",
       "firstSeenAt": "2026-12-15T01:31:13.371Z"
+    },
+    {
+      "id": "wiki:Thanikachalam Sadagopan",
+      "type": "wikipedia",
+      "label": "Thanikachalam Sadagopan",
+      "url": "https://en.wikipedia.org/wiki/Thanikachalam_Sadagopan",
+      "firstSeenAt": "2026-12-26T12:57:01.299Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCUGUK3KIj0jf02JRDfd2DXA",
   "title": "Strombo",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lkotO8B7BmCgCZvFuD4MhKfFVGNj9uDFpIWm1N8fwx0g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.38,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Raffi",
       "url": "https://en.wikipedia.org/wiki/Raffi",
       "firstSeenAt": "2026-12-18T12:38:39.437Z"
+    },
+    {
+      "id": "wiki:Laurence Fishburne",
+      "type": "wikipedia",
+      "label": "Laurence Fishburne",
+      "url": "https://en.wikipedia.org/wiki/Laurence_Fishburne",
+      "firstSeenAt": "2026-12-26T12:57:01.298Z"
     }
   ],
   "recentItems": []

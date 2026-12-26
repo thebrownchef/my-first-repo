@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCsRM0YB_dabtEPGPTKo-gcw",
   "title": "Adele",
   "thumb": "https://yt3.ggpht.com/BkJSG0gIJTKyUziqxJOdtJSjXbPNtOelrBBFjRoOaa_xcFgaptqm8hvHxbh46P4uZc4lV3f4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "When We Were Young (Adele song)",
       "url": "https://en.wikipedia.org/wiki/When_We_Were_Young_(Adele_song)",
       "firstSeenAt": "2026-12-19T11:58:27.920Z"
+    },
+    {
+      "id": "wiki:Chasing Pavements",
+      "type": "wikipedia",
+      "label": "Chasing Pavements",
+      "url": "https://en.wikipedia.org/wiki/Chasing_Pavements",
+      "firstSeenAt": "2026-12-26T12:56:57.342Z"
     }
   ],
   "recentItems": []

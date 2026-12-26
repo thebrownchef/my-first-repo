@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCJnS2EsPfv46u1JR8cnD0NA",
   "title": "NPR",
   "thumb": "https://yt3.ggpht.com/xV45Y5SgnQmqj4oZrsVcNw5EWkSbyRxP68RpEcrBDH7tXIldMnma47i631Vmw0REricCK0Egplc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 0.47,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "WKAR",
       "url": "https://www.youtube.com/channel/UCeaNshO4Ydxnvw226674d0A",
       "firstSeenAt": "2026-10-11T12:45:58.980Z"
+    },
+    {
+      "id": "channel:UCkAcQxdFSSb034Q4qahBYWA",
+      "type": "channel",
+      "label": "DESU-TV",
+      "url": "https://www.youtube.com/channel/UCkAcQxdFSSb034Q4qahBYWA",
+      "firstSeenAt": "2026-12-26T12:57:25.550Z"
     }
   ],
   "recentItems": []

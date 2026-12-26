@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCQzdMyuz0Lf4zo4uGcEujFw",
   "title": "GameofThrones",
   "thumb": "https://yt3.ggpht.com/S9i55Y7xfQMqt9v4gNCRHyFyYBMcw-vFKU3mz4nBzTPt2G1H3FaDjQiqJNxCxgzVtC0JVQSL_9s=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 1,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "The Dance of Dragons",
       "url": "https://en.wikipedia.org/wiki/The_Dance_of_Dragons",
       "firstSeenAt": "2026-12-20T12:07:30.447Z"
+    },
+    {
+      "id": "channel:UCVYIGcle-QXpARhUJPa0CDA",
+      "type": "channel",
+      "label": "bajanreporter",
+      "url": "https://www.youtube.com/channel/UCVYIGcle-QXpARhUJPa0CDA",
+      "firstSeenAt": "2026-12-26T12:57:26.588Z"
     }
   ],
   "recentItems": []

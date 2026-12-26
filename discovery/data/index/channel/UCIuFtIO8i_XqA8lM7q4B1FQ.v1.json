@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCIuFtIO8i_XqA8lM7q4B1FQ",
   "title": "King Of The Dot Entertainment",
   "thumb": "https://yt3.ggpht.com/2PwIH7druh4so7MsfpfrILbnMo6mjwVC-i15rWdOHa9vm7Y4klLJvo04ETNh6p6QbqxiB4WlXQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.31,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Swollen Members",
       "url": "https://en.wikipedia.org/wiki/Swollen_Members",
       "firstSeenAt": "2026-12-17T12:57:13.802Z"
+    },
+    {
+      "id": "wiki:Chilla Jones",
+      "type": "wikipedia",
+      "label": "Chilla Jones",
+      "url": "https://en.wikipedia.org/wiki/Chilla_Jones",
+      "firstSeenAt": "2026-12-26T12:57:01.299Z"
     }
   ],
   "recentItems": []

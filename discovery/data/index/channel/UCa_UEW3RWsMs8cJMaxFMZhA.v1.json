@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCa_UEW3RWsMs8cJMaxFMZhA",
   "title": "SpaceScienceInst",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_muvJy4BSxex3qF3F137fpdA1mBQkuhs5oiSq-T9K0d=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "3728 IRAS",
       "url": "https://en.wikipedia.org/wiki/3728_IRAS",
       "firstSeenAt": "2026-12-24T13:47:00.193Z"
+    },
+    {
+      "id": "wiki:4401 Aditi",
+      "type": "wikipedia",
+      "label": "4401 Aditi",
+      "url": "https://en.wikipedia.org/wiki/4401_Aditi",
+      "firstSeenAt": "2026-12-26T12:57:01.298Z"
     }
   ],
   "recentItems": []

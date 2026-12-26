@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UC4sPlX6igstaXBAAgiwddVg",
   "title": "Equal Vision Records",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mg5TYirdu-8Txqx-oTLwE3GuKXcAAcuIMwLGEDtX_6W_k=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.46,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Alternative Press",
       "url": "https://www.youtube.com/channel/UCH_TWswNlSRz9LtnpWOmA2Q",
       "firstSeenAt": "2026-11-24T17:38:56.200Z"
+    },
+    {
+      "id": "wiki:I the Mighty",
+      "type": "wikipedia",
+      "label": "I the Mighty",
+      "url": "https://en.wikipedia.org/wiki/I_the_Mighty",
+      "firstSeenAt": "2026-12-26T12:57:01.298Z"
     }
   ],
   "recentItems": []

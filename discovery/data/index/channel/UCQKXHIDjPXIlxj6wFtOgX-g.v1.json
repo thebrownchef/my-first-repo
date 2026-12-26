@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCQKXHIDjPXIlxj6wFtOgX-g",
   "title": "USC Annenberg",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mm7809dwjffox9laM7nLdDD8c7N4E7GBRBzIyYialPbVM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Daphne Brooks",
       "url": "https://en.wikipedia.org/wiki/Daphne_Brooks",
       "firstSeenAt": "2026-12-17T12:57:13.802Z"
+    },
+    {
+      "id": "wiki:Mel Gibson",
+      "type": "wikipedia",
+      "label": "Mel Gibson",
+      "url": "https://en.wikipedia.org/wiki/Mel_Gibson",
+      "firstSeenAt": "2026-12-26T12:56:59.405Z"
     }
   ],
   "recentItems": []

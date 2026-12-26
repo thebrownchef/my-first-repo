@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UC08TMnP7v2LhQmhplOwaV9A",
   "title": "Heinz Becker",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kXclUhw6gvwtg0Tx8LL8VldpL_Cg4d5SfO_kuaie0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.95,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Baro Ferret",
       "url": "https://en.wikipedia.org/wiki/Baro_Ferret",
       "firstSeenAt": "2026-12-21T15:07:14.789Z"
+    },
+    {
+      "id": "wiki:History of music in Paris",
+      "type": "wikipedia",
+      "label": "History of music in Paris",
+      "url": "https://en.wikipedia.org/wiki/History_of_music_in_Paris",
+      "firstSeenAt": "2026-12-26T12:57:01.299Z"
     }
   ],
   "recentItems": []

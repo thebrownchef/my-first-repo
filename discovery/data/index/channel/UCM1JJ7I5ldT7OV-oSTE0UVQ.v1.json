@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCM1JJ7I5ldT7OV-oSTE0UVQ",
   "title": "ZenosWarbirds",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kfaPyVN7noQyi43Y2j353sgpOYA9oZxYZdRweaa_rfTQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Dive bomber",
       "url": "https://en.wikipedia.org/wiki/Dive_bomber",
       "firstSeenAt": "2026-12-03T07:09:09.866Z"
+    },
+    {
+      "id": "wiki:Heinkel He 177 Greif",
+      "type": "wikipedia",
+      "label": "Heinkel He 177 Greif",
+      "url": "https://en.wikipedia.org/wiki/Heinkel_He_177_Greif",
+      "firstSeenAt": "2026-12-26T12:57:01.299Z"
     }
   ],
   "recentItems": []

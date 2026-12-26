@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UC8-Th83bH_thdKZDJCrn88g",
   "title": "The Tonight Show Starring Jimmy Fallon",
   "thumb": "https://yt3.ggpht.com/dMLBgfSb5pbD24Euw893rUr6aB8fZQWFUBrMUNTwuc-JDGY43yh-whGj0r-Um0UcBo_e8LPAUg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 0,
   "uploadsPerDay": 1.96,
   "sources": [
@@ -99,6 +99,20 @@
       "label": "Barbra Streisand",
       "url": "https://en.wikipedia.org/wiki/Barbra_Streisand",
       "firstSeenAt": "2026-12-21T15:07:16.925Z"
+    },
+    {
+      "id": "wiki:Key & Peele",
+      "type": "wikipedia",
+      "label": "Key & Peele",
+      "url": "https://en.wikipedia.org/wiki/Key_%26_Peele",
+      "firstSeenAt": "2026-12-26T12:56:57.341Z"
+    },
+    {
+      "id": "wiki:Missy Elliott",
+      "type": "wikipedia",
+      "label": "Missy Elliott",
+      "url": "https://en.wikipedia.org/wiki/Missy_Elliott",
+      "firstSeenAt": "2026-12-26T12:57:01.298Z"
     }
   ],
   "recentItems": []

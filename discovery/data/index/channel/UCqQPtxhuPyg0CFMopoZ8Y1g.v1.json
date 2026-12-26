@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCqQPtxhuPyg0CFMopoZ8Y1g",
   "title": "Behemoth",
   "thumb": "https://yt3.ggpht.com/P3btzPcmwkRpa37OtcAf7utmpnse-KaN5izV7PvwfxCyOr84iEaKpmDkcBRv0a7IFgElDz0c0A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Mystic Production TV",
       "url": "https://www.youtube.com/channel/UCstZG7AucXwVPYbrN76A0Vg",
       "firstSeenAt": "2026-11-10T14:50:04.392Z"
+    },
+    {
+      "id": "wiki:Behemoth discography",
+      "type": "wikipedia",
+      "label": "Behemoth discography",
+      "url": "https://en.wikipedia.org/wiki/Behemoth_discography",
+      "firstSeenAt": "2026-12-26T12:56:59.405Z"
     }
   ],
   "recentItems": []

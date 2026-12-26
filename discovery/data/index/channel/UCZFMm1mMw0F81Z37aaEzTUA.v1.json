@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCZFMm1mMw0F81Z37aaEzTUA",
   "title": "NDTV",
   "thumb": "https://yt3.ggpht.com/mOb3OXPZO0-7LmZ0Y4o_wz2imPJ7aFa_isYXg0awkLyL1ehglmsiQD4rWxwrUrfXLK9jlh35=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 1,
   "uploadsPerDay": 39.85,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "Shahid Kapoor",
       "url": "https://en.wikipedia.org/wiki/Shahid_Kapoor",
       "firstSeenAt": "2026-12-25T13:40:50.574Z"
+    },
+    {
+      "id": "wiki:Hina Rabbani Khar",
+      "type": "wikipedia",
+      "label": "Hina Rabbani Khar",
+      "url": "https://en.wikipedia.org/wiki/Hina_Rabbani_Khar",
+      "firstSeenAt": "2026-12-26T12:57:01.298Z"
     }
   ],
   "recentItems": []

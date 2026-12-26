@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCbYVhy5CmHa5coUlkcSJh4Q",
   "title": "Wigan Rugby League Old Matches",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kQPEL7QCpxh3RDnA7AMaU7nZTI_Pea3nxfKoGhOeY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -50,6 +50,20 @@
       "label": "Fred Lindop",
       "url": "https://en.wikipedia.org/wiki/Fred_Lindop",
       "firstSeenAt": "2026-12-25T13:40:48.742Z"
+    },
+    {
+      "id": "wiki:1994 Kangaroo tour of Great Britain and France",
+      "type": "wikipedia",
+      "label": "1994 Kangaroo tour of Great Britain and France",
+      "url": "https://en.wikipedia.org/wiki/1994_Kangaroo_tour_of_Great_Britain_and_France",
+      "firstSeenAt": "2026-12-26T12:56:57.342Z"
+    },
+    {
+      "id": "wiki:Martin Offiah",
+      "type": "wikipedia",
+      "label": "Martin Offiah",
+      "url": "https://en.wikipedia.org/wiki/Martin_Offiah",
+      "firstSeenAt": "2026-12-26T12:56:59.404Z"
     }
   ],
   "recentItems": []

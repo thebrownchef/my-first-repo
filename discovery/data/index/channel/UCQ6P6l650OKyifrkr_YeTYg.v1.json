@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCQ6P6l650OKyifrkr_YeTYg",
   "title": "KeKe Wyatt",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mqj31mLwByH_0RFom7Bx4-VluZm3VpFOMctwGtqE4yYw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Keke Wyatt",
       "url": "https://en.wikipedia.org/wiki/Keke_Wyatt",
       "firstSeenAt": "2026-12-20T12:07:30.446Z"
+    },
+    {
+      "id": "wiki:Rated Love",
+      "type": "wikipedia",
+      "label": "Rated Love",
+      "url": "https://en.wikipedia.org/wiki/Rated_Love",
+      "firstSeenAt": "2026-12-26T12:56:59.404Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCFNosi99Sp0_eLilBiXmmXA",
   "title": "FutureVEVO",
   "thumb": "https://yt3.ggpht.com/6pT3M92BM7sqemDfr-R1k8FppIeq_PkB1WOdixOAPU-D_4r_lgu5qO2KDE0WWRpOV9e8DQlkRA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -29,6 +29,20 @@
       "label": "Real and True",
       "url": "https://en.wikipedia.org/wiki/Real_and_True",
       "firstSeenAt": "2026-12-20T12:07:26.028Z"
+    },
+    {
+      "id": "wiki:Move That Dope",
+      "type": "wikipedia",
+      "label": "Move That Dope",
+      "url": "https://en.wikipedia.org/wiki/Move_That_Dope",
+      "firstSeenAt": "2026-12-26T12:56:57.342Z"
+    },
+    {
+      "id": "wiki:I Won",
+      "type": "wikipedia",
+      "label": "I Won",
+      "url": "https://en.wikipedia.org/wiki/I_Won",
+      "firstSeenAt": "2026-12-26T12:56:59.404Z"
     }
   ],
   "recentItems": []

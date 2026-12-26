@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCN8Aax8XICzHJzLScciViWQ",
   "title": "MediaArtTube",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lRkctVEBfAim7a8syjJezEhPowwot9e0HitqBWiPQGuw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Char Davies",
       "url": "https://en.wikipedia.org/wiki/Char_Davies",
       "firstSeenAt": "2026-12-06T15:36:28.726Z"
+    },
+    {
+      "id": "wiki:Plastic in art",
+      "type": "wikipedia",
+      "label": "Plastic in art",
+      "url": "https://en.wikipedia.org/wiki/Plastic_in_art",
+      "firstSeenAt": "2026-12-26T12:56:59.403Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCDYfiBTEPexujA5wDWvxUnA",
   "title": "FlorenceMachineVEVO",
   "thumb": "https://yt3.ggpht.com/IK7aKr50CXeYuOKhdi_HgOWkiJ-Jv6m9hE9fM_9hblQ6HOrEq7OjXEoTtGhaVkO0XYYe8uLw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "How Big, How Blue, How Beautiful",
       "url": "https://en.wikipedia.org/wiki/How_Big%2C_How_Blue%2C_How_Beautiful",
       "firstSeenAt": "2026-12-18T12:38:41.535Z"
+    },
+    {
+      "id": "wiki:Delilah (Florence and the Machine song)",
+      "type": "wikipedia",
+      "label": "Delilah (Florence and the Machine song)",
+      "url": "https://en.wikipedia.org/wiki/Delilah_(Florence_and_the_Machine_song)",
+      "firstSeenAt": "2026-12-26T12:56:59.405Z"
     }
   ],
   "recentItems": []

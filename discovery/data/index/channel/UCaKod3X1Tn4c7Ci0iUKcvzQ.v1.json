@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCaKod3X1Tn4c7Ci0iUKcvzQ",
   "title": "런닝맨 - 스브스 공식 채널",
   "thumb": "https://yt3.ggpht.com/i65n-GTDxPk3WKIxvYpSu_ntoz-RZxwWXIaXEdTwbuZNmh7JI9fTKm1Zn7K69ssrseZ4wNL0pAQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
-  "uploadsPerDay": 10.06,
+  "uploadsPerDay": 10.03,
   "sources": [
     {
       "id": "channel:UCS_hnpJLQTvBkqALgapi_4g",
@@ -71,6 +71,13 @@
       "label": "Good Sunday",
       "url": "https://en.wikipedia.org/wiki/Good_Sunday",
       "firstSeenAt": "2026-12-04T14:46:31.971Z"
+    },
+    {
+      "id": "wiki:List of Running Man episodes (2015)",
+      "type": "wikipedia",
+      "label": "List of Running Man episodes (2015)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Running_Man_episodes_(2015)",
+      "firstSeenAt": "2026-12-26T12:56:56.418Z"
     }
   ],
   "recentItems": []

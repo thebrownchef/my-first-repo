@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCc5dpUKLcZQQaDxMB_nYi5g",
   "title": "Broadwaycom",
   "thumb": "https://yt3.ggpht.com/qUVtmbuuEM5EIJy0pno3IsiKfk5N184fPs-vd75aBGUFH0A-wG2XLZ1SVToLTRvf-3C6Tu_LO9s=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 1.59,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Andy Mientus",
       "url": "https://en.wikipedia.org/wiki/Andy_Mientus",
       "firstSeenAt": "2026-12-13T21:27:03.521Z"
+    },
+    {
+      "id": "wiki:Aaron Tveit",
+      "type": "wikipedia",
+      "label": "Aaron Tveit",
+      "url": "https://en.wikipedia.org/wiki/Aaron_Tveit",
+      "firstSeenAt": "2026-12-26T12:56:59.404Z"
     }
   ],
   "recentItems": []

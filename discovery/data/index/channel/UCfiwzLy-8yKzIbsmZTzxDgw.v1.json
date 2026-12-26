@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCfiwzLy-8yKzIbsmZTzxDgw",
   "title": "AlJazeera Arabic  قناة الجزيرة",
   "thumb": "https://yt3.ggpht.com/oN_i26ADOuQ4PdypHo8yjVXh6QSXZ1kMeYzaRH3hNOlQE1uEUUQ-gkCh0o1rUQ2PM7Qx6QvY2g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 1,
   "uploadsPerDay": 45.5,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "Dhiyaa Al-Musawi",
       "url": "https://en.wikipedia.org/wiki/Dhiyaa_Al-Musawi",
       "firstSeenAt": "2026-12-16T02:16:14.457Z"
+    },
+    {
+      "id": "wiki:Syrian revolution",
+      "type": "wikipedia",
+      "label": "Syrian revolution",
+      "url": "https://en.wikipedia.org/wiki/Syrian_revolution",
+      "firstSeenAt": "2026-12-26T12:56:57.342Z"
     }
   ],
   "recentItems": []

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "id": "UC-krgognJ5211a2-NnQ2NMg",
+  "title": "Wine Enthusiast",
+  "thumb": "https://yt3.ggpht.com/ytc/AIdro_lcXB40I8IchgYlTGwt0w66WS_0I3iM3ce4DcUEpCWkDao=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 0,
+  "uploadsPerDay": 0.17,
+  "sources": [
+    {
+      "id": "wiki:Corkscrew",
+      "type": "wikipedia",
+      "label": "Corkscrew",
+      "url": "https://en.wikipedia.org/wiki/Corkscrew",
+      "firstSeenAt": "2026-11-29T15:29:24.629Z"
+    },
+    {
+      "id": "wiki:Anthony Terlato",
+      "type": "wikipedia",
+      "label": "Anthony Terlato",
+      "url": "https://en.wikipedia.org/wiki/Anthony_Terlato",
+      "firstSeenAt": "2026-12-26T12:56:59.403Z"
+    }
+  ],
+  "recentItems": []
+}

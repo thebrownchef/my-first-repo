@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCfgkjyiRVziU8a0YJXyMJ_g",
   "title": "Olga Kay",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mnY7aj32oZiLFJ3F9LgMsb-YMQv_dwnjHKbOF5Ak_rXcA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -22,6 +22,27 @@
       "label": "Olga Kay",
       "url": "https://en.wikipedia.org/wiki/Olga_Kay",
       "firstSeenAt": "2026-11-24T17:38:30.566Z"
+    },
+    {
+      "id": "channel:UC6CqqNDwqiA99yJM1rgWKBw",
+      "type": "channel",
+      "label": "OlgaKay2",
+      "url": "https://www.youtube.com/channel/UC6CqqNDwqiA99yJM1rgWKBw",
+      "firstSeenAt": "2026-12-26T12:57:29.920Z"
+    },
+    {
+      "id": "channel:UCcHCRW5oHVWn0JuMQgWh8QQ",
+      "type": "channel",
+      "label": "OlgaKayGames",
+      "url": "https://www.youtube.com/channel/UCcHCRW5oHVWn0JuMQgWh8QQ",
+      "firstSeenAt": "2026-12-26T12:57:30.064Z"
+    },
+    {
+      "id": "channel:UCkK1yWDjQorMCpLXln01ZNg",
+      "type": "channel",
+      "label": "MooshVille",
+      "url": "https://www.youtube.com/channel/UCkK1yWDjQorMCpLXln01ZNg",
+      "firstSeenAt": "2026-12-26T12:57:30.181Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCJ6Ro2AGCFTh4b1aNENUYEA",
   "title": "KidInkOfficialVEVO",
   "thumb": "https://yt3.ggpht.com/Jga0UVhOpnV-Hukh8e6lhkyexSUVhyzHm7U31qQy_rVba56U4EOiGbNJHumW83byj4Dh2kXv=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Full Speed (album)",
       "url": "https://en.wikipedia.org/wiki/Full_Speed_(album)",
       "firstSeenAt": "2026-12-07T19:10:46.815Z"
+    },
+    {
+      "id": "wiki:Promise (Kid Ink song)",
+      "type": "wikipedia",
+      "label": "Promise (Kid Ink song)",
+      "url": "https://en.wikipedia.org/wiki/Promise_(Kid_Ink_song)",
+      "firstSeenAt": "2026-12-26T12:57:01.298Z"
     }
   ],
   "recentItems": []

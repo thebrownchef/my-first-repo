@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCBfJnGBmryH7Eo49UlKMStg",
   "title": "Aksys Games Official",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l90lPMy4Y7Y-Zwe3_DmeQDztS4pWQzjCF-FVuk5t5WQXU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Zero Time Dilemma",
       "url": "https://en.wikipedia.org/wiki/Zero_Time_Dilemma",
       "firstSeenAt": "2026-12-19T11:58:25.809Z"
+    },
+    {
+      "id": "wiki:999: Nine Hours, Nine Persons, Nine Doors",
+      "type": "wikipedia",
+      "label": "999: Nine Hours, Nine Persons, Nine Doors",
+      "url": "https://en.wikipedia.org/wiki/999%3A_Nine_Hours%2C_Nine_Persons%2C_Nine_Doors",
+      "firstSeenAt": "2026-12-26T12:56:57.342Z"
     }
   ],
   "recentItems": []

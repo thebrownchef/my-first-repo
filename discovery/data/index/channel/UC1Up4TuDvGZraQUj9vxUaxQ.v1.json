@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UC1Up4TuDvGZraQUj9vxUaxQ",
   "title": "Harvard Graduate School of Education",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nWMFgfpRcDnwevKvTIUc29CbrVmW9M-96Nu210wnouXg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.2,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "macfound",
       "url": "https://www.youtube.com/channel/UCar90592NLHF8wMDv1F9tOg",
       "firstSeenAt": "2026-12-19T11:58:39.754Z"
+    },
+    {
+      "id": "wiki:The End of Average",
+      "type": "wikipedia",
+      "label": "The End of Average",
+      "url": "https://en.wikipedia.org/wiki/The_End_of_Average",
+      "firstSeenAt": "2026-12-26T12:57:01.298Z"
     }
   ],
   "recentItems": []

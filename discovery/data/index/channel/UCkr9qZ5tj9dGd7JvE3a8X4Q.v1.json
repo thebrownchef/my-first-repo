@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCkr9qZ5tj9dGd7JvE3a8X4Q",
   "title": "WLWT",
   "thumb": "https://yt3.ggpht.com/Qizn0jLTtGTa7F9UwWyVHdXlrgi38tiv4I8iFiO_p2iB_LKF0hCDql6JTioiR-4X540E6UXG1g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 10.88,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Killing of Samuel DuBose",
       "url": "https://en.wikipedia.org/wiki/Killing_of_Samuel_DuBose",
       "firstSeenAt": "2026-12-11T23:23:01.096Z"
+    },
+    {
+      "id": "wiki:Max Montoya",
+      "type": "wikipedia",
+      "label": "Max Montoya",
+      "url": "https://en.wikipedia.org/wiki/Max_Montoya",
+      "firstSeenAt": "2026-12-26T12:56:59.405Z"
     }
   ],
   "recentItems": []

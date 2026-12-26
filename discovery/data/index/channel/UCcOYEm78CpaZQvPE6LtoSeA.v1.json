@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCcOYEm78CpaZQvPE6LtoSeA",
   "title": "SBS ",
   "thumb": "https://yt3.ggpht.com/5mkcNMrddF0r3uSG5yZYsRTlPTXb_D6R8l7v8u8xxh64mCn9haPCdcfjP_WtzRPho3kaNIU-paE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
-  "hop": 1,
-  "uploadsPerDay": 6.5,
+  "score": 13,
+  "distinctSourceCount": 13,
+  "hop": 0,
+  "uploadsPerDay": 6.6,
   "sources": [
     {
       "id": "channel:UCS_hnpJLQTvBkqALgapi_4g",
@@ -92,6 +92,13 @@
       "label": "Monochrome (Lee Hyori album)",
       "url": "https://en.wikipedia.org/wiki/Monochrome_(Lee_Hyori_album)",
       "firstSeenAt": "2026-12-05T15:33:24.055Z"
+    },
+    {
+      "id": "wiki:List of Running Man episodes (2015)",
+      "type": "wikipedia",
+      "label": "List of Running Man episodes (2015)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Running_Man_episodes_(2015)",
+      "firstSeenAt": "2026-12-26T12:56:56.489Z"
     }
   ],
   "recentItems": []

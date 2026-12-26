@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UC8rVJyj4zE0S9-sccMLifIA",
   "title": "Lil Dicky",
   "thumb": "https://yt3.ggpht.com/n5ioMBJbOUWyMrNAFUEdag6dyFwfYVBnTQj1ohpewcQILipSdd3zjJ7LHX7FnuDRZmk2e84xiw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Taylor Misiak",
       "url": "https://en.wikipedia.org/wiki/Taylor_Misiak",
       "firstSeenAt": "2026-09-02T11:15:12.106Z"
+    },
+    {
+      "id": "wiki:Save Dat Money",
+      "type": "wikipedia",
+      "label": "Save Dat Money",
+      "url": "https://en.wikipedia.org/wiki/Save_Dat_Money",
+      "firstSeenAt": "2026-12-26T12:57:01.298Z"
     }
   ],
   "recentItems": []

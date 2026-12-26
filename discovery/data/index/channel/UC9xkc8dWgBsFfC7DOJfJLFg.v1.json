@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UC9xkc8dWgBsFfC7DOJfJLFg",
   "title": "The 92nd Street Y, New York",
   "thumb": "https://yt3.ggpht.com/rx8DO4LKovavgnvet-Rro1jR5_mnmnBj8HwJ27MDcCEIGTLmiCpeGvcuf4uTuw8AO5Q8qSEMlA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.63,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "92nd Street Y",
       "url": "https://en.wikipedia.org/wiki/92nd_Street_Y",
       "firstSeenAt": "2026-12-13T21:27:01.350Z"
+    },
+    {
+      "id": "channel:UCoYen_MbA4aGqP6bPsrlNZQ",
+      "type": "channel",
+      "label": "92NY Plus",
+      "url": "https://www.youtube.com/channel/UCoYen_MbA4aGqP6bPsrlNZQ",
+      "firstSeenAt": "2026-12-26T12:57:14.316Z"
     }
   ],
   "recentItems": []

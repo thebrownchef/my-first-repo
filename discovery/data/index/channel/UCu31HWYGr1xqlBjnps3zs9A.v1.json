@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCu31HWYGr1xqlBjnps3zs9A",
   "title": "JLWFan1",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_klAwSO5zFTVwWr7VNVmFnbe3WO3EWyw32NZ1VlAC2_8Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "William Walton",
       "url": "https://en.wikipedia.org/wiki/William_Walton",
       "firstSeenAt": "2026-11-12T15:08:34.647Z"
+    },
+    {
+      "id": "wiki:Gian Carlo Menotti",
+      "type": "wikipedia",
+      "label": "Gian Carlo Menotti",
+      "url": "https://en.wikipedia.org/wiki/Gian_Carlo_Menotti",
+      "firstSeenAt": "2026-12-26T12:56:57.341Z"
     }
   ],
   "recentItems": []

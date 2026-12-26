@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UC_pwIXKXNm5KGhdEVzmY60A",
   "title": "STONE MUSIC",
   "thumb": "https://yt3.ggpht.com/zSffq8rm458GQ4M59e82ORKqtLaYSgJJO3srCDJkkY7y3QCR8U_F2dszJpY-VQlA9-CXDsgzaA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 0,
   "uploadsPerDay": 2.62,
   "sources": [
@@ -99,6 +99,13 @@
       "label": "Jooyoung",
       "url": "https://en.wikipedia.org/wiki/Jooyoung",
       "firstSeenAt": "2026-12-25T13:40:47.144Z"
+    },
+    {
+      "id": "wiki:Pick Me (song)",
+      "type": "wikipedia",
+      "label": "Pick Me (song)",
+      "url": "https://en.wikipedia.org/wiki/Pick_Me_(song)",
+      "firstSeenAt": "2026-12-26T12:57:01.298Z"
     }
   ],
   "recentItems": []

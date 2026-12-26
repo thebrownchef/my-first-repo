@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCPTZWC3WPdtBbKk1_qlXcUw",
   "title": "Emory University",
   "thumb": "https://yt3.ggpht.com/J-COMCZI0AzYjckjUkhophlmilN5J99bg1BGZpJ_xDITaCEwwOWuQD7DMIobpd6db9YaZkZcPA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.21,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Rita Dove",
       "url": "https://en.wikipedia.org/wiki/Rita_Dove",
       "firstSeenAt": "2026-12-24T13:47:00.192Z"
+    },
+    {
+      "id": "wiki:William G. Dever",
+      "type": "wikipedia",
+      "label": "William G. Dever",
+      "url": "https://en.wikipedia.org/wiki/William_G._Dever",
+      "firstSeenAt": "2026-12-26T12:57:01.298Z"
     }
   ],
   "recentItems": []

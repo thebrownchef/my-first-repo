@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCjjC1Jk_1o1VWpLalgo21XQ",
   "title": "GEazyMusicVEVO",
   "thumb": "https://yt3.ggpht.com/CNDZfx1-U13tkRLPJh_Wm7WbUNhQoZ8LcXeLg6T3IAjGoJ3g7uHkhl5-qYvY4vWBNw3Y7ZirVg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 1,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -29,6 +29,27 @@
       "label": "Me, Myself & I (G-Eazy and Bebe Rexha song)",
       "url": "https://en.wikipedia.org/wiki/Me%2C_Myself_%26_I_(G-Eazy_and_Bebe_Rexha_song)",
       "firstSeenAt": "2026-12-25T13:40:48.742Z"
+    },
+    {
+      "id": "wiki:Order More",
+      "type": "wikipedia",
+      "label": "Order More",
+      "url": "https://en.wikipedia.org/wiki/Order_More",
+      "firstSeenAt": "2026-12-26T12:57:01.298Z"
+    },
+    {
+      "id": "wiki:I Mean It",
+      "type": "wikipedia",
+      "label": "I Mean It",
+      "url": "https://en.wikipedia.org/wiki/I_Mean_It",
+      "firstSeenAt": "2026-12-26T12:57:01.298Z"
+    },
+    {
+      "id": "wiki:Lotta That",
+      "type": "wikipedia",
+      "label": "Lotta That",
+      "url": "https://en.wikipedia.org/wiki/Lotta_That",
+      "firstSeenAt": "2026-12-26T12:57:01.298Z"
     }
   ],
   "recentItems": []

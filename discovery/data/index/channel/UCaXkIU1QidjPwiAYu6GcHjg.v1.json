@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCaXkIU1QidjPwiAYu6GcHjg",
   "title": "MS NOW",
   "thumb": "https://yt3.ggpht.com/k6bDbWwngaO6KSyL1lxkmFIbW6ncdoLKITtcqTumbD5wBazaJltUEkJdrfHjuMtDrHltYaIbLd0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 22.19,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "American Family Association",
       "url": "https://en.wikipedia.org/wiki/American_Family_Association",
       "firstSeenAt": "2026-12-21T15:07:16.925Z"
+    },
+    {
+      "id": "wiki:2016 Democratic Party presidential debates and forums",
+      "type": "wikipedia",
+      "label": "2016 Democratic Party presidential debates and forums",
+      "url": "https://en.wikipedia.org/wiki/2016_Democratic_Party_presidential_debates_and_forums",
+      "firstSeenAt": "2026-12-26T12:56:59.404Z"
     }
   ],
   "recentItems": []

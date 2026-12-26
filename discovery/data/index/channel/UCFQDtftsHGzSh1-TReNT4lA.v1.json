@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCFQDtftsHGzSh1-TReNT4lA",
   "title": "IEEE Spectrum",
   "thumb": "https://yt3.ggpht.com/DWk4yY8MDYzx0z5rGeOdAY-Xiau2hCR8q3A_lud__-jYtfGLPkrU48hRNefHpB3-ZHYX9VB44Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "BotJunkie",
       "url": "https://www.youtube.com/channel/UCNt93HC1XrexdBGXoAUrlgw",
       "firstSeenAt": "2026-12-15T01:31:31.959Z"
+    },
+    {
+      "id": "channel:UCMfDV8rkQqWhUwnTAYAq0tQ",
+      "type": "channel",
+      "label": "Michigan Robotics: Dynamic Legged Locomotion Lab",
+      "url": "https://www.youtube.com/channel/UCMfDV8rkQqWhUwnTAYAq0tQ",
+      "firstSeenAt": "2026-12-26T12:57:27.763Z"
     }
   ],
   "recentItems": []

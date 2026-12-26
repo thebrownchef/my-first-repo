@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCs3l6DsCu9ZOXkJkvskEsrQ",
   "title": "Nadeshot",
   "thumb": "https://yt3.ggpht.com/Ptu2Z2qLXkVMUnTdjvTvZQxWE2doRbXF5-wimxm_985lFzhkkrnohWPuJcQ3x52M13AA26ktaQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.34,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Nadeshot Plays",
       "url": "https://www.youtube.com/channel/UCBHEr3fzHMr3iogH0MgBPPg",
       "firstSeenAt": "2026-10-23T11:35:02.877Z"
+    },
+    {
+      "id": "wiki:Nadeshot",
+      "type": "wikipedia",
+      "label": "Nadeshot",
+      "url": "https://en.wikipedia.org/wiki/Nadeshot",
+      "firstSeenAt": "2026-12-26T12:56:59.403Z"
     }
   ],
   "recentItems": []

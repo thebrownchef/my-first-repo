@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T13:42:21.325Z",
+  "generatedAt": "2026-12-26T12:58:28.379Z",
   "id": "UCy-kjK6-pIqY4x36e5RKgSw",
   "title": "missyhiggins",
   "thumb": "https://yt3.ggpht.com/MNUeXndeK4YuwDZdJsF6TTS_HtUhzIeuMeatMj1An6WHA4oHFN-nrRkTcUYH7VwbCr62GQdKhRY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Oz (album)",
       "url": "https://en.wikipedia.org/wiki/Oz_(album)",
       "firstSeenAt": "2026-11-19T15:41:29.093Z"
+    },
+    {
+      "id": "wiki:Oh Canada (Missy Higgins song)",
+      "type": "wikipedia",
+      "label": "Oh Canada (Missy Higgins song)",
+      "url": "https://en.wikipedia.org/wiki/Oh_Canada_(Missy_Higgins_song)",
+      "firstSeenAt": "2026-12-26T12:56:59.405Z"
     }
   ],
   "recentItems": []
