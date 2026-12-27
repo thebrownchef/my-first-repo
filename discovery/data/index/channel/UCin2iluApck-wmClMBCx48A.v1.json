@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCin2iluApck-wmClMBCx48A",
   "title": "Dark Horse Comics",
   "thumb": "https://yt3.ggpht.com/MkTtC9fdtTov2s92V95cWVJ0rL-XeWQ7XGboiy7DeNHvGSC579TUzUEBO76WDq1rNSJWShLFJA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.11,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Fire and Stone",
       "url": "https://en.wikipedia.org/wiki/Fire_and_Stone",
       "firstSeenAt": "2026-12-02T02:16:52.967Z"
+    },
+    {
+      "id": "channel:UCsV7iRZzkfY3a411XLrG9YA",
+      "type": "channel",
+      "label": "Things From Another World",
+      "url": "https://www.youtube.com/channel/UCsV7iRZzkfY3a411XLrG9YA",
+      "firstSeenAt": "2026-12-27T13:09:33.429Z"
     }
   ],
   "recentItems": []

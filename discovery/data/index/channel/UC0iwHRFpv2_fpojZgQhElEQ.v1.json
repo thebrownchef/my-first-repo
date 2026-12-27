@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UC0iwHRFpv2_fpojZgQhElEQ",
   "title": "Noisey",
   "thumb": "https://yt3.ggpht.com/9NdoHEWQKAba3mRcPZuDKazQ0qW0wIwws1Wwo6hNbgzX3DtkjecqcV9M9ABi38sPtdVtN2MXbA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 30,
-  "distinctSourceCount": 30,
+  "score": 31,
+  "distinctSourceCount": 31,
   "hop": 0,
   "uploadsPerDay": 0.32,
   "sources": [
@@ -218,6 +218,13 @@
       "label": "Reserve Channel",
       "url": "https://www.youtube.com/channel/UC-LE7UowYotavwgFWKfN-nQ",
       "firstSeenAt": "2026-12-22T13:56:00.583Z"
+    },
+    {
+      "id": "wiki:Zeds Dead",
+      "type": "wikipedia",
+      "label": "Zeds Dead",
+      "url": "https://en.wikipedia.org/wiki/Zeds_Dead",
+      "firstSeenAt": "2026-12-27T13:09:16.679Z"
     }
   ],
   "recentItems": [

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCWEtnEiVwUy7mwFeshyAWLA",
   "title": "RHINO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mxQB53igN-gR_Q2dWOlCNXSYNymscE78I3pfQo9pkNkc0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 16,
+  "distinctSourceCount": 16,
   "hop": 2,
   "uploadsPerDay": 0.24,
   "sources": [
@@ -106,6 +106,20 @@
       "label": "Big in Japan (Alphaville song)",
       "url": "https://en.wikipedia.org/wiki/Big_in_Japan_(Alphaville_song)",
       "firstSeenAt": "2026-12-21T15:07:18.986Z"
+    },
+    {
+      "id": "wiki:Black Coffee (All Saints song)",
+      "type": "wikipedia",
+      "label": "Black Coffee (All Saints song)",
+      "url": "https://en.wikipedia.org/wiki/Black_Coffee_(All_Saints_song)",
+      "firstSeenAt": "2026-12-27T13:09:16.679Z"
+    },
+    {
+      "id": "wiki:All Hooked Up",
+      "type": "wikipedia",
+      "label": "All Hooked Up",
+      "url": "https://en.wikipedia.org/wiki/All_Hooked_Up",
+      "firstSeenAt": "2026-12-27T13:09:19.125Z"
     }
   ],
   "recentItems": []

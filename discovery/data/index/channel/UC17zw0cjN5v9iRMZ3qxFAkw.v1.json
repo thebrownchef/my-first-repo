@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UC17zw0cjN5v9iRMZ3qxFAkw",
   "title": "San Diego Air and Space Museum Archives",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kCkhEUEJG3puuWIHgz1fpL3AC98rahXlA9ERsZmHINlQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.88,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "MacCready Solar Challenger",
       "url": "https://en.wikipedia.org/wiki/MacCready_Solar_Challenger",
       "firstSeenAt": "2026-12-11T23:23:01.097Z"
+    },
+    {
+      "id": "wiki:Martin X-23 PRIME",
+      "type": "wikipedia",
+      "label": "Martin X-23 PRIME",
+      "url": "https://en.wikipedia.org/wiki/Martin_X-23_PRIME",
+      "firstSeenAt": "2026-12-27T13:09:19.126Z"
     }
   ],
   "recentItems": []

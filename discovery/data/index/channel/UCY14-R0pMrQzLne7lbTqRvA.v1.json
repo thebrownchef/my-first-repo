@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCY14-R0pMrQzLne7lbTqRvA",
   "title": "Vevo UK",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kxN5h7xUhZ7ZJAPZpm_1tk-0NVKX3nUbQowWu3y4eCyHg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 30,
-  "distinctSourceCount": 30,
+  "score": 31,
+  "distinctSourceCount": 31,
   "hop": 1,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -218,6 +218,13 @@
       "label": "KieszaVEVO",
       "url": "https://www.youtube.com/channel/UCnxAmegMJmD6Ahguy7Lz8WA",
       "firstSeenAt": "2026-12-20T12:07:36.256Z"
+    },
+    {
+      "id": "channel:UCWVRcwBGznM3sCvaHlAwGZg",
+      "type": "channel",
+      "label": "McBustedVEVO",
+      "url": "https://www.youtube.com/channel/UCWVRcwBGznM3sCvaHlAwGZg",
+      "firstSeenAt": "2026-12-27T13:09:37.077Z"
     }
   ],
   "recentItems": [

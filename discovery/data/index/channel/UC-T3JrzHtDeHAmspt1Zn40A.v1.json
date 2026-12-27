@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UC-T3JrzHtDeHAmspt1Zn40A",
   "title": "4AD",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lSb3OsjyO_cCRX6MI_Bw6YF30BF6KRYEAibXCyXo4bmMc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "Sax Rohmer 1",
       "url": "https://en.wikipedia.org/wiki/Sax_Rohmer_1",
       "firstSeenAt": "2026-11-26T16:50:49.970Z"
+    },
+    {
+      "id": "wiki:Porcelain Black",
+      "type": "wikipedia",
+      "label": "Porcelain Black",
+      "url": "https://en.wikipedia.org/wiki/Porcelain_Black",
+      "firstSeenAt": "2026-12-27T13:09:16.679Z"
     }
   ],
   "recentItems": []

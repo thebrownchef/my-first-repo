@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCDYfiBTEPexujA5wDWvxUnA",
   "title": "FlorenceMachineVEVO",
   "thumb": "https://yt3.ggpht.com/IK7aKr50CXeYuOKhdi_HgOWkiJ-Jv6m9hE9fM_9hblQ6HOrEq7OjXEoTtGhaVkO0XYYe8uLw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Delilah (Florence and the Machine song)",
       "url": "https://en.wikipedia.org/wiki/Delilah_(Florence_and_the_Machine_song)",
       "firstSeenAt": "2026-12-26T12:56:59.405Z"
+    },
+    {
+      "id": "wiki:Queen of Peace (song)",
+      "type": "wikipedia",
+      "label": "Queen of Peace (song)",
+      "url": "https://en.wikipedia.org/wiki/Queen_of_Peace_(song)",
+      "firstSeenAt": "2026-12-27T13:09:16.679Z"
     }
   ],
   "recentItems": []

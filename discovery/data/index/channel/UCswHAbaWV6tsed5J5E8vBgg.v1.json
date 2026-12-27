@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCswHAbaWV6tsed5J5E8vBgg",
   "title": "Disney Kids Deutschland",
   "thumb": "https://yt3.ggpht.com/Nbt0HTiPo-lxwU-7LJ7C63TFngGSxyezWb8OMss9PQ3kxFsi4dozUOFtgWimI-V6pHD5QPh-DQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.99,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Disney Kids Italia",
       "url": "https://www.youtube.com/channel/UCTLBJ_2dg5G109qFR34wRRA",
       "firstSeenAt": "2026-10-16T11:19:52.814Z"
+    },
+    {
+      "id": "wiki:The Goldbergs (2013 TV series)",
+      "type": "wikipedia",
+      "label": "The Goldbergs (2013 TV series)",
+      "url": "https://en.wikipedia.org/wiki/The_Goldbergs_(2013_TV_series)",
+      "firstSeenAt": "2026-12-27T13:09:15.059Z"
     }
   ],
   "recentItems": []

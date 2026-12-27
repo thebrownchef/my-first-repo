@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCDi0kbBfktecByFXHMzFkww",
   "title": "Audacy",
   "thumb": "https://yt3.ggpht.com/ExV7Ue62PMoCG9oB736hZ_appp6DHgmbnHm0MqntNHJAdVVMETUByg9niIBARwnrf0jI4B0B=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.79,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Lemaitre (band)",
       "url": "https://en.wikipedia.org/wiki/Lemaitre_(band)",
       "firstSeenAt": "2026-12-20T12:07:30.447Z"
+    },
+    {
+      "id": "wiki:Dan Smith (singer)",
+      "type": "wikipedia",
+      "label": "Dan Smith (singer)",
+      "url": "https://en.wikipedia.org/wiki/Dan_Smith_(singer)",
+      "firstSeenAt": "2026-12-27T13:09:15.059Z"
     }
   ],
   "recentItems": []

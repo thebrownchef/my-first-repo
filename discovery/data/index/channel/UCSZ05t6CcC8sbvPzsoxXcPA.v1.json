@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCSZ05t6CcC8sbvPzsoxXcPA",
   "title": "Acorn TV",
   "thumb": "https://yt3.ggpht.com/jsy3Kws8pu-wBwWZfPy7WYbibPCLL_eWLKAgBSakjEKauKB1CaBVo6vcnjHK8t8RcPt16xsxD4o=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 1.12,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "British Stuff TV",
       "url": "https://www.youtube.com/channel/UCN5Bw2dVHHok-OxHfIj0jZA",
       "firstSeenAt": "2026-09-06T10:53:26.528Z"
+    },
+    {
+      "id": "channel:UCdHkLMxTYwV66Sky1xXVrxQ",
+      "type": "channel",
+      "label": "BBC America",
+      "url": "https://www.youtube.com/channel/UCdHkLMxTYwV66Sky1xXVrxQ",
+      "firstSeenAt": "2026-12-27T13:09:33.355Z"
     }
   ],
   "recentItems": []

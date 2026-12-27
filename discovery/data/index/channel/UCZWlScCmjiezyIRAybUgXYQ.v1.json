@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCZWlScCmjiezyIRAybUgXYQ",
   "title": "Film Independent",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mnC3gPGES4zb4UEMwi6i8q8XpMOnxxNePEBwTsTiZcRZY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.43,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Hickey & Boggs",
       "url": "https://en.wikipedia.org/wiki/Hickey_%26_Boggs",
       "firstSeenAt": "2026-11-06T14:13:09.926Z"
+    },
+    {
+      "id": "wiki:Independent Spirit Robert Altman Award",
+      "type": "wikipedia",
+      "label": "Independent Spirit Robert Altman Award",
+      "url": "https://en.wikipedia.org/wiki/Independent_Spirit_Robert_Altman_Award",
+      "firstSeenAt": "2026-12-27T13:09:15.059Z"
     }
   ],
   "recentItems": []

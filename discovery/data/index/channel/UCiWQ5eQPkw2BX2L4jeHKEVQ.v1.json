@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCiWQ5eQPkw2BX2L4jeHKEVQ",
   "title": "McLaren Automotive",
   "thumb": "https://yt3.ggpht.com/PK4pJfguZniv2Z_svskX_6fJkahFzgX-6G6kPWSlNCP05K3VP9KFSKKLnlZRnwM9p-XmGqSxuQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.13,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "List of Nürburgring Nordschleife lap times",
       "url": "https://en.wikipedia.org/wiki/List_of_N%C3%BCrburgring_Nordschleife_lap_times",
       "firstSeenAt": "2026-11-26T16:50:47.284Z"
+    },
+    {
+      "id": "wiki:Kévin Estre",
+      "type": "wikipedia",
+      "label": "Kévin Estre",
+      "url": "https://en.wikipedia.org/wiki/K%C3%A9vin_Estre",
+      "firstSeenAt": "2026-12-27T13:09:16.679Z"
     }
   ],
   "recentItems": []

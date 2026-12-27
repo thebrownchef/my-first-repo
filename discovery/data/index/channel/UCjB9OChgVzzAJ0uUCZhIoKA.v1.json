@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCjB9OChgVzzAJ0uUCZhIoKA",
   "title": "The Federal File",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lPLjrXE7RDl6HCUmEKIVsbPyLj9vCUGfYFUY5VzfAh5w=s88-c-k-c0x00ffffff-no-rj",
-  "score": 39,
-  "distinctSourceCount": 39,
+  "score": 41,
+  "distinctSourceCount": 41,
   "hop": 0,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -281,6 +281,20 @@
       "label": "Laser propulsion",
       "url": "https://en.wikipedia.org/wiki/Laser_propulsion",
       "firstSeenAt": "2026-12-26T12:57:01.298Z"
+    },
+    {
+      "id": "wiki:Beam-powered propulsion",
+      "type": "wikipedia",
+      "label": "Beam-powered propulsion",
+      "url": "https://en.wikipedia.org/wiki/Beam-powered_propulsion",
+      "firstSeenAt": "2026-12-27T13:09:15.058Z"
+    },
+    {
+      "id": "wiki:Mitsubishi F1M",
+      "type": "wikipedia",
+      "label": "Mitsubishi F1M",
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_F1M",
+      "firstSeenAt": "2026-12-27T13:09:16.679Z"
     }
   ],
   "recentItems": [

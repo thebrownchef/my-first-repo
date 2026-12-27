@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCUOJc_aRBt9eSspTOSklJfw",
   "title": "TheIHMC",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l9D_87PIZANHRV9xcXXLt9BGC9vfnvRLmdd8x78Y55OQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.14,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Paul G. Kaminski",
       "url": "https://en.wikipedia.org/wiki/Paul_G._Kaminski",
       "firstSeenAt": "2026-12-06T15:36:28.725Z"
+    },
+    {
+      "id": "wiki:LIGO",
+      "type": "wikipedia",
+      "label": "LIGO",
+      "url": "https://en.wikipedia.org/wiki/LIGO",
+      "firstSeenAt": "2026-12-27T13:09:16.679Z"
     }
   ],
   "recentItems": []

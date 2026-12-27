@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCAW01Xupb-fd51o0BsQbcLQ",
   "title": "PuthuYugamTV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mcMwcvn2nq7kAFZ9o2TXG6kneqT925irVmaqmr8xVTUAqI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 22.14,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Odi Vilayadu Mummy",
       "url": "https://en.wikipedia.org/wiki/Odi_Vilayadu_Mummy",
       "firstSeenAt": "2026-12-26T12:56:59.405Z"
+    },
+    {
+      "id": "wiki:Arangetram (TV series)",
+      "type": "wikipedia",
+      "label": "Arangetram (TV series)",
+      "url": "https://en.wikipedia.org/wiki/Arangetram_(TV_series)",
+      "firstSeenAt": "2026-12-27T13:09:19.125Z"
     }
   ],
   "recentItems": []

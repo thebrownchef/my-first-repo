@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCDCCLsZ0OBG8Dt-3JMc3hkA",
   "title": "Big Beat Records",
   "thumb": "https://yt3.ggpht.com/RJscNVFi9BKPf1QMCwPs0sKmcpp-ULWCG7TwVEJjE6e4wdJceagFtEI8TyYrJZ1t251P6fOrXw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.33,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Cash Cash",
       "url": "https://www.youtube.com/channel/UCE4Qz27gKHV8_RrKn5xL8Pw",
       "firstSeenAt": "2026-11-07T12:57:17.256Z"
+    },
+    {
+      "id": "wiki:Llanakila",
+      "type": "wikipedia",
+      "label": "Llanakila",
+      "url": "https://en.wikipedia.org/wiki/Llanakila",
+      "firstSeenAt": "2026-12-27T13:09:16.679Z"
     }
   ],
   "recentItems": []

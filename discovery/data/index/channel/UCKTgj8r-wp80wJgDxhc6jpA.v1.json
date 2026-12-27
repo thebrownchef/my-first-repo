@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCKTgj8r-wp80wJgDxhc6jpA",
   "title": "carrieunderwoodVEVO",
   "thumb": "https://yt3.ggpht.com/LjavUxwZPNDU3c3MaIwrWnafZFK08l403o2z9tLHDUvTyZ7rfKErrF0pbROw6U8cFsln4RvN=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Little Toy Guns",
       "url": "https://en.wikipedia.org/wiki/Little_Toy_Guns",
       "firstSeenAt": "2026-12-02T02:16:52.966Z"
+    },
+    {
+      "id": "wiki:Blown Away (Carrie Underwood song)",
+      "type": "wikipedia",
+      "label": "Blown Away (Carrie Underwood song)",
+      "url": "https://en.wikipedia.org/wiki/Blown_Away_(Carrie_Underwood_song)",
+      "firstSeenAt": "2026-12-27T13:09:15.059Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UC0BEdffpLEGzPtPD3O8-XgQ",
   "title": "UN Watch",
   "thumb": "https://yt3.ggpht.com/o7utmPTueReaHAeUxE1BEmIiyoX9IYzYELnjarhwbXQaKGFHYRL4RNZLscIjBEPzHYYcKjMsHr0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.31,
   "sources": [
@@ -29,6 +29,27 @@
       "label": "Parvez Sharma",
       "url": "https://en.wikipedia.org/wiki/Parvez_Sharma",
       "firstSeenAt": "2026-12-21T15:07:14.790Z"
+    },
+    {
+      "id": "wiki:Tom Gross",
+      "type": "wikipedia",
+      "label": "Tom Gross",
+      "url": "https://en.wikipedia.org/wiki/Tom_Gross",
+      "firstSeenAt": "2026-12-27T13:09:19.125Z"
+    },
+    {
+      "id": "wiki:Geneva Summit for Human Rights and Democracy",
+      "type": "wikipedia",
+      "label": "Geneva Summit for Human Rights and Democracy",
+      "url": "https://en.wikipedia.org/wiki/Geneva_Summit_for_Human_Rights_and_Democracy",
+      "firstSeenAt": "2026-12-27T13:09:19.125Z"
+    },
+    {
+      "id": "wiki:Chibok schoolgirls kidnapping",
+      "type": "wikipedia",
+      "label": "Chibok schoolgirls kidnapping",
+      "url": "https://en.wikipedia.org/wiki/Chibok_schoolgirls_kidnapping",
+      "firstSeenAt": "2026-12-27T13:09:19.125Z"
     }
   ],
   "recentItems": []

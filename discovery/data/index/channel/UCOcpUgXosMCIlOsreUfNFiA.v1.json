@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCOcpUgXosMCIlOsreUfNFiA",
   "title": "Роскосмос ТВ",
   "thumb": "https://yt3.ggpht.com/jBmOy9ZP9HzHDTL2r3yQgY5X3LF56TKiViIcJZsQsz_AOVPlNN1_K8EEFT9jicTwoo6McVidcw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.79,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "EgyptSat 2",
       "url": "https://en.wikipedia.org/wiki/EgyptSat_2",
       "firstSeenAt": "2026-12-18T12:38:39.437Z"
+    },
+    {
+      "id": "wiki:TV Roskosmos",
+      "type": "wikipedia",
+      "label": "TV Roskosmos",
+      "url": "https://en.wikipedia.org/wiki/TV_Roskosmos",
+      "firstSeenAt": "2026-12-27T13:09:16.679Z"
     }
   ],
   "recentItems": []

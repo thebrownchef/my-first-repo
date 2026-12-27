@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCcCCIrXmIJOYamxWqeJzI2Q",
   "title": "Shudder",
   "thumb": "https://yt3.ggpht.com/Pq0WNu62c7RLkq8l6IN7FAsvDcz7w7PkDM0B-BizmrqylQjc4b6-15ZNE99wLOcjsMM9ydC8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 1.5,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Critters: A New Binge",
       "url": "https://en.wikipedia.org/wiki/Critters%3A_A_New_Binge",
       "firstSeenAt": "2026-08-28T18:39:19.394Z"
+    },
+    {
+      "id": "channel:UCdHkLMxTYwV66Sky1xXVrxQ",
+      "type": "channel",
+      "label": "BBC America",
+      "url": "https://www.youtube.com/channel/UCdHkLMxTYwV66Sky1xXVrxQ",
+      "firstSeenAt": "2026-12-27T13:09:33.356Z"
     }
   ],
   "recentItems": []

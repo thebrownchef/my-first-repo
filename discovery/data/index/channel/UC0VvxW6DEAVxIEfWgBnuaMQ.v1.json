@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UC0VvxW6DEAVxIEfWgBnuaMQ",
   "title": "ShareAmerica",
   "thumb": "https://yt3.ggpht.com/1aKGUIhs-Iy0YRKUdkaMWwJFwxFpjSP3mKjsP_40BS1QBN08oiE-wLwrGgKTMIMtEM6Q45c1=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.7,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Embajada de los Estados Unidos en Rep. Dom.",
       "url": "https://www.youtube.com/channel/UCNtC0IdfzwxNk57NOgMOCrw",
       "firstSeenAt": "2026-11-03T14:08:31.974Z"
+    },
+    {
+      "id": "wiki:Stephanie S. Sullivan",
+      "type": "wikipedia",
+      "label": "Stephanie S. Sullivan",
+      "url": "https://en.wikipedia.org/wiki/Stephanie_S._Sullivan",
+      "firstSeenAt": "2026-12-27T13:09:19.126Z"
     }
   ],
   "recentItems": []

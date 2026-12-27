@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCywOGWRNk-2OPRLc8weD6lA",
   "title": "CasseursFlowtersVEVO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kkAA5EiBk6tvdpMgB69a0_IJuvKWFn5f93vGIpe_86ewg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Fais les backs",
       "url": "https://en.wikipedia.org/wiki/Fais_les_backs",
       "firstSeenAt": "2026-11-07T12:56:30.839Z"
+    },
+    {
+      "id": "wiki:À l'heure où je me couche",
+      "type": "wikipedia",
+      "label": "À l'heure où je me couche",
+      "url": "https://en.wikipedia.org/wiki/%C3%80_l'heure_o%C3%B9_je_me_couche",
+      "firstSeenAt": "2026-12-27T13:09:19.126Z"
     }
   ],
   "recentItems": []

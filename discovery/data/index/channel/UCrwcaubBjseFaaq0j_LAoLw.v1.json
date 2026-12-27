@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCrwcaubBjseFaaq0j_LAoLw",
   "title": "Raw Story",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mkTAozcDyUdjSYCxLvstf0E-6JwdzbNEtVN49LjMw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.14,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "John Vause",
       "url": "https://en.wikipedia.org/wiki/John_Vause",
       "firstSeenAt": "2026-12-19T11:58:23.146Z"
+    },
+    {
+      "id": "wiki:Sheila Butt",
+      "type": "wikipedia",
+      "label": "Sheila Butt",
+      "url": "https://en.wikipedia.org/wiki/Sheila_Butt",
+      "firstSeenAt": "2026-12-27T13:09:15.058Z"
     }
   ],
   "recentItems": []

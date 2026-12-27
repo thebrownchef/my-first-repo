@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCpGimyrbwRtrcJ-CIiRDXbA",
   "title": "NBA G League",
   "thumb": "https://yt3.ggpht.com/7OB3Qd_1amPSxDw0zA_AuTKS1LeGPSfLKlIK4cIRVUSqmF3fqGiwpiXTaKyjndD5Eh2oNihxhA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 7.19,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Stockton Kings",
       "url": "https://en.wikipedia.org/wiki/Stockton_Kings",
       "firstSeenAt": "2026-12-16T02:16:16.279Z"
+    },
+    {
+      "id": "wiki:Pierre Jackson",
+      "type": "wikipedia",
+      "label": "Pierre Jackson",
+      "url": "https://en.wikipedia.org/wiki/Pierre_Jackson",
+      "firstSeenAt": "2026-12-27T13:09:19.125Z"
     }
   ],
   "recentItems": []

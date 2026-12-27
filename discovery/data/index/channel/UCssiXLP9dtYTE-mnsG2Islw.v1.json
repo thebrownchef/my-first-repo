@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCssiXLP9dtYTE-mnsG2Islw",
   "title": "jaglavaksoldier",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k_X1pve3IfsVQYgmYcwu-kG3zIlmx_H8DdxgcKMJ6qVg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.21,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Breguet 1150 Atlantic",
       "url": "https://en.wikipedia.org/wiki/Breguet_1150_Atlantic",
       "firstSeenAt": "2026-12-16T17:09:52.789Z"
+    },
+    {
+      "id": "wiki:M107 self-propelled gun",
+      "type": "wikipedia",
+      "label": "M107 self-propelled gun",
+      "url": "https://en.wikipedia.org/wiki/M107_self-propelled_gun",
+      "firstSeenAt": "2026-12-27T13:09:19.126Z"
     }
   ],
   "recentItems": []

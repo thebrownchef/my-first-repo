@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCfAPTv1LgeEWevG8X_6PUOQ",
   "title": "GameXplain",
   "thumb": "https://yt3.ggpht.com/IjefonFm9jWI1yOc6VM0a0HxrWV_6Mq7Z5KrlMli2lGouE2x7ibBUfue2mQbMzLWmssWPckzmsU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 2.08,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Kate Higgins",
       "url": "https://en.wikipedia.org/wiki/Kate_Higgins",
       "firstSeenAt": "2026-12-23T13:42:17.548Z"
+    },
+    {
+      "id": "wiki:Erin Fitzgerald",
+      "type": "wikipedia",
+      "label": "Erin Fitzgerald",
+      "url": "https://en.wikipedia.org/wiki/Erin_Fitzgerald",
+      "firstSeenAt": "2026-12-27T13:09:15.058Z"
     }
   ],
   "recentItems": []

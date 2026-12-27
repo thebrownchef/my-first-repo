@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCkEnZocCJYFDBoLWP83NCxw",
   "title": "Blake Norton",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mn5MYE8Hxf2oL_vlabN1Jzo1yOKjaGkCTgdh-3r5SnTQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Keith Hart (wrestler)",
       "url": "https://en.wikipedia.org/wiki/Keith_Hart_(wrestler)",
       "firstSeenAt": "2026-12-26T12:57:01.299Z"
+    },
+    {
+      "id": "wiki:Long Beach, New York",
+      "type": "wikipedia",
+      "label": "Long Beach, New York",
+      "url": "https://en.wikipedia.org/wiki/Long_Beach%2C_New_York",
+      "firstSeenAt": "2026-12-27T13:09:15.059Z"
     }
   ],
   "recentItems": []

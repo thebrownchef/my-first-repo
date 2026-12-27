@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCi2KNss4Yx73NG0JARSFe0A",
   "title": "Foo Fighters",
   "thumb": "https://yt3.ggpht.com/-ZGdTaoCW873bXQLFOyixfJeIxncJFDeF-zm6mpQfKx7LrcoincR-34lK6i5mUAYNcPxV-Im-A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 1,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Learn to Fly",
       "url": "https://en.wikipedia.org/wiki/Learn_to_Fly",
       "firstSeenAt": "2026-12-11T23:23:01.096Z"
+    },
+    {
+      "id": "wiki:White Limo",
+      "type": "wikipedia",
+      "label": "White Limo",
+      "url": "https://en.wikipedia.org/wiki/White_Limo",
+      "firstSeenAt": "2026-12-27T13:09:19.125Z"
     }
   ],
   "recentItems": []

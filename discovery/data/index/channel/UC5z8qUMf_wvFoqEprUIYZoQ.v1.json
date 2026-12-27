@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UC5z8qUMf_wvFoqEprUIYZoQ",
   "title": "Vance Joy",
   "thumb": "https://yt3.ggpht.com/wgFEyo-uNkTIZsm1lZ2pugyJ5IXv_YjDoHqzTRR6yWBgsOIHHFZYZiYAf_8mcdiFoDk4YD6MyQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 1,
   "uploadsPerDay": 0.06,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Fire and the Flood",
       "url": "https://en.wikipedia.org/wiki/Fire_and_the_Flood",
       "firstSeenAt": "2026-12-13T21:27:06.016Z"
+    },
+    {
+      "id": "wiki:Straight into Your Arms",
+      "type": "wikipedia",
+      "label": "Straight into Your Arms",
+      "url": "https://en.wikipedia.org/wiki/Straight_into_Your_Arms",
+      "firstSeenAt": "2026-12-27T13:09:19.125Z"
     }
   ],
   "recentItems": []

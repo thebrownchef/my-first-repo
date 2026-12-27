@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCiifkYAs_bq1pt_zbNAzYGg",
   "title": "DC",
   "thumb": "https://yt3.ggpht.com/GLBLiS_Dd64NNpz32lxypzrSGWoZLBhj6phKhi_zJG-cO1EsucmEBKFWvdqNGwJJDehGFxKR4A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 2,
   "uploadsPerDay": 0.76,
   "sources": [
@@ -64,6 +64,20 @@
       "label": "Court of Owls",
       "url": "https://en.wikipedia.org/wiki/Court_of_Owls",
       "firstSeenAt": "2026-12-16T17:09:54.525Z"
+    },
+    {
+      "id": "wiki:Catwoman in other media",
+      "type": "wikipedia",
+      "label": "Catwoman in other media",
+      "url": "https://en.wikipedia.org/wiki/Catwoman_in_other_media",
+      "firstSeenAt": "2026-12-27T13:09:15.059Z"
+    },
+    {
+      "id": "channel:UCsV7iRZzkfY3a411XLrG9YA",
+      "type": "channel",
+      "label": "Things From Another World",
+      "url": "https://www.youtube.com/channel/UCsV7iRZzkfY3a411XLrG9YA",
+      "firstSeenAt": "2026-12-27T13:09:33.430Z"
     }
   ],
   "recentItems": []

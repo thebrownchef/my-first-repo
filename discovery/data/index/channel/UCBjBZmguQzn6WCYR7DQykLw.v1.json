@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCBjBZmguQzn6WCYR7DQykLw",
   "title": "TED Fellow",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kzoglThe6YPUIjBAygTcCZNBdkNripe97CaMS03FVXRw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "TED Ideas Studio",
       "url": "https://www.youtube.com/channel/UCDAdYdnCDt9zx3p3e_78lEQ",
       "firstSeenAt": "2026-09-17T11:38:47.075Z"
+    },
+    {
+      "id": "wiki:Julie Freeman (artist)",
+      "type": "wikipedia",
+      "label": "Julie Freeman (artist)",
+      "url": "https://en.wikipedia.org/wiki/Julie_Freeman_(artist)",
+      "firstSeenAt": "2026-12-27T13:09:19.126Z"
     }
   ],
   "recentItems": []

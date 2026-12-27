@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCXIJgqnII2ZOINSWNOGFThA",
   "title": "Fox News",
   "thumb": "https://yt3.ggpht.com/G3gLy3HBgiZ21mEt1uzR0VPA6VXpsgJReuD7Z91nHwcgyFVu_QpHNpxuULN1D0YEQBwD0F1HwQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 16,
-  "distinctSourceCount": 16,
+  "score": 17,
+  "distinctSourceCount": 17,
   "hop": 0,
   "uploadsPerDay": 19.68,
   "sources": [
@@ -120,6 +120,13 @@
       "label": "War on women",
       "url": "https://en.wikipedia.org/wiki/War_on_women",
       "firstSeenAt": "2026-12-11T23:23:03.243Z"
+    },
+    {
+      "id": "wiki:2016 Republican Party presidential debates and forums",
+      "type": "wikipedia",
+      "label": "2016 Republican Party presidential debates and forums",
+      "url": "https://en.wikipedia.org/wiki/2016_Republican_Party_presidential_debates_and_forums",
+      "firstSeenAt": "2026-12-27T13:09:19.126Z"
     }
   ],
   "recentItems": []

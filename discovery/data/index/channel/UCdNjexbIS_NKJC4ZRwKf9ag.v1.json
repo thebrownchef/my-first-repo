@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCdNjexbIS_NKJC4ZRwKf9ag",
   "title": "The Church of Jesus Christ of Latter-day Saints",
   "thumb": "https://yt3.ggpht.com/3Ro8KV-BQBN-WvTGmX1c7_YhR5521ywIgIPzSMg-K7ojkjZItOGTVemj0-vq3DeirYUnZqqnArA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.21,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "The Mailbox (film)",
       "url": "https://en.wikipedia.org/wiki/The_Mailbox_(film)",
       "firstSeenAt": "2026-11-22T14:30:47.694Z"
+    },
+    {
+      "id": "channel:UCWCpHqxpBcpnXiIiJOYgRYA",
+      "type": "channel",
+      "label": "Church Newsroom",
+      "url": "https://www.youtube.com/channel/UCWCpHqxpBcpnXiIiJOYgRYA",
+      "firstSeenAt": "2026-12-27T13:09:38.880Z"
     }
   ],
   "recentItems": []

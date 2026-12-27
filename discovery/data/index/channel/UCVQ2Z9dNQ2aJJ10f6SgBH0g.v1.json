@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCVQ2Z9dNQ2aJJ10f6SgBH0g",
   "title": "ZendayaVEVO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lYiDbkOlBy3HDoXLjEYOExkXlJxIBeAO-PRY1sxRFAJrk=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Replay (Zendaya song)",
       "url": "https://en.wikipedia.org/wiki/Replay_(Zendaya_song)",
       "firstSeenAt": "2026-10-26T12:56:37.390Z"
+    },
+    {
+      "id": "wiki:Something New (Zendaya song)",
+      "type": "wikipedia",
+      "label": "Something New (Zendaya song)",
+      "url": "https://en.wikipedia.org/wiki/Something_New_(Zendaya_song)",
+      "firstSeenAt": "2026-12-27T13:09:15.059Z"
     }
   ],
   "recentItems": []

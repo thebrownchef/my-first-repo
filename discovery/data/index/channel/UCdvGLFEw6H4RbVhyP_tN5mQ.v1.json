@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCdvGLFEw6H4RbVhyP_tN5mQ",
   "title": "collectionCB2",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lD04B-tTcgT3Yk2ileKQUYZwvLTc8XYERaIKzuQ5F0Cg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "collectionCB",
       "url": "https://www.youtube.com/channel/UCwZjXirl7InmOHw8yMoLy1w",
       "firstSeenAt": "2026-11-30T19:05:46.378Z"
+    },
+    {
+      "id": "wiki:Atlantis",
+      "type": "wikipedia",
+      "label": "Atlantis",
+      "url": "https://en.wikipedia.org/wiki/Atlantis",
+      "firstSeenAt": "2026-12-27T13:09:15.059Z"
     }
   ],
   "recentItems": []

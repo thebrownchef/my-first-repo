@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCtvGQztIvHC3jt-JY7a7bIQ",
   "title": "gullivior",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kENV118jKdgTuGRWw6e4Wdw1UKT_WQ6gzXBOUbQfWWnrQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 1.15,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Bartlett and Robertson",
       "url": "https://en.wikipedia.org/wiki/Bartlett_and_Robertson",
       "firstSeenAt": "2026-12-23T13:42:21.105Z"
+    },
+    {
+      "id": "wiki:Raymond Lewenthal",
+      "type": "wikipedia",
+      "label": "Raymond Lewenthal",
+      "url": "https://en.wikipedia.org/wiki/Raymond_Lewenthal",
+      "firstSeenAt": "2026-12-27T13:09:15.058Z"
     }
   ],
   "recentItems": []

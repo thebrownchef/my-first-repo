@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCc5dpUKLcZQQaDxMB_nYi5g",
   "title": "Broadwaycom",
   "thumb": "https://yt3.ggpht.com/qUVtmbuuEM5EIJy0pno3IsiKfk5N184fPs-vd75aBGUFH0A-wG2XLZ1SVToLTRvf-3C6Tu_LO9s=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 1.59,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Aaron Tveit",
       "url": "https://en.wikipedia.org/wiki/Aaron_Tveit",
       "firstSeenAt": "2026-12-26T12:56:59.404Z"
+    },
+    {
+      "id": "wiki:Laura Michelle Kelly",
+      "type": "wikipedia",
+      "label": "Laura Michelle Kelly",
+      "url": "https://en.wikipedia.org/wiki/Laura_Michelle_Kelly",
+      "firstSeenAt": "2026-12-27T13:09:19.126Z"
     }
   ],
   "recentItems": []

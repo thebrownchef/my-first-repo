@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCBcH9PvUquWI-SjNpmFmmmA",
   "title": "Twenty Four Hours",
   "thumb": "https://yt3.ggpht.com/7uFvuY55hjwyYX4spCT40hMxkVZk-I6o6c3UVLEGB3QYmYo54Qo-v43AxkOzATA5K4CQIFsjmQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Francesco Carofiglio",
       "url": "https://en.wikipedia.org/wiki/Francesco_Carofiglio",
       "firstSeenAt": "2026-12-25T13:40:50.574Z"
+    },
+    {
+      "id": "wiki:Left-To-Live",
+      "type": "wikipedia",
+      "label": "Left-To-Live",
+      "url": "https://en.wikipedia.org/wiki/Left-To-Live",
+      "firstSeenAt": "2026-12-27T13:09:16.679Z"
     }
   ],
   "recentItems": []

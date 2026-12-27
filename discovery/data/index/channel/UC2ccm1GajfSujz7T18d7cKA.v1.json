@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UC2ccm1GajfSujz7T18d7cKA",
   "title": "BBC Studios",
   "thumb": "https://yt3.ggpht.com/eJvbR6DJpYIzNu5K9NXr3JHc_c0-8ds7W9CnZ0xywzZQfOTKC9GoMFfEeFMNXKAp9LL9DeaiwOM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 0.76,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "Harry Enfield & Chums",
       "url": "https://en.wikipedia.org/wiki/Harry_Enfield_%26_Chums",
       "firstSeenAt": "2026-12-26T12:57:01.298Z"
+    },
+    {
+      "id": "channel:UCdHkLMxTYwV66Sky1xXVrxQ",
+      "type": "channel",
+      "label": "BBC America",
+      "url": "https://www.youtube.com/channel/UCdHkLMxTYwV66Sky1xXVrxQ",
+      "firstSeenAt": "2026-12-27T13:09:33.354Z"
     }
   ],
   "recentItems": []

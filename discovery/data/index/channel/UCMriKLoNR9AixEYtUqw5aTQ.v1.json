@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCMriKLoNR9AixEYtUqw5aTQ",
   "title": "DVR8",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nIO2hTlWroxK4g2kNGmHZbBMMdoRtmMOYewLDNSozxBw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.06,
   "sources": [
@@ -29,6 +29,20 @@
       "label": "1985 Better Brakes 300",
       "url": "https://en.wikipedia.org/wiki/1985_Better_Brakes_300",
       "firstSeenAt": "2026-12-26T12:56:59.404Z"
+    },
+    {
+      "id": "wiki:1986 Australian Touring Car Championship",
+      "type": "wikipedia",
+      "label": "1986 Australian Touring Car Championship",
+      "url": "https://en.wikipedia.org/wiki/1986_Australian_Touring_Car_Championship",
+      "firstSeenAt": "2026-12-27T13:09:19.126Z"
+    },
+    {
+      "id": "wiki:John Bowe (racing driver)",
+      "type": "wikipedia",
+      "label": "John Bowe (racing driver)",
+      "url": "https://en.wikipedia.org/wiki/John_Bowe_(racing_driver)",
+      "firstSeenAt": "2026-12-27T13:09:19.126Z"
     }
   ],
   "recentItems": []

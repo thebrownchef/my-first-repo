@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCTkC3Jt91QkqNAE4FGWkEIQ",
   "title": "The Royal Family",
   "thumb": "https://yt3.ggpht.com/U2m3ZogzHF0WqoxAN-p_V_2PQqwg4yoM1Kj082-a1aYlUIxuZUmHF8a9ixhc9hxki30uJjB8YZI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.26,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "The Miller and the Sweep",
       "url": "https://en.wikipedia.org/wiki/The_Miller_and_the_Sweep",
       "firstSeenAt": "2026-12-15T01:31:09.459Z"
+    },
+    {
+      "id": "wiki:Coronation of the British monarch",
+      "type": "wikipedia",
+      "label": "Coronation of the British monarch",
+      "url": "https://en.wikipedia.org/wiki/Coronation_of_the_British_monarch",
+      "firstSeenAt": "2026-12-27T13:09:19.126Z"
     }
   ],
   "recentItems": []

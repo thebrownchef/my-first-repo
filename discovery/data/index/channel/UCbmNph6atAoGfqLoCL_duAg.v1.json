@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCbmNph6atAoGfqLoCL_duAg",
   "title": "Talks at Google",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_leGLUXS5clG8T-zaTxFoLj-BSWlcAcG-RaMp3Zz-NgRd0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 35,
-  "distinctSourceCount": 35,
+  "score": 37,
+  "distinctSourceCount": 37,
   "hop": 0,
   "uploadsPerDay": 0.79,
   "sources": [
@@ -253,6 +253,20 @@
       "label": "Simple Rules",
       "url": "https://en.wikipedia.org/wiki/Simple_Rules",
       "firstSeenAt": "2026-12-24T13:47:00.192Z"
+    },
+    {
+      "id": "wiki:Neil Gaiman",
+      "type": "wikipedia",
+      "label": "Neil Gaiman",
+      "url": "https://en.wikipedia.org/wiki/Neil_Gaiman",
+      "firstSeenAt": "2026-12-27T13:09:15.059Z"
+    },
+    {
+      "id": "wiki:Donnie Eichar",
+      "type": "wikipedia",
+      "label": "Donnie Eichar",
+      "url": "https://en.wikipedia.org/wiki/Donnie_Eichar",
+      "firstSeenAt": "2026-12-27T13:09:19.125Z"
     }
   ],
   "recentItems": [

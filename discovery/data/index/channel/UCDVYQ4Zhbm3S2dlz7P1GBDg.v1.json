@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCDVYQ4Zhbm3S2dlz7P1GBDg",
   "title": "NFL",
   "thumb": "https://yt3.ggpht.com/mTNz2WARw0gLIz_BM5cuB6oRAQCTapuIwiiAAHd-IeWMCfE_zNcRVOXt4N6c4YxJbQ_kibWOFg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 0,
   "uploadsPerDay": 13.55,
   "sources": [
@@ -99,6 +99,13 @@
       "label": "Super Bowl 50 halftime show",
       "url": "https://en.wikipedia.org/wiki/Super_Bowl_50_halftime_show",
       "firstSeenAt": "2026-12-25T13:40:50.574Z"
+    },
+    {
+      "id": "wiki:Adrian Peterson",
+      "type": "wikipedia",
+      "label": "Adrian Peterson",
+      "url": "https://en.wikipedia.org/wiki/Adrian_Peterson",
+      "firstSeenAt": "2026-12-27T13:09:15.059Z"
     }
   ],
   "recentItems": []

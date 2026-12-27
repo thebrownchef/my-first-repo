@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCLmgAMopHwSvxWgjOxwyxaQ",
   "title": "Adore Delano",
   "thumb": "https://yt3.ggpht.com/1MpHtHA-c99fVC-S-AkUva4-3HoXlQyfmqH_gCQvrOCRWNIvJIIkeKooI9PFirVVw0rggSL8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Give Me Tonight",
       "url": "https://en.wikipedia.org/wiki/Give_Me_Tonight",
       "firstSeenAt": "2026-12-23T13:42:17.548Z"
+    },
+    {
+      "id": "wiki:After Party (album)",
+      "type": "wikipedia",
+      "label": "After Party (album)",
+      "url": "https://en.wikipedia.org/wiki/After_Party_(album)",
+      "firstSeenAt": "2026-12-27T13:09:15.059Z"
     }
   ],
   "recentItems": []

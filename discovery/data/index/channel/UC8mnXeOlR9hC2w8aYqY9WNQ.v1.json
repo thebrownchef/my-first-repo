@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UC8mnXeOlR9hC2w8aYqY9WNQ",
   "title": "Loudwire",
   "thumb": "https://yt3.ggpht.com/0JXycQPdYxRw39oNUgmCAHS6-0of4Owg5XCzDcGqHgwuDDic6LvAjwEjA1m-ZkFxCCkjVWizLA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 0,
   "uploadsPerDay": 0.74,
   "sources": [
@@ -106,6 +106,13 @@
       "label": "Zakk Wylde",
       "url": "https://en.wikipedia.org/wiki/Zakk_Wylde",
       "firstSeenAt": "2026-12-26T12:56:57.342Z"
+    },
+    {
+      "id": "wiki:Death SS",
+      "type": "wikipedia",
+      "label": "Death SS",
+      "url": "https://en.wikipedia.org/wiki/Death_SS",
+      "firstSeenAt": "2026-12-27T13:09:15.059Z"
     }
   ],
   "recentItems": []

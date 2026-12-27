@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCim9TnNKH5yinZm8_L95C-A",
   "title": "Katie Couric",
   "thumb": "https://yt3.ggpht.com/GLUa7Mm2Bp_owoFL9F43Tt_DeU_Oj5v_eMNcmgV6UqeJE0v6ra9DzZTWUHOzHhxE9_NYXSfKwg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.54,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Captain America: The Winter Soldier",
       "url": "https://en.wikipedia.org/wiki/Captain_America%3A_The_Winter_Soldier",
       "firstSeenAt": "2026-12-18T12:38:41.536Z"
+    },
+    {
+      "id": "wiki:Lauren Manning",
+      "type": "wikipedia",
+      "label": "Lauren Manning",
+      "url": "https://en.wikipedia.org/wiki/Lauren_Manning",
+      "firstSeenAt": "2026-12-27T13:09:16.679Z"
     }
   ],
   "recentItems": []

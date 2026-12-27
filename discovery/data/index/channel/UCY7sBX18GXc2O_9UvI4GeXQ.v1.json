@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCY7sBX18GXc2O_9UvI4GeXQ",
   "title": "Rudimental",
   "thumb": "https://yt3.ggpht.com/ATsQ7VXMumrL-LC6WMzUZty12oAlzN_Nbwz8PdJgRwJWT-sk__OFS-eflabOC6d2zo4qudRQjw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.06,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Leslie \"Teacher\" Palmer",
       "url": "https://en.wikipedia.org/wiki/Leslie_%22Teacher%22_Palmer",
       "firstSeenAt": "2026-12-20T12:07:30.447Z"
+    },
+    {
+      "id": "wiki:Lay It All on Me (song)",
+      "type": "wikipedia",
+      "label": "Lay It All on Me (song)",
+      "url": "https://en.wikipedia.org/wiki/Lay_It_All_on_Me_(song)",
+      "firstSeenAt": "2026-12-27T13:09:15.059Z"
     }
   ],
   "recentItems": []

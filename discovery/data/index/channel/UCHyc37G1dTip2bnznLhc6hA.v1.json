@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCHyc37G1dTip2bnznLhc6hA",
   "title": "Douglas Bond",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mNA8x0TvCLhT0gOY9hWe53NjOHOSFZ9Tqqi3DtLE5otd8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Claude Goudimel",
       "url": "https://en.wikipedia.org/wiki/Claude_Goudimel",
       "firstSeenAt": "2026-11-03T14:08:03.893Z"
+    },
+    {
+      "id": "wiki:Douglas Bond",
+      "type": "wikipedia",
+      "label": "Douglas Bond",
+      "url": "https://en.wikipedia.org/wiki/Douglas_Bond",
+      "firstSeenAt": "2026-12-27T13:09:16.679Z"
     }
   ],
   "recentItems": []

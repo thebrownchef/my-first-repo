@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UC6KEU5-KSTszEOOnAl8ZwPQ",
   "title": "KING RECORDS",
   "thumb": "https://yt3.ggpht.com/pkMC5Ryn7pgWln4rUVEaaxe6PdhOt5CioZhVmzlMo3WXOd0EtT9NK6FCNjFDGuuJ8k17gNOM6w=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.57,
   "sources": [
@@ -29,6 +29,34 @@
       "label": "Time Machine Nante Iranai",
       "url": "https://en.wikipedia.org/wiki/Time_Machine_Nante_Iranai",
       "firstSeenAt": "2026-10-27T12:06:49.119Z"
+    },
+    {
+      "id": "wiki:Fui ni",
+      "type": "wikipedia",
+      "label": "Fui ni",
+      "url": "https://en.wikipedia.org/wiki/Fui_ni",
+      "firstSeenAt": "2026-12-27T13:09:15.059Z"
+    },
+    {
+      "id": "wiki:10nen Go no Kimi e",
+      "type": "wikipedia",
+      "label": "10nen Go no Kimi e",
+      "url": "https://en.wikipedia.org/wiki/10nen_Go_no_Kimi_e",
+      "firstSeenAt": "2026-12-27T13:09:15.059Z"
+    },
+    {
+      "id": "wiki:1% (song)",
+      "type": "wikipedia",
+      "label": "1% (song)",
+      "url": "https://en.wikipedia.org/wiki/1%25_(song)",
+      "firstSeenAt": "2026-12-27T13:09:15.059Z"
+    },
+    {
+      "id": "wiki:Dear J (song)",
+      "type": "wikipedia",
+      "label": "Dear J (song)",
+      "url": "https://en.wikipedia.org/wiki/Dear_J_(song)",
+      "firstSeenAt": "2026-12-27T13:09:15.059Z"
     }
   ],
   "recentItems": []

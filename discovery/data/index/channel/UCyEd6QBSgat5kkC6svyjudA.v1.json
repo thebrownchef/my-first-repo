@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UCyEd6QBSgat5kkC6svyjudA",
   "title": "Mark Wiens",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l5kBueFnVEGQPnVudhsy3mCw1fMiasD0gibo-OF7FDCtSP=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.25,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Expert Vagabond - Travel & Living Abroad",
       "url": "https://www.youtube.com/channel/UCaZNT50RGWwsS8IqHuMuZrA",
       "firstSeenAt": "2026-09-16T11:29:19.517Z"
+    },
+    {
+      "id": "wiki:List of shrimp dishes",
+      "type": "wikipedia",
+      "label": "List of shrimp dishes",
+      "url": "https://en.wikipedia.org/wiki/List_of_shrimp_dishes",
+      "firstSeenAt": "2026-12-27T13:09:16.679Z"
     }
   ],
   "recentItems": []

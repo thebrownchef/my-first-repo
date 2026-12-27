@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:28.379Z",
+  "generatedAt": "2026-12-27T13:10:23.996Z",
   "id": "UClyDDqcDsXp3KQ7J5gyIMuQ",
   "title": "AIRBOYD",
   "thumb": "https://yt3.ggpht.com/a3BfmLHu-vmtZ0sLSGR_voAN50VfgxzjtFRe4FkX2Ce-I4g9AeE_88j1Yr8MGj3ioQhEamVA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 1,
   "uploadsPerDay": 0.86,
   "sources": [
@@ -106,6 +106,13 @@
       "label": "Larry LaRose",
       "url": "https://en.wikipedia.org/wiki/Larry_LaRose",
       "firstSeenAt": "2026-12-06T15:36:28.726Z"
+    },
+    {
+      "id": "wiki:British shadow factories",
+      "type": "wikipedia",
+      "label": "British shadow factories",
+      "url": "https://en.wikipedia.org/wiki/British_shadow_factories",
+      "firstSeenAt": "2026-12-27T13:09:16.679Z"
     }
   ],
   "recentItems": []
