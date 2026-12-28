@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCvRcNrTC2EeCfCiBcGC30ww",
   "title": "tapesalvage",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lrM7JxMi8cFsZR32up11696jBfXmn6m-lm8466TiY7Lw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.29,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Collette Roberts",
       "url": "https://en.wikipedia.org/wiki/Collette_Roberts",
       "firstSeenAt": "2026-12-27T13:09:16.679Z"
+    },
+    {
+      "id": "wiki:Shelley Long",
+      "type": "wikipedia",
+      "label": "Shelley Long",
+      "url": "https://en.wikipedia.org/wiki/Shelley_Long",
+      "firstSeenAt": "2026-12-28T16:30:31.939Z"
     }
   ],
   "recentItems": []

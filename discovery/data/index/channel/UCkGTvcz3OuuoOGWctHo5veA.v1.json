@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "id": "UCkGTvcz3OuuoOGWctHo5veA",
+  "title": "VOAMusic",
+  "thumb": "https://yt3.ggpht.com/SRP7B2O-81mVw9p_ANps4srsJfcyaccjPTzmlyNNuuP-jWaQEd5P4eeu6-FhHz-JG97QrUtXxSg=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 1,
+  "uploadsPerDay": 0.1,
+  "sources": [
+    {
+      "id": "channel:UCVSNOxehfALut52NbkfRBaA",
+      "type": "channel",
+      "label": "Voice of America",
+      "url": "https://www.youtube.com/channel/UCVSNOxehfALut52NbkfRBaA",
+      "firstSeenAt": "2026-10-30T12:50:49.384Z"
+    },
+    {
+      "id": "wiki:Dewey Phillips",
+      "type": "wikipedia",
+      "label": "Dewey Phillips",
+      "url": "https://en.wikipedia.org/wiki/Dewey_Phillips",
+      "firstSeenAt": "2026-12-28T16:30:31.939Z"
+    }
+  ],
+  "recentItems": []
+}

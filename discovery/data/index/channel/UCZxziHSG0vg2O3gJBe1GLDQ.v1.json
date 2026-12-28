@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCZxziHSG0vg2O3gJBe1GLDQ",
   "title": "BULLFIDDLECAT",
   "thumb": "https://yt3.ggpht.com/F0YjGFirIW0Zr5ZoKsCDRocJ85TRcICE_s7-P55DWXxtmCVx1j4Vi-kzJ7pqCpDcaM_Gz-lN=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,20 @@
       "label": "List of The Kings of Nuthin' concert tours",
       "url": "https://en.wikipedia.org/wiki/List_of_The_Kings_of_Nuthin'_concert_tours",
       "firstSeenAt": "2026-09-03T11:10:55.702Z"
+    },
+    {
+      "id": "wiki:Double bass",
+      "type": "wikipedia",
+      "label": "Double bass",
+      "url": "https://en.wikipedia.org/wiki/Double_bass",
+      "firstSeenAt": "2026-12-28T16:30:31.939Z"
+    },
+    {
+      "id": "wiki:Djordje Stijepovic",
+      "type": "wikipedia",
+      "label": "Djordje Stijepovic",
+      "url": "https://en.wikipedia.org/wiki/Djordje_Stijepovic",
+      "firstSeenAt": "2026-12-28T16:30:31.939Z"
     }
   ],
   "recentItems": []

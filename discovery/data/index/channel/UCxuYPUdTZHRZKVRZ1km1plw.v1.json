@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCxuYPUdTZHRZKVRZ1km1plw",
   "title": "Bryan Adams",
   "thumb": "https://yt3.ggpht.com/T7QElYqN5xW8My2BUkzOo5XT4BF-JUUxO1j7Q8-LCdhY3ccpx7BbQDxR2V2Uu6ImW22rfexc8A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Young Lust (song)",
       "url": "https://en.wikipedia.org/wiki/Young_Lust_(song)",
       "firstSeenAt": "2026-11-05T14:35:34.047Z"
+    },
+    {
+      "id": "wiki:Bryan Adams videography",
+      "type": "wikipedia",
+      "label": "Bryan Adams videography",
+      "url": "https://en.wikipedia.org/wiki/Bryan_Adams_videography",
+      "firstSeenAt": "2026-12-28T16:30:30.160Z"
     }
   ],
   "recentItems": []

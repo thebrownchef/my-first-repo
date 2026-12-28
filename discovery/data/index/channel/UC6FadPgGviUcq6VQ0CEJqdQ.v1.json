@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UC6FadPgGviUcq6VQ0CEJqdQ",
   "title": "Juice=Juice",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k6gZarhPKNgIIKtD5imS3RSfLFe7nryyOr3LaB90G5_MU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "ハロプロ研修生",
       "url": "https://www.youtube.com/channel/UCrFu9o-a6yWxsWP0AtDVycw",
       "firstSeenAt": "2026-12-04T14:46:46.874Z"
+    },
+    {
+      "id": "wiki:Watashi ga Iu Mae ni Dakishimenakya ne",
+      "type": "wikipedia",
+      "label": "Watashi ga Iu Mae ni Dakishimenakya ne",
+      "url": "https://en.wikipedia.org/wiki/Watashi_ga_Iu_Mae_ni_Dakishimenakya_ne",
+      "firstSeenAt": "2026-12-28T16:30:28.331Z"
     }
   ],
   "recentItems": []

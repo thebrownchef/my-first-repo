@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UC1Jnt2IJ5HWjaYz-EPzglbg",
   "title": "kevinpollakschatshow",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_muVM_5EWJAc7Ey7ZiZiNvbT6IBE45g1pNKkuT6pNIu=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Jamie Hyneman",
       "url": "https://en.wikipedia.org/wiki/Jamie_Hyneman",
       "firstSeenAt": "2026-12-15T01:31:09.458Z"
+    },
+    {
+      "id": "wiki:Adam Savage",
+      "type": "wikipedia",
+      "label": "Adam Savage",
+      "url": "https://en.wikipedia.org/wiki/Adam_Savage",
+      "firstSeenAt": "2026-12-28T16:30:28.330Z"
     }
   ],
   "recentItems": []

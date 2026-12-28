@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UC4JeRiQvPQ_nb1BZWjk9QoA",
   "title": "Phil Collins",
   "thumb": "https://yt3.ggpht.com/3YSEuFd38T_NWumiS1iVbEOxsMod1m3LaBgRY379CFdQtefDka_G4BnBgbU65O2ICTPSw2BRKUY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "One More Night (Phil Collins song)",
       "url": "https://en.wikipedia.org/wiki/One_More_Night_(Phil_Collins_song)",
       "firstSeenAt": "2026-11-18T15:35:42.168Z"
+    },
+    {
+      "id": "wiki:Going Back (album)",
+      "type": "wikipedia",
+      "label": "Going Back (album)",
+      "url": "https://en.wikipedia.org/wiki/Going_Back_(album)",
+      "firstSeenAt": "2026-12-28T16:30:31.939Z"
     }
   ],
   "recentItems": []

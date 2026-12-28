@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCrNnk0wFBnCS1awGjq_ijGQ",
   "title": "PBS KIDS",
   "thumb": "https://yt3.ggpht.com/ZBcGbfxSEOigEe07nPd5AsSrYRO9NLqyxBZ1rGLtFC4Fr6eUqoL5D97U_aHLN4wO-p66Q7sO0g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 1,
   "uploadsPerDay": 1.03,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Nature Cat",
       "url": "https://en.wikipedia.org/wiki/Nature_Cat",
       "firstSeenAt": "2026-12-27T13:09:16.679Z"
+    },
+    {
+      "id": "channel:UCWtu89uGn8KHtZSZQmTg61Q",
+      "type": "channel",
+      "label": "KET - Kentucky Educational Television",
+      "url": "https://www.youtube.com/channel/UCWtu89uGn8KHtZSZQmTg61Q",
+      "firstSeenAt": "2026-12-28T16:30:49.239Z"
     }
   ],
   "recentItems": []

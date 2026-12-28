@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UC2ccm1GajfSujz7T18d7cKA",
   "title": "BBC Studios",
   "thumb": "https://yt3.ggpht.com/eJvbR6DJpYIzNu5K9NXr3JHc_c0-8ds7W9CnZ0xywzZQfOTKC9GoMFfEeFMNXKAp9LL9DeaiwOM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 0,
   "uploadsPerDay": 0.76,
   "sources": [
@@ -99,6 +99,13 @@
       "label": "BBC America",
       "url": "https://www.youtube.com/channel/UCdHkLMxTYwV66Sky1xXVrxQ",
       "firstSeenAt": "2026-12-27T13:09:33.354Z"
+    },
+    {
+      "id": "wiki:Hawar Islands",
+      "type": "wikipedia",
+      "label": "Hawar Islands",
+      "url": "https://en.wikipedia.org/wiki/Hawar_Islands",
+      "firstSeenAt": "2026-12-28T16:30:31.939Z"
     }
   ],
   "recentItems": []

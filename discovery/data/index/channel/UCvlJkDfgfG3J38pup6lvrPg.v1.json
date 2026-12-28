@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCvlJkDfgfG3J38pup6lvrPg",
   "title": "Hopsintv",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_krODpSueVVaJzuNpfGF2LBDROGKkuFlPtSQV9PxOI2-VI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Sag My Pants",
       "url": "https://en.wikipedia.org/wiki/Sag_My_Pants",
       "firstSeenAt": "2026-12-13T21:27:03.522Z"
+    },
+    {
+      "id": "wiki:Undercover Prodigy",
+      "type": "wikipedia",
+      "label": "Undercover Prodigy",
+      "url": "https://en.wikipedia.org/wiki/Undercover_Prodigy",
+      "firstSeenAt": "2026-12-28T16:30:30.160Z"
     }
   ],
   "recentItems": []

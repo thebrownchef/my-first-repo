@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCjj9ewTJYkVjuXBVrSlpMug",
   "title": "A Day To Remember",
   "thumb": "https://yt3.ggpht.com/sDchKp5tm-O46_87UPmmM-mKiaHF3ouwqBw72eLp9eR5QuwBEtyWwCe3Ao0u8LzMyy7kBCz4eA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,20 @@
       "label": "Epitaph Records",
       "url": "https://www.youtube.com/channel/UCDE5Ezmxq1bNVak4lmkpCMw",
       "firstSeenAt": "2026-09-05T10:32:43.860Z"
+    },
+    {
+      "id": "wiki:A Day to Remember",
+      "type": "wikipedia",
+      "label": "A Day to Remember",
+      "url": "https://en.wikipedia.org/wiki/A_Day_to_Remember",
+      "firstSeenAt": "2026-12-28T16:30:30.159Z"
+    },
+    {
+      "id": "wiki:A Day to Remember discography",
+      "type": "wikipedia",
+      "label": "A Day to Remember discography",
+      "url": "https://en.wikipedia.org/wiki/A_Day_to_Remember_discography",
+      "firstSeenAt": "2026-12-28T16:30:30.159Z"
     }
   ],
   "recentItems": []

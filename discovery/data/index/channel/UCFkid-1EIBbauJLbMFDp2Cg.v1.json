@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCFkid-1EIBbauJLbMFDp2Cg",
   "title": "UC Berkeley Events",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kqdEXLIOn-E2yWhK76rH8hQu5p_6S4gvQSddvsXWzLmw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 18,
-  "distinctSourceCount": 18,
+  "score": 19,
+  "distinctSourceCount": 19,
   "hop": 0,
   "uploadsPerDay": 0.5,
   "sources": [
@@ -134,6 +134,13 @@
       "label": "Andrew E. Lange",
       "url": "https://en.wikipedia.org/wiki/Andrew_E._Lange",
       "firstSeenAt": "2026-12-13T21:27:03.522Z"
+    },
+    {
+      "id": "wiki:Richard Berengarten",
+      "type": "wikipedia",
+      "label": "Richard Berengarten",
+      "url": "https://en.wikipedia.org/wiki/Richard_Berengarten",
+      "firstSeenAt": "2026-12-28T16:30:31.938Z"
     }
   ],
   "recentItems": []

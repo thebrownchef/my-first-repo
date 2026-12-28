@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCj4PxzfWBNV9vIdEPkglrrg",
   "title": "FoundationINTERVIEWS",
   "thumb": "https://yt3.ggpht.com/upfgtJrTmgKsCwqUcvKvPSo9oubP96yMVPMB8TrV1MZ98B6XBzW-puwaM9387lHI-yPhW6Wqk7U=s88-c-k-c0x00ffffff-no-rj",
-  "score": 18,
-  "distinctSourceCount": 18,
+  "score": 19,
+  "distinctSourceCount": 19,
   "hop": 0,
   "uploadsPerDay": 2.01,
   "sources": [
@@ -134,6 +134,13 @@
       "label": "Betty White",
       "url": "https://en.wikipedia.org/wiki/Betty_White",
       "firstSeenAt": "2026-12-25T13:40:48.743Z"
+    },
+    {
+      "id": "wiki:Three's Company",
+      "type": "wikipedia",
+      "label": "Three's Company",
+      "url": "https://en.wikipedia.org/wiki/Three's_Company",
+      "firstSeenAt": "2026-12-28T16:30:30.160Z"
     }
   ],
   "recentItems": []

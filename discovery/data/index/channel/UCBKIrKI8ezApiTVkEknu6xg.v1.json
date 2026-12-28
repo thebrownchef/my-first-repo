@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCBKIrKI8ezApiTVkEknu6xg",
   "title": "Power 106 Los Angeles",
   "thumb": "https://yt3.ggpht.com/76qlLxYJn6L1KbturOQ5cVoVOvexb_pRxhTTqG_oQIh7nhPORZPJXl-2yhbmMeK7p4Un1YwdLQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.95,
   "sources": [
@@ -36,6 +36,20 @@
       "label": "Pia Mia",
       "url": "https://en.wikipedia.org/wiki/Pia_Mia",
       "firstSeenAt": "2026-12-09T20:50:43.843Z"
+    },
+    {
+      "id": "wiki:Undercover Prodigy",
+      "type": "wikipedia",
+      "label": "Undercover Prodigy",
+      "url": "https://en.wikipedia.org/wiki/Undercover_Prodigy",
+      "firstSeenAt": "2026-12-28T16:30:30.159Z"
+    },
+    {
+      "id": "wiki:Sag My Pants",
+      "type": "wikipedia",
+      "label": "Sag My Pants",
+      "url": "https://en.wikipedia.org/wiki/Sag_My_Pants",
+      "firstSeenAt": "2026-12-28T16:30:30.159Z"
     }
   ],
   "recentItems": []

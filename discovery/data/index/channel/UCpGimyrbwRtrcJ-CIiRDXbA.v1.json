@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCpGimyrbwRtrcJ-CIiRDXbA",
   "title": "NBA G League",
   "thumb": "https://yt3.ggpht.com/7OB3Qd_1amPSxDw0zA_AuTKS1LeGPSfLKlIK4cIRVUSqmF3fqGiwpiXTaKyjndD5Eh2oNihxhA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 7.19,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Pierre Jackson",
       "url": "https://en.wikipedia.org/wiki/Pierre_Jackson",
       "firstSeenAt": "2026-12-27T13:09:19.125Z"
+    },
+    {
+      "id": "wiki:James Ennis III",
+      "type": "wikipedia",
+      "label": "James Ennis III",
+      "url": "https://en.wikipedia.org/wiki/James_Ennis_III",
+      "firstSeenAt": "2026-12-28T16:30:31.938Z"
     }
   ],
   "recentItems": []

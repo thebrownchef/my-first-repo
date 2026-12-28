@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCnaFAdBbKl8QVjBRPiKCUUw",
   "title": "AVweb",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lj4xztKv81x9ZbBUPLBufq46Bz6HCQS5mI-BC763QwDQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.22,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Pipistrel WATTsUP",
       "url": "https://en.wikipedia.org/wiki/Pipistrel_WATTsUP",
       "firstSeenAt": "2026-12-04T14:46:33.611Z"
+    },
+    {
+      "id": "wiki:Pratt & Whitney Canada PT6",
+      "type": "wikipedia",
+      "label": "Pratt & Whitney Canada PT6",
+      "url": "https://en.wikipedia.org/wiki/Pratt_%26_Whitney_Canada_PT6",
+      "firstSeenAt": "2026-12-28T16:30:28.331Z"
     }
   ],
   "recentItems": []

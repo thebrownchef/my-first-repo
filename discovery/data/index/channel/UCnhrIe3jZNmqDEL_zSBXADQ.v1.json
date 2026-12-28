@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCnhrIe3jZNmqDEL_zSBXADQ",
   "title": "NMB48",
   "thumb": "https://yt3.ggpht.com/Zji71x7td5Ouyno59D4SQawYWN-f_0n9vfETcn5J4uzgjjQK3Nx8tsnwvZuYqHug-gcR7gjLmw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.26,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Green Flash (song)",
       "url": "https://en.wikipedia.org/wiki/Green_Flash_(song)",
       "firstSeenAt": "2026-12-02T02:16:54.872Z"
+    },
+    {
+      "id": "wiki:Must Be Now",
+      "type": "wikipedia",
+      "label": "Must Be Now",
+      "url": "https://en.wikipedia.org/wiki/Must_Be_Now",
+      "firstSeenAt": "2026-12-28T16:30:28.330Z"
     }
   ],
   "recentItems": []

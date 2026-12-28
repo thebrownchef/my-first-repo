@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCHkj014U2CQ2Nv0UZeYpE_A",
   "title": "JustinBieberVEVO",
   "thumb": "https://yt3.ggpht.com/4Mz5el_eyeB5cBod2jHMV-CC3fYiuSmDuCT9A9tGyYh03KQyVdrP04KYYMttZItBCtn4kfef=s88-c-k-c0x00ffffff-no-rj",
-  "score": 16,
-  "distinctSourceCount": 16,
+  "score": 18,
+  "distinctSourceCount": 18,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -120,6 +120,20 @@
       "label": "Ian Eastwood",
       "url": "https://en.wikipedia.org/wiki/Ian_Eastwood",
       "firstSeenAt": "2026-12-25T13:40:47.145Z"
+    },
+    {
+      "id": "wiki:Confident (Justin Bieber song)",
+      "type": "wikipedia",
+      "label": "Confident (Justin Bieber song)",
+      "url": "https://en.wikipedia.org/wiki/Confident_(Justin_Bieber_song)",
+      "firstSeenAt": "2026-12-28T16:30:30.160Z"
+    },
+    {
+      "id": "wiki:Change Me (Justin Bieber song)",
+      "type": "wikipedia",
+      "label": "Change Me (Justin Bieber song)",
+      "url": "https://en.wikipedia.org/wiki/Change_Me_(Justin_Bieber_song)",
+      "firstSeenAt": "2026-12-28T16:30:30.160Z"
     }
   ],
   "recentItems": []

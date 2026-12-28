@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCQVfY-ask5eSxnoFxVLHsBw",
   "title": "WebsEdgeScience",
   "thumb": "https://yt3.ggpht.com/3wxSenPR3E5NRUQmX6swPIaRAtqFxCxQqzELzw3iTRBLUYN4ThyG667nHunaJ099hLHCTL1UoA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.79,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Klaus Schulten",
       "url": "https://en.wikipedia.org/wiki/Klaus_Schulten",
       "firstSeenAt": "2026-12-22T13:55:43.276Z"
+    },
+    {
+      "id": "wiki:Peng Shige",
+      "type": "wikipedia",
+      "label": "Peng Shige",
+      "url": "https://en.wikipedia.org/wiki/Peng_Shige",
+      "firstSeenAt": "2026-12-28T16:30:28.331Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCM1JJ7I5ldT7OV-oSTE0UVQ",
   "title": "ZenosWarbirds",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kfaPyVN7noQyi43Y2j353sgpOYA9oZxYZdRweaa_rfTQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Heinkel He 177 Greif",
       "url": "https://en.wikipedia.org/wiki/Heinkel_He_177_Greif",
       "firstSeenAt": "2026-12-26T12:57:01.299Z"
+    },
+    {
+      "id": "wiki:Air Force Special Operations Command",
+      "type": "wikipedia",
+      "label": "Air Force Special Operations Command",
+      "url": "https://en.wikipedia.org/wiki/Air_Force_Special_Operations_Command",
+      "firstSeenAt": "2026-12-28T16:30:28.330Z"
     }
   ],
   "recentItems": []

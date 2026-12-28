@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCklie6BM0fhFvzWYqQVoCTA",
   "title": "SQUASHTV",
   "thumb": "https://yt3.ggpht.com/wGVd3VftBIq5c6Iyki7MIB9uQEI40rlD-YRiUSooGdekZBLIIpPy7lWuqkZ_qKt2nToqCDs9Hw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 17,
-  "distinctSourceCount": 17,
+  "score": 20,
+  "distinctSourceCount": 20,
   "hop": 0,
   "uploadsPerDay": 1.87,
   "sources": [
@@ -127,6 +127,27 @@
       "label": "Mazen Hesham",
       "url": "https://en.wikipedia.org/wiki/Mazen_Hesham",
       "firstSeenAt": "2026-12-26T12:56:59.405Z"
+    },
+    {
+      "id": "wiki:Women's Windy City Open 2016",
+      "type": "wikipedia",
+      "label": "Women's Windy City Open 2016",
+      "url": "https://en.wikipedia.org/wiki/Women's_Windy_City_Open_2016",
+      "firstSeenAt": "2026-12-28T16:30:28.330Z"
+    },
+    {
+      "id": "wiki:Men's Windy City Open 2016",
+      "type": "wikipedia",
+      "label": "Men's Windy City Open 2016",
+      "url": "https://en.wikipedia.org/wiki/Men's_Windy_City_Open_2016",
+      "firstSeenAt": "2026-12-28T16:30:28.330Z"
+    },
+    {
+      "id": "wiki:2016 Canary Wharf Squash Classic",
+      "type": "wikipedia",
+      "label": "2016 Canary Wharf Squash Classic",
+      "url": "https://en.wikipedia.org/wiki/2016_Canary_Wharf_Squash_Classic",
+      "firstSeenAt": "2026-12-28T16:30:30.159Z"
     }
   ],
   "recentItems": []

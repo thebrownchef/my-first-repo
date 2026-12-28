@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCVg9nCmmfIyP4QcGOnZZ9Qg",
   "title": "Street Fighter",
   "thumb": "https://yt3.ggpht.com/JbUIIrQxi0L_w0djjccg1qylIpq8pNxWhSpSggISafwQyb9LE7_8GKlIzb8K7AndfaeTrP5oJ30=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.16,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Street Fighter IV",
       "url": "https://en.wikipedia.org/wiki/Street_Fighter_IV",
       "firstSeenAt": "2026-11-10T14:49:44.157Z"
+    },
+    {
+      "id": "wiki:Fashawn",
+      "type": "wikipedia",
+      "label": "Fashawn",
+      "url": "https://en.wikipedia.org/wiki/Fashawn",
+      "firstSeenAt": "2026-12-28T16:30:28.329Z"
     }
   ],
   "recentItems": []

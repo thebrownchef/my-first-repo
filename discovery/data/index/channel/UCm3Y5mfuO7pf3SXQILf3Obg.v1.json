@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCm3Y5mfuO7pf3SXQILf3Obg",
   "title": "Clevver TeVe",
   "thumb": "https://yt3.ggpht.com/1e0fJolxzPzOr6o3ITqblxhiq5Jm1fkSUTDlKejubE1FMFG5Vdmer3AFGsskutihZm2Ya3Emfg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 1.33,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Amor Prohibido (song)",
       "url": "https://en.wikipedia.org/wiki/Amor_Prohibido_(song)",
       "firstSeenAt": "2026-12-12T22:04:01.376Z"
+    },
+    {
+      "id": "wiki:Amore Mio (album)",
+      "type": "wikipedia",
+      "label": "Amore Mio (album)",
+      "url": "https://en.wikipedia.org/wiki/Amore_Mio_(album)",
+      "firstSeenAt": "2026-12-28T16:30:28.330Z"
     }
   ],
   "recentItems": []

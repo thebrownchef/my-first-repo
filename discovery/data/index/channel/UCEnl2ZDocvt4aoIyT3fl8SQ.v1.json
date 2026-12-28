@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCEnl2ZDocvt4aoIyT3fl8SQ",
   "title": "CriticalPast",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lTo9X3cgaYXkks-WJQjgU-fL7RpKwefNd_rrOe1gD3ZZA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 4.5,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Francesco de Pinedo",
       "url": "https://en.wikipedia.org/wiki/Francesco_de_Pinedo",
       "firstSeenAt": "2026-12-23T13:42:17.548Z"
+    },
+    {
+      "id": "wiki:Said bin Taimur",
+      "type": "wikipedia",
+      "label": "Said bin Taimur",
+      "url": "https://en.wikipedia.org/wiki/Said_bin_Taimur",
+      "firstSeenAt": "2026-12-28T16:30:28.329Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCqYw-CTd1dU2yGI71sEyqNw",
   "title": "GMA News",
   "thumb": "https://yt3.ggpht.com/Gwe8ZHt5B2ZxijlgvtnALf1BPpzJQg8bK-IyB1iwe_OZEHy8Hwh0Q-FrRM5G46S132a451g3Cw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 68.62,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Manny SD Lopez",
       "url": "https://en.wikipedia.org/wiki/Manny_SD_Lopez",
       "firstSeenAt": "2026-12-10T22:33:51.040Z"
+    },
+    {
+      "id": "wiki:Eastwood City Walk of Fame",
+      "type": "wikipedia",
+      "label": "Eastwood City Walk of Fame",
+      "url": "https://en.wikipedia.org/wiki/Eastwood_City_Walk_of_Fame",
+      "firstSeenAt": "2026-12-28T16:30:28.331Z"
     }
   ],
   "recentItems": []

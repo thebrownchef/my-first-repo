@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCbObxjfi3W9YKnDS0PgadNA",
   "title": "Library of Congress",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kOJbHFN3q1yVKn2jGy5hM_Dj4jkq1BibwRl9reUyyDZo4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 22,
-  "distinctSourceCount": 22,
+  "score": 25,
+  "distinctSourceCount": 25,
   "hop": 0,
   "uploadsPerDay": 1.08,
   "sources": [
@@ -162,9 +162,39 @@
       "label": "Fujara",
       "url": "https://en.wikipedia.org/wiki/Fujara",
       "firstSeenAt": "2026-12-27T13:09:19.126Z"
+    },
+    {
+      "id": "wiki:Pete Seeger",
+      "type": "wikipedia",
+      "label": "Pete Seeger",
+      "url": "https://en.wikipedia.org/wiki/Pete_Seeger",
+      "firstSeenAt": "2026-12-28T16:30:30.159Z"
+    },
+    {
+      "id": "wiki:Friendship Nine",
+      "type": "wikipedia",
+      "label": "Friendship Nine",
+      "url": "https://en.wikipedia.org/wiki/Friendship_Nine",
+      "firstSeenAt": "2026-12-28T16:30:30.159Z"
+    },
+    {
+      "id": "wiki:Ruby Sales",
+      "type": "wikipedia",
+      "label": "Ruby Sales",
+      "url": "https://en.wikipedia.org/wiki/Ruby_Sales",
+      "firstSeenAt": "2026-12-28T16:30:30.159Z"
     }
   ],
   "recentItems": [
+    {
+      "id": "R406skYXS8g",
+      "title": "That's AFC For Me - Dr. Griffin Lotson",
+      "publishedAt": "2026-12-28T13:47:53Z",
+      "durationSec": 177,
+      "thumb": "https://i.ytimg.com/vi/R406skYXS8g/mqdefault.jpg",
+      "description": "In celebration of the American Folklife Center's (AFC) 50th anniversary, the AFC has asked cultural and community leaders across the United States to talk about why the Center and its collections are important to them. This series is called That's AFC for Me. This episode features Griffin Lotson -- Mayor Pro-Tem of Darien, Georgia, performer with the Geechee Gullah Ring Shouters, and author. In this episode, Lotson speaks about his research with the American Folklife Center about the history of the song \"Kumbaya\" and his subsequent efforts for state and national recognition of the song's origins in Gullah Geechee communities of Georgia.\n\nFor transcript and more information, visit https://www.loc.gov/item/video-13406/",
+      "chapters": []
+    },
     {
       "id": "fqQr9yVS38M",
       "title": "Avrom Sutzkever's Legacy: A Conversation with Hadas Kalderon",
@@ -262,15 +292,6 @@
       "durationSec": 2956,
       "thumb": "https://i.ytimg.com/vi/TYhOyfuhyDM/mqdefault.jpg",
       "description": "Yusef Komunyakaa, winner of the 2026 Rebekah Bobbitt Johnson National Prize for Poetry for Lifetime Achievement, will reflect on his decorated career as a poet and share insights into the unique power of poetry to convey profound American experiences. Following the talk, Komunyakaa will participate in a moderated conversation with poet Dante Micheaux.\n\nYusef Komunyakaa’s books of poetry include \"Everyday Mojo Songs of Earth,\" \"The Emperor of Water Clocks,\" \"Dien Cai Dau,\" \"The Chameleon Couch,\" \"Warhorses,\" \"Taboo,\" \"Talking Dirty to the Gods,\" \"Neon Vernacular,\" for which he received the Pulitzer Prize, and, most recently, the collaborative work \"Trading Riffs to Slay Monsters.\" His plays, performance art, and librettos have been performed internationally and include \"Wakonda's Dream,\" \"Saturnalia,\" \"Testimony,\" and \"Gilgamesh: A Verse Play.\" He recently retired from teaching at New York University.\n\nFor more than two decades, Dante Micheaux has devoted his skills to the written word as an acclaimed poet and a champion of writers and the institutions that sustain literary culture. As the author of “Circus” (winner of the Four Quartets Prize) and “Amorous Shepherd,” Dante's work has earned national recognition. His poems, essays and translations have appeared in many literary journals, and his honors include the Ambit Poetry Prize, the Oscar Wilde Award, an Amy Clampitt Residency and fellowships from Cave Canem Foundation, The New York Times Foundation and Civitella Ranieri.\n\nFor transcript and more information, visit https://www.loc.gov/item/video-13361/",
-      "chapters": []
-    },
-    {
-      "id": "u_orxm2tLVE",
-      "title": "Putting Biodiversity on the Map: Toward a Global Map of Life",
-      "publishedAt": "2026-12-11T14:54:36Z",
-      "durationSec": 3506,
-      "thumb": "https://i.ytimg.com/vi/u_orxm2tLVE/mqdefault.jpg",
-      "description": "Dr. Walter Jetz is Professor of Ecology and Evolutionary Biology at Yale University where he directs the Yale Center for Biodiversity and Global Change. He leads Map of Life, a platform addressing global species populations and their change. His talk, \"Putting Biodiversity on the Map: Toward a Global Map of Life,\" illustrates the data and technology innovations required to help fill these vast blank spots and develop a global map of life. This presentation was given as part of \"Mapping Biogeography,\" a Library of Congress celebration of mapping animal life, which also featured interactive crafts and a display of collection items on themes of biodiversity.\n\nFor transcript and more information, visit https://www.loc.gov/item/video-13259/",
       "chapters": []
     }
   ]

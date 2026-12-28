@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCfTfuTTALrsxUWjisrdOWtA",
   "title": "Cornell University",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kYNOPFdg1JKOMmPxYBtAG3_jMD1GrAW_do3Ra01giXbcg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.15,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Richard Meier",
       "url": "https://en.wikipedia.org/wiki/Richard_Meier",
       "firstSeenAt": "2026-11-17T15:56:40.698Z"
+    },
+    {
+      "id": "wiki:Elizabeth Garrett",
+      "type": "wikipedia",
+      "label": "Elizabeth Garrett",
+      "url": "https://en.wikipedia.org/wiki/Elizabeth_Garrett",
+      "firstSeenAt": "2026-12-28T16:30:28.330Z"
     }
   ],
   "recentItems": []

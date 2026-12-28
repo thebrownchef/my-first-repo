@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCz5tb1Fd8y_zHsrFRzOSYNw",
   "title": "United States Marine Band",
   "thumb": "https://yt3.ggpht.com/JKJALAtJ9Wa5hslMd3uyi18Bt_YAhoQqG2BNjpjkkl5VUZ25EDnyCNDw_bR5uUv_Qjg3h0CLqLQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.39,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Altissimo Recordings",
       "url": "https://www.youtube.com/channel/UCItajXf7KA8_vRkmYc3PV-A",
       "firstSeenAt": "2026-12-16T17:10:14.911Z"
+    },
+    {
+      "id": "wiki:Rhosymedre (hymn tune)",
+      "type": "wikipedia",
+      "label": "Rhosymedre (hymn tune)",
+      "url": "https://en.wikipedia.org/wiki/Rhosymedre_(hymn_tune)",
+      "firstSeenAt": "2026-12-28T16:30:31.940Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCUb4v7TJopuvZYHNpJtIzvw",
   "title": "Marty Kaiser",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k9LIdrenwyScBDNAlIV-h8GB661gGb50p6UMe9FdU5lQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Frank Terpil",
       "url": "https://en.wikipedia.org/wiki/Frank_Terpil",
       "firstSeenAt": "2026-12-27T13:09:19.126Z"
+    },
+    {
+      "id": "wiki:Kensington, Brooklyn",
+      "type": "wikipedia",
+      "label": "Kensington, Brooklyn",
+      "url": "https://en.wikipedia.org/wiki/Kensington%2C_Brooklyn",
+      "firstSeenAt": "2026-12-28T16:30:28.329Z"
     }
   ],
   "recentItems": []

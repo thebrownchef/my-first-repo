@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCJ6td3C9QlPO9O_J5dF4ZzA",
   "title": "Monstercat Uncaged",
   "thumb": "https://yt3.ggpht.com/XFAQh_PT_X048iI_c_BXDgdVKARQvDjG-frYq0NHco5WpJrcvNtPoE58vEjQZE3AiezJY66U=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.46,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Monstercat Uncaged",
       "url": "https://www.youtube.com/channel/UCJ6td3C9QlPO9O_J5dF4ZzA",
       "firstSeenAt": "2026-12-11T23:23:23.705Z"
+    },
+    {
+      "id": "wiki:Grabbitz",
+      "type": "wikipedia",
+      "label": "Grabbitz",
+      "url": "https://en.wikipedia.org/wiki/Grabbitz",
+      "firstSeenAt": "2026-12-28T16:30:28.330Z"
     }
   ],
   "recentItems": []

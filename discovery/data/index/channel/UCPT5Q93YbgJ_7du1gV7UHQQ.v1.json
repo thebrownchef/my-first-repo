@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCPT5Q93YbgJ_7du1gV7UHQQ",
   "title": "Hardwell",
   "thumb": "https://yt3.ggpht.com/81bcXYhenjWDkjqnymcjk9gy9x4NQgXyDHxjQ6t6CoFqTTFaFpKcWS5kS7UUfWRZkgurybEbQg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.16,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Follow Me (Hardwell song)",
       "url": "https://en.wikipedia.org/wiki/Follow_Me_(Hardwell_song)",
       "firstSeenAt": "2026-12-15T01:31:11.219Z"
+    },
+    {
+      "id": "wiki:DJ Mag",
+      "type": "wikipedia",
+      "label": "DJ Mag",
+      "url": "https://en.wikipedia.org/wiki/DJ_Mag",
+      "firstSeenAt": "2026-12-28T16:30:31.939Z"
     }
   ],
   "recentItems": []

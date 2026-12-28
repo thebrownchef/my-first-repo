@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UC4G3lPPWm6qtoWtRk4vyGwg",
   "title": "TomoNews Funnies",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nTJiYJGjfrLGjYwE1EyChhKMrZtpxze3ZeUehQF9NV_aA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.52,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Gezi Park protests",
       "url": "https://en.wikipedia.org/wiki/Gezi_Park_protests",
       "firstSeenAt": "2026-12-20T12:07:28.787Z"
+    },
+    {
+      "id": "wiki:Seth Meyers",
+      "type": "wikipedia",
+      "label": "Seth Meyers",
+      "url": "https://en.wikipedia.org/wiki/Seth_Meyers",
+      "firstSeenAt": "2026-12-28T16:30:31.939Z"
     }
   ],
   "recentItems": []

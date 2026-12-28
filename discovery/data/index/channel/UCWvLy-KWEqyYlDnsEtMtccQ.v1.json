@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCWvLy-KWEqyYlDnsEtMtccQ",
   "title": "Tom Meros",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lZSX-vlkw1nGhS7_hzxY4ctkDsUPkOepd6wQLLL4iCiw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Henry Fambrough",
       "url": "https://en.wikipedia.org/wiki/Henry_Fambrough",
       "firstSeenAt": "2026-12-11T23:23:05.180Z"
+    },
+    {
+      "id": "wiki:Eddie Kendricks",
+      "type": "wikipedia",
+      "label": "Eddie Kendricks",
+      "url": "https://en.wikipedia.org/wiki/Eddie_Kendricks",
+      "firstSeenAt": "2026-12-28T16:30:30.160Z"
     }
   ],
   "recentItems": []

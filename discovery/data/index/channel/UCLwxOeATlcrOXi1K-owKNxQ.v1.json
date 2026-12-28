@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCLwxOeATlcrOXi1K-owKNxQ",
   "title": "Inhabitat",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lBuiNpPeNxvh0vaAfuI2g428Xgz6q6Cg00nQopff1ze5IR=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Emergency shelter",
       "url": "https://en.wikipedia.org/wiki/Emergency_shelter",
       "firstSeenAt": "2026-11-11T14:16:20.748Z"
+    },
+    {
+      "id": "wiki:Sustainable design",
+      "type": "wikipedia",
+      "label": "Sustainable design",
+      "url": "https://en.wikipedia.org/wiki/Sustainable_design",
+      "firstSeenAt": "2026-12-28T16:30:28.331Z"
     }
   ],
   "recentItems": []

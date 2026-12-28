@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCGPPWMJ5GcQuHpGI6qJf7BA",
   "title": "Punkvideosrock",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_ksPfjleObWOboZEh7Gbx_a60ilSjBPgy0DN6VbKjst2w=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Good Charlotte",
       "url": "https://en.wikipedia.org/wiki/Good_Charlotte",
       "firstSeenAt": "2026-11-01T13:17:20.883Z"
+    },
+    {
+      "id": "wiki:Taking Back Sunday",
+      "type": "wikipedia",
+      "label": "Taking Back Sunday",
+      "url": "https://en.wikipedia.org/wiki/Taking_Back_Sunday",
+      "firstSeenAt": "2026-12-28T16:30:31.939Z"
     }
   ],
   "recentItems": []

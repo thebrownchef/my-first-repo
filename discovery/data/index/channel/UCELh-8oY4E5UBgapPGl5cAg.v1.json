@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCELh-8oY4E5UBgapPGl5cAg",
   "title": "billyjoelVEVO",
   "thumb": "https://yt3.ggpht.com/5PU43pwxJ8Jb1gGboSn48sEr3Djp7mpzuUbNQGfgKcM6dIEuEdQ6cEuBlL1DurQcIGUKFJKw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Streetlife Serenade",
       "url": "https://en.wikipedia.org/wiki/Streetlife_Serenade",
       "firstSeenAt": "2026-12-20T12:07:28.787Z"
+    },
+    {
+      "id": "wiki:Billy Joel",
+      "type": "wikipedia",
+      "label": "Billy Joel",
+      "url": "https://en.wikipedia.org/wiki/Billy_Joel",
+      "firstSeenAt": "2026-12-28T16:30:30.160Z"
     }
   ],
   "recentItems": []

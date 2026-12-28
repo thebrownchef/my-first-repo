@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCxmNWF8fQ4miqfGs84dFVrg",
   "title": "Dimitri Vegas & Like Mike",
   "thumb": "https://yt3.ggpht.com/I8PRUyHdUal4MNRRYLX5OjI6aTWshHXO3ZdBvAE5vhc3rVRKwpxMW09Xbn9JgRCWPLhauVoJkg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Higher Place",
       "url": "https://en.wikipedia.org/wiki/Higher_Place",
       "firstSeenAt": "2026-12-22T13:55:43.277Z"
+    },
+    {
+      "id": "wiki:DJ Mag",
+      "type": "wikipedia",
+      "label": "DJ Mag",
+      "url": "https://en.wikipedia.org/wiki/DJ_Mag",
+      "firstSeenAt": "2026-12-28T16:30:31.939Z"
     }
   ],
   "recentItems": []

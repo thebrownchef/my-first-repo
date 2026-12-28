@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCnpDurxReTSpFs5-AhDo8Kg",
   "title": "AT&T Tech Channel",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kCQeCjPa9C1BlZBEouKdu7WLlQX73IZftngblTERwJBg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.28,
   "sources": [
@@ -29,6 +29,20 @@
       "label": "Olympic Center",
       "url": "https://en.wikipedia.org/wiki/Olympic_Center",
       "firstSeenAt": "2026-11-27T16:35:50.155Z"
+    },
+    {
+      "id": "wiki:History of the transistor",
+      "type": "wikipedia",
+      "label": "History of the transistor",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_transistor",
+      "firstSeenAt": "2026-12-28T16:30:28.330Z"
+    },
+    {
+      "id": "wiki:Santa Catalina Island (California)",
+      "type": "wikipedia",
+      "label": "Santa Catalina Island (California)",
+      "url": "https://en.wikipedia.org/wiki/Santa_Catalina_Island_(California)",
+      "firstSeenAt": "2026-12-28T16:30:31.939Z"
     }
   ],
   "recentItems": []

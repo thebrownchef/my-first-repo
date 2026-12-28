@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCvhsiQGy_zcNCiSbeXEjhLg",
   "title": "Royal Society of Arts",
   "thumb": "https://yt3.ggpht.com/M2O6ojPSdenYK77xx8YfcfGmdb75_7_lmqwd2E-3eO7NGZxp96dD7RRPnNU-EfdzVVX0GQrQEA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.29,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Evolutionary psychology",
       "url": "https://en.wikipedia.org/wiki/Evolutionary_psychology",
       "firstSeenAt": "2026-12-24T13:47:00.193Z"
+    },
+    {
+      "id": "wiki:Royal Society of Arts",
+      "type": "wikipedia",
+      "label": "Royal Society of Arts",
+      "url": "https://en.wikipedia.org/wiki/Royal_Society_of_Arts",
+      "firstSeenAt": "2026-12-28T16:30:28.861Z"
     }
   ],
   "recentItems": []

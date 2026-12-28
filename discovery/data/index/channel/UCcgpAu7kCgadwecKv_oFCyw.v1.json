@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCcgpAu7kCgadwecKv_oFCyw",
   "title": "Popverse",
   "thumb": "https://yt3.ggpht.com/SQbZmSUbIDdT-8XDckSrMYGrSWFrOkRwM7iFbDPixip77oTuUM3ijW1n7qU9XZycUJWoCNOnlg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.38,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Carrie Keranen",
       "url": "https://en.wikipedia.org/wiki/Carrie_Keranen",
       "firstSeenAt": "2026-12-18T12:38:41.535Z"
+    },
+    {
+      "id": "wiki:Katie Griffin",
+      "type": "wikipedia",
+      "label": "Katie Griffin",
+      "url": "https://en.wikipedia.org/wiki/Katie_Griffin",
+      "firstSeenAt": "2026-12-28T16:30:31.939Z"
     }
   ],
   "recentItems": []

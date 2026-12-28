@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCJnpF9oROFPvd7wWbPUDdGA",
   "title": "KRQE",
   "thumb": "https://yt3.ggpht.com/1PSvBVnAFaHvFDF5GivjxA1hg1Fr5hdqw_tchssI3P4MBEe5p-QcPpQG_j0oayqv-bhbR47Ptg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 18.14,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "West Mesa murders",
       "url": "https://en.wikipedia.org/wiki/West_Mesa_murders",
       "firstSeenAt": "2026-12-24T13:46:56.917Z"
+    },
+    {
+      "id": "wiki:Mysterious New Mexico",
+      "type": "wikipedia",
+      "label": "Mysterious New Mexico",
+      "url": "https://en.wikipedia.org/wiki/Mysterious_New_Mexico",
+      "firstSeenAt": "2026-12-28T16:30:31.939Z"
     }
   ],
   "recentItems": []

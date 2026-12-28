@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCgPClNr5VSYC3syrDUIlzLw",
   "title": "Adult Swim",
   "thumb": "https://yt3.ggpht.com/oGhBcOj4r0zwibT0YBO70um0bKh5g-DW7cuamIha3zmdJ7wxcinJUMybzVwhXCn6PXnFf8zP=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 1.19,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "The Chopstars",
       "url": "https://en.wikipedia.org/wiki/The_Chopstars",
       "firstSeenAt": "2026-11-29T15:29:24.630Z"
+    },
+    {
+      "id": "wiki:Alan Resnick",
+      "type": "wikipedia",
+      "label": "Alan Resnick",
+      "url": "https://en.wikipedia.org/wiki/Alan_Resnick",
+      "firstSeenAt": "2026-12-28T16:30:31.939Z"
     }
   ],
   "recentItems": []

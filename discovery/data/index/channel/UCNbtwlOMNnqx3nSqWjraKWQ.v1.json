@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCNbtwlOMNnqx3nSqWjraKWQ",
   "title": "metrofanatic",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_luLm4Ma7-wfImAE_D7jWeg4cq2PhS7I2zoS2Ksfgnp3w=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "List of goalscoring goalkeepers",
       "url": "https://en.wikipedia.org/wiki/List_of_goalscoring_goalkeepers",
       "firstSeenAt": "2026-11-09T16:12:22.802Z"
+    },
+    {
+      "id": "wiki:New York Red Bulls",
+      "type": "wikipedia",
+      "label": "New York Red Bulls",
+      "url": "https://en.wikipedia.org/wiki/New_York_Red_Bulls",
+      "firstSeenAt": "2026-12-28T16:30:31.939Z"
     }
   ],
   "recentItems": []

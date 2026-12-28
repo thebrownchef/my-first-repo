@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:10:23.996Z",
+  "generatedAt": "2026-12-28T16:31:38.565Z",
   "id": "UCjNRJBlxvvS0UXAT2Ack-QQ",
   "title": "Zara Larsson",
   "thumb": "https://yt3.ggpht.com/DmfTqBpJOevvomtLqyaSK5vHoIO1_Xriab6taSZBvacrKvKjOOfAYaYulh3PWpmsJtvWILUvOBM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Zara Larsson discography",
       "url": "https://en.wikipedia.org/wiki/Zara_Larsson_discography",
       "firstSeenAt": "2026-12-23T13:42:21.106Z"
+    },
+    {
+      "id": "wiki:She's Not Me",
+      "type": "wikipedia",
+      "label": "She's Not Me",
+      "url": "https://en.wikipedia.org/wiki/She's_Not_Me",
+      "firstSeenAt": "2026-12-28T16:30:31.940Z"
     }
   ],
   "recentItems": []
