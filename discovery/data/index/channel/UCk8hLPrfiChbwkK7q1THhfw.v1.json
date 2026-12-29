@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCk8hLPrfiChbwkK7q1THhfw",
   "title": "Justin",
   "thumb": "https://yt3.ggpht.com/DpBT2DILRPf5J1tSspIUw8sp2OfSld4TNLIP6vXGHjYb1nOLMZK8cSOF00s4U3r7aDBOu_M5Pw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "John Carlos",
       "url": "https://en.wikipedia.org/wiki/John_Carlos",
       "firstSeenAt": "2026-11-20T15:23:43.536Z"
+    },
+    {
+      "id": "wiki:Peter Norman",
+      "type": "wikipedia",
+      "label": "Peter Norman",
+      "url": "https://en.wikipedia.org/wiki/Peter_Norman",
+      "firstSeenAt": "2026-12-29T14:57:40.888Z"
     }
   ],
   "recentItems": []

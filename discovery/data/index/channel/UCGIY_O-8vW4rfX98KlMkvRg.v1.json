@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCGIY_O-8vW4rfX98KlMkvRg",
   "title": "Nintendo of America",
   "thumb": "https://yt3.ggpht.com/HNg_MA3lYwk6JCHxftRxRUAcMFK0334jI3-G-ERWMnTe5vIT1fORQ2er531XI_eCnMl4v_Wtk38=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 1.01,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "Pokémon Red, Blue, and Yellow",
       "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow",
       "firstSeenAt": "2026-12-18T12:38:39.437Z"
+    },
+    {
+      "id": "wiki:Fire Emblem Fates",
+      "type": "wikipedia",
+      "label": "Fire Emblem Fates",
+      "url": "https://en.wikipedia.org/wiki/Fire_Emblem_Fates",
+      "firstSeenAt": "2026-12-29T14:57:40.887Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCz7h6Eshwht37ryP7up2NmQ",
   "title": "Link Up TV",
   "thumb": "https://yt3.ggpht.com/AYGrredRAdhQmlpS0ok6KwnEYgYcHE-43_gy7E9o2dWZ8PinB4aMj3TglsCFo1-h1z55htp73YA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 2.09,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Rap vs. Grime",
       "url": "https://en.wikipedia.org/wiki/Rap_vs._Grime",
       "firstSeenAt": "2026-12-27T13:09:19.126Z"
+    },
+    {
+      "id": "wiki:Don't Panic (Section Boyz album)",
+      "type": "wikipedia",
+      "label": "Don't Panic (Section Boyz album)",
+      "url": "https://en.wikipedia.org/wiki/Don't_Panic_(Section_Boyz_album)",
+      "firstSeenAt": "2026-12-29T14:57:40.888Z"
     }
   ],
   "recentItems": []

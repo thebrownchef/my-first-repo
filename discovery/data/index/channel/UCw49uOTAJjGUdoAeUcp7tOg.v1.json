@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCw49uOTAJjGUdoAeUcp7tOg",
   "title": "Hospital Records",
   "thumb": "https://yt3.ggpht.com/nrP74cXHfHc6k-ZDSvqnk2w8HosW0Nyd1d5F3rZvFeNruIfYz5UvHId5k7gpa_8gqJvKsPEZ6ik=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.49,
   "sources": [
@@ -29,6 +29,20 @@
       "label": "Collin McLoughlin",
       "url": "https://en.wikipedia.org/wiki/Collin_McLoughlin",
       "firstSeenAt": "2026-11-13T14:31:13.886Z"
+    },
+    {
+      "id": "wiki:Ultraviolet (Fred V & Grafix song)",
+      "type": "wikipedia",
+      "label": "Ultraviolet (Fred V & Grafix song)",
+      "url": "https://en.wikipedia.org/wiki/Ultraviolet_(Fred_V_%26_Grafix_song)",
+      "firstSeenAt": "2026-12-29T14:57:43.245Z"
+    },
+    {
+      "id": "wiki:Forest Fires (song)",
+      "type": "wikipedia",
+      "label": "Forest Fires (song)",
+      "url": "https://en.wikipedia.org/wiki/Forest_Fires_(song)",
+      "firstSeenAt": "2026-12-29T14:57:43.245Z"
     }
   ],
   "recentItems": []

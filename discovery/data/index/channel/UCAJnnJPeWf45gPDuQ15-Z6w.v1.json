@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCAJnnJPeWf45gPDuQ15-Z6w",
   "title": "Zach Sang Show",
   "thumb": "https://yt3.ggpht.com/MQ1ps_DatikydPAE6M80xk1s1UokvZky0Uur2wgMrmehmnHWhT7POz5O7JnG8I9EOjBPeqGDFoQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.77,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Final Girl (album)",
       "url": "https://en.wikipedia.org/wiki/Final_Girl_(album)",
       "firstSeenAt": "2026-11-17T15:56:51.619Z"
+    },
+    {
+      "id": "wiki:No Broken Hearts",
+      "type": "wikipedia",
+      "label": "No Broken Hearts",
+      "url": "https://en.wikipedia.org/wiki/No_Broken_Hearts",
+      "firstSeenAt": "2026-12-29T14:57:40.888Z"
     }
   ],
   "recentItems": []

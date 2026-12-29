@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UClZ7GZkOr9fZQq-9whRHp_Q",
   "title": "Disengage",
   "thumb": "https://yt3.ggpht.com/z8JVwnmLGTPB2tyQwo6Q4LJzUGw_FSf6XRfkAz_EerKHZuc31p12fQiSgpDPUYKKLuEsufxJbQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.11,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "1960 Winter Olympics",
       "url": "https://en.wikipedia.org/wiki/1960_Winter_Olympics",
       "firstSeenAt": "2026-11-02T15:44:46.934Z"
+    },
+    {
+      "id": "wiki:Dave Schultz (ice hockey)",
+      "type": "wikipedia",
+      "label": "Dave Schultz (ice hockey)",
+      "url": "https://en.wikipedia.org/wiki/Dave_Schultz_(ice_hockey)",
+      "firstSeenAt": "2026-12-29T14:57:40.888Z"
     }
   ],
   "recentItems": []

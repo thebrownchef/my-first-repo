@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCsRM0YB_dabtEPGPTKo-gcw",
   "title": "Adele",
   "thumb": "https://yt3.ggpht.com/BkJSG0gIJTKyUziqxJOdtJSjXbPNtOelrBBFjRoOaa_xcFgaptqm8hvHxbh46P4uZc4lV3f4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Chasing Pavements",
       "url": "https://en.wikipedia.org/wiki/Chasing_Pavements",
       "firstSeenAt": "2026-12-26T12:56:57.342Z"
+    },
+    {
+      "id": "wiki:Someone like You (Adele song)",
+      "type": "wikipedia",
+      "label": "Someone like You (Adele song)",
+      "url": "https://en.wikipedia.org/wiki/Someone_like_You_(Adele_song)",
+      "firstSeenAt": "2026-12-29T14:57:38.585Z"
     }
   ],
   "recentItems": []

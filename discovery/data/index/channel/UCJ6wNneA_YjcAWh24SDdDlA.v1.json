@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCJ6wNneA_YjcAWh24SDdDlA",
   "title": "LaserUnicorns",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lYkUiNPRQEvN9A2LrdXpm89Z0G3W1AD0iRT2hUno2uOg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "GreenScreen Animals",
       "url": "https://en.wikipedia.org/wiki/GreenScreen_Animals",
       "firstSeenAt": "2026-12-09T20:50:43.843Z"
+    },
+    {
+      "id": "wiki:Kung Fury",
+      "type": "wikipedia",
+      "label": "Kung Fury",
+      "url": "https://en.wikipedia.org/wiki/Kung_Fury",
+      "firstSeenAt": "2026-12-29T14:57:38.586Z"
     }
   ],
   "recentItems": []

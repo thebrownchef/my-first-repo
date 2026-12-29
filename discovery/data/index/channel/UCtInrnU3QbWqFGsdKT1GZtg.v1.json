@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCtInrnU3QbWqFGsdKT1GZtg",
   "title": "FIBA Basketball",
   "thumb": "https://yt3.ggpht.com/J09pwEf655991JjUDUvEqBb24t5oYoLeihQ0FL9AP06KEo-w58J8v8AgxiCVIky_I5J4Ly19=s88-c-k-c0x00ffffff-no-rj",
-  "score": 15,
-  "distinctSourceCount": 15,
+  "score": 16,
+  "distinctSourceCount": 16,
   "hop": 0,
   "uploadsPerDay": 6.53,
   "sources": [
@@ -113,6 +113,13 @@
       "label": "Zhai Xiaochuan",
       "url": "https://en.wikipedia.org/wiki/Zhai_Xiaochuan",
       "firstSeenAt": "2026-12-27T13:09:19.126Z"
+    },
+    {
+      "id": "wiki:Argentina men's national basketball team",
+      "type": "wikipedia",
+      "label": "Argentina men's national basketball team",
+      "url": "https://en.wikipedia.org/wiki/Argentina_men's_national_basketball_team",
+      "firstSeenAt": "2026-12-29T14:57:38.586Z"
     }
   ],
   "recentItems": []

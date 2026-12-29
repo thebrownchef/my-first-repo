@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCvQECJukTDE2i6aCoMnS-Vg",
   "title": "Big Think",
   "thumb": "https://yt3.ggpht.com/QWMOoT-7-bivHzD5AvaxHtC2aDl6tUjzAlsKsMo98EmOYfUUFpZGkKaDbA555fNqjqklJHeSjGc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 2,
   "uploadsPerDay": 1.4,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "History of creationism",
       "url": "https://en.wikipedia.org/wiki/History_of_creationism",
       "firstSeenAt": "2026-12-24T13:46:58.573Z"
+    },
+    {
+      "id": "wiki:Penn & Teller",
+      "type": "wikipedia",
+      "label": "Penn & Teller",
+      "url": "https://en.wikipedia.org/wiki/Penn_%26_Teller",
+      "firstSeenAt": "2026-12-29T14:57:40.887Z"
     }
   ],
   "recentItems": []

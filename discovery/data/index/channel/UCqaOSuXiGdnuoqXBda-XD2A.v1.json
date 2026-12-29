@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCqaOSuXiGdnuoqXBda-XD2A",
   "title": "Canal Once",
   "thumb": "https://yt3.ggpht.com/PJhIJnCc1wWOurUWLyD0St_1pb3wPt7pH7C4oZVFclQMi5JdJfA-bELr3Va6sCuSjnqoJqzqww=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 6.45,
   "sources": [
@@ -64,6 +64,20 @@
       "label": "Japanese Mexicans",
       "url": "https://en.wikipedia.org/wiki/Japanese_Mexicans",
       "firstSeenAt": "2026-12-28T16:30:31.940Z"
+    },
+    {
+      "id": "wiki:American immigration to Mexico",
+      "type": "wikipedia",
+      "label": "American immigration to Mexico",
+      "url": "https://en.wikipedia.org/wiki/American_immigration_to_Mexico",
+      "firstSeenAt": "2026-12-29T14:57:38.586Z"
+    },
+    {
+      "id": "wiki:Britons in Mexico",
+      "type": "wikipedia",
+      "label": "Britons in Mexico",
+      "url": "https://en.wikipedia.org/wiki/Britons_in_Mexico",
+      "firstSeenAt": "2026-12-29T14:57:38.586Z"
     }
   ],
   "recentItems": []

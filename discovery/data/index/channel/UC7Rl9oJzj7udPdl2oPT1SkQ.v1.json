@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UC7Rl9oJzj7udPdl2oPT1SkQ",
   "title": "InsideOutMusicTV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lZR4OWp6aJhqppkGcBl3DxP2dfJOH_pjlhFezE_qZkgeM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.32,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Caligula's Horse",
       "url": "https://en.wikipedia.org/wiki/Caligula's_Horse",
       "firstSeenAt": "2026-12-19T11:58:27.920Z"
+    },
+    {
+      "id": "wiki:Haken (band)",
+      "type": "wikipedia",
+      "label": "Haken (band)",
+      "url": "https://en.wikipedia.org/wiki/Haken_(band)",
+      "firstSeenAt": "2026-12-29T14:57:40.888Z"
     }
   ],
   "recentItems": []

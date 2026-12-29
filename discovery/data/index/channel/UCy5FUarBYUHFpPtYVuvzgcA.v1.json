@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCy5FUarBYUHFpPtYVuvzgcA",
   "title": "ZaynVEVO",
   "thumb": "https://yt3.ggpht.com/FkfHcaAFfXvAnp-NMAGVfvzfSG9oMyWpNoGc89DF1FXklhRg6zKvCPgmYLfHfc3VVie9JXkwjw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Like I Would",
       "url": "https://en.wikipedia.org/wiki/Like_I_Would",
       "firstSeenAt": "2026-12-28T16:30:30.160Z"
+    },
+    {
+      "id": "wiki:Mind of Mine",
+      "type": "wikipedia",
+      "label": "Mind of Mine",
+      "url": "https://en.wikipedia.org/wiki/Mind_of_Mine",
+      "firstSeenAt": "2026-12-29T14:57:40.888Z"
     }
   ],
   "recentItems": []

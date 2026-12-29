@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCEuOwB9vSL1oPKGNdONB4ig",
   "title": "Red Hot Chili Peppers",
   "thumb": "https://yt3.ggpht.com/O-ftbUQoWe32VfOlIme0zZes00iU3YnlD9vj1eAzjIP95XR2mllLRumLW-zyDidEHGDF9rwu=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 2,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -99,6 +99,13 @@
       "label": "Paradise Lost in popular culture",
       "url": "https://en.wikipedia.org/wiki/Paradise_Lost_in_popular_culture",
       "firstSeenAt": "2026-12-26T12:56:57.341Z"
+    },
+    {
+      "id": "wiki:Scar Tissue",
+      "type": "wikipedia",
+      "label": "Scar Tissue",
+      "url": "https://en.wikipedia.org/wiki/Scar_Tissue",
+      "firstSeenAt": "2026-12-29T14:57:40.888Z"
     }
   ],
   "recentItems": []

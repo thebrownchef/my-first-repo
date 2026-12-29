@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCx4Lxn5CzeG99X01__YsJpw",
   "title": "DrDreVEVO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lsKOmluR4coFhJbjG9BBSewPEhH15pNBmO31HYVY549zk=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "The Next Episode",
       "url": "https://en.wikipedia.org/wiki/The_Next_Episode",
       "firstSeenAt": "2026-12-25T13:40:50.574Z"
+    },
+    {
+      "id": "wiki:Been There, Done That (Dr. Dre song)",
+      "type": "wikipedia",
+      "label": "Been There, Done That (Dr. Dre song)",
+      "url": "https://en.wikipedia.org/wiki/Been_There%2C_Done_That_(Dr._Dre_song)",
+      "firstSeenAt": "2026-12-29T14:57:38.586Z"
     }
   ],
   "recentItems": []

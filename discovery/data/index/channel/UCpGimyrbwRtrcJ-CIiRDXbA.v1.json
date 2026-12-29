@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCpGimyrbwRtrcJ-CIiRDXbA",
   "title": "NBA G League",
   "thumb": "https://yt3.ggpht.com/7OB3Qd_1amPSxDw0zA_AuTKS1LeGPSfLKlIK4cIRVUSqmF3fqGiwpiXTaKyjndD5Eh2oNihxhA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 7.19,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "James Ennis III",
       "url": "https://en.wikipedia.org/wiki/James_Ennis_III",
       "firstSeenAt": "2026-12-28T16:30:31.938Z"
+    },
+    {
+      "id": "wiki:Russ Smith (basketball)",
+      "type": "wikipedia",
+      "label": "Russ Smith (basketball)",
+      "url": "https://en.wikipedia.org/wiki/Russ_Smith_(basketball)",
+      "firstSeenAt": "2026-12-29T14:57:40.888Z"
     }
   ],
   "recentItems": []

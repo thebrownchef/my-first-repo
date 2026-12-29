@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCK09g6gYGMvU-0x1VCF1hgA",
   "title": "Military History Visualized",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kyUOwe4J01uy-aB4onGVehGUthtaOoiVoEBUIBm1SWdQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.12,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Panzer division (Wehrmacht)",
       "url": "https://en.wikipedia.org/wiki/Panzer_division_(Wehrmacht)",
       "firstSeenAt": "2026-12-25T13:40:48.743Z"
+    },
+    {
+      "id": "wiki:Mortar (weapon)",
+      "type": "wikipedia",
+      "label": "Mortar (weapon)",
+      "url": "https://en.wikipedia.org/wiki/Mortar_(weapon)",
+      "firstSeenAt": "2026-12-29T14:57:40.888Z"
     }
   ],
   "recentItems": []

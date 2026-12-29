@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCgB7A457ULlgm5c3948vr-w",
   "title": "BTOB 비투비 (Official YouTube Channel)",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lRZlsGii0S7kA-gUquyU_I_K3OXKpVwfXwdF0vAivz6-U=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 1,
   "uploadsPerDay": 0.2,
   "sources": [
@@ -78,6 +78,20 @@
       "label": "The Winter's Tale (EP)",
       "url": "https://en.wikipedia.org/wiki/The_Winter's_Tale_(EP)",
       "firstSeenAt": "2026-12-26T12:56:59.405Z"
+    },
+    {
+      "id": "wiki:Remember That (EP)",
+      "type": "wikipedia",
+      "label": "Remember That (EP)",
+      "url": "https://en.wikipedia.org/wiki/Remember_That_(EP)",
+      "firstSeenAt": "2026-12-29T14:57:43.244Z"
+    },
+    {
+      "id": "wiki:Thriller (EP)",
+      "type": "wikipedia",
+      "label": "Thriller (EP)",
+      "url": "https://en.wikipedia.org/wiki/Thriller_(EP)",
+      "firstSeenAt": "2026-12-29T14:57:43.245Z"
     }
   ],
   "recentItems": []

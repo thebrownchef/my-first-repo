@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCY30JRSgfhYXA6i6xX1erWg",
   "title": "Smosh",
   "thumb": "https://yt3.ggpht.com/7WiYNRhekvu81d3UeA1LUmuUmpkienqw-Kfsh7tvCEqWARB6ozpqs4XhZ5w-RdPGcaopLK7KYw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 1,
   "uploadsPerDay": 0.31,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "LeVar Burton",
       "url": "https://en.wikipedia.org/wiki/LeVar_Burton",
       "firstSeenAt": "2026-12-18T12:38:41.535Z"
+    },
+    {
+      "id": "wiki:Part Timers",
+      "type": "wikipedia",
+      "label": "Part Timers",
+      "url": "https://en.wikipedia.org/wiki/Part_Timers",
+      "firstSeenAt": "2026-12-29T14:57:43.244Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCsT0YIqwnpJCM-mx7-gSA4Q",
   "title": "TEDx Talks",
   "thumb": "https://yt3.ggpht.com/1gDPO-4YPWFErfn3yQBnv0yxpkmiud1m5CrorApkOqUYdNd9FrZQ9xB9C9VmDt4EsgArnlwqAQc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 229,
-  "distinctSourceCount": 229,
+  "score": 231,
+  "distinctSourceCount": 231,
   "hop": 0,
   "uploadsPerDay": 42.9,
   "sources": [
@@ -1611,9 +1611,32 @@
       "label": "DSRP",
       "url": "https://en.wikipedia.org/wiki/DSRP",
       "firstSeenAt": "2026-12-28T16:30:31.940Z"
+    },
+    {
+      "id": "wiki:Robyn Adele Anderson",
+      "type": "wikipedia",
+      "label": "Robyn Adele Anderson",
+      "url": "https://en.wikipedia.org/wiki/Robyn_Adele_Anderson",
+      "firstSeenAt": "2026-12-29T14:57:43.245Z"
+    },
+    {
+      "id": "wiki:Malene Rydahl",
+      "type": "wikipedia",
+      "label": "Malene Rydahl",
+      "url": "https://en.wikipedia.org/wiki/Malene_Rydahl",
+      "firstSeenAt": "2026-12-29T14:57:43.245Z"
     }
   ],
   "recentItems": [
+    {
+      "id": "i9JwioGbAm8",
+      "title": "Why AI-generated art feels so empty | Rei Ishikawa | TEDxUCSanDiego",
+      "publishedAt": "2026-12-28T18:00:23Z",
+      "durationSec": 773,
+      "thumb": "https://i.ytimg.com/vi/i9JwioGbAm8/mqdefault.jpg",
+      "description": "Should we be worried about AI art? Artist Rei Ishikawa explores this pressing question through his perspective as both an artist and a member of the generation most rapidly impacted by AI. In this timely talk, he unpacks his struggles with AI throughout his art career and how his work has changed as AI technically advanced. \n\nRei Ishikawa is a Japanese-British artist and videographer. He studied mechanical engineering at UCSD during the time of this speech but has since converted to a career in film. This talk was given at a TEDx event using the TED conference format but independently organized by a local community. Learn more at https://www.ted.com/tedx",
+      "chapters": []
+    },
     {
       "id": "dzqDFKtx-5s",
       "title": "How to make delightful moments | Rob Ferre | TEDxSaltLakeCity",
@@ -1711,15 +1734,6 @@
       "durationSec": 1363,
       "thumb": "https://i.ytimg.com/vi/YQ-N73sbaHw/mqdefault.jpg",
       "description": "Co zrobić, kiedy mimo lat przygotowań życie zmienia warunki gry? Weronika Nowakowska opowiada, jak doświadczenia i umiejętności zdobyte w drodze do jednego celu mogą okazać się cenne na zupełnie innej drodze. Weronika Nowakowska represented Poland at three Winter Olympic Games and won silver and bronze at the Biathlon World Championships. After retiring from competition, she moved into sports broadcasting and mental performance coaching, working with individual athletes and teams. This talk was given at a TEDx event using the TED conference format but independently organized by a local community. Learn more at https://www.ted.com/tedx",
-      "chapters": []
-    },
-    {
-      "id": "l_4J7ckN9Ck",
-      "title": "Bats and bytes: Decoding bat evolution with AI | Francisco Castellanos | TEDxTexas Tech",
-      "publishedAt": "2026-12-22T16:35:34Z",
-      "durationSec": 625,
-      "thumb": "https://i.ytimg.com/vi/l_4J7ckN9Ck/mqdefault.jpg",
-      "description": "Some bats small enough to hold in your hand can live for 40 years. Biologist Francisco Castellanos explains how he is using machine learning to read \"bumper stickers\" hidden in bat DNA, rebuild the bat family tree, and search for where traits such as long life first appeared. Francisco Castellanos specializes in comparative genomics and genome evolution. His research utilizes machine learning to analyze the genetic code of bats (Chiroptera), with a focus on transposable elements and innate immune genes. By decoding the origins of their unique \"super immunity\" and extended longevity, his work seeks to uncover biological insights that could guide future advancements in human health. This talk was given at a TEDx event using the TED conference format but independently organized by a local community. Learn more at https://www.ted.com/tedx",
       "chapters": []
     }
   ]

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCSh-dNnqe1agUSzPM01LgBA",
   "title": "Yale University",
   "thumb": "https://yt3.ggpht.com/OWYFEMjf4rwyd5lGiuyA_cA6Mq-PlOCsGaIU4zMgVi7jdFLkT0DAVwZ9ICPktJ8ia9agURG5lg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 1,
   "uploadsPerDay": 0.55,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Mary Miller (art historian)",
       "url": "https://en.wikipedia.org/wiki/Mary_Miller_(art_historian)",
       "firstSeenAt": "2026-12-20T12:07:26.028Z"
+    },
+    {
+      "id": "wiki:Maurice Samuels",
+      "type": "wikipedia",
+      "label": "Maurice Samuels",
+      "url": "https://en.wikipedia.org/wiki/Maurice_Samuels",
+      "firstSeenAt": "2026-12-29T14:57:40.888Z"
     }
   ],
   "recentItems": []

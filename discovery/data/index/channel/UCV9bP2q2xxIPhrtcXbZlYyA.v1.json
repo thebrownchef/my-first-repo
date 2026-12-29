@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCV9bP2q2xxIPhrtcXbZlYyA",
   "title": "Miss America",
   "thumb": "https://yt3.ggpht.com/UvrSJETA6ilMZMqGH2b57oq6J1LtI3Rbww2JBNGc-YIKQaugiAF8KDWtwEczer6JXYGJfa-gep4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.21,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Betty Maxwell (singer)",
       "url": "https://en.wikipedia.org/wiki/Betty_Maxwell_(singer)",
       "firstSeenAt": "2026-12-13T21:27:06.017Z"
+    },
+    {
+      "id": "wiki:Theresa Vail",
+      "type": "wikipedia",
+      "label": "Theresa Vail",
+      "url": "https://en.wikipedia.org/wiki/Theresa_Vail",
+      "firstSeenAt": "2026-12-29T14:57:43.244Z"
     }
   ],
   "recentItems": []

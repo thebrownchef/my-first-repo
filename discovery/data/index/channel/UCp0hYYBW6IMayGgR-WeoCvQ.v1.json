@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCp0hYYBW6IMayGgR-WeoCvQ",
   "title": "TheEllenShow",
   "thumb": "https://yt3.ggpht.com/n6BksIXpbZfRmlxqgdhTGVLvQVDtajIo1a8mxFDADhwE4wMUOhjnZ9qsRVPoTa9dfHnW1Yn9=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 2.7,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Girl Crush",
       "url": "https://en.wikipedia.org/wiki/Girl_Crush",
       "firstSeenAt": "2026-12-06T15:36:26.561Z"
+    },
+    {
+      "id": "wiki:Bridget Jones's Baby",
+      "type": "wikipedia",
+      "label": "Bridget Jones's Baby",
+      "url": "https://en.wikipedia.org/wiki/Bridget_Jones's_Baby",
+      "firstSeenAt": "2026-12-29T14:57:40.887Z"
     }
   ],
   "recentItems": []

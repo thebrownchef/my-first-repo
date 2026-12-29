@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCVSNOxehfALut52NbkfRBaA",
   "title": "Voice of America",
   "thumb": "https://yt3.ggpht.com/oIDHKvHqCOyUFJuA8whJ_oh_kdPAcX2HxK07XpPyWZSzeswsZWpvRbytl1y6CHiMcMnP-ZpCEw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 7.54,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Kimchi",
       "url": "https://en.wikipedia.org/wiki/Kimchi",
       "firstSeenAt": "2026-12-19T11:58:27.920Z"
+    },
+    {
+      "id": "wiki:Brooklyn Free School",
+      "type": "wikipedia",
+      "label": "Brooklyn Free School",
+      "url": "https://en.wikipedia.org/wiki/Brooklyn_Free_School",
+      "firstSeenAt": "2026-12-29T14:57:40.887Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UC-gdcLFOAFSZ85Jf1wWK0hQ",
   "title": "markdcatlin",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lMiAXQw7anZDfOkY9H_S6Wir7bCDbcy9wOU9VkkMaQapE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.16,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Lake Lenore (Washington)",
       "url": "https://en.wikipedia.org/wiki/Lake_Lenore_(Washington)",
       "firstSeenAt": "2026-11-22T14:30:47.694Z"
+    },
+    {
+      "id": "wiki:TRW Inc.",
+      "type": "wikipedia",
+      "label": "TRW Inc.",
+      "url": "https://en.wikipedia.org/wiki/TRW_Inc.",
+      "firstSeenAt": "2026-12-29T14:57:43.245Z"
     }
   ],
   "recentItems": []

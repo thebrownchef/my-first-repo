@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCFLRxVeYcB1H7DbuYZQG-lg",
   "title": "Laura Flanders & Friends",
   "thumb": "https://yt3.ggpht.com/Uzf0oQExzvfJ2D4ARJZuZPlBdc0MygTMT8E9SekvEynOTKE_TprXH9nHPaBo-1M3HE-LtCyM3ws=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.63,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "The First Civil Right",
       "url": "https://en.wikipedia.org/wiki/The_First_Civil_Right",
       "firstSeenAt": "2026-12-28T16:30:28.331Z"
+    },
+    {
+      "id": "channel:UCbjBOso0vpWgDht9dPIVwhQ",
+      "type": "channel",
+      "label": "Thom Hartmann Program",
+      "url": "https://www.youtube.com/channel/UCbjBOso0vpWgDht9dPIVwhQ",
+      "firstSeenAt": "2026-12-29T14:58:08.637Z"
     }
   ],
   "recentItems": []

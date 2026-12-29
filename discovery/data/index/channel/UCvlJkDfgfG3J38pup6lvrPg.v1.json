@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCvlJkDfgfG3J38pup6lvrPg",
   "title": "Hopsintv",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_krODpSueVVaJzuNpfGF2LBDROGKkuFlPtSQV9PxOI2-VI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Undercover Prodigy",
       "url": "https://en.wikipedia.org/wiki/Undercover_Prodigy",
       "firstSeenAt": "2026-12-28T16:30:30.160Z"
+    },
+    {
+      "id": "wiki:Ill Mind of Hopsin 8",
+      "type": "wikipedia",
+      "label": "Ill Mind of Hopsin 8",
+      "url": "https://en.wikipedia.org/wiki/Ill_Mind_of_Hopsin_8",
+      "firstSeenAt": "2026-12-29T14:57:40.888Z"
     }
   ],
   "recentItems": []

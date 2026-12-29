@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCuK6jakcYu6z4_fLmZgdSBQ",
   "title": "PJHarveyVEVO",
   "thumb": "https://yt3.ggpht.com/kWmQLnZu6L_cPvFhEmsqLfmNA0LI5hy8CvtpvBCv_j-Iim7WclSHHp-w7L9TGybQ5j1tYqLiJH0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "The Wheel (song)",
       "url": "https://en.wikipedia.org/wiki/The_Wheel_(song)",
       "firstSeenAt": "2026-12-28T16:30:31.939Z"
+    },
+    {
+      "id": "wiki:The Community of Hope",
+      "type": "wikipedia",
+      "label": "The Community of Hope",
+      "url": "https://en.wikipedia.org/wiki/The_Community_of_Hope",
+      "firstSeenAt": "2026-12-29T14:57:38.585Z"
     }
   ],
   "recentItems": []

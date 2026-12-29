@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCZceliiH71OLw4t4HcvKKjw",
   "title": "UNICEF",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k1rT2JQJtMwNM1HUpniAmA3rOl-sP3bT-fEgzpJFImVos=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.67,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Ronan Farrow",
       "url": "https://en.wikipedia.org/wiki/Ronan_Farrow",
       "firstSeenAt": "2026-10-29T12:56:22.197Z"
+    },
+    {
+      "id": "channel:UC3L8u5qG07djPUwWo6VQVLA",
+      "type": "channel",
+      "label": "UN Human Rights",
+      "url": "https://www.youtube.com/channel/UC3L8u5qG07djPUwWo6VQVLA",
+      "firstSeenAt": "2026-12-29T14:58:06.865Z"
     }
   ],
   "recentItems": []

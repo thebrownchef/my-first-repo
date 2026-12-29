@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCORIeT1hk6tYBuntEXsguLg",
   "title": "PostmodernJukebox",
   "thumb": "https://yt3.ggpht.com/ASvUusrr45REEEsJ3qUOHjmSv_wYlS5Res6jQsjte3-FttJZBYsWw2F4AipepoXSuF142NtFzg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Sara Niemietz",
       "url": "https://en.wikipedia.org/wiki/Sara_Niemietz",
       "firstSeenAt": "2026-12-25T13:40:47.145Z"
+    },
+    {
+      "id": "wiki:Postmodern Jukebox",
+      "type": "wikipedia",
+      "label": "Postmodern Jukebox",
+      "url": "https://en.wikipedia.org/wiki/Postmodern_Jukebox",
+      "firstSeenAt": "2026-12-29T14:57:40.888Z"
     }
   ],
   "recentItems": []

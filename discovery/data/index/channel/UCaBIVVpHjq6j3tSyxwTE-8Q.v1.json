@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCaBIVVpHjq6j3tSyxwTE-8Q",
   "title": "WTA",
   "thumb": "https://yt3.ggpht.com/VBcYylKO80o8Ozvy7tG_QOFxXyEJE_Hji9O9wv4hDn7V2eOkmUMqMXkDp5XjERCJKXBmcApj9Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 2.36,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "2015 WTA Awards",
       "url": "https://en.wikipedia.org/wiki/2015_WTA_Awards",
       "firstSeenAt": "2026-12-20T12:07:28.786Z"
+    },
+    {
+      "id": "channel:UCF3K1Jf8hjFW8qliei8fQ3A",
+      "type": "channel",
+      "label": "Roland-Garros",
+      "url": "https://www.youtube.com/channel/UCF3K1Jf8hjFW8qliei8fQ3A",
+      "firstSeenAt": "2026-12-29T14:57:54.007Z"
     }
   ],
   "recentItems": []

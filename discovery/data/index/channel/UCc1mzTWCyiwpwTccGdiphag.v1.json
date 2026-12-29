@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:31:38.565Z",
+  "generatedAt": "2026-12-29T14:59:08.465Z",
   "id": "UCc1mzTWCyiwpwTccGdiphag",
   "title": "Charney Media",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mxVR7ruZd3czjAq9n3-d6XYr8KG210Xmd3i8S76od5X08=s88-c-k-c0x00ffffff-no-rj",
-  "score": 23,
-  "distinctSourceCount": 23,
+  "score": 24,
+  "distinctSourceCount": 24,
   "hop": 0,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -169,6 +169,13 @@
       "label": "Ori Orr",
       "url": "https://en.wikipedia.org/wiki/Ori_Orr",
       "firstSeenAt": "2026-12-25T13:40:50.574Z"
+    },
+    {
+      "id": "wiki:Robert Gates",
+      "type": "wikipedia",
+      "label": "Robert Gates",
+      "url": "https://en.wikipedia.org/wiki/Robert_Gates",
+      "firstSeenAt": "2026-12-29T14:57:38.586Z"
     }
   ],
   "recentItems": [
