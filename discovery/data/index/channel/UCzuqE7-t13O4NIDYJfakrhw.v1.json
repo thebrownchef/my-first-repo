@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UCzuqE7-t13O4NIDYJfakrhw",
   "title": "Democracy Now!",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k13evyGyej3TcaRYOEUzR4OSYdCEHnHeQipbK0lJZOs5o=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 2.66,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Naomi Klein",
       "url": "https://en.wikipedia.org/wiki/Naomi_Klein",
       "firstSeenAt": "2026-12-29T14:57:38.585Z"
+    },
+    {
+      "id": "wiki:Avi Lewis",
+      "type": "wikipedia",
+      "label": "Avi Lewis",
+      "url": "https://en.wikipedia.org/wiki/Avi_Lewis",
+      "firstSeenAt": "2026-12-30T14:14:41.891Z"
     }
   ],
   "recentItems": []

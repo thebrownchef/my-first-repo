@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UCmdVfsLHu18lCkKYXSOGUxg",
   "title": "中時新聞網",
   "thumb": "https://yt3.ggpht.com/p2KDr9412K0jrHajCKPr6UBIzXoMmNocqjiRIdAFgSeOmpZ5VDH2I_Bn25R7jRV2ZEjlIBLwNw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 31.01,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Death of Hung Chung-chiu",
       "url": "https://en.wikipedia.org/wiki/Death_of_Hung_Chung-chiu",
       "firstSeenAt": "2026-10-29T12:56:17.992Z"
+    },
+    {
+      "id": "wiki:Wu Siu Ping, Evan",
+      "type": "wikipedia",
+      "label": "Wu Siu Ping, Evan",
+      "url": "https://en.wikipedia.org/wiki/Wu_Siu_Ping%2C_Evan",
+      "firstSeenAt": "2026-12-30T14:14:38.397Z"
     }
   ],
   "recentItems": []

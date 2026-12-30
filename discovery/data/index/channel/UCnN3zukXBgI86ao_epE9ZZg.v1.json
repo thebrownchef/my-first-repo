@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UCnN3zukXBgI86ao_epE9ZZg",
   "title": "ELOVEVO",
   "thumb": "https://yt3.ggpht.com/ZnTkzwuDDzC9HnQ4HJPyl07F8PTikYDCNjbU7wyyrfh7bVnQ6RrHQrdxXHUSiQiwo8DPF1o0uQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Last Train to London",
       "url": "https://en.wikipedia.org/wiki/Last_Train_to_London",
       "firstSeenAt": "2026-12-21T15:07:18.986Z"
+    },
+    {
+      "id": "wiki:Alone in the Universe",
+      "type": "wikipedia",
+      "label": "Alone in the Universe",
+      "url": "https://en.wikipedia.org/wiki/Alone_in_the_Universe",
+      "firstSeenAt": "2026-12-30T14:14:38.396Z"
     }
   ],
   "recentItems": []

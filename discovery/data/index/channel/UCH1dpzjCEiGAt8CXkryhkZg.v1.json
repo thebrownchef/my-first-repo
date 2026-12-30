@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UCH1dpzjCEiGAt8CXkryhkZg",
   "title": "Bernie Sanders",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kRant_gUPBsVXREfpRaJHD9lD7qnrKY7VpLLsowAnDvpI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.63,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Ben Folds",
       "url": "https://en.wikipedia.org/wiki/Ben_Folds",
       "firstSeenAt": "2026-12-27T13:09:19.125Z"
+    },
+    {
+      "id": "wiki:Bernie Sanders 2016 presidential campaign",
+      "type": "wikipedia",
+      "label": "Bernie Sanders 2016 presidential campaign",
+      "url": "https://en.wikipedia.org/wiki/Bernie_Sanders_2016_presidential_campaign",
+      "firstSeenAt": "2026-12-30T14:14:40.087Z"
     }
   ],
   "recentItems": []

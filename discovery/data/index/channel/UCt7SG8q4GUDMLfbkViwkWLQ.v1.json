@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UCt7SG8q4GUDMLfbkViwkWLQ",
   "title": "EuroArtsChannel",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lw7kw5JSsrWD0Hr7dils6bIoyCqgdfs_VeSh7Xs9gy6nQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.44,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Thomas Turner",
       "url": "https://www.youtube.com/channel/UCcxEp3Tp2fE6A2iNBE-UzYA",
       "firstSeenAt": "2026-12-19T11:58:42.481Z"
+    },
+    {
+      "id": "wiki:Orfeón Donostiarra",
+      "type": "wikipedia",
+      "label": "Orfeón Donostiarra",
+      "url": "https://en.wikipedia.org/wiki/Orfe%C3%B3n_Donostiarra",
+      "firstSeenAt": "2026-12-30T14:14:40.086Z"
     }
   ],
   "recentItems": []

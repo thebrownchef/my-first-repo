@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UCx6ECeM2io2sEyg2pB2uU5Q",
   "title": "ABC Music",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kHNPc-AVILONw-gNm5byCBsCZpRW-FEDMuFkP_X8p-36M=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Thirty (album)",
       "url": "https://en.wikipedia.org/wiki/Thirty_(album)",
       "firstSeenAt": "2026-11-01T13:17:24.370Z"
+    },
+    {
+      "id": "wiki:Last Shower",
+      "type": "wikipedia",
+      "label": "Last Shower",
+      "url": "https://en.wikipedia.org/wiki/Last_Shower",
+      "firstSeenAt": "2026-12-30T14:14:40.087Z"
     }
   ],
   "recentItems": []

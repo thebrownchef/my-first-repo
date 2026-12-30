@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "id": "UCaJBwb7XkojUOPbz_6uzPag",
+  "title": "EWTN News ",
+  "thumb": "https://yt3.ggpht.com/SEJffsPgVZxm_GuUnaDggHtkLoK41BZfyz6IHBjAX9vV77PWpEBUxssep5AMKQikHK6qyZIXrAo=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 1,
+  "uploadsPerDay": 0.81,
+  "sources": [
+    {
+      "id": "channel:UCijDos-LUTh9RQvSCMQqN6Q",
+      "type": "channel",
+      "label": "EWTN",
+      "url": "https://www.youtube.com/channel/UCijDos-LUTh9RQvSCMQqN6Q",
+      "firstSeenAt": "2026-12-11T23:23:18.112Z"
+    },
+    {
+      "id": "wiki:Pope Benedict XVI",
+      "type": "wikipedia",
+      "label": "Pope Benedict XVI",
+      "url": "https://en.wikipedia.org/wiki/Pope_Benedict_XVI",
+      "firstSeenAt": "2026-12-30T14:14:40.087Z"
+    }
+  ],
+  "recentItems": []
+}

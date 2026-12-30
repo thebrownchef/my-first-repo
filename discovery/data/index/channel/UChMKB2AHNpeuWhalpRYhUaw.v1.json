@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UChMKB2AHNpeuWhalpRYhUaw",
   "title": "RiseAgainstVEVO",
   "thumb": "https://yt3.ggpht.com/lqr70vzFWQqYcaBQJiL3lP45tK0xz88IRFqjLH1hjUihyKhHdCo_EqbySLZMCo5VyHy377jlVQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Help Is on the Way",
       "url": "https://en.wikipedia.org/wiki/Help_Is_on_the_Way",
       "firstSeenAt": "2026-12-15T01:31:13.370Z"
+    },
+    {
+      "id": "wiki:Give It All",
+      "type": "wikipedia",
+      "label": "Give It All",
+      "url": "https://en.wikipedia.org/wiki/Give_It_All",
+      "firstSeenAt": "2026-12-30T14:14:40.086Z"
     }
   ],
   "recentItems": []

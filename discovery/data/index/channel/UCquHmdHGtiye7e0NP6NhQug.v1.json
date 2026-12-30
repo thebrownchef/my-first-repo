@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UCquHmdHGtiye7e0NP6NhQug",
   "title": "Drugs for Neglected Diseases initiative (DNDi)",
   "thumb": "https://yt3.ggpht.com/fxHRG6Ix-TQiusV-LQCQxfK5HBhLDKMKXRT5QDdDQI8uYjEHhidKBLbkWpYHvL-ZqWwNSvOorzU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.11,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "GARDP",
       "url": "https://www.youtube.com/channel/UCW2RQTyCKdON06mEb3wqfKw",
       "firstSeenAt": "2026-10-19T13:09:01.606Z"
+    },
+    {
+      "id": "wiki:Drugs for Neglected Diseases Initiative",
+      "type": "wikipedia",
+      "label": "Drugs for Neglected Diseases Initiative",
+      "url": "https://en.wikipedia.org/wiki/Drugs_for_Neglected_Diseases_Initiative",
+      "firstSeenAt": "2026-12-30T14:14:38.396Z"
     }
   ],
   "recentItems": []

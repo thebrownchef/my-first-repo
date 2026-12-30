@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UC2UIXt4VQnhQ-VZM4P1bUMQ",
   "title": "AVROTROS Klassiek",
   "thumb": "https://yt3.ggpht.com/Qd60rd7Afh2zfSFdFiicuUdzV8Rj8tXyyqqSHR45QJEfqUftOvliMvxzLJ1LsE587oYB_QCgYg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 1,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Octet (Schubert)",
       "url": "https://en.wikipedia.org/wiki/Octet_(Schubert)",
       "firstSeenAt": "2026-12-27T13:09:16.679Z"
+    },
+    {
+      "id": "wiki:Davide Perez",
+      "type": "wikipedia",
+      "label": "Davide Perez",
+      "url": "https://en.wikipedia.org/wiki/Davide_Perez",
+      "firstSeenAt": "2026-12-30T14:14:38.396Z"
     }
   ],
   "recentItems": []

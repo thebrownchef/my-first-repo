@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UCtInrnU3QbWqFGsdKT1GZtg",
   "title": "FIBA Basketball",
   "thumb": "https://yt3.ggpht.com/J09pwEf655991JjUDUvEqBb24t5oYoLeihQ0FL9AP06KEo-w58J8v8AgxiCVIky_I5J4Ly19=s88-c-k-c0x00ffffff-no-rj",
-  "score": 16,
-  "distinctSourceCount": 16,
+  "score": 17,
+  "distinctSourceCount": 17,
   "hop": 0,
   "uploadsPerDay": 6.53,
   "sources": [
@@ -120,6 +120,13 @@
       "label": "Argentina men's national basketball team",
       "url": "https://en.wikipedia.org/wiki/Argentina_men's_national_basketball_team",
       "firstSeenAt": "2026-12-29T14:57:38.586Z"
+    },
+    {
+      "id": "wiki:Tunisia men's national basketball team",
+      "type": "wikipedia",
+      "label": "Tunisia men's national basketball team",
+      "url": "https://en.wikipedia.org/wiki/Tunisia_men's_national_basketball_team",
+      "firstSeenAt": "2026-12-30T14:14:38.396Z"
     }
   ],
   "recentItems": []

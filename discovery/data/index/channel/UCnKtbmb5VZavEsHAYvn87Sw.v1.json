@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UCnKtbmb5VZavEsHAYvn87Sw",
   "title": "Homeland",
   "thumb": "https://yt3.ggpht.com/8wo6KTcWZo5urpez3LGMBLh2h6TWIRuXj7I9Q3AlOqCurQ7V7i_z9VGAlmgWUErnyTX_c75T3nE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Billions",
       "url": "https://www.youtube.com/channel/UCv3umfEWPkjHMzbGZGfn_sw",
       "firstSeenAt": "2026-10-01T13:11:45.859Z"
+    },
+    {
+      "id": "channel:UCwMUMb75I1L7N3AEbmwWhjQ",
+      "type": "channel",
+      "label": "The Affair",
+      "url": "https://www.youtube.com/channel/UCwMUMb75I1L7N3AEbmwWhjQ",
+      "firstSeenAt": "2026-12-30T14:15:02.083Z"
     }
   ],
   "recentItems": []

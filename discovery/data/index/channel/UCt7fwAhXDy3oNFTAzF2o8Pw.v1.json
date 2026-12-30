@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UCt7fwAhXDy3oNFTAzF2o8Pw",
   "title": "theneedledrop",
   "thumb": "https://yt3.ggpht.com/p60m-2Z8bPTuhMaU4yfsOIpTz3NfrUbrcUx7gUko3vvoUU-MTB3Ra_PUEtPPg0D7dnKwjQB-Fw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.82,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Life 1",
       "url": "https://en.wikipedia.org/wiki/Life_1",
       "firstSeenAt": "2026-11-17T15:56:51.619Z"
+    },
+    {
+      "id": "wiki:Daveed Diggs",
+      "type": "wikipedia",
+      "label": "Daveed Diggs",
+      "url": "https://en.wikipedia.org/wiki/Daveed_Diggs",
+      "firstSeenAt": "2026-12-30T14:14:40.086Z"
     }
   ],
   "recentItems": []

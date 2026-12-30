@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UCF59R3Q5iPLX0F1S7BL09rw",
   "title": "CBBC",
   "thumb": "https://yt3.ggpht.com/T79oqXz-gIJpizU-mV151I1OEEQbap0dX27kciU5LWHNSYqL3jQBe3BGm-EES3rqoZrwFQsULQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 1.23,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Millie Innes",
       "url": "https://en.wikipedia.org/wiki/Millie_Innes",
       "firstSeenAt": "2026-12-27T13:09:16.679Z"
+    },
+    {
+      "id": "wiki:Penn & Teller",
+      "type": "wikipedia",
+      "label": "Penn & Teller",
+      "url": "https://en.wikipedia.org/wiki/Penn_%26_Teller",
+      "firstSeenAt": "2026-12-30T14:14:41.890Z"
     }
   ],
   "recentItems": []

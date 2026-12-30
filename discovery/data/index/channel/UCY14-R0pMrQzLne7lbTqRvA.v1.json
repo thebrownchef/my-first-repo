@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UCY14-R0pMrQzLne7lbTqRvA",
   "title": "Vevo UK",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kxN5h7xUhZ7ZJAPZpm_1tk-0NVKX3nUbQowWu3y4eCyHg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 31,
-  "distinctSourceCount": 31,
+  "score": 32,
+  "distinctSourceCount": 32,
   "hop": 1,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -225,6 +225,13 @@
       "label": "McBustedVEVO",
       "url": "https://www.youtube.com/channel/UCWVRcwBGznM3sCvaHlAwGZg",
       "firstSeenAt": "2026-12-27T13:09:37.077Z"
+    },
+    {
+      "id": "channel:UCFb_9tIgnxz1OPhxzipGIbA",
+      "type": "channel",
+      "label": "JamesBayVEVO",
+      "url": "https://www.youtube.com/channel/UCFb_9tIgnxz1OPhxzipGIbA",
+      "firstSeenAt": "2026-12-30T14:15:00.755Z"
     }
   ],
   "recentItems": [

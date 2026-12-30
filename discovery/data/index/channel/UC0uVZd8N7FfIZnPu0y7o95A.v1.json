@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UC0uVZd8N7FfIZnPu0y7o95A",
   "title": "ReasonTV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_laWbFN7VLpzIpPbp2eO_YiLXnMZV2R5NBawv6mtz9jDZ0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 1,
   "uploadsPerDay": 0.7,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Evolutionary psychology",
       "url": "https://en.wikipedia.org/wiki/Evolutionary_psychology",
       "firstSeenAt": "2026-12-24T13:47:00.193Z"
+    },
+    {
+      "id": "wiki:John Stossel",
+      "type": "wikipedia",
+      "label": "John Stossel",
+      "url": "https://en.wikipedia.org/wiki/John_Stossel",
+      "firstSeenAt": "2026-12-30T14:14:38.396Z"
     }
   ],
   "recentItems": []

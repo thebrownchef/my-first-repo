@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UC3R-xanNgtoa8b7gpVexVlA",
   "title": "Smarthistory",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lqTCOtmJX6RPYhs3cAHMztn6c2-DouI3TslncTtdyHhW0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 2,
   "uploadsPerDay": 0.23,
   "sources": [
@@ -106,6 +106,13 @@
       "label": "Kilwa Kisiwani",
       "url": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani",
       "firstSeenAt": "2026-12-25T13:40:47.145Z"
+    },
+    {
+      "id": "wiki:Capitoline Venus",
+      "type": "wikipedia",
+      "label": "Capitoline Venus",
+      "url": "https://en.wikipedia.org/wiki/Capitoline_Venus",
+      "firstSeenAt": "2026-12-30T14:14:41.890Z"
     }
   ],
   "recentItems": []

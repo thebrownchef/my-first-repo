@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UC4C37AMho6DRUIYnoc4fiSA",
   "title": "TOYSFACTORYJP",
   "thumb": "https://yt3.ggpht.com/hOfdFjaZwOuOlDuIvHdm98qoQ0ZLE0U1YVbbMTgLxNzgzL17GtxVhjjzwWLVjf3I34S6FHU8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.13,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Gimme Chocolate!!",
       "url": "https://en.wikipedia.org/wiki/Gimme_Chocolate!!",
       "firstSeenAt": "2026-12-23T13:42:19.417Z"
+    },
+    {
+      "id": "wiki:Ijime, Dame, Zettai",
+      "type": "wikipedia",
+      "label": "Ijime, Dame, Zettai",
+      "url": "https://en.wikipedia.org/wiki/Ijime%2C_Dame%2C_Zettai",
+      "firstSeenAt": "2026-12-30T14:14:38.396Z"
     }
   ],
   "recentItems": []

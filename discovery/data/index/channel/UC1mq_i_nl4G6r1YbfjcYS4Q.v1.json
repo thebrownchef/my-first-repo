@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UC1mq_i_nl4G6r1YbfjcYS4Q",
   "title": "CurzonRoad",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k3JiHKyimEvG71EBRwDZHFrhkuo0e4BnTcKIH27eGUxyo=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 1,
   "uploadsPerDay": 0.16,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "Florence Hinkle",
       "url": "https://en.wikipedia.org/wiki/Florence_Hinkle",
       "firstSeenAt": "2026-12-16T02:16:18.285Z"
+    },
+    {
+      "id": "wiki:Joseph White (tenor)",
+      "type": "wikipedia",
+      "label": "Joseph White (tenor)",
+      "url": "https://en.wikipedia.org/wiki/Joseph_White_(tenor)",
+      "firstSeenAt": "2026-12-30T14:14:41.890Z"
     }
   ],
   "recentItems": []

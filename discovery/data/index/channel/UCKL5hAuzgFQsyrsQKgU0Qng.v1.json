@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UCKL5hAuzgFQsyrsQKgU0Qng",
   "title": "GMA Network",
   "thumb": "https://yt3.ggpht.com/_ZJZCMxEI1PZW3WHr4-lvvq2cua4oKcLAtXET1ecklKeTMRoqBDHTp3hHshe3rozByRxwOb5SA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 34.85,
   "sources": [
@@ -29,6 +29,27 @@
       "label": "StarStruck",
       "url": "https://www.youtube.com/channel/UCIAiJBMLnuqgy-00_lOXBrQ",
       "firstSeenAt": "2026-09-07T12:28:21.401Z"
+    },
+    {
+      "id": "wiki:Jerald Napoles",
+      "type": "wikipedia",
+      "label": "Jerald Napoles",
+      "url": "https://en.wikipedia.org/wiki/Jerald_Napoles",
+      "firstSeenAt": "2026-12-30T14:14:38.397Z"
+    },
+    {
+      "id": "wiki:Yan ang Morning!",
+      "type": "wikipedia",
+      "label": "Yan ang Morning!",
+      "url": "https://en.wikipedia.org/wiki/Yan_ang_Morning!",
+      "firstSeenAt": "2026-12-30T14:14:41.890Z"
+    },
+    {
+      "id": "wiki:List of GMA Network original drama series",
+      "type": "wikipedia",
+      "label": "List of GMA Network original drama series",
+      "url": "https://en.wikipedia.org/wiki/List_of_GMA_Network_original_drama_series",
+      "firstSeenAt": "2026-12-30T14:14:41.890Z"
     }
   ],
   "recentItems": []

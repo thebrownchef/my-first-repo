@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UCskpqe75vNvfeeFeIKD2EaQ",
   "title": "Victory Records",
   "thumb": "https://yt3.ggpht.com/XUzPkcbnRB1qo8aoWMRhzBpMHvUOocOsvg1tsxqpHFOHYYSXf4a_DM2JaMg-4UGM609h3CmY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 2,
   "uploadsPerDay": 0.27,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Taproot Music",
       "url": "https://www.youtube.com/channel/UCBAFXxoVHKoobUqOM1nxdWA",
       "firstSeenAt": "2026-12-16T02:16:29.896Z"
+    },
+    {
+      "id": "wiki:Jungle Rot",
+      "type": "wikipedia",
+      "label": "Jungle Rot",
+      "url": "https://en.wikipedia.org/wiki/Jungle_Rot",
+      "firstSeenAt": "2026-12-30T14:14:40.087Z"
     }
   ],
   "recentItems": []

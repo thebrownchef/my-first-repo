@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UCkEnZocCJYFDBoLWP83NCxw",
   "title": "Blake Norton",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mn5MYE8Hxf2oL_vlabN1Jzo1yOKjaGkCTgdh-3r5SnTQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Long Beach, New York",
       "url": "https://en.wikipedia.org/wiki/Long_Beach%2C_New_York",
       "firstSeenAt": "2026-12-27T13:09:15.059Z"
+    },
+    {
+      "id": "wiki:Diana Hart",
+      "type": "wikipedia",
+      "label": "Diana Hart",
+      "url": "https://en.wikipedia.org/wiki/Diana_Hart",
+      "firstSeenAt": "2026-12-30T14:14:40.087Z"
     }
   ],
   "recentItems": []

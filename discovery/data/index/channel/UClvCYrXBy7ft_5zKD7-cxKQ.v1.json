@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UClvCYrXBy7ft_5zKD7-cxKQ",
   "title": "Mushroom",
   "thumb": "https://yt3.ggpht.com/a2et0s8zntQEq3EM1aPj6av4pHIwx_8683Pmj3fS6-NGTeswJIhOA_honCITrCMsXTM8AmeglRM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Alex Lloyd",
       "url": "https://en.wikipedia.org/wiki/Alex_Lloyd",
       "firstSeenAt": "2026-12-25T13:40:50.574Z"
+    },
+    {
+      "id": "channel:UCxnL6768KhdduJKge3EBGag",
+      "type": "channel",
+      "label": "Snakadaktal",
+      "url": "https://www.youtube.com/channel/UCxnL6768KhdduJKge3EBGag",
+      "firstSeenAt": "2026-12-30T14:15:01.283Z"
     }
   ],
   "recentItems": []

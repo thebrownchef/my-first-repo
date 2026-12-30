@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UClGTZDyz3CSl92TgDqIr0nw",
   "title": "caltech",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nrc78JSxQwK6kpYzDdmqtFf4OJR-n-9PISGopDSTlH-ME=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.27,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Beckman Institute at Caltech",
       "url": "https://en.wikipedia.org/wiki/Beckman_Institute_at_Caltech",
       "firstSeenAt": "2026-12-25T13:40:48.743Z"
+    },
+    {
+      "id": "wiki:Nathan Lewis (chemist)",
+      "type": "wikipedia",
+      "label": "Nathan Lewis (chemist)",
+      "url": "https://en.wikipedia.org/wiki/Nathan_Lewis_(chemist)",
+      "firstSeenAt": "2026-12-30T14:14:41.891Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UCZ1udZxYEleVWvppOv_Fo0g",
   "title": "Fretboard Journal",
   "thumb": "https://yt3.ggpht.com/poIn9LShwqcfB-Tpy-VOtCewgZ4HDELexB7tVpE4kOZrKxTK-FVBx403rfDGaHEhxECiid8nGw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Mike McCready",
       "url": "https://en.wikipedia.org/wiki/Mike_McCready",
       "firstSeenAt": "2026-11-04T14:28:09.027Z"
+    },
+    {
+      "id": "wiki:Gurian Guitars",
+      "type": "wikipedia",
+      "label": "Gurian Guitars",
+      "url": "https://en.wikipedia.org/wiki/Gurian_Guitars",
+      "firstSeenAt": "2026-12-30T14:14:38.397Z"
     }
   ],
   "recentItems": []

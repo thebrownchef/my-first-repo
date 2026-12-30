@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UCbW18JZRgko_mOGm5er8Yzg",
   "title": "OneDirectionVEVO",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lBZumWLg8HqCIAD4oHGTIIdD8DTz5eV_DgCXFu6KxNjj28=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "Perfect (One Direction song)",
       "url": "https://en.wikipedia.org/wiki/Perfect_(One_Direction_song)",
       "firstSeenAt": "2026-12-18T12:38:39.437Z"
+    },
+    {
+      "id": "wiki:Drag Me Down",
+      "type": "wikipedia",
+      "label": "Drag Me Down",
+      "url": "https://en.wikipedia.org/wiki/Drag_Me_Down",
+      "firstSeenAt": "2026-12-30T14:14:41.891Z"
     }
   ],
   "recentItems": []

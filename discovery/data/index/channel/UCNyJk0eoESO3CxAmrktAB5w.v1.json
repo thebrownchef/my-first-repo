@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UCNyJk0eoESO3CxAmrktAB5w",
   "title": "Whitney Avalon",
   "thumb": "https://yt3.ggpht.com/7ArY9UKlMNPoSAJ0c1Uribn0wdN7qFHzbshC09j7VKhRmtpZ1VtLkOSzZpq7XudBvjkz1dvq8g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Whitney Avalon",
       "url": "https://en.wikipedia.org/wiki/Whitney_Avalon",
       "firstSeenAt": "2026-12-09T20:50:44.294Z"
+    },
+    {
+      "id": "wiki:Derek Theler",
+      "type": "wikipedia",
+      "label": "Derek Theler",
+      "url": "https://en.wikipedia.org/wiki/Derek_Theler",
+      "firstSeenAt": "2026-12-30T14:14:41.890Z"
     }
   ],
   "recentItems": []

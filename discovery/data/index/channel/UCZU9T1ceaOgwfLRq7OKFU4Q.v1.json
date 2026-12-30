@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UCZU9T1ceaOgwfLRq7OKFU4Q",
   "title": "Linkin Park",
   "thumb": "https://yt3.ggpht.com/OtUf050j6w6iRPUmGgmzblD2saluxUusxiVmo0-SMUnWiNKwR89JL_-xJ6JvIEram8UbPT_zDA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 27,
-  "distinctSourceCount": 27,
+  "score": 28,
+  "distinctSourceCount": 28,
   "hop": 2,
   "uploadsPerDay": 0.17,
   "sources": [
@@ -197,6 +197,13 @@
       "label": "What I've Done",
       "url": "https://en.wikipedia.org/wiki/What_I've_Done",
       "firstSeenAt": "2026-12-10T22:33:48.474Z"
+    },
+    {
+      "id": "wiki:A Thousand Suns",
+      "type": "wikipedia",
+      "label": "A Thousand Suns",
+      "url": "https://en.wikipedia.org/wiki/A_Thousand_Suns",
+      "firstSeenAt": "2026-12-30T14:14:38.396Z"
     }
   ],
   "recentItems": [

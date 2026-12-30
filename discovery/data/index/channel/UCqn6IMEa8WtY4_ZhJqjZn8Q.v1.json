@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UCqn6IMEa8WtY4_ZhJqjZn8Q",
   "title": "Shemaroo Punjabi",
   "thumb": "https://yt3.ggpht.com/37HV7RrLJkuwZQ0JU8t4eByXJnNd_P-GRo7v-tpVZLlADzcn_uA_7syBwYO1z9yatF0ra33loA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.64,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Nanak Nam Jahaz Hai",
       "url": "https://en.wikipedia.org/wiki/Nanak_Nam_Jahaz_Hai",
       "firstSeenAt": "2026-12-18T12:38:41.535Z"
+    },
+    {
+      "id": "wiki:Once Upon a Time in Amritsar",
+      "type": "wikipedia",
+      "label": "Once Upon a Time in Amritsar",
+      "url": "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_Amritsar",
+      "firstSeenAt": "2026-12-30T14:14:38.397Z"
     }
   ],
   "recentItems": []

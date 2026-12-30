@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UCv3QNDzQrctIKQnWVT2AeyQ",
   "title": "mycommercials",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lnLgALun5bWmWV-Sdk8LtZnW11dH4Pc9izzIAwNhRcTA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Robert E. Brennan",
       "url": "https://en.wikipedia.org/wiki/Robert_E._Brennan",
       "firstSeenAt": "2026-11-19T15:41:22.287Z"
+    },
+    {
+      "id": "wiki:Starz Encore",
+      "type": "wikipedia",
+      "label": "Starz Encore",
+      "url": "https://en.wikipedia.org/wiki/Starz_Encore",
+      "firstSeenAt": "2026-12-30T14:14:40.087Z"
     }
   ],
   "recentItems": []

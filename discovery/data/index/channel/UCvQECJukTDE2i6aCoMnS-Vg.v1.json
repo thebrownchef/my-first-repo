@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UCvQECJukTDE2i6aCoMnS-Vg",
   "title": "Big Think",
   "thumb": "https://yt3.ggpht.com/QWMOoT-7-bivHzD5AvaxHtC2aDl6tUjzAlsKsMo98EmOYfUUFpZGkKaDbA555fNqjqklJHeSjGc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 2,
   "uploadsPerDay": 1.4,
   "sources": [
@@ -99,6 +99,13 @@
       "label": "Penn & Teller",
       "url": "https://en.wikipedia.org/wiki/Penn_%26_Teller",
       "firstSeenAt": "2026-12-29T14:57:40.887Z"
+    },
+    {
+      "id": "wiki:Nathan Lewis (chemist)",
+      "type": "wikipedia",
+      "label": "Nathan Lewis (chemist)",
+      "url": "https://en.wikipedia.org/wiki/Nathan_Lewis_(chemist)",
+      "firstSeenAt": "2026-12-30T14:14:41.891Z"
     }
   ],
   "recentItems": []

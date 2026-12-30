@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:59:08.465Z",
+  "generatedAt": "2026-12-30T14:16:33.956Z",
   "id": "UChftTVI0QJmyXkajQYt2tiQ",
   "title": "moneycontrol",
   "thumb": "https://yt3.ggpht.com/lzsOw5SNClXKeR_JKghhTZOhZhtBHDY59trNUfpfuE8TVo8-qrjgTrvhTkQLan30PzW_8WnYeis=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 15.06,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "FYI TV18.",
       "url": "https://www.youtube.com/channel/UCwVbHnywQAv6NtmVjMMF-lg",
       "firstSeenAt": "2026-10-26T12:57:04.305Z"
+    },
+    {
+      "id": "wiki:Lloyd Rudolph",
+      "type": "wikipedia",
+      "label": "Lloyd Rudolph",
+      "url": "https://en.wikipedia.org/wiki/Lloyd_Rudolph",
+      "firstSeenAt": "2026-12-30T14:14:41.890Z"
     }
   ],
   "recentItems": []
