@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCTAgbu2l6_rBKdbTvEodEDw",
   "title": "Nerdist",
   "thumb": "https://yt3.ggpht.com/NQ-nzxL0PQVgR6gO0YlyEPjFAhRKmBx8yolLvGR8aMpxosiqbav-qs5aOREDEnYacA8MKIGN=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 1,
   "uploadsPerDay": 0.82,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Trekkie",
       "url": "https://en.wikipedia.org/wiki/Trekkie",
       "firstSeenAt": "2026-12-30T14:14:38.396Z"
+    },
+    {
+      "id": "channel:UCc4jbVPThJ8CKiligww4w5Q",
+      "type": "channel",
+      "label": "Doctor Puppet",
+      "url": "https://www.youtube.com/channel/UCc4jbVPThJ8CKiligww4w5Q",
+      "firstSeenAt": "2026-12-31T14:27:52.284Z"
     }
   ],
   "recentItems": []

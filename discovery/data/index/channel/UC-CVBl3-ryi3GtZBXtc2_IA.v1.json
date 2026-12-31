@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UC-CVBl3-ryi3GtZBXtc2_IA",
   "title": "CNBLUE (씨엔블루)",
   "thumb": "https://yt3.ggpht.com/LNdbDAdCNGlbDLMSbbRMQvs1Pz6mIGRpGTvMVmsT_bi7XnGPOGvH1OkN9JYcTMyqD2n4da9K3Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 0.1,
   "sources": [
@@ -71,6 +71,20 @@
       "label": "Empathy (singles)",
       "url": "https://en.wikipedia.org/wiki/Empathy_(singles)",
       "firstSeenAt": "2026-12-25T13:40:50.574Z"
+    },
+    {
+      "id": "wiki:Blueming (EP)",
+      "type": "wikipedia",
+      "label": "Blueming (EP)",
+      "url": "https://en.wikipedia.org/wiki/Blueming_(EP)",
+      "firstSeenAt": "2026-12-31T14:27:33.369Z"
+    },
+    {
+      "id": "wiki:You're So Fine (CNBLUE song)",
+      "type": "wikipedia",
+      "label": "You're So Fine (CNBLUE song)",
+      "url": "https://en.wikipedia.org/wiki/You're_So_Fine_(CNBLUE_song)",
+      "firstSeenAt": "2026-12-31T14:27:33.369Z"
     }
   ],
   "recentItems": []

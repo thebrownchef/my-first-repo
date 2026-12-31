@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UChBQgieUidXV1CmDxSdRm3g",
   "title": "Citizen TV Kenya",
   "thumb": "https://yt3.ggpht.com/wj5XPSPtxg2oy9kdzdfRFRtyebgfB5mirkM8QmLR0TFqdzxga7iSWImBZo0DyQQ16zUvmDHr=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 0,
   "uploadsPerDay": 34.45,
   "sources": [
@@ -99,6 +99,13 @@
       "label": "Afro-Asians",
       "url": "https://en.wikipedia.org/wiki/Afro-Asians",
       "firstSeenAt": "2026-12-16T17:09:52.790Z"
+    },
+    {
+      "id": "wiki:Joyce Omondi",
+      "type": "wikipedia",
+      "label": "Joyce Omondi",
+      "url": "https://en.wikipedia.org/wiki/Joyce_Omondi",
+      "firstSeenAt": "2026-12-31T14:27:35.265Z"
     }
   ],
   "recentItems": []

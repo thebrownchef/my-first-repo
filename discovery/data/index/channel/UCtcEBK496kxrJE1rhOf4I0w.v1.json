@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCtcEBK496kxrJE1rhOf4I0w",
   "title": "talkingsticktv",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mEbZRFXYoAynTe9ZIaDyFsT6De68d4NuhaLjbDezCRiQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Peaceful nuclear explosion",
       "url": "https://en.wikipedia.org/wiki/Peaceful_nuclear_explosion",
       "firstSeenAt": "2026-12-26T12:56:59.405Z"
+    },
+    {
+      "id": "wiki:Kshama Sawant",
+      "type": "wikipedia",
+      "label": "Kshama Sawant",
+      "url": "https://en.wikipedia.org/wiki/Kshama_Sawant",
+      "firstSeenAt": "2026-12-31T14:27:33.368Z"
     }
   ],
   "recentItems": []

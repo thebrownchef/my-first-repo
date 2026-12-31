@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCGIY_O-8vW4rfX98KlMkvRg",
   "title": "Nintendo of America",
   "thumb": "https://yt3.ggpht.com/HNg_MA3lYwk6JCHxftRxRUAcMFK0334jI3-G-ERWMnTe5vIT1fORQ2er531XI_eCnMl4v_Wtk38=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 0,
   "uploadsPerDay": 1.01,
   "sources": [
@@ -92,6 +92,20 @@
       "label": "Fire Emblem Fates",
       "url": "https://en.wikipedia.org/wiki/Fire_Emblem_Fates",
       "firstSeenAt": "2026-12-29T14:57:40.887Z"
+    },
+    {
+      "id": "wiki:Ajay Fry",
+      "type": "wikipedia",
+      "label": "Ajay Fry",
+      "url": "https://en.wikipedia.org/wiki/Ajay_Fry",
+      "firstSeenAt": "2026-12-31T14:27:35.264Z"
+    },
+    {
+      "id": "wiki:Star Fox",
+      "type": "wikipedia",
+      "label": "Star Fox",
+      "url": "https://en.wikipedia.org/wiki/Star_Fox",
+      "firstSeenAt": "2026-12-31T14:27:37.083Z"
     }
   ],
   "recentItems": []

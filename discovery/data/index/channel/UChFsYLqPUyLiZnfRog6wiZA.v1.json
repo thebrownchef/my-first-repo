@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UChFsYLqPUyLiZnfRog6wiZA",
   "title": "This Morning",
   "thumb": "https://yt3.ggpht.com/hmcnNFRQit-KyN9A5G7ryMwuMcLtxsjQCzLzyJLz4XLdvxinKp9ph-ikmiaw0-UCPvJc5A6C2g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 2.4,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Lorraine",
       "url": "https://www.youtube.com/channel/UCM0cwESe107DHyGpEUx1n4Q",
       "firstSeenAt": "2026-09-25T11:48:20.383Z"
+    },
+    {
+      "id": "wiki:Sophie Webster",
+      "type": "wikipedia",
+      "label": "Sophie Webster",
+      "url": "https://en.wikipedia.org/wiki/Sophie_Webster",
+      "firstSeenAt": "2026-12-31T14:27:37.084Z"
     }
   ],
   "recentItems": []

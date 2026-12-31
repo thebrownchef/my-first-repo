@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCHDr4RtxwA1KqKGwxgdK4Vg",
   "title": "Computer History Museum",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nUos3s1cWl9yyre1OLdx-P4Y5vcEExpiE9evQ48al6FXk=s88-c-k-c0x00ffffff-no-rj",
-  "score": 21,
-  "distinctSourceCount": 21,
+  "score": 22,
+  "distinctSourceCount": 22,
   "hop": 0,
   "uploadsPerDay": 0.31,
   "sources": [
@@ -155,6 +155,13 @@
       "label": "Idea Man",
       "url": "https://en.wikipedia.org/wiki/Idea_Man",
       "firstSeenAt": "2026-12-22T13:55:43.277Z"
+    },
+    {
+      "id": "wiki:Dave Cutler",
+      "type": "wikipedia",
+      "label": "Dave Cutler",
+      "url": "https://en.wikipedia.org/wiki/Dave_Cutler",
+      "firstSeenAt": "2026-12-31T14:27:35.265Z"
     }
   ],
   "recentItems": [

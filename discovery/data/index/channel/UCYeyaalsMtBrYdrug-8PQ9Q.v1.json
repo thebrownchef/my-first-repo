@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCYeyaalsMtBrYdrug-8PQ9Q",
   "title": "Etta Bond",
   "thumb": "https://yt3.ggpht.com/lFx8Hbr_KDjOKeoh_rWTRKXtUkzWs9FawXDfNJ-wqeH2nT97ZihYc0kbu7lxLT_0BnYhW9Ox=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Etta Bond",
       "url": "https://en.wikipedia.org/wiki/Etta_Bond",
       "firstSeenAt": "2026-10-29T12:56:17.991Z"
+    },
+    {
+      "id": "wiki:OddChild Music",
+      "type": "wikipedia",
+      "label": "OddChild Music",
+      "url": "https://en.wikipedia.org/wiki/OddChild_Music",
+      "firstSeenAt": "2026-12-31T14:27:33.369Z"
     }
   ],
   "recentItems": []

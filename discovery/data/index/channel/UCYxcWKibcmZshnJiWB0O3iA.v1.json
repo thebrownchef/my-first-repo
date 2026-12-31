@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCYxcWKibcmZshnJiWB0O3iA",
   "title": "FrancescaMVEVO",
   "thumb": "https://yt3.ggpht.com/tzjMvUZsPaTnn0wdSSC8hRLhY6SE2jNin_sOCGaODdWT3zvJGAmxmm2BhUQBj_A1lznT4hnvBg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,27 @@
       "label": "L'amore esiste",
       "url": "https://en.wikipedia.org/wiki/L'amore_esiste",
       "firstSeenAt": "2026-12-27T13:09:16.679Z"
+    },
+    {
+      "id": "wiki:Sola (Francesca Michielin song)",
+      "type": "wikipedia",
+      "label": "Sola (Francesca Michielin song)",
+      "url": "https://en.wikipedia.org/wiki/Sola_(Francesca_Michielin_song)",
+      "firstSeenAt": "2026-12-31T14:27:35.264Z"
+    },
+    {
+      "id": "wiki:Battito di ciglia",
+      "type": "wikipedia",
+      "label": "Battito di ciglia",
+      "url": "https://en.wikipedia.org/wiki/Battito_di_ciglia",
+      "firstSeenAt": "2026-12-31T14:27:35.264Z"
+    },
+    {
+      "id": "wiki:Lontano (Francesca Michielin song)",
+      "type": "wikipedia",
+      "label": "Lontano (Francesca Michielin song)",
+      "url": "https://en.wikipedia.org/wiki/Lontano_(Francesca_Michielin_song)",
+      "firstSeenAt": "2026-12-31T14:27:35.264Z"
     }
   ],
   "recentItems": []

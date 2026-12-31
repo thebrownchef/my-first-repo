@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCZ8Sxmkweh65HetaZfR8YuA",
   "title": "The Hollywood Reporter",
   "thumb": "https://yt3.ggpht.com/m0t8WJ8m1xbASmYx50KkRPaNoAQcpC9HzLTbJLhfwpaKzCwa7WsaVPODLY1VpCHOELchSisJwg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 2.01,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Supercop",
       "url": "https://en.wikipedia.org/wiki/Supercop",
       "firstSeenAt": "2026-12-23T13:42:19.418Z"
+    },
+    {
+      "id": "wiki:List of Marvel Cinematic Universe film actors (The Infinity Saga)",
+      "type": "wikipedia",
+      "label": "List of Marvel Cinematic Universe film actors (The Infinity Saga)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_film_actors_(The_Infinity_Saga)",
+      "firstSeenAt": "2026-12-31T14:27:37.084Z"
     }
   ],
   "recentItems": []

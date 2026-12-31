@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCXM_e6csB_0LWNLhRqrhAxg",
   "title": "Official Pop Drop",
   "thumb": "https://yt3.ggpht.com/6SpBsWmu6FDhECHTN0qDT5sQJtHmrMpX-YCJTHCazZLQ7A68OMHsfj6aRKSOArTt7No1rZw6hfQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 2,
   "uploadsPerDay": 2.51,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "David Suchet",
       "url": "https://en.wikipedia.org/wiki/David_Suchet",
       "firstSeenAt": "2026-12-23T13:42:17.548Z"
+    },
+    {
+      "id": "wiki:Honey (Katy B album)",
+      "type": "wikipedia",
+      "label": "Honey (Katy B album)",
+      "url": "https://en.wikipedia.org/wiki/Honey_(Katy_B_album)",
+      "firstSeenAt": "2026-12-31T14:27:37.083Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UC886o7zOut6kVo0LPJQQl1Q",
   "title": "YouTube Music Awards",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lfjX6MAeODbDB-Bm5nvTdd_Sokd0QfUVAId6XG4df4jw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "YouTube Music Awards",
       "url": "https://en.wikipedia.org/wiki/YouTube_Music_Awards",
       "firstSeenAt": "2026-11-30T19:05:20.506Z"
+    },
+    {
+      "id": "wiki:Lindsey Stirling",
+      "type": "wikipedia",
+      "label": "Lindsey Stirling",
+      "url": "https://en.wikipedia.org/wiki/Lindsey_Stirling",
+      "firstSeenAt": "2026-12-31T14:27:33.367Z"
     }
   ],
   "recentItems": []

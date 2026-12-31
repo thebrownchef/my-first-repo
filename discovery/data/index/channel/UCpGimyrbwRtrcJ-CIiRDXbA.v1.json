@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCpGimyrbwRtrcJ-CIiRDXbA",
   "title": "NBA G League",
   "thumb": "https://yt3.ggpht.com/7OB3Qd_1amPSxDw0zA_AuTKS1LeGPSfLKlIK4cIRVUSqmF3fqGiwpiXTaKyjndD5Eh2oNihxhA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 7.19,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "Russ Smith (basketball)",
       "url": "https://en.wikipedia.org/wiki/Russ_Smith_(basketball)",
       "firstSeenAt": "2026-12-29T14:57:40.888Z"
+    },
+    {
+      "id": "wiki:NBA Development League All-Star Game Most Valuable Player Award",
+      "type": "wikipedia",
+      "label": "NBA Development League All-Star Game Most Valuable Player Award",
+      "url": "https://en.wikipedia.org/wiki/NBA_Development_League_All-Star_Game_Most_Valuable_Player_Award",
+      "firstSeenAt": "2026-12-31T14:27:35.264Z"
     }
   ],
   "recentItems": []

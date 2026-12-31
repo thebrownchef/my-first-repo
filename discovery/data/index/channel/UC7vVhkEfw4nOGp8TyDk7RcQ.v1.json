@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
   "title": "Boston Dynamics",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l_9S2MlIXZn2AUVHjznsbGST36FUd9vq_8bX8saLfT2g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Michigan Robotics: Dynamic Legged Locomotion Lab",
       "url": "https://www.youtube.com/channel/UCMfDV8rkQqWhUwnTAYAq0tQ",
       "firstSeenAt": "2026-12-26T12:57:27.763Z"
+    },
+    {
+      "id": "wiki:Robot",
+      "type": "wikipedia",
+      "label": "Robot",
+      "url": "https://en.wikipedia.org/wiki/Robot",
+      "firstSeenAt": "2026-12-31T14:27:37.083Z"
     }
   ],
   "recentItems": []

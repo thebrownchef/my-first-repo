@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCRXiA3h1no_PFkb1JCP0yMA",
   "title": "Vogue",
   "thumb": "https://yt3.ggpht.com/leW0idAp0Fft21ItktwcaIcgiZGzpQKcNbj6wwfCGPhaT7ikJAxtm0vd-wEjY5_S-g8OCDpmVg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.87,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Alexander Wang (designer)",
       "url": "https://en.wikipedia.org/wiki/Alexander_Wang_(designer)",
       "firstSeenAt": "2026-12-27T13:09:16.679Z"
+    },
+    {
+      "id": "wiki:Tom Ford",
+      "type": "wikipedia",
+      "label": "Tom Ford",
+      "url": "https://en.wikipedia.org/wiki/Tom_Ford",
+      "firstSeenAt": "2026-12-31T14:27:35.265Z"
     }
   ],
   "recentItems": []

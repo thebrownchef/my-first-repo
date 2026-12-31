@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCor9rW6PgxSQ9vUPWQdnaYQ",
   "title": "SearchlightPictures",
   "thumb": "https://yt3.ggpht.com/NJLifmPzxlxslQCFAGS0qnp8knDuBDvOa1xkULJzWkOYcZmzZJUpT1WVDSharUIGhNKx3KXWpw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 1,
   "uploadsPerDay": 0.41,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "The Do-Deca-Pentathlon",
       "url": "https://en.wikipedia.org/wiki/The_Do-Deca-Pentathlon",
       "firstSeenAt": "2026-12-12T22:04:03.210Z"
+    },
+    {
+      "id": "wiki:Steve Zissis",
+      "type": "wikipedia",
+      "label": "Steve Zissis",
+      "url": "https://en.wikipedia.org/wiki/Steve_Zissis",
+      "firstSeenAt": "2026-12-31T14:27:33.367Z"
     }
   ],
   "recentItems": []

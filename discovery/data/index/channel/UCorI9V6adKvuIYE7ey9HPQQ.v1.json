@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCorI9V6adKvuIYE7ey9HPQQ",
   "title": "Digster Pop Music",
   "thumb": "https://yt3.ggpht.com/43FICYyeF9cG5yp5VXpz9s0d4E2gifaT9jJu2cly1Yp_qY9HhiTLivCcb3AvuHjDlileQ0aK=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 1,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Wild & Free (song)",
       "url": "https://en.wikipedia.org/wiki/Wild_%26_Free_(song)",
       "firstSeenAt": "2026-12-16T02:16:16.279Z"
+    },
+    {
+      "id": "wiki:Lindsey Stirling",
+      "type": "wikipedia",
+      "label": "Lindsey Stirling",
+      "url": "https://en.wikipedia.org/wiki/Lindsey_Stirling",
+      "firstSeenAt": "2026-12-31T14:27:33.367Z"
     }
   ],
   "recentItems": []

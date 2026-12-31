@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCmTCST8yVyVMctEYY9WeMWw",
   "title": "The National WWII Museum",
   "thumb": "https://yt3.ggpht.com/4DS88Zwdpo5oCovE37tX39yHoN3lxlTv9mxcaVBJ_ZrWJIyinsRPfhI4SFiT26hZ4-eh1-Pt=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.23,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "William S. Knudsen",
       "url": "https://en.wikipedia.org/wiki/William_S._Knudsen",
       "firstSeenAt": "2026-12-12T22:03:59.514Z"
+    },
+    {
+      "id": "wiki:Robert M. Citino",
+      "type": "wikipedia",
+      "label": "Robert M. Citino",
+      "url": "https://en.wikipedia.org/wiki/Robert_M._Citino",
+      "firstSeenAt": "2026-12-31T14:27:35.265Z"
     }
   ],
   "recentItems": []

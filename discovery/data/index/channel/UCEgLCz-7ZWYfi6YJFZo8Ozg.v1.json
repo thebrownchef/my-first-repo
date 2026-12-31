@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCEgLCz-7ZWYfi6YJFZo8Ozg",
   "title": "Joywave",
   "thumb": "https://yt3.ggpht.com/eiMXZbTG9AyTTG1-tQxyESRRtdP2OOglVLSnA4hvDtcrM5BAHe0NZ_URmCdZPGWMkbGg21bYhw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Tongues (song)",
       "url": "https://en.wikipedia.org/wiki/Tongues_(song)",
       "firstSeenAt": "2026-12-08T18:16:12.119Z"
+    },
+    {
+      "id": "wiki:Destruction (song)",
+      "type": "wikipedia",
+      "label": "Destruction (song)",
+      "url": "https://en.wikipedia.org/wiki/Destruction_(song)",
+      "firstSeenAt": "2026-12-31T14:27:35.264Z"
     }
   ],
   "recentItems": []

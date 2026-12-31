@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UC1Up4TuDvGZraQUj9vxUaxQ",
   "title": "Harvard Graduate School of Education",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nWMFgfpRcDnwevKvTIUc29CbrVmW9M-96Nu210wnouXg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.2,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "The End of Average",
       "url": "https://en.wikipedia.org/wiki/The_End_of_Average",
       "firstSeenAt": "2026-12-26T12:57:01.298Z"
+    },
+    {
+      "id": "wiki:John Calvin Jeffries",
+      "type": "wikipedia",
+      "label": "John Calvin Jeffries",
+      "url": "https://en.wikipedia.org/wiki/John_Calvin_Jeffries",
+      "firstSeenAt": "2026-12-31T14:27:35.264Z"
     }
   ],
   "recentItems": []

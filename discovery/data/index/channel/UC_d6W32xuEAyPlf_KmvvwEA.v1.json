@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UC_d6W32xuEAyPlf_KmvvwEA",
   "title": "williamVEVO",
   "thumb": "https://yt3.ggpht.com/TgPCOa1qzdbSsISSRavPJpF5fnJ9RHcjM0AgNtNhVAKikPKR-WQRzyYsxoGQHHnXdYqYAKq_-w=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -43,6 +43,20 @@
       "label": "Feelin' Myself (will.i.am song)",
       "url": "https://en.wikipedia.org/wiki/Feelin'_Myself_(will.i.am_song)",
       "firstSeenAt": "2026-12-20T12:07:26.028Z"
+    },
+    {
+      "id": "wiki:Willpower (will.i.am album)",
+      "type": "wikipedia",
+      "label": "Willpower (will.i.am album)",
+      "url": "https://en.wikipedia.org/wiki/Willpower_(will.i.am_album)",
+      "firstSeenAt": "2026-12-31T14:27:33.368Z"
+    },
+    {
+      "id": "wiki:Boys & Girls (will.i.am song)",
+      "type": "wikipedia",
+      "label": "Boys & Girls (will.i.am song)",
+      "url": "https://en.wikipedia.org/wiki/Boys_%26_Girls_(will.i.am_song)",
+      "firstSeenAt": "2026-12-31T14:27:35.264Z"
     }
   ],
   "recentItems": []

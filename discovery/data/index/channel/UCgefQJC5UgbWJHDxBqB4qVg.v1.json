@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCgefQJC5UgbWJHDxBqB4qVg",
   "title": "Jesse",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mMrbbb_xMAtk5hgpJkcmORgVeST7fQlj-TB3PtLLSzNYI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "peterchao",
       "url": "https://www.youtube.com/channel/UCQohNQqdNBYuDRTwKHhTkKQ",
       "firstSeenAt": "2026-10-31T12:22:26.055Z"
+    },
+    {
+      "id": "wiki:Colleen Ballinger",
+      "type": "wikipedia",
+      "label": "Colleen Ballinger",
+      "url": "https://en.wikipedia.org/wiki/Colleen_Ballinger",
+      "firstSeenAt": "2026-12-31T14:27:35.265Z"
     }
   ],
   "recentItems": []

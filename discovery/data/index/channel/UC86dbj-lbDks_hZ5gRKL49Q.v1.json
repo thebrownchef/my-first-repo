@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UC86dbj-lbDks_hZ5gRKL49Q",
   "title": "AFP News Agency",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kUhmA2lfpvTaae-mHvsBOGez1u0ZoH-7GIH2tCCfiHAm_e=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 14.53,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "Malouma",
       "url": "https://en.wikipedia.org/wiki/Malouma",
       "firstSeenAt": "2026-12-23T13:42:19.418Z"
+    },
+    {
+      "id": "wiki:Starye Bobovichi",
+      "type": "wikipedia",
+      "label": "Starye Bobovichi",
+      "url": "https://en.wikipedia.org/wiki/Starye_Bobovichi",
+      "firstSeenAt": "2026-12-31T14:27:35.265Z"
     }
   ],
   "recentItems": []

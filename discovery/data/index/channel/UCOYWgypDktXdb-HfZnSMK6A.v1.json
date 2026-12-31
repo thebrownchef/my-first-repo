@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCOYWgypDktXdb-HfZnSMK6A",
   "title": "TomSka",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mqYaWy1MC3bvaxgVVViA1pWCbWKNXlKrA4gmymPJIS84E=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Mechanical Monkey",
       "url": "https://www.youtube.com/channel/UCThoyyGjdml0pHh5J8jyB2g",
       "firstSeenAt": "2026-10-22T11:47:58.908Z"
+    },
+    {
+      "id": "channel:UC3tMH8u6yG3mSxi-qpfmpkA",
+      "type": "channel",
+      "label": "TomSka & Friends",
+      "url": "https://www.youtube.com/channel/UC3tMH8u6yG3mSxi-qpfmpkA",
+      "firstSeenAt": "2026-12-31T14:27:55.334Z"
     }
   ],
   "recentItems": []

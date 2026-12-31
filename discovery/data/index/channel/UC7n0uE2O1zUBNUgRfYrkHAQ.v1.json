@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UC7n0uE2O1zUBNUgRfYrkHAQ",
   "title": "militaryarchitecture",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nwfgyXiBl4QuHEFnm9yKA8h7VirAd8Wo1-QHYWJqU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "Greeks Gate",
       "url": "https://en.wikipedia.org/wiki/Greeks_Gate",
       "firstSeenAt": "2026-12-24T13:46:56.917Z"
+    },
+    {
+      "id": "wiki:Martello tower",
+      "type": "wikipedia",
+      "label": "Martello tower",
+      "url": "https://en.wikipedia.org/wiki/Martello_tower",
+      "firstSeenAt": "2026-12-31T14:27:33.368Z"
     }
   ],
   "recentItems": []

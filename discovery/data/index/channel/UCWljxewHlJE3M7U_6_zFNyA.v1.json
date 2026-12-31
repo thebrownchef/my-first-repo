@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCWljxewHlJE3M7U_6_zFNyA",
   "title": "Awesomeness",
   "thumb": "https://yt3.ggpht.com/SIvXLv_KN6F4ZZAgzFfWqWXHO7UQtTaRxNn7F36ygocphIC13iN4PJQL687kgGJawX9MG30Ufw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 1,
   "uploadsPerDay": 1.24,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Alex Goyette",
       "url": "https://en.wikipedia.org/wiki/Alex_Goyette",
       "firstSeenAt": "2026-10-29T12:56:22.196Z"
+    },
+    {
+      "id": "wiki:Princeton Perez",
+      "type": "wikipedia",
+      "label": "Princeton Perez",
+      "url": "https://en.wikipedia.org/wiki/Princeton_Perez",
+      "firstSeenAt": "2026-12-31T14:27:35.264Z"
     }
   ],
   "recentItems": []

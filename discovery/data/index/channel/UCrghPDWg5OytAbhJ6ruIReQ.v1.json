@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCrghPDWg5OytAbhJ6ruIReQ",
   "title": "KelisVEVO",
   "thumb": "https://yt3.ggpht.com/zGWmf1xuD8mcxSBnXtVY9HK_nVpsi8jV8gU_MtRKESMt4rTHp7LsLutBNPZNQr5GZTBxvmzgWf4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Good Stuff (Kelis song)",
       "url": "https://en.wikipedia.org/wiki/Good_Stuff_(Kelis_song)",
       "firstSeenAt": "2026-10-03T11:38:12.815Z"
+    },
+    {
+      "id": "wiki:Brave (Kelis song)",
+      "type": "wikipedia",
+      "label": "Brave (Kelis song)",
+      "url": "https://en.wikipedia.org/wiki/Brave_(Kelis_song)",
+      "firstSeenAt": "2026-12-31T14:27:35.265Z"
     }
   ],
   "recentItems": []

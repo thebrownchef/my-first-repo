@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCMMEwnArQWFNU1VrRlbIDtg",
   "title": "Kyary Pamyu Pamyu ( きゃりーぱみゅぱみゅ )",
   "thumb": "https://yt3.ggpht.com/iBw5BY4poLU4SNceqF6R83g7_oUZjDhb8lbXZYBYALt3Mlw_YFdqM20xpmQtRNWEmokg7nQupA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Crazy Party Night (Pumpkin no Gyakushū)",
       "url": "https://en.wikipedia.org/wiki/Crazy_Party_Night_(Pumpkin_no_Gyakush%C5%AB)",
       "firstSeenAt": "2026-12-12T22:04:01.376Z"
+    },
+    {
+      "id": "wiki:Sai & Co",
+      "type": "wikipedia",
+      "label": "Sai & Co",
+      "url": "https://en.wikipedia.org/wiki/Sai_%26_Co",
+      "firstSeenAt": "2026-12-31T14:27:35.265Z"
     }
   ],
   "recentItems": []

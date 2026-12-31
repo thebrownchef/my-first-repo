@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "id": "UCi7Zk9baY1tvdlgxIML8MXg",
+  "title": "CTV News",
+  "thumb": "https://yt3.ggpht.com/F1QF1sUtJvIrLSb4VOuDBWxeizO_WupZOf_dV9LLn47rJDpNAl8irkfBwVOnHvnuLgLt-xjVGks=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 1,
+  "uploadsPerDay": 35.67,
+  "sources": [
+    {
+      "id": "channel:UCs3o4RhBiP2wcwqkZR2QVLw",
+      "type": "channel",
+      "label": "CP24",
+      "url": "https://www.youtube.com/channel/UCs3o4RhBiP2wcwqkZR2QVLw",
+      "firstSeenAt": "2026-09-10T11:16:15.096Z"
+    },
+    {
+      "id": "wiki:Wally Crouter",
+      "type": "wikipedia",
+      "label": "Wally Crouter",
+      "url": "https://en.wikipedia.org/wiki/Wally_Crouter",
+      "firstSeenAt": "2026-12-31T14:27:33.367Z"
+    }
+  ],
+  "recentItems": []
+}

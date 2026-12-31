@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UC0iwHRFpv2_fpojZgQhElEQ",
   "title": "Noisey",
   "thumb": "https://yt3.ggpht.com/9NdoHEWQKAba3mRcPZuDKazQ0qW0wIwws1Wwo6hNbgzX3DtkjecqcV9M9ABi38sPtdVtN2MXbA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 31,
-  "distinctSourceCount": 31,
+  "score": 32,
+  "distinctSourceCount": 32,
   "hop": 0,
   "uploadsPerDay": 0.32,
   "sources": [
@@ -225,6 +225,13 @@
       "label": "Zeds Dead",
       "url": "https://en.wikipedia.org/wiki/Zeds_Dead",
       "firstSeenAt": "2026-12-27T13:09:16.679Z"
+    },
+    {
+      "id": "wiki:Twin Peaks (band)",
+      "type": "wikipedia",
+      "label": "Twin Peaks (band)",
+      "url": "https://en.wikipedia.org/wiki/Twin_Peaks_(band)",
+      "firstSeenAt": "2026-12-31T14:27:35.265Z"
     }
   ],
   "recentItems": [

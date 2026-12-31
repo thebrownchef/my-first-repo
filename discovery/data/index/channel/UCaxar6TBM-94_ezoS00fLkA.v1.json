@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCaxar6TBM-94_ezoS00fLkA",
   "title": "Day9TV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kE9ZPpiioWkn7UBSBbSp2snJIuza7KvaVx5F-_MPN5HQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 1.55,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "List of people from Leawood, Kansas",
       "url": "https://en.wikipedia.org/wiki/List_of_people_from_Leawood%2C_Kansas",
       "firstSeenAt": "2026-12-30T14:14:38.397Z"
+    },
+    {
+      "id": "wiki:Sean Plott",
+      "type": "wikipedia",
+      "label": "Sean Plott",
+      "url": "https://en.wikipedia.org/wiki/Sean_Plott",
+      "firstSeenAt": "2026-12-31T14:27:35.265Z"
     }
   ],
   "recentItems": []

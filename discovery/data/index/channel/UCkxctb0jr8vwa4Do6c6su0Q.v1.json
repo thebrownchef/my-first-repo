@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCkxctb0jr8vwa4Do6c6su0Q",
   "title": "LetsPlay",
   "thumb": "https://yt3.ggpht.com/Sji8vw3VL3GIHwOzbcRDcmof5VYP3P4LXQfbtGQrSmlOyDOn_o5QDU8xxxFge8bASTpWslmK=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.56,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Inside Gaming",
       "url": "https://www.youtube.com/channel/UC4w_tMnHl6sw5VD93tVymGw",
       "firstSeenAt": "2026-12-23T13:42:31.298Z"
+    },
+    {
+      "id": "wiki:Eric Neustadter",
+      "type": "wikipedia",
+      "label": "Eric Neustadter",
+      "url": "https://en.wikipedia.org/wiki/Eric_Neustadter",
+      "firstSeenAt": "2026-12-31T14:27:35.264Z"
     }
   ],
   "recentItems": []

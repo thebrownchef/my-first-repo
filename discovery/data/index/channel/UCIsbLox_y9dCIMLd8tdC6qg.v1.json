@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCIsbLox_y9dCIMLd8tdC6qg",
   "title": "Vanity Fair",
   "thumb": "https://yt3.ggpht.com/wqiWf6fTuyJuI--L6oSzGEgRn3cib7bMsVYMtX7Kkr6ks_urbcsmEPaOfmKlgKlb_Iz5znGAdw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.5,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "courtney love",
       "url": "https://www.youtube.com/channel/UCX8L2exHT9rqfpCC0TCx57A",
       "firstSeenAt": "2026-09-30T12:31:13.710Z"
+    },
+    {
+      "id": "wiki:Ross Marquand",
+      "type": "wikipedia",
+      "label": "Ross Marquand",
+      "url": "https://en.wikipedia.org/wiki/Ross_Marquand",
+      "firstSeenAt": "2026-12-31T14:27:35.265Z"
     }
   ],
   "recentItems": []

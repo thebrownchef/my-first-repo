@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCtALMOQHuBxh5XMsYNiDhMg",
   "title": "Minor Planet Center",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nOmumQN_jrbuckMJjVN0mOIAEZHRZasYkUJYAp11r5CQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "1981 Midas",
       "url": "https://en.wikipedia.org/wiki/1981_Midas",
       "firstSeenAt": "2026-12-17T12:57:13.803Z"
+    },
+    {
+      "id": "wiki:Minor Planet Center",
+      "type": "wikipedia",
+      "label": "Minor Planet Center",
+      "url": "https://en.wikipedia.org/wiki/Minor_Planet_Center",
+      "firstSeenAt": "2026-12-31T14:27:35.265Z"
     }
   ],
   "recentItems": []

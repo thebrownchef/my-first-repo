@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCa6vGFO9ty8v5KZJXQxdhaw",
   "title": "Jimmy Kimmel Live",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lhbMFP_RRAtTgX-58mKKhuVG_P-qESOBnMDiPE0vhJgEMm=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 16,
+  "distinctSourceCount": 16,
   "hop": 0,
   "uploadsPerDay": 1.11,
   "sources": [
@@ -106,6 +106,20 @@
       "label": "Natasha Leggero",
       "url": "https://en.wikipedia.org/wiki/Natasha_Leggero",
       "firstSeenAt": "2026-12-11T23:23:03.242Z"
+    },
+    {
+      "id": "wiki:Captain America: Civil War",
+      "type": "wikipedia",
+      "label": "Captain America: Civil War",
+      "url": "https://en.wikipedia.org/wiki/Captain_America%3A_Civil_War",
+      "firstSeenAt": "2026-12-31T14:27:33.368Z"
+    },
+    {
+      "id": "wiki:Ross Marquand",
+      "type": "wikipedia",
+      "label": "Ross Marquand",
+      "url": "https://en.wikipedia.org/wiki/Ross_Marquand",
+      "firstSeenAt": "2026-12-31T14:27:35.265Z"
     }
   ],
   "recentItems": []

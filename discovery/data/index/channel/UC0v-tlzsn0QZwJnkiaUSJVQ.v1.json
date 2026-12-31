@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UC0v-tlzsn0QZwJnkiaUSJVQ",
   "title": "REACT",
   "thumb": "https://yt3.ggpht.com/gArfrWy0dYo1JMgBhA8HofkvOImzx6DpdTfA5BMNC9n9rOsfCif-aTM6vtD3B-Q-4sm-_FD1ybw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.79,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "React Media",
       "url": "https://en.wikipedia.org/wiki/React_Media",
       "firstSeenAt": "2026-12-25T13:40:47.490Z"
+    },
+    {
+      "id": "wiki:Laser Beam",
+      "type": "wikipedia",
+      "label": "Laser Beam",
+      "url": "https://en.wikipedia.org/wiki/Laser_Beam",
+      "firstSeenAt": "2026-12-31T14:27:33.368Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCDttISJ8lpx_476pF3i3sfA",
   "title": "Milwaukee PBS",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mvwowqHCNxdmf89uNHRs1AZVVN8mGggkKsK7VJYp9Z06M=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.77,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Daron Hagen",
       "url": "https://en.wikipedia.org/wiki/Daron_Hagen",
       "firstSeenAt": "2026-11-14T13:27:58.303Z"
+    },
+    {
+      "id": "wiki:Judy Goldsmith",
+      "type": "wikipedia",
+      "label": "Judy Goldsmith",
+      "url": "https://en.wikipedia.org/wiki/Judy_Goldsmith",
+      "firstSeenAt": "2026-12-31T14:27:35.264Z"
     }
   ],
   "recentItems": []

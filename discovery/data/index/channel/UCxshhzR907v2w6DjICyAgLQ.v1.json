@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCxshhzR907v2w6DjICyAgLQ",
   "title": "ROME REPORTS in English",
   "thumb": "https://yt3.ggpht.com/1n-Un7EneGzsy2WTXsmntWfEgkDsUxnXjxQ7HVEs0SHsj8iF657yKXhHXRCpHlXDYzyM3lua3g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 3.22,
   "sources": [
@@ -22,6 +22,20 @@
       "label": "Winter of 2009–10 in Europe",
       "url": "https://en.wikipedia.org/wiki/Winter_of_2009%E2%80%9310_in_Europe",
       "firstSeenAt": "2026-12-04T14:46:33.611Z"
+    },
+    {
+      "id": "wiki:Talitha Kum",
+      "type": "wikipedia",
+      "label": "Talitha Kum",
+      "url": "https://en.wikipedia.org/wiki/Talitha_Kum",
+      "firstSeenAt": "2026-12-31T14:27:33.368Z"
+    },
+    {
+      "id": "wiki:Righteous Among the Nations",
+      "type": "wikipedia",
+      "label": "Righteous Among the Nations",
+      "url": "https://en.wikipedia.org/wiki/Righteous_Among_the_Nations",
+      "firstSeenAt": "2026-12-31T14:27:35.265Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCe52oeb7Xv_KaJsEzcKXJJg",
   "title": "MBCkpop",
   "thumb": "https://yt3.ggpht.com/lMLCpSdIgJNZ11RW-0hyfU3Xb4f-molFbQFPn_302s1BAjJUFL8298P4Sbz_W76YEWtwscXi-48=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 10.83,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "Sunny (singer)",
       "url": "https://en.wikipedia.org/wiki/Sunny_(singer)",
       "firstSeenAt": "2026-12-30T14:14:40.086Z"
+    },
+    {
+      "id": "wiki:Love Love Love (Roy Kim album)",
+      "type": "wikipedia",
+      "label": "Love Love Love (Roy Kim album)",
+      "url": "https://en.wikipedia.org/wiki/Love_Love_Love_(Roy_Kim_album)",
+      "firstSeenAt": "2026-12-31T14:27:33.367Z"
     }
   ],
   "recentItems": []

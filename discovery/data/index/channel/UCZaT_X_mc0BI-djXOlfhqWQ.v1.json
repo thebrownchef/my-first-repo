@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCZaT_X_mc0BI-djXOlfhqWQ",
   "title": "VICE News",
   "thumb": "https://yt3.ggpht.com/5-T_4OQwbVFrezPHUc3VP3wCyqo8nZ-VMOpJA_nppoxnZ6IhSVx1PrJPgfFkxD4Z8c5eDuQ9XQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 30,
-  "distinctSourceCount": 30,
+  "score": 31,
+  "distinctSourceCount": 31,
   "hop": 0,
   "uploadsPerDay": 1.48,
   "sources": [
@@ -218,6 +218,13 @@
       "label": "N7 (Bangladesh)",
       "url": "https://en.wikipedia.org/wiki/N7_(Bangladesh)",
       "firstSeenAt": "2026-12-28T16:30:30.159Z"
+    },
+    {
+      "id": "wiki:Charlie Hebdo shooting",
+      "type": "wikipedia",
+      "label": "Charlie Hebdo shooting",
+      "url": "https://en.wikipedia.org/wiki/Charlie_Hebdo_shooting",
+      "firstSeenAt": "2026-12-31T14:27:33.367Z"
     }
   ],
   "recentItems": [

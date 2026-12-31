@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCCEZY5vEQBsQN5i3ceiLo7g",
   "title": "AlejandroSanzVEVO",
   "thumb": "https://yt3.ggpht.com/WcV_hJVkOGR5_QoLdbaGyaTXsRkBj6xEYv_HGe4WQVQpm2eyjZsmTbDV3nDQOwA--2VLbOODg4g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Se Vende",
       "url": "https://en.wikipedia.org/wiki/Se_Vende",
       "firstSeenAt": "2026-10-15T11:24:53.710Z"
+    },
+    {
+      "id": "wiki:Un Zombie a la Intemperie",
+      "type": "wikipedia",
+      "label": "Un Zombie a la Intemperie",
+      "url": "https://en.wikipedia.org/wiki/Un_Zombie_a_la_Intemperie",
+      "firstSeenAt": "2026-12-31T14:27:37.083Z"
     }
   ],
   "recentItems": []

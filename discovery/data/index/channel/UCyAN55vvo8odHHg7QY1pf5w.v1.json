@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCyAN55vvo8odHHg7QY1pf5w",
   "title": "HLN",
   "thumb": "https://yt3.ggpht.com/1wmag_dMNXRdSIIMR6jKvfrU1gFZpqfQxanZX4dwlBdWRYC8VV90lj43M2JFitSIK4QMT2FgawY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 2.86,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Maria Kang",
       "url": "https://en.wikipedia.org/wiki/Maria_Kang",
       "firstSeenAt": "2026-12-16T02:16:14.457Z"
+    },
+    {
+      "id": "wiki:The Biggest Loser season 15",
+      "type": "wikipedia",
+      "label": "The Biggest Loser season 15",
+      "url": "https://en.wikipedia.org/wiki/The_Biggest_Loser_season_15",
+      "firstSeenAt": "2026-12-31T14:27:35.265Z"
     }
   ],
   "recentItems": []

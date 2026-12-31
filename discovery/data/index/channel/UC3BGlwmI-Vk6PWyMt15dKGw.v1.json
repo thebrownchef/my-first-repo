@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UC3BGlwmI-Vk6PWyMt15dKGw",
   "title": "O'Reilly",
   "thumb": "https://yt3.ggpht.com/9mXgCo6oQkKHVGnZDNo4WiBreYPeY4m5kpE0IrNQCbEowMGQE5vo9BVvujqIQ4KeYmXmKogDJck=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 1.01,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Stefano Zacchiroli",
       "url": "https://en.wikipedia.org/wiki/Stefano_Zacchiroli",
       "firstSeenAt": "2026-12-10T22:33:53.141Z"
+    },
+    {
+      "id": "wiki:Todd Park",
+      "type": "wikipedia",
+      "label": "Todd Park",
+      "url": "https://en.wikipedia.org/wiki/Todd_Park",
+      "firstSeenAt": "2026-12-31T14:27:33.367Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCYDmx2Sfpnaxg488yBpZIGg",
   "title": "STARSHIP",
   "thumb": "https://yt3.ggpht.com/k6p06Jx1N1ItWTjYjdDhDPadzWvIRFPdbqqtM-81QuHF9bzqCj4yy_ZVc40AaFsRvtjwd7ex=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 0.4,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "Jooyoung",
       "url": "https://en.wikipedia.org/wiki/Jooyoung",
       "firstSeenAt": "2026-12-25T13:40:47.144Z"
+    },
+    {
+      "id": "wiki:Would You Like?",
+      "type": "wikipedia",
+      "label": "Would You Like?",
+      "url": "https://en.wikipedia.org/wiki/Would_You_Like%3F",
+      "firstSeenAt": "2026-12-31T14:27:37.083Z"
     }
   ],
   "recentItems": []

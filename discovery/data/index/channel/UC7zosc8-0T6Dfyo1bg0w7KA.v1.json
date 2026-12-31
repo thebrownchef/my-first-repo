@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UC7zosc8-0T6Dfyo1bg0w7KA",
   "title": "Natural History Museum",
   "thumb": "https://yt3.ggpht.com/AR6fxVTfIecTD8U5pIggbeo7hF0xJ0WAOwQolCh_h6OyBToSHL7isZXC172TjbbhjhqubsUMAw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 1,
   "uploadsPerDay": 0.22,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Heterodontosaurus",
       "url": "https://en.wikipedia.org/wiki/Heterodontosaurus",
       "firstSeenAt": "2026-12-18T12:38:39.437Z"
+    },
+    {
+      "id": "wiki:Pat Wolseley",
+      "type": "wikipedia",
+      "label": "Pat Wolseley",
+      "url": "https://en.wikipedia.org/wiki/Pat_Wolseley",
+      "firstSeenAt": "2026-12-31T14:27:37.083Z"
     }
   ],
   "recentItems": []

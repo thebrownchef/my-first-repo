@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UCXYRdIXDdeZIf816EWAr5zQ",
   "title": "Macklemore",
   "thumb": "https://yt3.ggpht.com/Fpympcm8Yt_qWAkofXu8pcI58e47EMlHPOKzZoVTeK6hU0MUtfKmzayadIaCZzJAXVfY-nDD=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "White Privilege II",
       "url": "https://en.wikipedia.org/wiki/White_Privilege_II",
       "firstSeenAt": "2026-12-23T13:42:21.106Z"
+    },
+    {
+      "id": "wiki:This Unruly Mess I've Made",
+      "type": "wikipedia",
+      "label": "This Unruly Mess I've Made",
+      "url": "https://en.wikipedia.org/wiki/This_Unruly_Mess_I've_Made",
+      "firstSeenAt": "2026-12-31T14:27:33.367Z"
     }
   ],
   "recentItems": []

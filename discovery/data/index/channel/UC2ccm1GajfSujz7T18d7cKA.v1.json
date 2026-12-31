@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:16:33.956Z",
+  "generatedAt": "2026-12-31T14:28:41.169Z",
   "id": "UC2ccm1GajfSujz7T18d7cKA",
   "title": "BBC Studios",
   "thumb": "https://yt3.ggpht.com/eJvbR6DJpYIzNu5K9NXr3JHc_c0-8ds7W9CnZ0xywzZQfOTKC9GoMFfEeFMNXKAp9LL9DeaiwOM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 0,
   "uploadsPerDay": 0.76,
   "sources": [
@@ -106,6 +106,13 @@
       "label": "Hawar Islands",
       "url": "https://en.wikipedia.org/wiki/Hawar_Islands",
       "firstSeenAt": "2026-12-28T16:30:31.939Z"
+    },
+    {
+      "id": "wiki:Kate Bush",
+      "type": "wikipedia",
+      "label": "Kate Bush",
+      "url": "https://en.wikipedia.org/wiki/Kate_Bush",
+      "firstSeenAt": "2026-12-31T14:27:35.264Z"
     }
   ],
   "recentItems": []
