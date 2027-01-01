@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCtcEBK496kxrJE1rhOf4I0w",
   "title": "talkingsticktv",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mEbZRFXYoAynTe9ZIaDyFsT6De68d4NuhaLjbDezCRiQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Kshama Sawant",
       "url": "https://en.wikipedia.org/wiki/Kshama_Sawant",
       "firstSeenAt": "2026-12-31T14:27:33.368Z"
+    },
+    {
+      "id": "wiki:If Americans Knew",
+      "type": "wikipedia",
+      "label": "If Americans Knew",
+      "url": "https://en.wikipedia.org/wiki/If_Americans_Knew",
+      "firstSeenAt": "2027-01-01T14:54:11.498Z"
     }
   ],
   "recentItems": []

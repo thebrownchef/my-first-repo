@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCZGYJFUizSax-yElQaFDp5Q",
   "title": "Star Wars",
   "thumb": "https://yt3.ggpht.com/6h_TKBeaT6QOIqIkjFO96tEpEcbqmW9SiUtit0L0_J-fM5uwwqYGuEa78-Zpol3jnZFugoY=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 1,
   "uploadsPerDay": 0.36,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "List of Star Wars: The Clone Wars episodes",
       "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars%3A_The_Clone_Wars_episodes",
       "firstSeenAt": "2026-11-21T14:36:45.629Z"
+    },
+    {
+      "id": "channel:UCntb8NhOjNlnRQykmxHS_yg",
+      "type": "channel",
+      "label": "Topps Digital",
+      "url": "https://www.youtube.com/channel/UCntb8NhOjNlnRQykmxHS_yg",
+      "firstSeenAt": "2027-01-01T14:54:41.913Z"
     }
   ],
   "recentItems": []

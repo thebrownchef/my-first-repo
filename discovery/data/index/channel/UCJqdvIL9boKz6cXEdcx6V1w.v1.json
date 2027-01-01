@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCJqdvIL9boKz6cXEdcx6V1w",
   "title": "Rare Ltd",
   "thumb": "https://yt3.ggpht.com/q16CnlVS2mKJuT3UV6l0a16607bhxtzd66u2zjM5VcgLgVd71s54xPX3HPl1VzZII-KRSu-NCw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "The X-Files",
       "url": "https://en.wikipedia.org/wiki/The_X-Files",
       "firstSeenAt": "2026-12-21T15:07:18.985Z"
+    },
+    {
+      "id": "wiki:Banjo-Kazooie: Nuts & Bolts",
+      "type": "wikipedia",
+      "label": "Banjo-Kazooie: Nuts & Bolts",
+      "url": "https://en.wikipedia.org/wiki/Banjo-Kazooie%3A_Nuts_%26_Bolts",
+      "firstSeenAt": "2027-01-01T14:54:15.563Z"
     }
   ],
   "recentItems": []

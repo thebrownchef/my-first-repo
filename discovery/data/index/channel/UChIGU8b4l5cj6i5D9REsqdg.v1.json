@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UChIGU8b4l5cj6i5D9REsqdg",
   "title": "YouTube Fanfest ",
   "thumb": "https://yt3.ggpht.com/JzNTlbVbsLODnSSU1scbB-wzP7xG2qNgqwCgO6-5B_a5worn-18bVwBVJRVzjFKmR5U06SVFgQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.28,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Pow!/L.C.S.",
       "url": "https://en.wikipedia.org/wiki/Pow!%2FL.C.S.",
       "firstSeenAt": "2026-12-27T13:09:15.058Z"
+    },
+    {
+      "id": "wiki:Cooking with Dog",
+      "type": "wikipedia",
+      "label": "Cooking with Dog",
+      "url": "https://en.wikipedia.org/wiki/Cooking_with_Dog",
+      "firstSeenAt": "2027-01-01T14:54:13.613Z"
     }
   ],
   "recentItems": []

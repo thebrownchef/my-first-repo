@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCR79JJpUPtZFwr7477T0MOg",
   "title": "Scholastic",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nSpSZIDGpZaZdvUWk_sG2SrlkNYcN_NKbm_4p8B9YJAQA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.76,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Scholastic Story Corner",
       "url": "https://www.youtube.com/channel/UCrA8ZzPPKlDeFgm6qVW1rOg",
       "firstSeenAt": "2026-10-16T11:19:46.575Z"
+    },
+    {
+      "id": "wiki:Zooey Deschanel",
+      "type": "wikipedia",
+      "label": "Zooey Deschanel",
+      "url": "https://en.wikipedia.org/wiki/Zooey_Deschanel",
+      "firstSeenAt": "2027-01-01T14:54:11.498Z"
     }
   ],
   "recentItems": []

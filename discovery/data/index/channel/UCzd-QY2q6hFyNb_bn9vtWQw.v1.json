@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCzd-QY2q6hFyNb_bn9vtWQw",
   "title": "APRIL",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mgNoGmUJLbf7LLfiBoQJtPqPadvQcLD0gGqCSYz6eknZo=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Dreaming (EP)",
       "url": "https://en.wikipedia.org/wiki/Dreaming_(EP)",
       "firstSeenAt": "2026-12-31T14:27:33.367Z"
+    },
+    {
+      "id": "wiki:Spring (April EP)",
+      "type": "wikipedia",
+      "label": "Spring (April EP)",
+      "url": "https://en.wikipedia.org/wiki/Spring_(April_EP)",
+      "firstSeenAt": "2027-01-01T14:54:15.561Z"
     }
   ],
   "recentItems": []

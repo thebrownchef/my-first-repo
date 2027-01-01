@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UC0fTbhgouDMneMzSluKaXAA",
   "title": "Deadline Hollywood",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_laqsiwRXHbbKQRHVAcQLEdD8arop-kNtfxpBe4JoY6eSpF=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 1.14,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "The Peanuts Movie",
       "url": "https://en.wikipedia.org/wiki/The_Peanuts_Movie",
       "firstSeenAt": "2026-12-17T12:57:12.132Z"
+    },
+    {
+      "id": "wiki:Number 9 Films",
+      "type": "wikipedia",
+      "label": "Number 9 Films",
+      "url": "https://en.wikipedia.org/wiki/Number_9_Films",
+      "firstSeenAt": "2027-01-01T14:54:11.496Z"
     }
   ],
   "recentItems": []

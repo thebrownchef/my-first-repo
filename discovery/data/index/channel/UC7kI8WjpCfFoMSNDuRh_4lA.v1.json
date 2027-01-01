@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UC7kI8WjpCfFoMSNDuRh_4lA",
   "title": "Pitchfork",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mkvaS3IB3M03HsGC2kQBx0BxA_vg2X0s86udkvv83DHgk=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 1,
   "uploadsPerDay": 0.46,
   "sources": [
@@ -99,6 +99,13 @@
       "label": "Clearest Blue",
       "url": "https://en.wikipedia.org/wiki/Clearest_Blue",
       "firstSeenAt": "2026-12-30T14:14:38.397Z"
+    },
+    {
+      "id": "wiki:You Are Killing Me",
+      "type": "wikipedia",
+      "label": "You Are Killing Me",
+      "url": "https://en.wikipedia.org/wiki/You_Are_Killing_Me",
+      "firstSeenAt": "2027-01-01T14:54:13.612Z"
     }
   ],
   "recentItems": []

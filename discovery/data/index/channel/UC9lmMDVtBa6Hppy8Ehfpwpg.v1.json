@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UC9lmMDVtBa6Hppy8Ehfpwpg",
   "title": "Röyksopp",
   "thumb": "https://yt3.ggpht.com/iN_kebzhrOsamFpsbHz_EBAVrj9he1qryVdGxyY3iQhv-isCSHoOb77Vwbqp8mNZMurNGY5dmW0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.06,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "This Must Be It",
       "url": "https://en.wikipedia.org/wiki/This_Must_Be_It",
       "firstSeenAt": "2026-11-12T15:08:34.647Z"
+    },
+    {
+      "id": "channel:UC7hAllMbKvIcDozFNhounow",
+      "type": "channel",
+      "label": "Warner Music Norway",
+      "url": "https://www.youtube.com/channel/UC7hAllMbKvIcDozFNhounow",
+      "firstSeenAt": "2027-01-01T14:54:25.069Z"
     }
   ],
   "recentItems": []

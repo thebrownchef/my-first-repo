@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCRpjHHu8ivVWs73uxHlWwFA",
   "title": "Eurovision Song Contest",
   "thumb": "https://yt3.ggpht.com/Nbk9FOWmzYz-1eYlnqhnR1qT0ULJ2iQ0L4IR1eLx7silv-qETBsh_LjpUgnG0WvV6fZypNzCfw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 32,
-  "distinctSourceCount": 32,
+  "score": 34,
+  "distinctSourceCount": 34,
   "hop": 0,
   "uploadsPerDay": 1.2,
   "sources": [
@@ -232,6 +232,20 @@
       "label": "J'ai cherché",
       "url": "https://en.wikipedia.org/wiki/J'ai_cherch%C3%A9",
       "firstSeenAt": "2026-12-31T14:27:37.083Z"
+    },
+    {
+      "id": "wiki:Poli Genova",
+      "type": "wikipedia",
+      "label": "Poli Genova",
+      "url": "https://en.wikipedia.org/wiki/Poli_Genova",
+      "firstSeenAt": "2027-01-01T14:54:11.497Z"
+    },
+    {
+      "id": "wiki:Latvia in the Eurovision Song Contest 2016",
+      "type": "wikipedia",
+      "label": "Latvia in the Eurovision Song Contest 2016",
+      "url": "https://en.wikipedia.org/wiki/Latvia_in_the_Eurovision_Song_Contest_2016",
+      "firstSeenAt": "2027-01-01T14:54:15.561Z"
     }
   ],
   "recentItems": [

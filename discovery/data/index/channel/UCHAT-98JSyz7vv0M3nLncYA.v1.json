@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCHAT-98JSyz7vv0M3nLncYA",
   "title": "Strand Book Store",
   "thumb": "https://yt3.ggpht.com/2mE88VKdvL8b0BNRQC9_LvaApawt647GTV3ZG2SMq5D3z72z0H6uyNyU05AonI1f_7l2x5dFJrM=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.29,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Marco Anelli",
       "url": "https://en.wikipedia.org/wiki/Marco_Anelli",
       "firstSeenAt": "2026-12-02T02:16:54.872Z"
+    },
+    {
+      "id": "wiki:Dean Budnick",
+      "type": "wikipedia",
+      "label": "Dean Budnick",
+      "url": "https://en.wikipedia.org/wiki/Dean_Budnick",
+      "firstSeenAt": "2027-01-01T14:54:11.496Z"
     }
   ],
   "recentItems": []

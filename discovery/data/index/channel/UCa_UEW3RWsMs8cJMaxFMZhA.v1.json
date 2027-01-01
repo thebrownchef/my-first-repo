@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCa_UEW3RWsMs8cJMaxFMZhA",
   "title": "SpaceScienceInst",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_muvJy4BSxex3qF3F137fpdA1mBQkuhs5oiSq-T9K0d=s88-c-k-c0x00ffffff-no-rj",
-  "score": 17,
-  "distinctSourceCount": 17,
+  "score": 22,
+  "distinctSourceCount": 22,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -127,7 +127,88 @@
       "label": "1919 Clemence",
       "url": "https://en.wikipedia.org/wiki/1919_Clemence",
       "firstSeenAt": "2026-12-31T14:27:35.265Z"
+    },
+    {
+      "id": "wiki:2518 Rutllant",
+      "type": "wikipedia",
+      "label": "2518 Rutllant",
+      "url": "https://en.wikipedia.org/wiki/2518_Rutllant",
+      "firstSeenAt": "2027-01-01T14:54:11.496Z"
+    },
+    {
+      "id": "wiki:11118 Modra",
+      "type": "wikipedia",
+      "label": "11118 Modra",
+      "url": "https://en.wikipedia.org/wiki/11118_Modra",
+      "firstSeenAt": "2027-01-01T14:54:11.496Z"
+    },
+    {
+      "id": "wiki:5175 Ables",
+      "type": "wikipedia",
+      "label": "5175 Ables",
+      "url": "https://en.wikipedia.org/wiki/5175_Ables",
+      "firstSeenAt": "2027-01-01T14:54:11.497Z"
+    },
+    {
+      "id": "wiki:4209 Briggs",
+      "type": "wikipedia",
+      "label": "4209 Briggs",
+      "url": "https://en.wikipedia.org/wiki/4209_Briggs",
+      "firstSeenAt": "2027-01-01T14:54:13.613Z"
+    },
+    {
+      "id": "wiki:6255 Kuma",
+      "type": "wikipedia",
+      "label": "6255 Kuma",
+      "url": "https://en.wikipedia.org/wiki/6255_Kuma",
+      "firstSeenAt": "2027-01-01T14:54:15.560Z"
     }
   ],
-  "recentItems": []
+  "recentItems": [
+    {
+      "id": "TMyipRfnpfA",
+      "title": "Research at SSI",
+      "publishedAt": "2020-12-21T16:29:02Z",
+      "durationSec": 203,
+      "thumb": "https://i.ytimg.com/vi/TMyipRfnpfA/mqdefault.jpg",
+      "description": "A quick overview of research programs at the Space Science Institute.",
+      "chapters": []
+    },
+    {
+      "id": "rLOOb5DaT7U",
+      "title": "NCIL slideshow",
+      "publishedAt": "2020-12-21T16:22:37Z",
+      "durationSec": 111,
+      "thumb": "https://i.ytimg.com/vi/rLOOb5DaT7U/mqdefault.jpg",
+      "description": "An overview of SSI's education branch, the National Center for Interactive Learning.",
+      "chapters": []
+    },
+    {
+      "id": "m4vlChGcOcY",
+      "title": "Welcome to SSI",
+      "publishedAt": "2020-12-21T16:16:43Z",
+      "durationSec": 235,
+      "thumb": "https://i.ytimg.com/vi/m4vlChGcOcY/mqdefault.jpg",
+      "description": "A quick introduction to who we are and what we do.",
+      "chapters": []
+    },
+    {
+      "id": "3Kn3s98KRYw",
+      "title": "The Palmer Divide Observatory",
+      "publishedAt": "2010-08-27T17:11:49Z",
+      "durationSec": 244,
+      "thumb": "https://i.ytimg.com/vi/3Kn3s98KRYw/mqdefault.jpg",
+      "description": "Brian Warner gives you a tour of his \"backyard observatory.\"  Brian is one of many backyard astronomers who actively participate in asteroid research by using their telescopes to track and measure near Earth objects.",
+      "chapters": []
+    },
+    {
+      "id": "wmpIpNoiPWc",
+      "title": "Birth of the Solar System",
+      "publishedAt": "2010-01-19T20:25:45Z",
+      "durationSec": 129,
+      "thumb": "https://i.ytimg.com/vi/wmpIpNoiPWc/mqdefault.jpg",
+      "description": "Observe the birth of our star system.\r\nVisit our exhibit page at http://www.giantworlds.org for more.",
+      "chapters": []
+    }
+  ]
 }

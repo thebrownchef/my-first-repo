@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCmTCST8yVyVMctEYY9WeMWw",
   "title": "The National WWII Museum",
   "thumb": "https://yt3.ggpht.com/4DS88Zwdpo5oCovE37tX39yHoN3lxlTv9mxcaVBJ_ZrWJIyinsRPfhI4SFiT26hZ4-eh1-Pt=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.23,
   "sources": [
@@ -29,6 +29,20 @@
       "label": "Robert M. Citino",
       "url": "https://en.wikipedia.org/wiki/Robert_M._Citino",
       "firstSeenAt": "2026-12-31T14:27:35.265Z"
+    },
+    {
+      "id": "wiki:Rommel: The Desert Fox",
+      "type": "wikipedia",
+      "label": "Rommel: The Desert Fox",
+      "url": "https://en.wikipedia.org/wiki/Rommel%3A_The_Desert_Fox",
+      "firstSeenAt": "2027-01-01T14:54:13.613Z"
+    },
+    {
+      "id": "wiki:Rommel myth",
+      "type": "wikipedia",
+      "label": "Rommel myth",
+      "url": "https://en.wikipedia.org/wiki/Rommel_myth",
+      "firstSeenAt": "2027-01-01T14:54:13.613Z"
     }
   ],
   "recentItems": []

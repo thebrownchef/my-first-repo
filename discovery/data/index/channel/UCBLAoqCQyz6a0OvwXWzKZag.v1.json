@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCBLAoqCQyz6a0OvwXWzKZag",
   "title": "Frontiers Music srl",
   "thumb": "https://yt3.ggpht.com/xp2c0tq0ZK5hDZ4hstcllDGAUmBFDvm5Bp6LqPVdgAn_sDeQ4AkaI4dTAb7PWyajsKABSdqB=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 0.73,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "James Christian",
       "url": "https://en.wikipedia.org/wiki/James_Christian",
       "firstSeenAt": "2026-12-12T22:03:59.515Z"
+    },
+    {
+      "id": "wiki:James and Tom Martin",
+      "type": "wikipedia",
+      "label": "James and Tom Martin",
+      "url": "https://en.wikipedia.org/wiki/James_and_Tom_Martin",
+      "firstSeenAt": "2027-01-01T14:54:11.497Z"
     }
   ],
   "recentItems": []

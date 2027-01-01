@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCrDkAvwZum-UTjHmzDI2iIw",
   "title": "officialpsy",
   "thumb": "https://yt3.ggpht.com/kJ8zwS_VhJ0TE-XDumnshGQ86hazfhHjjU4xn80Dc8xmSghA_2xw4OJTHaGreyeoro6q_vcT=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Gangnam Style (music video)",
       "url": "https://en.wikipedia.org/wiki/Gangnam_Style_(music_video)",
       "firstSeenAt": "2026-12-31T14:27:35.264Z"
+    },
+    {
+      "id": "wiki:List of most-disliked YouTube videos",
+      "type": "wikipedia",
+      "label": "List of most-disliked YouTube videos",
+      "url": "https://en.wikipedia.org/wiki/List_of_most-disliked_YouTube_videos",
+      "firstSeenAt": "2027-01-01T14:54:11.497Z"
     }
   ],
   "recentItems": []

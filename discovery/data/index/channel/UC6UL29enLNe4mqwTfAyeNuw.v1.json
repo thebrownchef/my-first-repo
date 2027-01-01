@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UC6UL29enLNe4mqwTfAyeNuw",
   "title": "Bundesliga",
   "thumb": "https://yt3.ggpht.com/i2WkDV4qQdzKK-xaP4wtZ2yR9fsbwqOJ6VBDAhCnbvJ01emai6lesuPbBzBlPTuxmtOWdAM5zg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 1.68,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Der Klassiker",
       "url": "https://en.wikipedia.org/wiki/Der_Klassiker",
       "firstSeenAt": "2026-08-27T07:14:07.210Z"
+    },
+    {
+      "id": "channel:UCntb8NhOjNlnRQykmxHS_yg",
+      "type": "channel",
+      "label": "Topps Digital",
+      "url": "https://www.youtube.com/channel/UCntb8NhOjNlnRQykmxHS_yg",
+      "firstSeenAt": "2027-01-01T14:54:41.916Z"
     }
   ],
   "recentItems": []

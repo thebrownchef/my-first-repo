@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UC6odimYAtqsr0_7m8p2Dhiw",
   "title": "Historical Aviation Film Unit",
   "thumb": "https://yt3.ggpht.com/_aijilWzNyTKfD1AK55MipOxmtc3kAMd_BxzsA3P0Br-WsIMNGKsOpf2mlr1m_m8qTtDNq_gbQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.23,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Aero L-39 Albatros",
       "url": "https://en.wikipedia.org/wiki/Aero_L-39_Albatros",
       "firstSeenAt": "2026-12-31T14:27:35.265Z"
+    },
+    {
+      "id": "wiki:Soko G-2 Galeb",
+      "type": "wikipedia",
+      "label": "Soko G-2 Galeb",
+      "url": "https://en.wikipedia.org/wiki/Soko_G-2_Galeb",
+      "firstSeenAt": "2027-01-01T14:54:13.613Z"
     }
   ],
   "recentItems": []

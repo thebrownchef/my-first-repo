@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCmVE1oDNf5IjExOGfdbL3SA",
   "title": "NettwerkMusic",
   "thumb": "https://yt3.ggpht.com/WgRK3nOpCTWbXVzs9B_n1GgN9sn-Bf5u6AA0HrX7jyDKVTQdddEcMd1iIt1RYyuw8VLsiMwLrps=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 0,
   "uploadsPerDay": 0.23,
   "sources": [
@@ -106,6 +106,13 @@
       "label": "Seventeen (Ladytron song)",
       "url": "https://en.wikipedia.org/wiki/Seventeen_(Ladytron_song)",
       "firstSeenAt": "2026-12-21T15:07:16.925Z"
+    },
+    {
+      "id": "wiki:Chelsea (song)",
+      "type": "wikipedia",
+      "label": "Chelsea (song)",
+      "url": "https://en.wikipedia.org/wiki/Chelsea_(song)",
+      "firstSeenAt": "2027-01-01T14:54:13.613Z"
     }
   ],
   "recentItems": []

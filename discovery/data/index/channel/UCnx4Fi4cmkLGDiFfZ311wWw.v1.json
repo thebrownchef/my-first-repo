@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCnx4Fi4cmkLGDiFfZ311wWw",
   "title": "스브스 예능맛집",
   "thumb": "https://yt3.ggpht.com/N4ISELzK2JUX9a82XoRDipAAZWLozCQR0d9IORLfS9yzJqtA4_M1h6jvre7OI9zH1y4ouLenIa0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 12,
-  "distinctSourceCount": 12,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 1.03,
   "sources": [
@@ -92,6 +92,13 @@
       "label": "K-pop Star",
       "url": "https://en.wikipedia.org/wiki/K-pop_Star",
       "firstSeenAt": "2026-11-24T17:38:36.212Z"
+    },
+    {
+      "id": "wiki:Koo Jun-hoe",
+      "type": "wikipedia",
+      "label": "Koo Jun-hoe",
+      "url": "https://en.wikipedia.org/wiki/Koo_Jun-hoe",
+      "firstSeenAt": "2027-01-01T14:54:15.560Z"
     }
   ],
   "recentItems": []

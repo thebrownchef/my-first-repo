@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCGIY_O-8vW4rfX98KlMkvRg",
   "title": "Nintendo of America",
   "thumb": "https://yt3.ggpht.com/HNg_MA3lYwk6JCHxftRxRUAcMFK0334jI3-G-ERWMnTe5vIT1fORQ2er531XI_eCnMl4v_Wtk38=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 0,
   "uploadsPerDay": 1.01,
   "sources": [
@@ -106,6 +106,13 @@
       "label": "Star Fox",
       "url": "https://en.wikipedia.org/wiki/Star_Fox",
       "firstSeenAt": "2026-12-31T14:27:37.083Z"
+    },
+    {
+      "id": "wiki:Xenoblade Chronicles X",
+      "type": "wikipedia",
+      "label": "Xenoblade Chronicles X",
+      "url": "https://en.wikipedia.org/wiki/Xenoblade_Chronicles_X",
+      "firstSeenAt": "2027-01-01T14:54:15.560Z"
     }
   ],
   "recentItems": []

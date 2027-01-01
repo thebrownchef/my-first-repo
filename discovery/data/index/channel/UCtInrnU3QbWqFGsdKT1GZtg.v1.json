@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCtInrnU3QbWqFGsdKT1GZtg",
   "title": "FIBA Basketball",
   "thumb": "https://yt3.ggpht.com/J09pwEf655991JjUDUvEqBb24t5oYoLeihQ0FL9AP06KEo-w58J8v8AgxiCVIky_I5J4Ly19=s88-c-k-c0x00ffffff-no-rj",
-  "score": 17,
-  "distinctSourceCount": 17,
+  "score": 20,
+  "distinctSourceCount": 20,
   "hop": 0,
   "uploadsPerDay": 6.53,
   "sources": [
@@ -127,6 +127,27 @@
       "label": "Tunisia men's national basketball team",
       "url": "https://en.wikipedia.org/wiki/Tunisia_men's_national_basketball_team",
       "firstSeenAt": "2026-12-30T14:14:38.396Z"
+    },
+    {
+      "id": "wiki:Finland men's national basketball team",
+      "type": "wikipedia",
+      "label": "Finland men's national basketball team",
+      "url": "https://en.wikipedia.org/wiki/Finland_men's_national_basketball_team",
+      "firstSeenAt": "2027-01-01T14:54:11.497Z"
+    },
+    {
+      "id": "wiki:Nigeria men's national basketball team",
+      "type": "wikipedia",
+      "label": "Nigeria men's national basketball team",
+      "url": "https://en.wikipedia.org/wiki/Nigeria_men's_national_basketball_team",
+      "firstSeenAt": "2027-01-01T14:54:13.613Z"
+    },
+    {
+      "id": "wiki:Skyliners Frankfurt",
+      "type": "wikipedia",
+      "label": "Skyliners Frankfurt",
+      "url": "https://en.wikipedia.org/wiki/Skyliners_Frankfurt",
+      "firstSeenAt": "2027-01-01T14:54:13.613Z"
     }
   ],
   "recentItems": []

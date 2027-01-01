@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UChFsYLqPUyLiZnfRog6wiZA",
   "title": "This Morning",
   "thumb": "https://yt3.ggpht.com/hmcnNFRQit-KyN9A5G7ryMwuMcLtxsjQCzLzyJLz4XLdvxinKp9ph-ikmiaw0-UCPvJc5A6C2g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 2.4,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Sophie Webster",
       "url": "https://en.wikipedia.org/wiki/Sophie_Webster",
       "firstSeenAt": "2026-12-31T14:27:37.084Z"
+    },
+    {
+      "id": "wiki:Polly Russell",
+      "type": "wikipedia",
+      "label": "Polly Russell",
+      "url": "https://en.wikipedia.org/wiki/Polly_Russell",
+      "firstSeenAt": "2027-01-01T14:54:11.497Z"
     }
   ],
   "recentItems": []

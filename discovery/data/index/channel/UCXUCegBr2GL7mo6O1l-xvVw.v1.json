@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCXUCegBr2GL7mo6O1l-xvVw",
   "title": "BASSHUNTER",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mrC1kNyryTpgT56ksG-6bhNX5S8yAwkI2Not6iwMfRbA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,20 @@
       "label": "Crash & Burn (Basshunter song)",
       "url": "https://en.wikipedia.org/wiki/Crash_%26_Burn_(Basshunter_song)",
       "firstSeenAt": "2026-11-26T16:50:44.831Z"
+    },
+    {
+      "id": "wiki:Hallå där",
+      "type": "wikipedia",
+      "label": "Hallå där",
+      "url": "https://en.wikipedia.org/wiki/Hall%C3%A5_d%C3%A4r",
+      "firstSeenAt": "2027-01-01T14:54:13.612Z"
+    },
+    {
+      "id": "wiki:Calling Time (song)",
+      "type": "wikipedia",
+      "label": "Calling Time (song)",
+      "url": "https://en.wikipedia.org/wiki/Calling_Time_(song)",
+      "firstSeenAt": "2027-01-01T14:54:13.613Z"
     }
   ],
   "recentItems": []

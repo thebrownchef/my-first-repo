@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UC61ntWQBhbZWj3g9Vua3rug",
   "title": "Merge Records on YouTube",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kr_Etw_-ra9Ia8n6qkB4K2luLVavu6R-DBHRkH8msgl50=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.12,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Partygoing",
       "url": "https://en.wikipedia.org/wiki/Partygoing",
       "firstSeenAt": "2026-12-15T01:31:11.220Z"
+    },
+    {
+      "id": "wiki:Andrew in Drag",
+      "type": "wikipedia",
+      "label": "Andrew in Drag",
+      "url": "https://en.wikipedia.org/wiki/Andrew_in_Drag",
+      "firstSeenAt": "2027-01-01T14:54:13.613Z"
     }
   ],
   "recentItems": []

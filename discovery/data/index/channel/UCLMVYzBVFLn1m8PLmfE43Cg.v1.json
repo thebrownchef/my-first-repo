@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCLMVYzBVFLn1m8PLmfE43Cg",
   "title": "VernissageTV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l6fk9w7m7L6nD161E_uzvEX9ppBMTvInm7R-bW6dybVg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.64,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "André Vida",
       "url": "https://en.wikipedia.org/wiki/Andr%C3%A9_Vida",
       "firstSeenAt": "2026-12-25T13:40:47.145Z"
+    },
+    {
+      "id": "wiki:Jordan Wolfson",
+      "type": "wikipedia",
+      "label": "Jordan Wolfson",
+      "url": "https://en.wikipedia.org/wiki/Jordan_Wolfson",
+      "firstSeenAt": "2027-01-01T14:54:15.562Z"
     }
   ],
   "recentItems": []

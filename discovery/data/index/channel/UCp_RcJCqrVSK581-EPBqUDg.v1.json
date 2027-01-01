@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCp_RcJCqrVSK581-EPBqUDg",
   "title": "Brisbane Lions",
   "thumb": "https://yt3.ggpht.com/3TYADD6iXg_f18hyvSfZfmpDozTe279PGNUhBIaclTDWc64Q9axTzgYDX6Fz1aApY0edMP80lw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 1.15,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "AFL",
       "url": "https://www.youtube.com/channel/UCxAeHdLDAatFV_vt95MSO-g",
       "firstSeenAt": "2026-10-29T12:56:37.718Z"
+    },
+    {
+      "id": "wiki:Haydn Bunton Sr.",
+      "type": "wikipedia",
+      "label": "Haydn Bunton Sr.",
+      "url": "https://en.wikipedia.org/wiki/Haydn_Bunton_Sr.",
+      "firstSeenAt": "2027-01-01T14:54:11.498Z"
     }
   ],
   "recentItems": []

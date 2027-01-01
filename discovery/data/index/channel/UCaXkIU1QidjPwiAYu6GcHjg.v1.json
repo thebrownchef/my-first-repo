@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCaXkIU1QidjPwiAYu6GcHjg",
   "title": "MS NOW",
   "thumb": "https://yt3.ggpht.com/k6bDbWwngaO6KSyL1lxkmFIbW6ncdoLKITtcqTumbD5wBazaJltUEkJdrfHjuMtDrHltYaIbLd0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 22.19,
   "sources": [
@@ -43,6 +43,20 @@
       "label": "2016 Democratic Party presidential debates and forums",
       "url": "https://en.wikipedia.org/wiki/2016_Democratic_Party_presidential_debates_and_forums",
       "firstSeenAt": "2026-12-26T12:56:59.404Z"
+    },
+    {
+      "id": "wiki:Confessions of a Republican",
+      "type": "wikipedia",
+      "label": "Confessions of a Republican",
+      "url": "https://en.wikipedia.org/wiki/Confessions_of_a_Republican",
+      "firstSeenAt": "2027-01-01T14:54:15.561Z"
+    },
+    {
+      "id": "wiki:William Bogert",
+      "type": "wikipedia",
+      "label": "William Bogert",
+      "url": "https://en.wikipedia.org/wiki/William_Bogert",
+      "firstSeenAt": "2027-01-01T14:54:15.561Z"
     }
   ],
   "recentItems": []

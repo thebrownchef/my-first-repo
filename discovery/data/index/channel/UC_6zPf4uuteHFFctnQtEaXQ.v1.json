@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UC_6zPf4uuteHFFctnQtEaXQ",
   "title": "ARIRANG K-POP",
   "thumb": "https://yt3.ggpht.com/GHTwk2AOz-tafgMs3PVgblajlpuJNtOqq_d_hHN5zo5jUAwalLK272uQxZx6YG-0lH706I4PtQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 0,
   "uploadsPerDay": 6.14,
   "sources": [
@@ -99,6 +99,13 @@
       "label": "Jo Kwon",
       "url": "https://en.wikipedia.org/wiki/Jo_Kwon",
       "firstSeenAt": "2026-12-31T14:27:35.264Z"
+    },
+    {
+      "id": "wiki:Zelos (single album)",
+      "type": "wikipedia",
+      "label": "Zelos (single album)",
+      "url": "https://en.wikipedia.org/wiki/Zelos_(single_album)",
+      "firstSeenAt": "2027-01-01T14:54:11.497Z"
     }
   ],
   "recentItems": []

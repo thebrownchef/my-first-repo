@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCg_JwOXFtu3iEtbr4ttXm9g",
   "title": "PlayStation Europe",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k8IbowrU-zpk1MOdHegH5yHiBCeh_sifQufdqaJ56iU6I=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 2,
   "uploadsPerDay": 0.95,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Tekken",
       "url": "https://en.wikipedia.org/wiki/Tekken",
       "firstSeenAt": "2026-12-16T17:09:56.706Z"
+    },
+    {
+      "id": "wiki:Saints Row",
+      "type": "wikipedia",
+      "label": "Saints Row",
+      "url": "https://en.wikipedia.org/wiki/Saints_Row",
+      "firstSeenAt": "2027-01-01T14:54:21.117Z"
     }
   ],
   "recentItems": []

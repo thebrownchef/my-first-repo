@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCO0akufu9MOzyz3nvGIXAAw",
   "title": "News24",
   "thumb": "https://yt3.ggpht.com/EESyW0_a9mZXY-kxPxNRbGj7GR19r8KwisdQdFkuVfTCW4k_6ei1PWwN4LirjXaNx0pybwU_Cg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 33.46,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Peter van Onselen",
       "url": "https://en.wikipedia.org/wiki/Peter_van_Onselen",
       "firstSeenAt": "2026-12-16T02:16:16.278Z"
+    },
+    {
+      "id": "wiki:Malcolm Fraser",
+      "type": "wikipedia",
+      "label": "Malcolm Fraser",
+      "url": "https://en.wikipedia.org/wiki/Malcolm_Fraser",
+      "firstSeenAt": "2027-01-01T14:54:15.561Z"
     }
   ],
   "recentItems": []

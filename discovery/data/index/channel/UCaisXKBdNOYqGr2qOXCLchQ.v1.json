@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCaisXKBdNOYqGr2qOXCLchQ",
   "title": "Iron Maiden",
   "thumb": "https://yt3.ggpht.com/DIqYFWm1-t8hTLxf-EDIZ64xtl50l0P3ihbEjyJ4K_Vttuh_4j2r6cl8HsKsbHQBqSqFoNnlrA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Lado Guitars",
       "url": "https://en.wikipedia.org/wiki/Lado_Guitars",
       "firstSeenAt": "2026-12-25T13:40:48.743Z"
+    },
+    {
+      "id": "wiki:Aces High (song)",
+      "type": "wikipedia",
+      "label": "Aces High (song)",
+      "url": "https://en.wikipedia.org/wiki/Aces_High_(song)",
+      "firstSeenAt": "2027-01-01T14:54:15.562Z"
     }
   ],
   "recentItems": []

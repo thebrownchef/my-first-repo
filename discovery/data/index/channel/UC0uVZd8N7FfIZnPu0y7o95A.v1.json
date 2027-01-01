@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UC0uVZd8N7FfIZnPu0y7o95A",
   "title": "ReasonTV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_laWbFN7VLpzIpPbp2eO_YiLXnMZV2R5NBawv6mtz9jDZ0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 0.7,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "John Stossel",
       "url": "https://en.wikipedia.org/wiki/John_Stossel",
       "firstSeenAt": "2026-12-30T14:14:38.396Z"
+    },
+    {
+      "id": "wiki:Robert Salkowitz",
+      "type": "wikipedia",
+      "label": "Robert Salkowitz",
+      "url": "https://en.wikipedia.org/wiki/Robert_Salkowitz",
+      "firstSeenAt": "2027-01-01T14:54:11.497Z"
     }
   ],
   "recentItems": []

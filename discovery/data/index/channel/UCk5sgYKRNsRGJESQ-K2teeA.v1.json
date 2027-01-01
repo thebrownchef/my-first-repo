@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCk5sgYKRNsRGJESQ-K2teeA",
   "title": "militaryvideocom",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nb0O6qn373Q09HJCYpvXTMH7XgcHjsKlNsrvGROYdE4Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.03,
   "sources": [
@@ -29,6 +29,20 @@
       "label": "Granville Brothers Aircraft",
       "url": "https://en.wikipedia.org/wiki/Granville_Brothers_Aircraft",
       "firstSeenAt": "2026-12-12T22:04:03.211Z"
+    },
+    {
+      "id": "wiki:Da Nang Air Base",
+      "type": "wikipedia",
+      "label": "Da Nang Air Base",
+      "url": "https://en.wikipedia.org/wiki/Da_Nang_Air_Base",
+      "firstSeenAt": "2027-01-01T14:54:11.497Z"
+    },
+    {
+      "id": "wiki:Phù Cát Air Base",
+      "type": "wikipedia",
+      "label": "Phù Cát Air Base",
+      "url": "https://en.wikipedia.org/wiki/Ph%C3%B9_C%C3%A1t_Air_Base",
+      "firstSeenAt": "2027-01-01T14:54:15.561Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCY26xU0-avwTJ6F6TzUZVEw",
   "title": "Universal Kids",
   "thumb": "https://yt3.ggpht.com/lZs4YRnApjbRJ4otcistr66nLMWckKBbFS3XjaJcLQe7iY0iYk9_bpPwJYqQSVrUpkzrZnMy_w=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 0.56,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "JD McPherson",
       "url": "https://en.wikipedia.org/wiki/JD_McPherson",
       "firstSeenAt": "2026-12-27T13:09:16.679Z"
+    },
+    {
+      "id": "wiki:Project Mc2",
+      "type": "wikipedia",
+      "label": "Project Mc2",
+      "url": "https://en.wikipedia.org/wiki/Project_Mc2",
+      "firstSeenAt": "2027-01-01T14:54:15.561Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCHVbuwA78fcrsESJtKGz7dg",
   "title": "Rhymesayers Entertainment",
   "thumb": "https://yt3.ggpht.com/WncaedT-Mrh00p8ORRGrMNsV_DAjsZpHPYU1iBx5dXMz7T3H1y9L7sSDbQm7pe-o2Zk9sN_g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.24,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Atmosphere (group)",
       "url": "https://en.wikipedia.org/wiki/Atmosphere_(group)",
       "firstSeenAt": "2026-12-19T11:58:23.146Z"
+    },
+    {
+      "id": "wiki:The Alchemist (musician)",
+      "type": "wikipedia",
+      "label": "The Alchemist (musician)",
+      "url": "https://en.wikipedia.org/wiki/The_Alchemist_(musician)",
+      "firstSeenAt": "2027-01-01T14:54:15.560Z"
     }
   ],
   "recentItems": []

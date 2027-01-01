@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCnDUknWztWaLs7motsqGwPg",
   "title": "Independent Lens",
   "thumb": "https://yt3.ggpht.com/hXG90-RCkMMrBHs22VjklfrtKXXI6IFCZu0XwQoK8LDEIjtRJNrUSjK54IqdcbGh1oUk6UceJA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "ITVS",
       "url": "https://en.wikipedia.org/wiki/ITVS",
       "firstSeenAt": "2026-12-07T19:10:44.612Z"
+    },
+    {
+      "id": "channel:UCOUOHNjDZR6E5tEka8SZnpQ",
+      "type": "channel",
+      "label": "ITVS",
+      "url": "https://www.youtube.com/channel/UCOUOHNjDZR6E5tEka8SZnpQ",
+      "firstSeenAt": "2027-01-01T14:54:36.484Z"
     }
   ],
   "recentItems": []

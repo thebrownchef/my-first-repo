@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCk2ipH2l8RvLG0dr-rsBiZw",
   "title": "GamesRadar",
   "thumb": "https://yt3.ggpht.com/w4hXHroQVTI2oy0mv7DRmPmf3mmnE66CXxgXZKcj8wSwlo3-wRp0IQnF-m4E0NEkSVMqIdXJKA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 1,
   "uploadsPerDay": 1.12,
   "sources": [
@@ -106,6 +106,13 @@
       "label": "Gourmet Warriors",
       "url": "https://en.wikipedia.org/wiki/Gourmet_Warriors",
       "firstSeenAt": "2026-12-25T13:40:47.145Z"
+    },
+    {
+      "id": "wiki:X-Men vs. Street Fighter",
+      "type": "wikipedia",
+      "label": "X-Men vs. Street Fighter",
+      "url": "https://en.wikipedia.org/wiki/X-Men_vs._Street_Fighter",
+      "firstSeenAt": "2027-01-01T14:54:11.496Z"
     }
   ],
   "recentItems": []

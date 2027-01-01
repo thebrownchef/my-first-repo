@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UC8ahj5sEx34dIVL1ELZG0lw",
   "title": "Red Carpet Report on Mingle Media TV",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_m4xysbizy3MeHWrr5DImX5WITNcnR5W_nfqry9XvTKue8=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 2.07,
   "sources": [
@@ -29,6 +29,20 @@
       "label": "Dan Gerson",
       "url": "https://en.wikipedia.org/wiki/Dan_Gerson",
       "firstSeenAt": "2026-12-25T13:40:48.742Z"
+    },
+    {
+      "id": "wiki:Heather Youmans",
+      "type": "wikipedia",
+      "label": "Heather Youmans",
+      "url": "https://en.wikipedia.org/wiki/Heather_Youmans",
+      "firstSeenAt": "2027-01-01T14:54:15.560Z"
+    },
+    {
+      "id": "wiki:If Only (Descendants song)",
+      "type": "wikipedia",
+      "label": "If Only (Descendants song)",
+      "url": "https://en.wikipedia.org/wiki/If_Only_(Descendants_song)",
+      "firstSeenAt": "2027-01-01T14:54:15.562Z"
     }
   ],
   "recentItems": []

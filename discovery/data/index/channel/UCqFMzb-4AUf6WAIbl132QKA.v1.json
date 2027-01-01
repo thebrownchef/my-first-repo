@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCqFMzb-4AUf6WAIbl132QKA",
   "title": "NHL",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lmoSnNwqVQXXQmdpb29k1jUpvCEdI1T6qR0w8EOJ2-o7GW=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 6.19,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Johnny Gaudreau",
       "url": "https://en.wikipedia.org/wiki/Johnny_Gaudreau",
       "firstSeenAt": "2026-12-11T23:23:05.181Z"
+    },
+    {
+      "id": "channel:UCntb8NhOjNlnRQykmxHS_yg",
+      "type": "channel",
+      "label": "Topps Digital",
+      "url": "https://www.youtube.com/channel/UCntb8NhOjNlnRQykmxHS_yg",
+      "firstSeenAt": "2027-01-01T14:54:41.915Z"
     }
   ],
   "recentItems": []

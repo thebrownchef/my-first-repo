@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCpGimyrbwRtrcJ-CIiRDXbA",
   "title": "NBA G League",
   "thumb": "https://yt3.ggpht.com/7OB3Qd_1amPSxDw0zA_AuTKS1LeGPSfLKlIK4cIRVUSqmF3fqGiwpiXTaKyjndD5Eh2oNihxhA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 13,
+  "distinctSourceCount": 13,
   "hop": 0,
   "uploadsPerDay": 7.19,
   "sources": [
@@ -85,6 +85,20 @@
       "label": "NBA Development League All-Star Game Most Valuable Player Award",
       "url": "https://en.wikipedia.org/wiki/NBA_Development_League_All-Star_Game_Most_Valuable_Player_Award",
       "firstSeenAt": "2026-12-31T14:27:35.264Z"
+    },
+    {
+      "id": "wiki:Jabril Trawick",
+      "type": "wikipedia",
+      "label": "Jabril Trawick",
+      "url": "https://en.wikipedia.org/wiki/Jabril_Trawick",
+      "firstSeenAt": "2027-01-01T14:54:11.497Z"
+    },
+    {
+      "id": "wiki:Ryan Gomes",
+      "type": "wikipedia",
+      "label": "Ryan Gomes",
+      "url": "https://en.wikipedia.org/wiki/Ryan_Gomes",
+      "firstSeenAt": "2027-01-01T14:54:13.612Z"
     }
   ],
   "recentItems": []

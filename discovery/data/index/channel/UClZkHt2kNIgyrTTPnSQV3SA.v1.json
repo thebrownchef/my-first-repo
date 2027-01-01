@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "id": "UClZkHt2kNIgyrTTPnSQV3SA",
+  "title": "Get Movies",
+  "thumb": "https://yt3.ggpht.com/LJtHidoRaUOdr8hGP8dsMAWA2k2ETbgkSGBxbF6bGIxV4K5IjEoR0LVnzm_te32fV8esryFI=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 1,
+  "uploadsPerDay": 0.64,
+  "sources": [
+    {
+      "id": "channel:UCrlFHstLFNA_HsIV7AveNzA",
+      "type": "channel",
+      "label": "Мультики студии Союзмультфильм",
+      "url": "https://www.youtube.com/channel/UCrlFHstLFNA_HsIV7AveNzA",
+      "firstSeenAt": "2026-12-02T02:17:15.624Z"
+    },
+    {
+      "id": "wiki:List of most-disliked YouTube videos",
+      "type": "wikipedia",
+      "label": "List of most-disliked YouTube videos",
+      "url": "https://en.wikipedia.org/wiki/List_of_most-disliked_YouTube_videos",
+      "firstSeenAt": "2027-01-01T14:54:13.612Z"
+    }
+  ],
+  "recentItems": []
+}

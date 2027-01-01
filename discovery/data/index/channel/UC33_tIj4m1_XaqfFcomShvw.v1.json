@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UC33_tIj4m1_XaqfFcomShvw",
   "title": "BABYMETAL",
   "thumb": "https://yt3.ggpht.com/MMA9n48WFsi5kgHIjY3njgTq5FORyGqLHXFSqg9JLQqO7533uXnwWlYi46bUYd7aPUPD6lD3Rxg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -71,6 +71,20 @@
       "label": "Metal Resistance",
       "url": "https://en.wikipedia.org/wiki/Metal_Resistance",
       "firstSeenAt": "2026-12-30T14:14:41.890Z"
+    },
+    {
+      "id": "wiki:Headbangeeeeerrrrr!!!!!",
+      "type": "wikipedia",
+      "label": "Headbangeeeeerrrrr!!!!!",
+      "url": "https://en.wikipedia.org/wiki/Headbangeeeeerrrrr!!!!!",
+      "firstSeenAt": "2027-01-01T14:54:11.496Z"
+    },
+    {
+      "id": "wiki:Karate (song)",
+      "type": "wikipedia",
+      "label": "Karate (song)",
+      "url": "https://en.wikipedia.org/wiki/Karate_(song)",
+      "firstSeenAt": "2027-01-01T14:54:13.613Z"
     }
   ],
   "recentItems": []

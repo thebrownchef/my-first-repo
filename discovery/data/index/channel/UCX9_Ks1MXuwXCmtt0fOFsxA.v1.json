@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCX9_Ks1MXuwXCmtt0fOFsxA",
   "title": "RIDE Channel",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kU6xEqy2Fy9tHK55SmwnanX2QCa0OmfxYt6wcTYFVm12s=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 0.72,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Reserve Channel",
       "url": "https://www.youtube.com/channel/UC-LE7UowYotavwgFWKfN-nQ",
       "firstSeenAt": "2026-12-22T13:56:00.583Z"
+    },
+    {
+      "id": "wiki:Rodney Mullen",
+      "type": "wikipedia",
+      "label": "Rodney Mullen",
+      "url": "https://en.wikipedia.org/wiki/Rodney_Mullen",
+      "firstSeenAt": "2027-01-01T14:54:13.614Z"
     }
   ],
   "recentItems": []

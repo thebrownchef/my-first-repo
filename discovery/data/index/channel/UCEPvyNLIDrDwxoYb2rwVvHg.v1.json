@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCEPvyNLIDrDwxoYb2rwVvHg",
   "title": "LITT Live",
   "thumb": "https://yt3.ggpht.com/98lHfK51K2miZHJbryILqGm2KxtVQEZ6irVvTIX0EbjDLVXoT0B2sseXk6WNGUKg2j2xR1nmLg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.24,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Teyana Taylor",
       "url": "https://en.wikipedia.org/wiki/Teyana_Taylor",
       "firstSeenAt": "2026-12-11T23:23:01.096Z"
+    },
+    {
+      "id": "wiki:Baby Blue (Action Bronson song)",
+      "type": "wikipedia",
+      "label": "Baby Blue (Action Bronson song)",
+      "url": "https://en.wikipedia.org/wiki/Baby_Blue_(Action_Bronson_song)",
+      "firstSeenAt": "2027-01-01T14:54:15.561Z"
     }
   ],
   "recentItems": []

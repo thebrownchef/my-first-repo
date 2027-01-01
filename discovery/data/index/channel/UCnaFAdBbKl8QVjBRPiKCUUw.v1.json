@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCnaFAdBbKl8QVjBRPiKCUUw",
   "title": "AVweb",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lj4xztKv81x9ZbBUPLBufq46Bz6HCQS5mI-BC763QwDQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.22,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Pratt & Whitney Canada PT6",
       "url": "https://en.wikipedia.org/wiki/Pratt_%26_Whitney_Canada_PT6",
       "firstSeenAt": "2026-12-28T16:30:28.331Z"
+    },
+    {
+      "id": "wiki:Diamond DA62",
+      "type": "wikipedia",
+      "label": "Diamond DA62",
+      "url": "https://en.wikipedia.org/wiki/Diamond_DA62",
+      "firstSeenAt": "2027-01-01T14:54:11.496Z"
     }
   ],
   "recentItems": []

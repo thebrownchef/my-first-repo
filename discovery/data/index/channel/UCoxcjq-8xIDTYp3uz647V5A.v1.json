@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCoxcjq-8xIDTYp3uz647V5A",
   "title": "Numberphile",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nmbQSAGKk1OZCBBf_sPJqLoFfYOVDWRDzALocBjGQtHeI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 32,
-  "distinctSourceCount": 32,
+  "score": 33,
+  "distinctSourceCount": 33,
   "hop": 0,
   "uploadsPerDay": 0.15,
   "sources": [
@@ -232,6 +232,13 @@
       "label": "Riemann zeta function",
       "url": "https://en.wikipedia.org/wiki/Riemann_zeta_function",
       "firstSeenAt": "2026-12-28T16:30:30.159Z"
+    },
+    {
+      "id": "wiki:Integer partition",
+      "type": "wikipedia",
+      "label": "Integer partition",
+      "url": "https://en.wikipedia.org/wiki/Integer_partition",
+      "firstSeenAt": "2027-01-01T14:54:15.561Z"
     }
   ],
   "recentItems": [

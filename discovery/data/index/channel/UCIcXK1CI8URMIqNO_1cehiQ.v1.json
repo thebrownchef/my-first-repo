@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCIcXK1CI8URMIqNO_1cehiQ",
   "title": "AKMU",
   "thumb": "https://yt3.ggpht.com/HQAdEBGy5ckY50VSIWTMgkruPbRpiqgFjxmiPMey5_B10iVma1fEL52wcNcRgxnPqtJb0V7q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 2,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Play (AKMU album)",
       "url": "https://en.wikipedia.org/wiki/Play_(AKMU_album)",
       "firstSeenAt": "2026-11-08T13:19:06.563Z"
+    },
+    {
+      "id": "wiki:Spring (AKMU EP)",
+      "type": "wikipedia",
+      "label": "Spring (AKMU EP)",
+      "url": "https://en.wikipedia.org/wiki/Spring_(AKMU_EP)",
+      "firstSeenAt": "2027-01-01T14:54:15.561Z"
     }
   ],
   "recentItems": []

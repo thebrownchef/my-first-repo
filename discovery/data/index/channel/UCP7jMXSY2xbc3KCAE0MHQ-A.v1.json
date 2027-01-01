@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:28:41.169Z",
+  "generatedAt": "2027-01-01T14:55:45.324Z",
   "id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
   "title": "Google DeepMind",
   "thumb": "https://yt3.ggpht.com/xofhdRNoyqgAB_YpJgAQeasGtE6gTEXpR2v1vyMmtqlRCmoEUIsTGJcavUORLhhKQk3b9UeUFw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.11,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Lee Sedol",
       "url": "https://en.wikipedia.org/wiki/Lee_Sedol",
       "firstSeenAt": "2026-12-28T16:30:31.939Z"
+    },
+    {
+      "id": "wiki:AlphaGo versus Lee Sedol",
+      "type": "wikipedia",
+      "label": "AlphaGo versus Lee Sedol",
+      "url": "https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol",
+      "firstSeenAt": "2027-01-01T14:54:13.613Z"
     }
   ],
   "recentItems": []

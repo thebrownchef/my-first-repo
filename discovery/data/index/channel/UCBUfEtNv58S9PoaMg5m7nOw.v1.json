@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "id": "UCBUfEtNv58S9PoaMg5m7nOw",
+  "title": "movietrailers03",
+  "thumb": "https://yt3.ggpht.com/ytc/AIdro_mvc4uNPl6IFbvXgEY_Myp-8fubmZuTxm5f3-HImG3nAw=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 0,
+  "uploadsPerDay": 0.02,
+  "sources": [
+    {
+      "id": "wiki:Harry Revier",
+      "type": "wikipedia",
+      "label": "Harry Revier",
+      "url": "https://en.wikipedia.org/wiki/Harry_Revier",
+      "firstSeenAt": "2026-11-10T14:49:46.639Z"
+    },
+    {
+      "id": "wiki:Belladonna of Sadness",
+      "type": "wikipedia",
+      "label": "Belladonna of Sadness",
+      "url": "https://en.wikipedia.org/wiki/Belladonna_of_Sadness",
+      "firstSeenAt": "2027-01-01T14:54:15.562Z"
+    }
+  ],
+  "recentItems": []
+}
