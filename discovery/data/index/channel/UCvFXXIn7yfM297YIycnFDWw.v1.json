@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCvFXXIn7yfM297YIycnFDWw",
   "title": "Redfoo",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nXFUyeHhNxHcicF9iPOJ3JPPOZ5f2wRxd5MPquluKLemk=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Redfoo",
       "url": "https://en.wikipedia.org/wiki/Redfoo",
       "firstSeenAt": "2026-11-18T15:35:37.007Z"
+    },
+    {
+      "id": "wiki:Juicy Wiggle",
+      "type": "wikipedia",
+      "label": "Juicy Wiggle",
+      "url": "https://en.wikipedia.org/wiki/Juicy_Wiggle",
+      "firstSeenAt": "2027-01-02T13:37:16.875Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UC2lU2XMD2FmqkpnBeJs0rPQ",
   "title": "VIBE Magazine",
   "thumb": "https://yt3.ggpht.com/mnnSTu__Rttz49zqYM4ypWD6N2IOjyAb8X81lPSa_OPyfuSL7775Z4jh4LVRIWRkqIa_1uf5Atw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.27,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "idolator",
       "url": "https://www.youtube.com/channel/UCGQNuFwypVhPsuL9BFZ6iJw",
       "firstSeenAt": "2026-12-15T01:31:30.658Z"
+    },
+    {
+      "id": "wiki:Ain't Them Bodies Saints",
+      "type": "wikipedia",
+      "label": "Ain't Them Bodies Saints",
+      "url": "https://en.wikipedia.org/wiki/Ain't_Them_Bodies_Saints",
+      "firstSeenAt": "2027-01-02T13:37:20.301Z"
     }
   ],
   "recentItems": []

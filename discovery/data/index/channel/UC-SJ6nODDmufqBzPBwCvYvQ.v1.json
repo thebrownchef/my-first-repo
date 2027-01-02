@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UC-SJ6nODDmufqBzPBwCvYvQ",
   "title": "CBS Mornings",
   "thumb": "https://yt3.ggpht.com/BOo7m5snf6odQJgTCXT4D1C4bbzkWkkR6Qcbo2MM2A6iNMz3_KHIrUtlwXns1ZDSEuKnlQM5ug=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 16,
+  "distinctSourceCount": 16,
   "hop": 0,
   "uploadsPerDay": 10.75,
   "sources": [
@@ -106,6 +106,20 @@
       "label": "Tree of 40 Fruit",
       "url": "https://en.wikipedia.org/wiki/Tree_of_40_Fruit",
       "firstSeenAt": "2026-12-28T16:30:28.331Z"
+    },
+    {
+      "id": "wiki:Charlie Rose",
+      "type": "wikipedia",
+      "label": "Charlie Rose",
+      "url": "https://en.wikipedia.org/wiki/Charlie_Rose",
+      "firstSeenAt": "2027-01-02T13:37:18.537Z"
+    },
+    {
+      "id": "wiki:Trump University",
+      "type": "wikipedia",
+      "label": "Trump University",
+      "url": "https://en.wikipedia.org/wiki/Trump_University",
+      "firstSeenAt": "2027-01-02T13:37:20.301Z"
     }
   ],
   "recentItems": []

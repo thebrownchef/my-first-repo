@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCaO6TYtlC8U5ttz62hTrZgg",
   "title": "JYP Entertainment",
   "thumb": "https://yt3.ggpht.com/2gb_g-qmLOeU6ZC3xyEPFN-fxDqkOkqr44TapTNi6iKQfLL13nOK6kuPWtYVTMPuiyT2tcb64A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 0.43,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "Go Crazy! (album)",
       "url": "https://en.wikipedia.org/wiki/Go_Crazy!_(album)",
       "firstSeenAt": "2026-11-19T15:41:29.092Z"
+    },
+    {
+      "id": "wiki:Reboot (Wonder Girls album)",
+      "type": "wikipedia",
+      "label": "Reboot (Wonder Girls album)",
+      "url": "https://en.wikipedia.org/wiki/Reboot_(Wonder_Girls_album)",
+      "firstSeenAt": "2027-01-02T13:37:16.875Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UC-uC8tfchhyy2tFwZJ2yXjw",
   "title": "FaceCulture",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_n3xLUMOqj2oSjB09S1c59M5tMT5VTQUIuwc6nO4qlTMw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 2.16,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Xavier Rudd",
       "url": "https://en.wikipedia.org/wiki/Xavier_Rudd",
       "firstSeenAt": "2026-12-12T22:04:03.210Z"
+    },
+    {
+      "id": "wiki:Basshunter",
+      "type": "wikipedia",
+      "label": "Basshunter",
+      "url": "https://en.wikipedia.org/wiki/Basshunter",
+      "firstSeenAt": "2027-01-02T13:37:16.874Z"
     }
   ],
   "recentItems": []

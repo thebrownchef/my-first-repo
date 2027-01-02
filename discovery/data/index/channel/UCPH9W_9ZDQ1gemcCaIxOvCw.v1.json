@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCPH9W_9ZDQ1gemcCaIxOvCw",
   "title": "T-Series Bangla",
   "thumb": "https://yt3.ggpht.com/pVF3Mcp-9U19lBXH0-diJaID1by4ENs9wGedX8YQozP5F2DJ6Aij7rAa5QlLGen5XPVBcYmJ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 0.93,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "T-Series Rajasthani",
       "url": "https://www.youtube.com/channel/UCkPipkv-8UZ2saO2TjE8AWA",
       "firstSeenAt": "2026-09-22T11:35:01.956Z"
+    },
+    {
+      "id": "wiki:Buno Haansh",
+      "type": "wikipedia",
+      "label": "Buno Haansh",
+      "url": "https://en.wikipedia.org/wiki/Buno_Haansh",
+      "firstSeenAt": "2027-01-02T13:37:20.301Z"
     }
   ],
   "recentItems": []

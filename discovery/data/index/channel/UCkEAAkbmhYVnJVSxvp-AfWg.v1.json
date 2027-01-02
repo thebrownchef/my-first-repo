@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCkEAAkbmhYVnJVSxvp-AfWg",
   "title": "GwenStefaniVEVO",
   "thumb": "https://yt3.ggpht.com/a-Mh9F5CkAnrl3jTtR1hTB-akEXFS51qySCZLV600jT_cMGfLLho338-tuMm9ks-0A64icVMbNQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Rich Girl (Gwen Stefani song)",
       "url": "https://en.wikipedia.org/wiki/Rich_Girl_(Gwen_Stefani_song)",
       "firstSeenAt": "2027-01-01T14:54:13.612Z"
+    },
+    {
+      "id": "wiki:Now That You Got It",
+      "type": "wikipedia",
+      "label": "Now That You Got It",
+      "url": "https://en.wikipedia.org/wiki/Now_That_You_Got_It",
+      "firstSeenAt": "2027-01-02T13:37:20.301Z"
     }
   ],
   "recentItems": []

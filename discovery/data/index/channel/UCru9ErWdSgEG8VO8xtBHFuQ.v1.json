@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCru9ErWdSgEG8VO8xtBHFuQ",
   "title": "Apocalyptica",
   "thumb": "https://yt3.ggpht.com/KakmYACjj1qrvDuo4GGzPuKkJRv7gWCQsD_iXZI-9gf5iKwtWZmGMNUHHqb9zqUar-GWV24Fkl4=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 2,
   "uploadsPerDay": 0.11,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Shadowmaker (Apocalyptica album)",
       "url": "https://en.wikipedia.org/wiki/Shadowmaker_(Apocalyptica_album)",
       "firstSeenAt": "2026-12-11T23:23:05.181Z"
+    },
+    {
+      "id": "wiki:Apocalyptica discography",
+      "type": "wikipedia",
+      "label": "Apocalyptica discography",
+      "url": "https://en.wikipedia.org/wiki/Apocalyptica_discography",
+      "firstSeenAt": "2027-01-02T13:37:20.300Z"
     }
   ],
   "recentItems": []

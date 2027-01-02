@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCsAgyTkuoKotY1AdXbOdIMA",
   "title": "Movies Ireland",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kq43fjzfgKM3xj3QfwL0QaY-NAEUXt71mGi9aMYXgcVA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.07,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Channing Tatum",
       "url": "https://en.wikipedia.org/wiki/Channing_Tatum",
       "firstSeenAt": "2026-11-05T14:35:30.322Z"
+    },
+    {
+      "id": "wiki:Frankie Jonas",
+      "type": "wikipedia",
+      "label": "Frankie Jonas",
+      "url": "https://en.wikipedia.org/wiki/Frankie_Jonas",
+      "firstSeenAt": "2027-01-02T13:37:20.301Z"
     }
   ],
   "recentItems": []

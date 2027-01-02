@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCLv7Gzc3VTO6ggFlXY0sOyw",
   "title": "Harvard University",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mDxwGcmWyN_4-5PHivuBqMkPzA-wyK9pEguA-Ut3nWf3Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.49,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "John C. Lechleiter",
       "url": "https://en.wikipedia.org/wiki/John_C._Lechleiter",
       "firstSeenAt": "2026-12-12T22:04:01.377Z"
+    },
+    {
+      "id": "wiki:Donald S. Lopez Jr.",
+      "type": "wikipedia",
+      "label": "Donald S. Lopez Jr.",
+      "url": "https://en.wikipedia.org/wiki/Donald_S._Lopez_Jr.",
+      "firstSeenAt": "2027-01-02T13:37:16.875Z"
     }
   ],
   "recentItems": []

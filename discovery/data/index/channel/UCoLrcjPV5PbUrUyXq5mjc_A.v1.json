@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCoLrcjPV5PbUrUyXq5mjc_A",
   "title": "MLB",
   "thumb": "https://yt3.ggpht.com/658nhCATwPt-TNMhFEaP0GY-jvLKK0ASvQuC7X8uSdodwus8NxTJWVFUsobIg5sf34sP3MWBbVg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 15,
-  "distinctSourceCount": 15,
+  "score": 17,
+  "distinctSourceCount": 17,
   "hop": 0,
   "uploadsPerDay": 41.54,
   "sources": [
@@ -113,6 +113,20 @@
       "label": "Topps Digital",
       "url": "https://www.youtube.com/channel/UCntb8NhOjNlnRQykmxHS_yg",
       "firstSeenAt": "2027-01-01T14:54:41.911Z"
+    },
+    {
+      "id": "wiki:Bat flip",
+      "type": "wikipedia",
+      "label": "Bat flip",
+      "url": "https://en.wikipedia.org/wiki/Bat_flip",
+      "firstSeenAt": "2027-01-02T13:37:18.538Z"
+    },
+    {
+      "id": "wiki:Bill Conlin",
+      "type": "wikipedia",
+      "label": "Bill Conlin",
+      "url": "https://en.wikipedia.org/wiki/Bill_Conlin",
+      "firstSeenAt": "2027-01-02T13:37:20.300Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCi9lvMuNrySHqoFfiOLcudQ",
   "title": "Switchfoot",
   "thumb": "https://yt3.ggpht.com/vB3_tgrtMvDFqyIhEkcmPEGWnVFwODlJRPcAsakdtevXst4bnJ6trrdZkpPrPT7lolu8Ih55=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.12,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Love Alone Is Worth the Fight",
       "url": "https://en.wikipedia.org/wiki/Love_Alone_Is_Worth_the_Fight",
       "firstSeenAt": "2026-10-31T12:22:04.362Z"
+    },
+    {
+      "id": "wiki:Where the Light Shines Through",
+      "type": "wikipedia",
+      "label": "Where the Light Shines Through",
+      "url": "https://en.wikipedia.org/wiki/Where_the_Light_Shines_Through",
+      "firstSeenAt": "2027-01-02T13:37:18.537Z"
     }
   ],
   "recentItems": []

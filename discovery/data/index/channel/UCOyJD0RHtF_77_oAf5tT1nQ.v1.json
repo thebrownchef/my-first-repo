@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCOyJD0RHtF_77_oAf5tT1nQ",
   "title": "Computer History Archives Project  (\"CHAP\")",
   "thumb": "https://yt3.ggpht.com/SxG8OM1ZXbM8MzvSRdhvZcQIsgD_5ERWh2IJ0VL324NaW3XluxIMpndAxgsIV1YAuTuAqhQ_jg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "PeriscopeFilm",
       "url": "https://www.youtube.com/channel/UCddem5RlB3bQe99wyY49g0g",
       "firstSeenAt": "2026-09-03T11:11:13.891Z"
+    },
+    {
+      "id": "wiki:BIZMAC",
+      "type": "wikipedia",
+      "label": "BIZMAC",
+      "url": "https://en.wikipedia.org/wiki/BIZMAC",
+      "firstSeenAt": "2027-01-02T13:37:16.875Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCLjew49sR5d14IokfbUSpuA",
   "title": "katdelunaVEVO",
   "thumb": "https://yt3.ggpht.com/_27oJONF0jXYFgr8XBn7SN_NgSkRBPmARyhSVsxnVCsOKMRaNDvQ3-gCitUO0pwF586UXEVj3A=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Sebastian LaMar Jones",
       "url": "https://en.wikipedia.org/wiki/Sebastian_LaMar_Jones",
       "firstSeenAt": "2026-10-30T12:50:07.350Z"
+    },
+    {
+      "id": "wiki:What a Night (Kat DeLuna song)",
+      "type": "wikipedia",
+      "label": "What a Night (Kat DeLuna song)",
+      "url": "https://en.wikipedia.org/wiki/What_a_Night_(Kat_DeLuna_song)",
+      "firstSeenAt": "2027-01-02T13:37:16.874Z"
     }
   ],
   "recentItems": []

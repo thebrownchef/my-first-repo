@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UClZmCCcrhNaXhWYvZNIolWg",
   "title": "BUILD Series",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nAhung8F59qp4WHaOKbeu_4IxAVqXy6bgoUQe1ejFYP0s=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 3.43,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Noah Cottrell",
       "url": "https://en.wikipedia.org/wiki/Noah_Cottrell",
       "firstSeenAt": "2026-09-01T11:37:15.727Z"
+    },
+    {
+      "id": "wiki:Love & Friendship",
+      "type": "wikipedia",
+      "label": "Love & Friendship",
+      "url": "https://en.wikipedia.org/wiki/Love_%26_Friendship",
+      "firstSeenAt": "2027-01-02T13:37:20.300Z"
     }
   ],
   "recentItems": []

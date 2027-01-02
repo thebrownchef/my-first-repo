@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCFKo78ysxmRhoQ85ySEo_PQ",
   "title": "StromaeVEVO",
   "thumb": "https://yt3.ggpht.com/gpe4ud6Ub2Zsi07HLpH-eYe0LPsJe2gRNo0J1EeKoitnmPf5qsZuOKjOGCkLioIX825t5mPPPFk=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Ta fête",
       "url": "https://en.wikipedia.org/wiki/Ta_f%C3%AAte",
       "firstSeenAt": "2026-12-24T13:46:56.917Z"
+    },
+    {
+      "id": "wiki:Papaoutai",
+      "type": "wikipedia",
+      "label": "Papaoutai",
+      "url": "https://en.wikipedia.org/wiki/Papaoutai",
+      "firstSeenAt": "2027-01-02T13:37:16.875Z"
     }
   ],
   "recentItems": []

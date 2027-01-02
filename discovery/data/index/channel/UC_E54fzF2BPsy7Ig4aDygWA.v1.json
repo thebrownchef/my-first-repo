@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UC_E54fzF2BPsy7Ig4aDygWA",
   "title": "RelapseRecords",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lGU6agOWqpcieZw-aokIyvlSBSkSaMT3i_4ByEwZFj17Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.29,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Suffocation (band)",
       "url": "https://en.wikipedia.org/wiki/Suffocation_(band)",
       "firstSeenAt": "2026-12-31T14:27:33.368Z"
+    },
+    {
+      "id": "wiki:M (Myrkur album)",
+      "type": "wikipedia",
+      "label": "M (Myrkur album)",
+      "url": "https://en.wikipedia.org/wiki/M_(Myrkur_album)",
+      "firstSeenAt": "2027-01-02T13:37:20.300Z"
     }
   ],
   "recentItems": []

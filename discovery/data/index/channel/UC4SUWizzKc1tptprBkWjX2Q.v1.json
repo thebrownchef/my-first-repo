@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UC4SUWizzKc1tptprBkWjX2Q",
   "title": "South China Morning Post",
   "thumb": "https://yt3.ggpht.com/4Q9yos_fKmzf0o36ETS4IZelXBRLwJ5_4pSGvWNbLLhhGNs4RqmAmsYKPkc-Dx_EgVTCxaBOmdU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 2.98,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "Xiong Yan (dissident)",
       "url": "https://en.wikipedia.org/wiki/Xiong_Yan_(dissident)",
       "firstSeenAt": "2026-12-04T14:46:33.610Z"
+    },
+    {
+      "id": "channel:UC9OTMrlpzZ8bU0P0azBjwOQ",
+      "type": "channel",
+      "label": "Young Post",
+      "url": "https://www.youtube.com/channel/UC9OTMrlpzZ8bU0P0azBjwOQ",
+      "firstSeenAt": "2027-01-02T13:37:26.344Z"
     }
   ],
   "recentItems": []

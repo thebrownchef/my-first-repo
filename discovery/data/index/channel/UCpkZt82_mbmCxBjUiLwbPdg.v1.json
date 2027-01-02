@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCpkZt82_mbmCxBjUiLwbPdg",
   "title": "Simon Fraser University",
   "thumb": "https://yt3.ggpht.com/KhZyVqNKhDxY5zZzEvf5fzFkKmJR_YEqHbfmRkmiMjAPUXrNvTMr3WpeJDQzcht7pd7uEe80eNo=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.16,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Parapsychology research at SRI",
       "url": "https://en.wikipedia.org/wiki/Parapsychology_research_at_SRI",
       "firstSeenAt": "2026-12-13T21:27:06.016Z"
+    },
+    {
+      "id": "wiki:Ray Hyman",
+      "type": "wikipedia",
+      "label": "Ray Hyman",
+      "url": "https://en.wikipedia.org/wiki/Ray_Hyman",
+      "firstSeenAt": "2027-01-02T13:37:16.874Z"
     }
   ],
   "recentItems": []

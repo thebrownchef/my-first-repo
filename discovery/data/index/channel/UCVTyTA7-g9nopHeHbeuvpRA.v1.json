@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCVTyTA7-g9nopHeHbeuvpRA",
   "title": "Late Night with Seth Meyers",
   "thumb": "https://yt3.ggpht.com/WBu8T1H91hDyJntgg_Pgynfix-rHzHYUisk0e82HWKxte-c29w4BYXNscZm_kBzjvbahbsKc=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 1,
   "uploadsPerDay": 1.47,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Late Night with Seth Meyers",
       "url": "https://en.wikipedia.org/wiki/Late_Night_with_Seth_Meyers",
       "firstSeenAt": "2026-12-17T12:57:13.803Z"
+    },
+    {
+      "id": "wiki:Michael Kosta",
+      "type": "wikipedia",
+      "label": "Michael Kosta",
+      "url": "https://en.wikipedia.org/wiki/Michael_Kosta",
+      "firstSeenAt": "2027-01-02T13:37:18.537Z"
     }
   ],
   "recentItems": []

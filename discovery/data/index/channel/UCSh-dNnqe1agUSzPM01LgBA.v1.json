@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCSh-dNnqe1agUSzPM01LgBA",
   "title": "Yale University",
   "thumb": "https://yt3.ggpht.com/OWYFEMjf4rwyd5lGiuyA_cA6Mq-PlOCsGaIU4zMgVi7jdFLkT0DAVwZ9ICPktJ8ia9agURG5lg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 1,
   "uploadsPerDay": 0.55,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Maurice Samuels",
       "url": "https://en.wikipedia.org/wiki/Maurice_Samuels",
       "firstSeenAt": "2026-12-29T14:57:40.888Z"
+    },
+    {
+      "id": "wiki:Donald S. Lopez Jr.",
+      "type": "wikipedia",
+      "label": "Donald S. Lopez Jr.",
+      "url": "https://en.wikipedia.org/wiki/Donald_S._Lopez_Jr.",
+      "firstSeenAt": "2027-01-02T13:37:16.875Z"
     }
   ],
   "recentItems": []

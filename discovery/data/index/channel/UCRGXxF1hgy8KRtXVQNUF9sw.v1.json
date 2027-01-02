@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCRGXxF1hgy8KRtXVQNUF9sw",
   "title": "World of judo",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_m0L5NMyzOqs5CmaEW2QNVTr0dReVQprrGphWV2RbnVBg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Song Dae-nam",
       "url": "https://en.wikipedia.org/wiki/Song_Dae-nam",
       "firstSeenAt": "2026-12-27T13:09:16.679Z"
+    },
+    {
+      "id": "wiki:Lee Seung-su",
+      "type": "wikipedia",
+      "label": "Lee Seung-su",
+      "url": "https://en.wikipedia.org/wiki/Lee_Seung-su",
+      "firstSeenAt": "2027-01-02T13:37:18.538Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCN9aHvmDNzpXuWR5XmOIz5A",
   "title": "Seoul ICM VOD",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mxCb-VFe5cNocifAlD8PgqpZz7l1YelrSDgKf_u6KczA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -22,6 +22,20 @@
       "label": "International Mathematical Union",
       "url": "https://en.wikipedia.org/wiki/International_Mathematical_Union",
       "firstSeenAt": "2026-12-03T07:09:09.866Z"
+    },
+    {
+      "id": "wiki:Annalisa Buffa",
+      "type": "wikipedia",
+      "label": "Annalisa Buffa",
+      "url": "https://en.wikipedia.org/wiki/Annalisa_Buffa",
+      "firstSeenAt": "2027-01-02T13:37:16.875Z"
+    },
+    {
+      "id": "wiki:Franco Brezzi",
+      "type": "wikipedia",
+      "label": "Franco Brezzi",
+      "url": "https://en.wikipedia.org/wiki/Franco_Brezzi",
+      "firstSeenAt": "2027-01-02T13:37:16.875Z"
     }
   ],
   "recentItems": []

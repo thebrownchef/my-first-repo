@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCxpfS-orDWwPeyGnAaIISFg",
   "title": "مفيد عوض",
   "thumb": "https://yt3.ggpht.com/4985i0CHctfpFu7e3AmAQq_cxbPAR9XFaKYUO8NzVR9VBDiF4cC4tqncxoj_I8yVSCRzRt8X=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.45,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Al-Talaba SC",
       "url": "https://en.wikipedia.org/wiki/Al-Talaba_SC",
       "firstSeenAt": "2026-12-25T13:40:48.743Z"
+    },
+    {
+      "id": "wiki:Hussein Saeed",
+      "type": "wikipedia",
+      "label": "Hussein Saeed",
+      "url": "https://en.wikipedia.org/wiki/Hussein_Saeed",
+      "firstSeenAt": "2027-01-02T13:37:18.537Z"
     }
   ],
   "recentItems": []

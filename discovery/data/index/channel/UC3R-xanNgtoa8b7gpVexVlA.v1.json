@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UC3R-xanNgtoa8b7gpVexVlA",
   "title": "Smarthistory",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lqTCOtmJX6RPYhs3cAHMztn6c2-DouI3TslncTtdyHhW0=s88-c-k-c0x00ffffff-no-rj",
-  "score": 15,
-  "distinctSourceCount": 15,
+  "score": 16,
+  "distinctSourceCount": 16,
   "hop": 2,
   "uploadsPerDay": 0.23,
   "sources": [
@@ -113,6 +113,13 @@
       "label": "Capitoline Venus",
       "url": "https://en.wikipedia.org/wiki/Capitoline_Venus",
       "firstSeenAt": "2026-12-30T14:14:41.890Z"
+    },
+    {
+      "id": "wiki:Man at the Crossroads",
+      "type": "wikipedia",
+      "label": "Man at the Crossroads",
+      "url": "https://en.wikipedia.org/wiki/Man_at_the_Crossroads",
+      "firstSeenAt": "2027-01-02T13:37:16.875Z"
     }
   ],
   "recentItems": []

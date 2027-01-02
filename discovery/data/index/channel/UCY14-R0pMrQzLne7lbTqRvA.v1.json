@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCY14-R0pMrQzLne7lbTqRvA",
   "title": "Vevo UK",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kxN5h7xUhZ7ZJAPZpm_1tk-0NVKX3nUbQowWu3y4eCyHg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 32,
-  "distinctSourceCount": 32,
+  "score": 33,
+  "distinctSourceCount": 33,
   "hop": 1,
   "uploadsPerDay": 0.05,
   "sources": [
@@ -232,6 +232,13 @@
       "label": "JamesBayVEVO",
       "url": "https://www.youtube.com/channel/UCFb_9tIgnxz1OPhxzipGIbA",
       "firstSeenAt": "2026-12-30T14:15:00.755Z"
+    },
+    {
+      "id": "channel:UCv91THkkj4WXJdzvTpvX-Rw",
+      "type": "channel",
+      "label": "YearsAndYearsVEVO",
+      "url": "https://www.youtube.com/channel/UCv91THkkj4WXJdzvTpvX-Rw",
+      "firstSeenAt": "2027-01-02T13:37:30.394Z"
     }
   ],
   "recentItems": [

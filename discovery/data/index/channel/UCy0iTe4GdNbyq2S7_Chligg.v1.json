@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCy0iTe4GdNbyq2S7_Chligg",
   "title": "TAUVOD",
   "thumb": "https://yt3.ggpht.com/MAhKo6L1UkW8HIsZddLwVV66zAixkEEN8ouZaA3f1S8AAHLVfXYRyju11Unho2Y6HbhvJQpzTg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 2.61,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Galia Sabar",
       "url": "https://en.wikipedia.org/wiki/Galia_Sabar",
       "firstSeenAt": "2026-11-14T13:27:58.303Z"
+    },
+    {
+      "id": "wiki:Jock Stirrup",
+      "type": "wikipedia",
+      "label": "Jock Stirrup",
+      "url": "https://en.wikipedia.org/wiki/Jock_Stirrup",
+      "firstSeenAt": "2027-01-02T13:37:16.876Z"
     }
   ],
   "recentItems": []

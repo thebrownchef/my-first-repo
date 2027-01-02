@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCIAgiNh4buO61TFA2dJAVzw",
   "title": "Solid State Records",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kKVN14yckdQmWc1_X7nagezHkP-bAn67ODtiDU6HDRFQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 1,
   "uploadsPerDay": 0.16,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "I Will Fail You",
       "url": "https://en.wikipedia.org/wiki/I_Will_Fail_You",
       "firstSeenAt": "2026-11-13T14:31:13.886Z"
+    },
+    {
+      "id": "wiki:Living Sacrifice",
+      "type": "wikipedia",
+      "label": "Living Sacrifice",
+      "url": "https://en.wikipedia.org/wiki/Living_Sacrifice",
+      "firstSeenAt": "2027-01-02T13:37:16.875Z"
     }
   ],
   "recentItems": []

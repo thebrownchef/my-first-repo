@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCDPM_n1atn2ijUwHd0NNRQw",
   "title": "Coldplay",
   "thumb": "https://yt3.ggpht.com/vWWn3HO1emNl2iGb08UuY4q_OtqXwUUWJMjMDr6bBPpuCBoWg-dE_Gu-yoMQNrBqb2gMzA3wLQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 26,
-  "distinctSourceCount": 26,
+  "score": 27,
+  "distinctSourceCount": 27,
   "hop": 2,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -190,6 +190,13 @@
       "label": "Violet Hill",
       "url": "https://en.wikipedia.org/wiki/Violet_Hill",
       "firstSeenAt": "2026-12-27T13:09:19.125Z"
+    },
+    {
+      "id": "wiki:Up&Up",
+      "type": "wikipedia",
+      "label": "Up&Up",
+      "url": "https://en.wikipedia.org/wiki/Up%26Up",
+      "firstSeenAt": "2027-01-02T13:37:18.538Z"
     }
   ],
   "recentItems": [

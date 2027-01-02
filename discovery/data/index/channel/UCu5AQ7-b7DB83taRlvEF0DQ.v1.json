@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-02T13:38:12.368Z",
+  "id": "UCu5AQ7-b7DB83taRlvEF0DQ",
+  "title": "SDN(STAR DAILY NEWS)",
+  "thumb": "https://yt3.ggpht.com/kLHWzUQNJ_XuqOolKsGz9l76FNxeIEQTlMvDGSyabkRNRB7iZCOU5wlHM9-uVOfyDmWGYaSNgA=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 0,
+  "uploadsPerDay": 2.16,
+  "sources": [
+    {
+      "id": "wiki:List of awards and nominations received by VIXX",
+      "type": "wikipedia",
+      "label": "List of awards and nominations received by VIXX",
+      "url": "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_VIXX",
+      "firstSeenAt": "2026-12-11T23:23:03.242Z"
+    },
+    {
+      "id": "wiki:List of awards and nominations received by Apink",
+      "type": "wikipedia",
+      "label": "List of awards and nominations received by Apink",
+      "url": "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Apink",
+      "firstSeenAt": "2027-01-02T13:37:20.300Z"
+    }
+  ],
+  "recentItems": []
+}

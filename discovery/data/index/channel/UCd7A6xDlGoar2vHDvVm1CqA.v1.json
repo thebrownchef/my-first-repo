@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCd7A6xDlGoar2vHDvVm1CqA",
   "title": "OasisVEVO",
   "thumb": "https://yt3.ggpht.com/2spftO48EuXxaVkWNd40Nl68LiicwrhzTgJTSbLt8H2L5LUjowIMyIs9Jn8mUIGfAc8NuwzRO7M=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.01,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Champagne Supernova",
       "url": "https://en.wikipedia.org/wiki/Champagne_Supernova",
       "firstSeenAt": "2026-12-24T13:46:58.574Z"
+    },
+    {
+      "id": "channel:UCF0-u1H81m6a-tj5Jz8bT3w",
+      "type": "channel",
+      "label": "NoelGallagherVEVO",
+      "url": "https://www.youtube.com/channel/UCF0-u1H81m6a-tj5Jz8bT3w",
+      "firstSeenAt": "2027-01-02T13:37:31.421Z"
     }
   ],
   "recentItems": []

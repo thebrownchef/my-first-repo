@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCK8sQmJBp8GCxrOtXWBpyEA",
   "title": "Google",
   "thumb": "https://yt3.ggpht.com/bAseQlKvNmjdLQrvYWm_q3QDp8C8YKyYI-nYJewgOkPi0JU1_3X9oFgjrEdzkOlXzLGFxFbnsw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 21,
-  "distinctSourceCount": 21,
+  "score": 22,
+  "distinctSourceCount": 22,
   "hop": 1,
   "uploadsPerDay": 0.36,
   "sources": [
@@ -155,6 +155,13 @@
       "label": "Adobe Flash",
       "url": "https://en.wikipedia.org/wiki/Adobe_Flash",
       "firstSeenAt": "2026-12-21T15:07:18.986Z"
+    },
+    {
+      "id": "wiki:Google Voice",
+      "type": "wikipedia",
+      "label": "Google Voice",
+      "url": "https://en.wikipedia.org/wiki/Google_Voice",
+      "firstSeenAt": "2027-01-02T13:37:20.301Z"
     }
   ],
   "recentItems": [

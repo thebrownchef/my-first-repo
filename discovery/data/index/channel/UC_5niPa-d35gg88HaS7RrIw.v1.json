@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UC_5niPa-d35gg88HaS7RrIw",
   "title": "Disney",
   "thumb": "https://yt3.ggpht.com/uvVynu6npnzegTAbRrC8sJeX9ojPkuJe6gr2UZ6bR857tVU0kUqfK0LDsfZttcM3FwRv63u99g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.36,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Disney Plus",
       "url": "https://www.youtube.com/channel/UCIrgJInjLS2BhlHOMDW7v0g",
       "firstSeenAt": "2026-09-21T12:44:49.755Z"
+    },
+    {
+      "id": "channel:UCf7TPvTnL6aN4pGNxEfZwGA",
+      "type": "channel",
+      "label": "Disney Kids Bulgaria",
+      "url": "https://www.youtube.com/channel/UCf7TPvTnL6aN4pGNxEfZwGA",
+      "firstSeenAt": "2027-01-02T13:37:34.118Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UChPE75Fvvl1HmdAsO7Nzb8w",
   "title": "What's My Line?",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_k74HINakk7qcURdIhAkKEvzEV9wqTWEfZpPJTNZPMnCA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 57,
-  "distinctSourceCount": 57,
+  "score": 62,
+  "distinctSourceCount": 62,
   "hop": 0,
   "uploadsPerDay": 0.18,
   "sources": [
@@ -407,6 +407,41 @@
       "label": "Gene Tierney",
       "url": "https://en.wikipedia.org/wiki/Gene_Tierney",
       "firstSeenAt": "2027-01-01T14:54:15.561Z"
+    },
+    {
+      "id": "wiki:Gale Storm",
+      "type": "wikipedia",
+      "label": "Gale Storm",
+      "url": "https://en.wikipedia.org/wiki/Gale_Storm",
+      "firstSeenAt": "2027-01-02T13:37:16.875Z"
+    },
+    {
+      "id": "wiki:Margaret O'Brien",
+      "type": "wikipedia",
+      "label": "Margaret O'Brien",
+      "url": "https://en.wikipedia.org/wiki/Margaret_O'Brien",
+      "firstSeenAt": "2027-01-02T13:37:16.875Z"
+    },
+    {
+      "id": "wiki:Jolie Gabor",
+      "type": "wikipedia",
+      "label": "Jolie Gabor",
+      "url": "https://en.wikipedia.org/wiki/Jolie_Gabor",
+      "firstSeenAt": "2027-01-02T13:37:18.537Z"
+    },
+    {
+      "id": "wiki:Mike Stepovich",
+      "type": "wikipedia",
+      "label": "Mike Stepovich",
+      "url": "https://en.wikipedia.org/wiki/Mike_Stepovich",
+      "firstSeenAt": "2027-01-02T13:37:18.538Z"
+    },
+    {
+      "id": "wiki:Edward Mulhare",
+      "type": "wikipedia",
+      "label": "Edward Mulhare",
+      "url": "https://en.wikipedia.org/wiki/Edward_Mulhare",
+      "firstSeenAt": "2027-01-02T13:37:18.538Z"
     }
   ],
   "recentItems": [

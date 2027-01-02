@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UC2FwiPk6BYIpnBzN20lEhYA",
   "title": "Sentai",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nAGcONq72ysrp6lK1Ggpt_Whop2eakyGlBhO8LGBNNkA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.15,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Chaika: The Coffin Princess",
       "url": "https://en.wikipedia.org/wiki/Chaika%3A_The_Coffin_Princess",
       "firstSeenAt": "2026-12-16T17:09:56.706Z"
+    },
+    {
+      "id": "wiki:List of Cross Ange characters",
+      "type": "wikipedia",
+      "label": "List of Cross Ange characters",
+      "url": "https://en.wikipedia.org/wiki/List_of_Cross_Ange_characters",
+      "firstSeenAt": "2027-01-02T13:37:20.301Z"
     }
   ],
   "recentItems": []

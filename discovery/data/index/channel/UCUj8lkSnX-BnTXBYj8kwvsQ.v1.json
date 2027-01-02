@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCUj8lkSnX-BnTXBYj8kwvsQ",
   "title": "Old TV Time",
   "thumb": "https://yt3.ggpht.com/-XupoLfTqbHX0NO83M--SHdRDGPygiClL_2NE_YniQ3iUdnx5ud3jRGmW8lKpCASbnMlzb7F=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 1,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "George Putnam (newsman)",
       "url": "https://en.wikipedia.org/wiki/George_Putnam_(newsman)",
       "firstSeenAt": "2026-11-30T19:05:22.813Z"
+    },
+    {
+      "id": "wiki:Ciné-Kodak Special",
+      "type": "wikipedia",
+      "label": "Ciné-Kodak Special",
+      "url": "https://en.wikipedia.org/wiki/Cin%C3%A9-Kodak_Special",
+      "firstSeenAt": "2027-01-02T13:37:16.875Z"
     }
   ],
   "recentItems": []

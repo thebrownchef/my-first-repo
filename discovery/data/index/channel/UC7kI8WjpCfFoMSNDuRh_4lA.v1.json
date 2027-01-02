@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UC7kI8WjpCfFoMSNDuRh_4lA",
   "title": "Pitchfork",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mkvaS3IB3M03HsGC2kQBx0BxA_vg2X0s86udkvv83DHgk=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 1,
   "uploadsPerDay": 0.46,
   "sources": [
@@ -106,6 +106,13 @@
       "label": "You Are Killing Me",
       "url": "https://en.wikipedia.org/wiki/You_Are_Killing_Me",
       "firstSeenAt": "2027-01-01T14:54:13.612Z"
+    },
+    {
+      "id": "wiki:Composed (album)",
+      "type": "wikipedia",
+      "label": "Composed (album)",
+      "url": "https://en.wikipedia.org/wiki/Composed_(album)",
+      "firstSeenAt": "2027-01-02T13:37:18.537Z"
     }
   ],
   "recentItems": []

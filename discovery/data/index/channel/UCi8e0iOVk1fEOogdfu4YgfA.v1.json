@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCi8e0iOVk1fEOogdfu4YgfA",
   "title": "Rotten Tomatoes Trailers",
   "thumb": "https://yt3.ggpht.com/Cl5Kc-X9mgoghyYlK2D4kIJFbTuIPbbr7YCy27t3et3IcxlLPPlc1Y8VbNA2EMSAPBV_XYOvHw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 28,
-  "distinctSourceCount": 28,
+  "score": 30,
+  "distinctSourceCount": 30,
   "hop": 0,
   "uploadsPerDay": 2.4,
   "sources": [
@@ -204,6 +204,20 @@
       "label": "Tom Rosenthal (musician)",
       "url": "https://en.wikipedia.org/wiki/Tom_Rosenthal_(musician)",
       "firstSeenAt": "2026-12-28T16:30:30.159Z"
+    },
+    {
+      "id": "wiki:Endless Love (2014 American film)",
+      "type": "wikipedia",
+      "label": "Endless Love (2014 American film)",
+      "url": "https://en.wikipedia.org/wiki/Endless_Love_(2014_American_film)",
+      "firstSeenAt": "2027-01-02T13:37:20.302Z"
+    },
+    {
+      "id": "wiki:Pain & Gain",
+      "type": "wikipedia",
+      "label": "Pain & Gain",
+      "url": "https://en.wikipedia.org/wiki/Pain_%26_Gain",
+      "firstSeenAt": "2027-01-02T13:37:20.302Z"
     }
   ],
   "recentItems": [

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCA5SLTAVA6unn1M-6lbo1NA",
   "title": "Square Enix",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_lTky3pKTXEygNmeF-ftLihUXTMtpDt4tUmMweRlvN1qvE=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.32,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Ayumi Ito",
       "url": "https://en.wikipedia.org/wiki/Ayumi_Ito",
       "firstSeenAt": "2026-12-24T13:47:05.075Z"
+    },
+    {
+      "id": "wiki:Motomu Toriyama",
+      "type": "wikipedia",
+      "label": "Motomu Toriyama",
+      "url": "https://en.wikipedia.org/wiki/Motomu_Toriyama",
+      "firstSeenAt": "2027-01-02T13:37:20.300Z"
     }
   ],
   "recentItems": []

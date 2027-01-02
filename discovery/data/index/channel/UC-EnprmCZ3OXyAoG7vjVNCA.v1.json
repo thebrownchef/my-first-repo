@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UC-EnprmCZ3OXyAoG7vjVNCA",
   "title": "Stanford",
   "thumb": "https://yt3.ggpht.com/F8EWZI1AxI_zj8iEg8TKl70L8WBD8yhFYSKI0OY2YNJxXKaPYH2cmpDyUUCr6cAq7KwAtlvlrA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 23,
-  "distinctSourceCount": 23,
+  "score": 24,
+  "distinctSourceCount": 24,
   "hop": 0,
   "uploadsPerDay": 0.58,
   "sources": [
@@ -169,6 +169,13 @@
       "label": "Sudoku solving algorithms",
       "url": "https://en.wikipedia.org/wiki/Sudoku_solving_algorithms",
       "firstSeenAt": "2026-12-29T14:57:38.585Z"
+    },
+    {
+      "id": "wiki:Faint young Sun paradox",
+      "type": "wikipedia",
+      "label": "Faint young Sun paradox",
+      "url": "https://en.wikipedia.org/wiki/Faint_young_Sun_paradox",
+      "firstSeenAt": "2027-01-02T13:37:16.875Z"
     }
   ],
   "recentItems": [

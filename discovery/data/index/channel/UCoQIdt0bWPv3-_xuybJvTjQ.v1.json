@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCoQIdt0bWPv3-_xuybJvTjQ",
   "title": "woolliment",
   "thumb": "https://yt3.ggpht.com/jf2nwkavgbYjogGSQeOBAApe0RX5-eTzLZHaUAhh7aqqjV0LZvcBt5C4NTNQIdrW1KIZ2RWj=s88-c-k-c0x00ffffff-no-rj",
-  "score": 14,
-  "distinctSourceCount": 14,
+  "score": 15,
+  "distinctSourceCount": 15,
   "hop": 0,
   "uploadsPerDay": 0.17,
   "sources": [
@@ -106,6 +106,13 @@
       "label": "A New Trilogy",
       "url": "https://en.wikipedia.org/wiki/A_New_Trilogy",
       "firstSeenAt": "2027-01-01T14:54:15.561Z"
+    },
+    {
+      "id": "wiki:Girls' Invasion",
+      "type": "wikipedia",
+      "label": "Girls' Invasion",
+      "url": "https://en.wikipedia.org/wiki/Girls'_Invasion",
+      "firstSeenAt": "2027-01-02T13:37:16.875Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCddKc3pzpVPLYdKf39ulrpQ",
   "title": "hudsonunionsociety",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kGyaKDZaRqxdJIdgrbqGybnpDQ1ACrBv7O0Qs5ckRbpA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 0,
   "uploadsPerDay": 0.45,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Being There",
       "url": "https://en.wikipedia.org/wiki/Being_There",
       "firstSeenAt": "2026-12-13T21:27:03.522Z"
+    },
+    {
+      "id": "wiki:Kink (film)",
+      "type": "wikipedia",
+      "label": "Kink (film)",
+      "url": "https://en.wikipedia.org/wiki/Kink_(film)",
+      "firstSeenAt": "2027-01-02T13:37:20.302Z"
     }
   ],
   "recentItems": []

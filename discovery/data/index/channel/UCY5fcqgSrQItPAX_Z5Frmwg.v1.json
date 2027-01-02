@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCY5fcqgSrQItPAX_Z5Frmwg",
   "title": "KADOKAWAanime",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_kBexGPE4xdlwIRGuLFEcoqtNFCi_8bWioG0HyHx7cSbvI=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 1,
   "uploadsPerDay": 2.2,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Beautiful Bones: Sakurako's Investigation",
       "url": "https://en.wikipedia.org/wiki/Beautiful_Bones%3A_Sakurako's_Investigation",
       "firstSeenAt": "2027-01-01T14:54:11.496Z"
+    },
+    {
+      "id": "wiki:Heaven's Lost Property the Movie: The Angeloid of Clockwork",
+      "type": "wikipedia",
+      "label": "Heaven's Lost Property the Movie: The Angeloid of Clockwork",
+      "url": "https://en.wikipedia.org/wiki/Heaven's_Lost_Property_the_Movie%3A_The_Angeloid_of_Clockwork",
+      "firstSeenAt": "2027-01-02T13:37:20.301Z"
     }
   ],
   "recentItems": []

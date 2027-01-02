@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCQi67q4kGdmnJaRzX81uK5g",
   "title": "YG ENTERTAINMENT",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_ncnsFrs9NNi0n9retd_cyfFkZO0ICOOQ_q1f7lG1wFSlo=s88-c-k-c0x00ffffff-no-rj",
-  "score": 13,
-  "distinctSourceCount": 13,
+  "score": 14,
+  "distinctSourceCount": 14,
   "hop": 1,
   "uploadsPerDay": 0.08,
   "sources": [
@@ -99,6 +99,13 @@
       "label": "Smurfie Syco",
       "url": "https://en.wikipedia.org/wiki/Smurfie_Syco",
       "firstSeenAt": "2026-11-28T15:27:55.508Z"
+    },
+    {
+      "id": "wiki:A Boy",
+      "type": "wikipedia",
+      "label": "A Boy",
+      "url": "https://en.wikipedia.org/wiki/A_Boy",
+      "firstSeenAt": "2027-01-02T13:37:20.301Z"
     }
   ],
   "recentItems": []

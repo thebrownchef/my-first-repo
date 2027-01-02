@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCIVROfF-b3Wjpk-G1-_ulFw",
   "title": "Billy Talent",
   "thumb": "https://yt3.ggpht.com/cK0eOn3NXDY4IMyBw4-_6_OwNlpr8fDeq8TzisVuV7sHC_SZm_ol3R9simPYeX3RLytaJDK5qg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 8,
-  "distinctSourceCount": 8,
+  "score": 9,
+  "distinctSourceCount": 9,
   "hop": 0,
   "uploadsPerDay": 0.02,
   "sources": [
@@ -64,6 +64,13 @@
       "label": "Dead Silence (album)",
       "url": "https://en.wikipedia.org/wiki/Dead_Silence_(album)",
       "firstSeenAt": "2026-12-06T15:36:28.726Z"
+    },
+    {
+      "id": "wiki:Afraid of Heights (song)",
+      "type": "wikipedia",
+      "label": "Afraid of Heights (song)",
+      "url": "https://en.wikipedia.org/wiki/Afraid_of_Heights_(song)",
+      "firstSeenAt": "2027-01-02T13:37:18.538Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCtggghgcffr7-OSjiRXRM3Q",
   "title": "BAFTA",
   "thumb": "https://yt3.ggpht.com/dNx4257hjgPrf7ZO_RX_GpbwnXi3H0h0mpYxYnJ1fnOAPTRu_MfeviiGtlLT0-8673vORKAfUQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 4,
-  "distinctSourceCount": 4,
+  "score": 5,
+  "distinctSourceCount": 5,
   "hop": 1,
   "uploadsPerDay": 0.79,
   "sources": [
@@ -36,6 +36,13 @@
       "label": "Elite Dangerous",
       "url": "https://en.wikipedia.org/wiki/Elite_Dangerous",
       "firstSeenAt": "2026-12-27T13:09:15.058Z"
+    },
+    {
+      "id": "wiki:Stewart Lee",
+      "type": "wikipedia",
+      "label": "Stewart Lee",
+      "url": "https://en.wikipedia.org/wiki/Stewart_Lee",
+      "firstSeenAt": "2027-01-02T13:37:16.875Z"
     }
   ],
   "recentItems": []

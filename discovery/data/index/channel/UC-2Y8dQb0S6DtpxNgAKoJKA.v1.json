@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
   "title": "PlayStation",
   "thumb": "https://yt3.ggpht.com/uiQh9JC7wAmCl63jhNilJvAcqNbwnMmUf5FUCQBecipe6yGmUWpPvAMVixALEt6xpPOVbsouzw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 1,
   "uploadsPerDay": 3.72,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "Destiny post-release content",
       "url": "https://en.wikipedia.org/wiki/Destiny_post-release_content",
       "firstSeenAt": "2026-12-25T13:40:48.742Z"
+    },
+    {
+      "id": "wiki:Brian Bloom",
+      "type": "wikipedia",
+      "label": "Brian Bloom",
+      "url": "https://en.wikipedia.org/wiki/Brian_Bloom",
+      "firstSeenAt": "2027-01-02T13:37:18.538Z"
     }
   ],
   "recentItems": []

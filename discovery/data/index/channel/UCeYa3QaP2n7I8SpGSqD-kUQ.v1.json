@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCeYa3QaP2n7I8SpGSqD-kUQ",
   "title": "International Judo Federation",
   "thumb": "https://yt3.ggpht.com/5CjsFR_qfswLQ0uEjY7bqM71lcxySoBSe_VSeR75dB3z8zkhs3riWRT_BuFWfGGw4lc6NyhmoQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.84,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Song Dae-nam",
       "url": "https://en.wikipedia.org/wiki/Song_Dae-nam",
       "firstSeenAt": "2026-12-27T13:09:16.679Z"
+    },
+    {
+      "id": "wiki:Takanori Nagase",
+      "type": "wikipedia",
+      "label": "Takanori Nagase",
+      "url": "https://en.wikipedia.org/wiki/Takanori_Nagase",
+      "firstSeenAt": "2027-01-02T13:37:16.875Z"
     }
   ],
   "recentItems": []

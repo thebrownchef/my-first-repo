@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCQjh-JVPNWfY-KsZS3RgRHw",
   "title": "Clevver News",
   "thumb": "https://yt3.ggpht.com/uZsgZ2lznHynWlha8p4TE-wf-8YOiazzepSuZtTBbSt1RPa2WcO3SwidCZOVU1ANuq9Fo8Ew5g=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 4.08,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "Juliette Barnes",
       "url": "https://en.wikipedia.org/wiki/Juliette_Barnes",
       "firstSeenAt": "2026-12-31T14:27:35.264Z"
+    },
+    {
+      "id": "wiki:Nashville (TV series)",
+      "type": "wikipedia",
+      "label": "Nashville (TV series)",
+      "url": "https://en.wikipedia.org/wiki/Nashville_(TV_series)",
+      "firstSeenAt": "2027-01-02T13:37:18.538Z"
     }
   ],
   "recentItems": []

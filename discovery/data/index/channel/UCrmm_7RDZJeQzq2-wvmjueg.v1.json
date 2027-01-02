@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCrmm_7RDZJeQzq2-wvmjueg",
   "title": "The Real News Network",
   "thumb": "https://yt3.ggpht.com/XykdDAUjGrcoHl_O8I2UX3uZeqgMbtwiotCG28xS1qZp57WOBdavgQIEBhzDKmeFqlyH0qoR5Q=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 2.1,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "List of government mass surveillance projects",
       "url": "https://en.wikipedia.org/wiki/List_of_government_mass_surveillance_projects",
       "firstSeenAt": "2026-12-12T22:03:59.515Z"
+    },
+    {
+      "id": "wiki:History of the Soviet Union (1982–1991)",
+      "type": "wikipedia",
+      "label": "History of the Soviet Union (1982–1991)",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Soviet_Union_(1982%E2%80%931991)",
+      "firstSeenAt": "2027-01-02T13:37:18.537Z"
     }
   ],
   "recentItems": []

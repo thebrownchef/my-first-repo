@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCXYRdIXDdeZIf816EWAr5zQ",
   "title": "Macklemore",
   "thumb": "https://yt3.ggpht.com/Fpympcm8Yt_qWAkofXu8pcI58e47EMlHPOKzZoVTeK6hU0MUtfKmzayadIaCZzJAXVfY-nDD=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -78,6 +78,20 @@
       "label": "This Unruly Mess I've Made",
       "url": "https://en.wikipedia.org/wiki/This_Unruly_Mess_I've_Made",
       "firstSeenAt": "2026-12-31T14:27:33.367Z"
+    },
+    {
+      "id": "wiki:Dance Off",
+      "type": "wikipedia",
+      "label": "Dance Off",
+      "url": "https://en.wikipedia.org/wiki/Dance_Off",
+      "firstSeenAt": "2027-01-02T13:37:20.300Z"
+    },
+    {
+      "id": "wiki:Macklemore & Ryan Lewis",
+      "type": "wikipedia",
+      "label": "Macklemore & Ryan Lewis",
+      "url": "https://en.wikipedia.org/wiki/Macklemore_%26_Ryan_Lewis",
+      "firstSeenAt": "2027-01-02T13:37:20.300Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UC8ctit4iwiaxP5dmgN9FFlA",
   "title": "National Science and Media Museum",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_nfKfJgw9dFLcTKz7Fgafo0mn5Z0UO7P91528uDC1iTFqg=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Chris Harrison (photographer)",
       "url": "https://en.wikipedia.org/wiki/Chris_Harrison_(photographer)",
       "firstSeenAt": "2026-12-04T14:46:33.611Z"
+    },
+    {
+      "id": "wiki:Four Lions",
+      "type": "wikipedia",
+      "label": "Four Lions",
+      "url": "https://en.wikipedia.org/wiki/Four_Lions",
+      "firstSeenAt": "2027-01-02T13:37:20.301Z"
     }
   ],
   "recentItems": []

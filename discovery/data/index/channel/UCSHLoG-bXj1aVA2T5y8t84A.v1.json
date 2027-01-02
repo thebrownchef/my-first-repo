@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCSHLoG-bXj1aVA2T5y8t84A",
   "title": "Balaji Motion Pictures",
   "thumb": "https://yt3.ggpht.com/T5efsFWWMmnxbCSrXzEOV6X_av9I53AmBcmZ41ifvHTxoduuai3DiyraAO4ymExiaPrGkWkdng=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.31,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Balaji Motion Pictures",
       "url": "https://en.wikipedia.org/wiki/Balaji_Motion_Pictures",
       "firstSeenAt": "2026-12-30T14:14:37.222Z"
+    },
+    {
+      "id": "wiki:Lootera",
+      "type": "wikipedia",
+      "label": "Lootera",
+      "url": "https://en.wikipedia.org/wiki/Lootera",
+      "firstSeenAt": "2027-01-02T13:37:20.302Z"
     }
   ],
   "recentItems": []

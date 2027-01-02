@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCx5Tqy7lZgSj8NLocGgYZ6g",
   "title": "K. Michelle ",
   "thumb": "https://yt3.ggpht.com/DwujSFwDlk_M3oDXLHJuqM1ch-CsQ3RKfWo2xnBa5KlT_v0lcCUXrxwgpnMsQBDu1rHcwQhaAQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Time (K. Michelle song)",
       "url": "https://en.wikipedia.org/wiki/Time_(K._Michelle_song)",
       "firstSeenAt": "2026-12-28T16:30:30.160Z"
+    },
+    {
+      "id": "wiki:K. Michelle discography",
+      "type": "wikipedia",
+      "label": "K. Michelle discography",
+      "url": "https://en.wikipedia.org/wiki/K._Michelle_discography",
+      "firstSeenAt": "2027-01-02T13:37:16.875Z"
     }
   ],
   "recentItems": []

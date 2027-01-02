@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCwmZiChSryoWQCZMIQezgTg",
   "title": "BBC Earth",
   "thumb": "https://yt3.ggpht.com/4aOOdq9yagLxasYPhdG7qQEVP-nrcmqoFD74N-dxw9ctOxXZtuSTTZKGzNsx-Nn0OqzVGnPZUA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 11,
-  "distinctSourceCount": 11,
+  "score": 12,
+  "distinctSourceCount": 12,
   "hop": 1,
   "uploadsPerDay": 0.53,
   "sources": [
@@ -85,6 +85,13 @@
       "label": "BBC Studios",
       "url": "https://www.youtube.com/channel/UC2ccm1GajfSujz7T18d7cKA",
       "firstSeenAt": "2026-11-29T15:29:37.786Z"
+    },
+    {
+      "id": "wiki:Acisoma attenboroughi",
+      "type": "wikipedia",
+      "label": "Acisoma attenboroughi",
+      "url": "https://en.wikipedia.org/wiki/Acisoma_attenboroughi",
+      "firstSeenAt": "2027-01-02T13:37:16.874Z"
     }
   ],
   "recentItems": []

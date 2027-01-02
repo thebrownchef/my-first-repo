@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-02T13:38:12.368Z",
+  "id": "UC7foTxErVJKorAitAcJuqDA",
+  "title": "BBC Comedy Greats",
+  "thumb": "https://yt3.ggpht.com/V0JUZV0_I_xDQ50dwiVJ6uL1IdqinkPK1CqKVXXllrRcC8sMD53L224lzzo3ALFUNiGliI3T=s88-c-k-c0x00ffffff-no-rj",
+  "score": 2,
+  "distinctSourceCount": 2,
+  "hop": 1,
+  "uploadsPerDay": 0.31,
+  "sources": [
+    {
+      "id": "channel:UC2ccm1GajfSujz7T18d7cKA",
+      "type": "channel",
+      "label": "BBC Studios",
+      "url": "https://www.youtube.com/channel/UC2ccm1GajfSujz7T18d7cKA",
+      "firstSeenAt": "2026-11-29T15:29:37.788Z"
+    },
+    {
+      "id": "wiki:Rodney Trotter",
+      "type": "wikipedia",
+      "label": "Rodney Trotter",
+      "url": "https://en.wikipedia.org/wiki/Rodney_Trotter",
+      "firstSeenAt": "2027-01-02T13:37:18.537Z"
+    }
+  ],
+  "recentItems": []
+}

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCyF-6wI0EoKAe7nZqlIOrOA",
   "title": "X, The Moonshot Factory",
   "thumb": "https://yt3.ggpht.com/ybliTtPkJrp6rCY33I9lcO0yiVi-kwY4BNSyf3WM4YNeNokOnM4gSvJPd29NtwK7-vsF3bbSNA=s88-c-k-c0x00ffffff-no-rj",
-  "score": 2,
-  "distinctSourceCount": 2,
+  "score": 3,
+  "distinctSourceCount": 3,
   "hop": 0,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -22,6 +22,13 @@
       "label": "Ido Bachelet",
       "url": "https://en.wikipedia.org/wiki/Ido_Bachelet",
       "firstSeenAt": "2026-12-06T15:36:24.336Z"
+    },
+    {
+      "id": "wiki:Saul Griffith",
+      "type": "wikipedia",
+      "label": "Saul Griffith",
+      "url": "https://en.wikipedia.org/wiki/Saul_Griffith",
+      "firstSeenAt": "2027-01-02T13:37:16.874Z"
     }
   ],
   "recentItems": []

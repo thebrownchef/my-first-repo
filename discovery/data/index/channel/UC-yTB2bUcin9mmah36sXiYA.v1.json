@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UC-yTB2bUcin9mmah36sXiYA",
   "title": "TEDxYouth",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_l0mLEfxbDWYmEPTS2AgvJDNz_LRmGxvmcfhwNZo_X3vw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 1,
   "uploadsPerDay": 0.76,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Jérôme Jarre",
       "url": "https://en.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Jarre",
       "firstSeenAt": "2026-11-30T19:05:25.290Z"
+    },
+    {
+      "id": "wiki:Chan Yik Hei",
+      "type": "wikipedia",
+      "label": "Chan Yik Hei",
+      "url": "https://en.wikipedia.org/wiki/Chan_Yik_Hei",
+      "firstSeenAt": "2027-01-02T13:37:16.875Z"
     }
   ],
   "recentItems": []

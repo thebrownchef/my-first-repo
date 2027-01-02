@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCn1xTnySNX-gN6G8bWWuGDQ",
   "title": "Getty Research Institute",
   "thumb": "https://yt3.ggpht.com/P_zNP-fQSNvdSq0bYzVo4oCr2Y9ZE-ePPOzHdEaSMl5DgWm-vQPa6YegimFzAlqf2rKb2LRNTzs=s88-c-k-c0x00ffffff-no-rj",
-  "score": 5,
-  "distinctSourceCount": 5,
+  "score": 6,
+  "distinctSourceCount": 6,
   "hop": 0,
   "uploadsPerDay": 0.09,
   "sources": [
@@ -43,6 +43,13 @@
       "label": "Andreas Neufert",
       "url": "https://en.wikipedia.org/wiki/Andreas_Neufert",
       "firstSeenAt": "2026-12-04T14:46:30.976Z"
+    },
+    {
+      "id": "wiki:Enamel paint",
+      "type": "wikipedia",
+      "label": "Enamel paint",
+      "url": "https://en.wikipedia.org/wiki/Enamel_paint",
+      "firstSeenAt": "2027-01-02T13:37:18.537Z"
     }
   ],
   "recentItems": []

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCxw-YwaBR9lVa1fmreWy94g",
   "title": "The Moth",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_mVfwt1xlM98jnGDoBkqcsZEypMgBTG-9Mo8ek-qPzNGZU=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 0,
   "uploadsPerDay": 0.19,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "PRX",
       "url": "https://www.youtube.com/channel/UChJYafDfUDamJHfVS9agu7A",
       "firstSeenAt": "2026-12-23T13:42:35.052Z"
+    },
+    {
+      "id": "wiki:Steve Burns",
+      "type": "wikipedia",
+      "label": "Steve Burns",
+      "url": "https://en.wikipedia.org/wiki/Steve_Burns",
+      "firstSeenAt": "2027-01-02T13:37:16.874Z"
     }
   ],
   "recentItems": []

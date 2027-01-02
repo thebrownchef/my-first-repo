@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCsOcrfhLz6EHQj8EiZPuS_w",
   "title": "Channel 10",
   "thumb": "https://yt3.ggpht.com/cVMClwtkH_b7TNm7oWlmU6yfdgOe4ZMe-BotjHZizkP6lMyeCd9xgZwYk9eakh30hwykasefA2Y=s88-c-k-c0x00ffffff-no-rj",
-  "score": 10,
-  "distinctSourceCount": 10,
+  "score": 11,
+  "distinctSourceCount": 11,
   "hop": 0,
   "uploadsPerDay": 4.22,
   "sources": [
@@ -78,6 +78,13 @@
       "label": "Carl Katter",
       "url": "https://en.wikipedia.org/wiki/Carl_Katter",
       "firstSeenAt": "2026-12-28T16:30:30.159Z"
+    },
+    {
+      "id": "wiki:Kathryn Eisman",
+      "type": "wikipedia",
+      "label": "Kathryn Eisman",
+      "url": "https://en.wikipedia.org/wiki/Kathryn_Eisman",
+      "firstSeenAt": "2027-01-02T13:37:16.874Z"
     }
   ],
   "recentItems": []

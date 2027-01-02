@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCwBUwaTxztTPuSzIi2cjimw",
   "title": "Charlie Rose",
   "thumb": "https://yt3.ggpht.com/Fk5fZh862tfzc_E1pKFiuOYE4cEqASXELYVFlIFMLXyCbmXoyjK0zpzOG_3zaAsn4VcKIQKKjw=s88-c-k-c0x00ffffff-no-rj",
-  "score": 7,
-  "distinctSourceCount": 7,
+  "score": 8,
+  "distinctSourceCount": 8,
   "hop": 0,
   "uploadsPerDay": 0.41,
   "sources": [
@@ -57,6 +57,13 @@
       "label": "Hina Rabbani Khar",
       "url": "https://en.wikipedia.org/wiki/Hina_Rabbani_Khar",
       "firstSeenAt": "2026-12-26T12:57:01.298Z"
+    },
+    {
+      "id": "wiki:Joseph Rishel",
+      "type": "wikipedia",
+      "label": "Joseph Rishel",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Rishel",
+      "firstSeenAt": "2027-01-02T13:37:20.301Z"
     }
   ],
   "recentItems": []

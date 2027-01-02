@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UC9UhWlkLfeypFt7pp7v_aBw",
   "title": "Pet Shop Boys",
   "thumb": "https://yt3.ggpht.com/qL0MdWOCGTDfxH2JSueOBcWzwPSxZrBoW_43XnEEya-CA5d1sQiTyHWPnMc80B-nrvi7Pr68EQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 3,
-  "distinctSourceCount": 3,
+  "score": 4,
+  "distinctSourceCount": 4,
   "hop": 1,
   "uploadsPerDay": 0.04,
   "sources": [
@@ -29,6 +29,13 @@
       "label": "electronicofficial",
       "url": "https://www.youtube.com/channel/UCJctkoqmaE7LzwlK_NIENwg",
       "firstSeenAt": "2026-11-04T14:28:44.276Z"
+    },
+    {
+      "id": "wiki:Super (Pet Shop Boys album)",
+      "type": "wikipedia",
+      "label": "Super (Pet Shop Boys album)",
+      "url": "https://en.wikipedia.org/wiki/Super_(Pet_Shop_Boys_album)",
+      "firstSeenAt": "2027-01-02T13:37:16.875Z"
     }
   ],
   "recentItems": []

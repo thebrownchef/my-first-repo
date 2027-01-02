@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCU-0c1hN3jzWTdIetJCUULw",
   "title": "Warner Music Sweden",
   "thumb": "https://yt3.ggpht.com/ytc/AIdro_m8cLAa_996C_OgQ9vnW_WVFuz8VvZE4GELnkshnFV4S-U=s88-c-k-c0x00ffffff-no-rj",
-  "score": 9,
-  "distinctSourceCount": 9,
+  "score": 10,
+  "distinctSourceCount": 10,
   "hop": 0,
   "uploadsPerDay": 0.23,
   "sources": [
@@ -71,6 +71,13 @@
       "label": "Human (Oscar Zia song)",
       "url": "https://en.wikipedia.org/wiki/Human_(Oscar_Zia_song)",
       "firstSeenAt": "2026-12-27T13:09:19.126Z"
+    },
+    {
+      "id": "wiki:Fire in the Rain",
+      "type": "wikipedia",
+      "label": "Fire in the Rain",
+      "url": "https://en.wikipedia.org/wiki/Fire_in_the_Rain",
+      "firstSeenAt": "2027-01-02T13:37:16.875Z"
     }
   ],
   "recentItems": []

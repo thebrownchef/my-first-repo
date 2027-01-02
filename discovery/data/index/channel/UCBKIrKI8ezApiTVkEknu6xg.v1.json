@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:55:45.324Z",
+  "generatedAt": "2027-01-02T13:38:12.368Z",
   "id": "UCBKIrKI8ezApiTVkEknu6xg",
   "title": "Power 106 Los Angeles",
   "thumb": "https://yt3.ggpht.com/76qlLxYJn6L1KbturOQ5cVoVOvexb_pRxhTTqG_oQIh7nhPORZPJXl-2yhbmMeK7p4Un1YwdLQ=s88-c-k-c0x00ffffff-no-rj",
-  "score": 6,
-  "distinctSourceCount": 6,
+  "score": 7,
+  "distinctSourceCount": 7,
   "hop": 0,
   "uploadsPerDay": 0.95,
   "sources": [
@@ -50,6 +50,13 @@
       "label": "Sag My Pants",
       "url": "https://en.wikipedia.org/wiki/Sag_My_Pants",
       "firstSeenAt": "2026-12-28T16:30:30.159Z"
+    },
+    {
+      "id": "wiki:Travis Mills",
+      "type": "wikipedia",
+      "label": "Travis Mills",
+      "url": "https://en.wikipedia.org/wiki/Travis_Mills",
+      "firstSeenAt": "2027-01-02T13:37:16.875Z"
     }
   ],
   "recentItems": []
